@@ -626,8 +626,9 @@ table td.nw,table th.nw{white-space:nowrap}
 .dc.dr{color:var(--navy); background:var(--tint); border-color:var(--navy-3)}
 .dc.cr{color:var(--teal); background:var(--teal-l); border-color:var(--teal)}
 
-/* a fraction for ratios */
-.frac{display:inline-flex; flex-direction:column; align-items:center; vertical-align:middle; line-height:1.2; margin:0 .2em; text-align:center}
+/* a fraction for ratios. stretch (2026-12-11): the line spans the wider of numerator and denominator;
+   with center it was only as wide as the denominator (ch06 review, ch08/ch09/ch11 writers) */
+.frac{display:inline-flex; flex-direction:column; align-items:stretch; vertical-align:middle; line-height:1.2; margin:0 .2em; text-align:center}
 .frac > span{display:block; padding:0 .35em}
 .frac > span + span{border-top:2px solid currentColor}
 
@@ -642,4 +643,18 @@ table td.nw,table th.nw{white-space:nowrap}
   body.doc .dc{padding:0 4px; letter-spacing:0}
   body.doc .cols,body.doc .cols.w64,body.doc .cols.w46,body.doc .cols.w73,body.doc .cols.w37{grid-template-columns:minmax(0,1fr)}
   body.doc .tacct,body.doc .taccts.sm .tacct{flex:1 1 220px; max-width:none}
+  /* 2026-12-11: answer tables ran past the green answer box (11 tables in 8 decks) and three Chapter 12
+     schedules past the slide (render_check "inside slides at 390px"): a thinner frame, smaller table text,
+     long header words may hyphenate, and a "keep on one line" cell may wrap */
+  body.doc .qbox{padding:10px 10px; border-left-width:5px}
+  body.doc .qbox .sol{padding:8px 8px; border-left-width:4px}
+  body.doc .slide table{font-size:14px}
+  body.doc .slide table th{hyphens:auto}
+  body.doc table td.nw,body.doc table th.nw{white-space:normal}
 }
+/* a schedule too wide for a phone even at the small size (six money columns such as 119,910.94):
+   <div class="tscroll" tabindex="0" role="region" aria-label="… (scrolls sideways on a narrow screen)"><table>…</table></div>.
+   Only the table scrolls sideways, not the whole slide; on the 1280 px slide nothing scrolls (2026-12-11, ch12) */
+.tscroll{overflow-x:auto; max-width:100%}
+.tscroll > table{margin-bottom:6px}
+.tscroll:focus-visible{outline:3px solid var(--navy-3); outline-offset:2px}
