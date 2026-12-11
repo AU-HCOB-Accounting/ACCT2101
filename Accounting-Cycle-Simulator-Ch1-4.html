@@ -257,7 +257,7 @@ window.ACCOUNTS = {
     // --- CONTRA-ASSETS ---
     "Accumulated Depreciation - Equipment": { category: "Contra-Asset", normalBalance: "credit", statement: "BS" },
     "Accumulated Depreciation - Building":  { category: "Contra-Asset", normalBalance: "credit", statement: "BS" },
-    "Allowance for Doubtful Accounts":      { category: "Contra-Asset", normalBalance: "credit", statement: "BS" },
+    "Allowance for Credit Losses":      { category: "Contra-Asset", normalBalance: "credit", statement: "BS" },
 
     // --- LIABILITIES ---
     "Accounts Payable":             { category: "Liability",     normalBalance: "credit", statement: "BS" },
@@ -295,7 +295,7 @@ window.ACCOUNTS = {
     "Interest Expense":             { category: "Expense",       normalBalance: "debit",  statement: "IS" },
     "Advertising Expense":          { category: "Expense",       normalBalance: "debit",  statement: "IS" },
     "Property Tax Expense":         { category: "Expense",       normalBalance: "debit",  statement: "IS" },
-    "Bad Debt Expense":             { category: "Expense",       normalBalance: "debit",  statement: "IS" },
+    "Credit Loss Expense":             { category: "Expense",       normalBalance: "debit",  statement: "IS" },
     "Income Tax Expense":           { category: "Expense",       normalBalance: "debit",  statement: "IS" },
     "Miscellaneous Expense":        { category: "Expense",       normalBalance: "debit",  statement: "IS" },
     "Repairs and Maintenance Expense": { category: "Expense",    normalBalance: "debit",  statement: "IS" },
@@ -330,12 +330,12 @@ window.TRANSACTIONS = [
         category: "Financing",
         date: "Jan 1",
         title: "Issue Common Stock",
-        description: "Three shareholders each invest $50,000 cash in exchange for common stock. The company issues a total of $150,000 in common stock.",
+        description: "Three shareholders each invest $60,000 cash in exchange for common stock. The company issues a total of $180,000 in common stock.",
         journalEntries: [
-            { account: "Cash",         debit: 150000, credit: 0 },
-            { account: "Common Stock", debit: 0,      credit: 150000 }
+            { account: "Cash",         debit: 180000, credit: 0 },
+            { account: "Common Stock", debit: 0,      credit: 180000 }
         ],
-        explanation: "Cash (asset) increases and Common Stock (stockholders' equity) increases. The company now has $150,000 in cash from its owners."
+        explanation: "Cash (asset) increases and Common Stock (stockholders' equity) increases. The company now has $180,000 in cash from its owners."
     },
     {
         id: 2,
@@ -345,12 +345,12 @@ window.TRANSACTIONS = [
         category: "Financing",
         date: "Jan 1",
         title: "Borrow from Bank",
-        description: "The company borrows $100,000 from the bank by signing a 6%, 1-year note payable.",
+        description: "The company borrows $90,000 from the bank by signing a 7%, 1-year note payable.",
         journalEntries: [
-            { account: "Cash",          debit: 100000, credit: 0 },
-            { account: "Notes Payable", debit: 0,      credit: 100000 }
+            { account: "Cash",          debit: 90000, credit: 0 },
+            { account: "Notes Payable", debit: 0,      credit: 90000 }
         ],
-        explanation: "Cash (asset) increases and Notes Payable (liability) increases. The company now owes the bank $100,000 plus interest."
+        explanation: "Cash (asset) increases and Notes Payable (liability) increases. The company now owes the bank $90,000 plus interest."
     },
     {
         id: 3,
@@ -360,10 +360,10 @@ window.TRANSACTIONS = [
         category: "Investing",
         date: "Jan 2",
         title: "Purchase Building",
-        description: "The company purchases an office building for $120,000, paying cash.",
+        description: "The company purchases an office building for $136,000, paying cash.",
         journalEntries: [
-            { account: "Building", debit: 120000, credit: 0 },
-            { account: "Cash",     debit: 0,      credit: 120000 }
+            { account: "Building", debit: 136000, credit: 0 },
+            { account: "Cash",     debit: 0,      credit: 136000 }
         ],
         explanation: "Building (asset) increases and Cash (asset) decreases. Total assets remain unchanged — this is an asset exchange."
     },
@@ -379,10 +379,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 3",
         title: "Pay Rent in Advance",
-        description: "Paid $24,000 for 12 months of office rent in advance.",
+        description: "Paid $21,600 for 12 months of office rent in advance.",
         journalEntries: [
-            { account: "Prepaid Rent", debit: 24000, credit: 0 },
-            { account: "Cash",         debit: 0,     credit: 24000 }
+            { account: "Prepaid Rent", debit: 21600, credit: 0 },
+            { account: "Cash",         debit: 0,     credit: 21600 }
         ],
         explanation: "Prepaid Rent (asset) increases and Cash (asset) decreases. Rent is not yet an expense — it will be expensed through a year-end adjusting entry on Dec 31."
     },
@@ -394,10 +394,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 4",
         title: "Purchase Office Supplies on Account",
-        description: "Purchased $2,500 of office supplies on account (to be paid later).",
+        description: "Purchased $2,600 of office supplies on account (to be paid later).",
         journalEntries: [
-            { account: "Supplies",         debit: 2500, credit: 0 },
-            { account: "Accounts Payable", debit: 0,    credit: 2500 }
+            { account: "Supplies",         debit: 2600, credit: 0 },
+            { account: "Accounts Payable", debit: 0,    credit: 2600 }
         ],
         explanation: "Supplies (asset) increases and Accounts Payable (liability) increases. The company received supplies but hasn't paid yet."
     },
@@ -409,10 +409,10 @@ window.TRANSACTIONS = [
         category: "Investing",
         date: "Jan 5",
         title: "Purchase Office Equipment for Cash",
-        description: "Purchased office equipment (desks, computers) for $18,000 cash.",
+        description: "Purchased office equipment (desks, computers) for $19,000 cash.",
         journalEntries: [
-            { account: "Equipment", debit: 18000, credit: 0 },
-            { account: "Cash",      debit: 0,     credit: 18000 }
+            { account: "Equipment", debit: 19000, credit: 0 },
+            { account: "Cash",      debit: 0,     credit: 19000 }
         ],
         explanation: "Equipment (asset) increases and Cash (asset) decreases. This is an investing activity — an asset exchange."
     },
@@ -424,10 +424,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 6",
         title: "Pay Insurance Premium in Advance",
-        description: "Paid $6,000 for a 12-month business insurance policy.",
+        description: "Paid $6,600 for a 12-month business insurance policy.",
         journalEntries: [
-            { account: "Prepaid Insurance", debit: 6000, credit: 0 },
-            { account: "Cash",              debit: 0,    credit: 6000 }
+            { account: "Prepaid Insurance", debit: 6600, credit: 0 },
+            { account: "Cash",              debit: 0,    credit: 6600 }
         ],
         explanation: "Prepaid Insurance (asset) increases and Cash (asset) decreases. Insurance will be expensed through a year-end adjusting entry on Dec 31."
     },
@@ -439,10 +439,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 25",
         title: "Pay Employee Salaries",
-        description: "Paid $9,000 in employee salaries for the first pay period.",
+        description: "Paid $9,500 in employee salaries for the first pay period.",
         journalEntries: [
-            { account: "Salaries Expense", debit: 9000, credit: 0 },
-            { account: "Cash",             debit: 0,    credit: 9000 }
+            { account: "Salaries Expense", debit: 9500, credit: 0 },
+            { account: "Cash",             debit: 0,    credit: 9500 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases. Expenses reduce stockholders' equity through retained earnings."
     },
@@ -454,10 +454,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 28",
         title: "Pay Utilities Bill",
-        description: "Paid $750 for electricity and water for the month.",
+        description: "Paid $650 for electricity and water for the month.",
         journalEntries: [
-            { account: "Utilities Expense", debit: 750, credit: 0 },
-            { account: "Cash",              debit: 0,   credit: 750 }
+            { account: "Utilities Expense", debit: 650, credit: 0 },
+            { account: "Cash",              debit: 0,   credit: 650 }
         ],
         explanation: "Utilities Expense (expense) increases and Cash (asset) decreases."
     },
@@ -469,10 +469,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 30",
         title: "Pay Accounts Payable",
-        description: "Made a $1,500 payment on accounts payable (partial payment for supplies purchased on account).",
+        description: "Made a $1,100 payment on accounts payable (partial payment for supplies purchased on account).",
         journalEntries: [
-            { account: "Accounts Payable", debit: 1500, credit: 0 },
-            { account: "Cash",             debit: 0,    credit: 1500 }
+            { account: "Accounts Payable", debit: 1100, credit: 0 },
+            { account: "Cash",             debit: 0,    credit: 1100 }
         ],
         explanation: "Accounts Payable (liability) decreases and Cash (asset) decreases. The company is paying off its debt to suppliers."
     },
@@ -484,10 +484,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 1",
         title: "Receive Advance Payment from Customer",
-        description: "Received $3,600 cash in advance from a customer for services/goods to be provided over the next 3 months.",
+        description: "Received $4,800 cash in advance from a customer for services/goods to be provided over the next 3 months.",
         journalEntries: [
-            { account: "Cash",             debit: 3600, credit: 0 },
-            { account: "Unearned Revenue", debit: 0,    credit: 3600 }
+            { account: "Cash",             debit: 4800, credit: 0 },
+            { account: "Unearned Revenue", debit: 0,    credit: 4800 }
         ],
         explanation: "Cash (asset) increases and Unearned Revenue (liability) increases. The company has an obligation to provide services/goods in the future."
     },
@@ -499,10 +499,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 15",
         title: "Pay Employee Salaries (Feb)",
-        description: "Paid $9,000 in employee salaries for the February pay period.",
+        description: "Paid $9,500 in employee salaries for the February pay period.",
         journalEntries: [
-            { account: "Salaries Expense", debit: 9000, credit: 0 },
-            { account: "Cash",             debit: 0,    credit: 9000 }
+            { account: "Salaries Expense", debit: 9500, credit: 0 },
+            { account: "Cash",             debit: 0,    credit: 9500 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases."
     },
@@ -514,10 +514,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 20",
         title: "Pay Advertising Expense",
-        description: "Paid $2,400 for an advertising campaign (newspaper and online ads).",
+        description: "Paid $2,700 for an advertising campaign (newspaper and online ads).",
         journalEntries: [
-            { account: "Advertising Expense", debit: 2400, credit: 0 },
-            { account: "Cash",                debit: 0,    credit: 2400 }
+            { account: "Advertising Expense", debit: 2700, credit: 0 },
+            { account: "Cash",                debit: 0,    credit: 2700 }
         ],
         explanation: "Advertising Expense (expense) increases and Cash (asset) decreases."
     },
@@ -529,10 +529,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 28",
         title: "Pay Telephone and Internet Bill",
-        description: "Paid $350 for monthly telephone and internet service.",
+        description: "Paid $250 for monthly telephone and internet service.",
         journalEntries: [
-            { account: "Utilities Expense", debit: 350, credit: 0 },
-            { account: "Cash",              debit: 0,   credit: 350 }
+            { account: "Utilities Expense", debit: 250, credit: 0 },
+            { account: "Cash",              debit: 0,   credit: 250 }
         ],
         explanation: "Utilities Expense (expense) increases and Cash (asset) decreases."
     },
@@ -544,10 +544,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 1",
         title: "Purchase Additional Supplies on Account",
-        description: "Purchased $1,200 of additional office supplies on account.",
+        description: "Purchased $1,300 of additional office supplies on account.",
         journalEntries: [
-            { account: "Supplies",         debit: 1200, credit: 0 },
-            { account: "Accounts Payable", debit: 0,    credit: 1200 }
+            { account: "Supplies",         debit: 1300, credit: 0 },
+            { account: "Accounts Payable", debit: 0,    credit: 1300 }
         ],
         explanation: "Supplies (asset) increases and Accounts Payable (liability) increases."
     },
@@ -559,10 +559,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 15",
         title: "Pay Employee Salaries (Mar)",
-        description: "Paid $9,000 in employee salaries for the March pay period.",
+        description: "Paid $9,500 in employee salaries for the March pay period.",
         journalEntries: [
-            { account: "Salaries Expense", debit: 9000, credit: 0 },
-            { account: "Cash",             debit: 0,    credit: 9000 }
+            { account: "Salaries Expense", debit: 9500, credit: 0 },
+            { account: "Cash",             debit: 0,    credit: 9500 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases."
     },
@@ -574,10 +574,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 20",
         title: "Pay Accounts Payable (Remaining)",
-        description: "Paid $2,200 on accounts payable to settle the remaining balance owed for office supplies.",
+        description: "Paid $2,800 on accounts payable to settle the remaining balance owed for office supplies.",
         journalEntries: [
-            { account: "Accounts Payable", debit: 2200, credit: 0 },
-            { account: "Cash",             debit: 0,    credit: 2200 }
+            { account: "Accounts Payable", debit: 2800, credit: 0 },
+            { account: "Cash",             debit: 0,    credit: 2800 }
         ],
         explanation: "Accounts Payable (liability) decreases and Cash (asset) decreases."
     },
@@ -589,10 +589,10 @@ window.TRANSACTIONS = [
         category: "Financing",
         date: "Mar 25",
         title: "Declare and Pay Cash Dividends",
-        description: "The board of directors declared and paid $5,000 in cash dividends to shareholders.",
+        description: "The board of directors declared and paid $5,500 in cash dividends to shareholders.",
         journalEntries: [
-            { account: "Dividends", debit: 5000, credit: 0 },
-            { account: "Cash",      debit: 0,    credit: 5000 }
+            { account: "Dividends", debit: 5500, credit: 0 },
+            { account: "Cash",      debit: 0,    credit: 5500 }
         ],
         explanation: "Dividends (contra-equity) increases and Cash (asset) decreases. Dividends reduce stockholders' equity but are NOT an expense."
     },
@@ -604,10 +604,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 28",
         title: "Pay Property Tax",
-        description: "Paid $3,600 in annual property tax on the building.",
+        description: "Paid $3,100 in annual property tax on the building.",
         journalEntries: [
-            { account: "Property Tax Expense", debit: 3600, credit: 0 },
-            { account: "Cash",                 debit: 0,    credit: 3600 }
+            { account: "Property Tax Expense", debit: 3100, credit: 0 },
+            { account: "Cash",                 debit: 0,    credit: 3100 }
         ],
         explanation: "Property Tax Expense (expense) increases and Cash (asset) decreases."
     },
@@ -619,10 +619,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 31",
         title: "Pay Utilities (Mar)",
-        description: "Paid $800 for March utilities (electricity, water, gas).",
+        description: "Paid $550 for March utilities (electricity, water, gas).",
         journalEntries: [
-            { account: "Utilities Expense", debit: 800, credit: 0 },
-            { account: "Cash",              debit: 0,   credit: 800 }
+            { account: "Utilities Expense", debit: 550, credit: 0 },
+            { account: "Cash",              debit: 0,   credit: 550 }
         ],
         explanation: "Utilities Expense (expense) increases and Cash (asset) decreases."
     },
@@ -634,10 +634,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Apr 15",
         title: "Pay Employee Salaries (Apr)",
-        description: "Paid $9,000 in employee salaries for the April pay period.",
+        description: "Paid $9,500 in employee salaries for the April pay period.",
         journalEntries: [
-            { account: "Salaries Expense", debit: 9000, credit: 0 },
-            { account: "Cash",             debit: 0,    credit: 9000 }
+            { account: "Salaries Expense", debit: 9500, credit: 0 },
+            { account: "Cash",             debit: 0,    credit: 9500 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases."
     },
@@ -649,10 +649,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "May 1",
         title: "Hire New Employee — Pay Signing Bonus",
-        description: "Hired a new employee and paid a $2,000 signing bonus.",
+        description: "Hired a new employee and paid a $1,000 signing bonus.",
         journalEntries: [
-            { account: "Salaries Expense", debit: 2000, credit: 0 },
-            { account: "Cash",             debit: 0,    credit: 2000 }
+            { account: "Salaries Expense", debit: 1000, credit: 0 },
+            { account: "Cash",             debit: 0,    credit: 1000 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases. The signing bonus is an immediate expense."
     },
@@ -664,10 +664,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "May 15",
         title: "Pay Employee Salaries (May)",
-        description: "Paid $11,000 in employee salaries (higher due to new hire).",
+        description: "Paid $11,500 in employee salaries (higher due to new hire).",
         journalEntries: [
-            { account: "Salaries Expense", debit: 11000, credit: 0 },
-            { account: "Cash",             debit: 0,     credit: 11000 }
+            { account: "Salaries Expense", debit: 11500, credit: 0 },
+            { account: "Cash",             debit: 0,     credit: 11500 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases."
     },
@@ -679,10 +679,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "May 31",
         title: "Pay Utilities (May)",
-        description: "Paid $850 for May utilities.",
+        description: "Paid $950 for May utilities.",
         journalEntries: [
-            { account: "Utilities Expense", debit: 850, credit: 0 },
-            { account: "Cash",              debit: 0,   credit: 850 }
+            { account: "Utilities Expense", debit: 950, credit: 0 },
+            { account: "Cash",              debit: 0,   credit: 950 }
         ],
         explanation: "Utilities Expense (expense) increases and Cash (asset) decreases."
     },
@@ -694,10 +694,10 @@ window.TRANSACTIONS = [
         category: "Investing",
         date: "Jun 1",
         title: "Purchase Additional Equipment on Account",
-        description: "Purchased additional office equipment for $8,000 on account.",
+        description: "Purchased additional office equipment for $8,400 on account.",
         journalEntries: [
-            { account: "Equipment",        debit: 8000, credit: 0 },
-            { account: "Accounts Payable", debit: 0,    credit: 8000 }
+            { account: "Equipment",        debit: 8400, credit: 0 },
+            { account: "Accounts Payable", debit: 0,    credit: 8400 }
         ],
         explanation: "Equipment (asset) increases and Accounts Payable (liability) increases. The company acquired an asset but will pay later."
     },
@@ -709,10 +709,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jun 15",
         title: "Pay Employee Salaries (Jun)",
-        description: "Paid $11,000 in employee salaries for June.",
+        description: "Paid $11,500 in employee salaries for June.",
         journalEntries: [
-            { account: "Salaries Expense", debit: 11000, credit: 0 },
-            { account: "Cash",             debit: 0,     credit: 11000 }
+            { account: "Salaries Expense", debit: 11500, credit: 0 },
+            { account: "Cash",             debit: 0,     credit: 11500 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases."
     },
@@ -724,10 +724,10 @@ window.TRANSACTIONS = [
         category: "Financing",
         date: "Jun 25",
         title: "Declare and Pay Cash Dividends (Q2)",
-        description: "The board declared and paid $5,000 in cash dividends for Q2.",
+        description: "The board declared and paid $5,500 in cash dividends for Q2.",
         journalEntries: [
-            { account: "Dividends", debit: 5000, credit: 0 },
-            { account: "Cash",      debit: 0,    credit: 5000 }
+            { account: "Dividends", debit: 5500, credit: 0 },
+            { account: "Cash",      debit: 0,    credit: 5500 }
         ],
         explanation: "Dividends (contra-equity) increases and Cash (asset) decreases."
     },
@@ -739,10 +739,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jun 30",
         title: "Pay Utilities (Jun)",
-        description: "Paid $850 for June utilities.",
+        description: "Paid $1,050 for June utilities.",
         journalEntries: [
-            { account: "Utilities Expense", debit: 850, credit: 0 },
-            { account: "Cash",              debit: 0,   credit: 850 }
+            { account: "Utilities Expense", debit: 1050, credit: 0 },
+            { account: "Cash",              debit: 0,   credit: 1050 }
         ],
         explanation: "Utilities Expense (expense) increases and Cash (asset) decreases."
     },
@@ -754,10 +754,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jul 15",
         title: "Pay Employee Salaries (Jul)",
-        description: "Paid $11,000 in employee salaries for July.",
+        description: "Paid $11,500 in employee salaries for July.",
         journalEntries: [
-            { account: "Salaries Expense", debit: 11000, credit: 0 },
-            { account: "Cash",             debit: 0,     credit: 11000 }
+            { account: "Salaries Expense", debit: 11500, credit: 0 },
+            { account: "Cash",             debit: 0,     credit: 11500 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases."
     },
@@ -769,10 +769,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jul 31",
         title: "Pay Utilities (Jul)",
-        description: "Paid $900 for July utilities.",
+        description: "Paid $1,150 for July utilities.",
         journalEntries: [
-            { account: "Utilities Expense", debit: 900, credit: 0 },
-            { account: "Cash",              debit: 0,   credit: 900 }
+            { account: "Utilities Expense", debit: 1150, credit: 0 },
+            { account: "Cash",              debit: 0,   credit: 1150 }
         ],
         explanation: "Utilities Expense (expense) increases and Cash (asset) decreases."
     },
@@ -784,10 +784,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Aug 10",
         title: "Pay Repairs and Maintenance",
-        description: "Paid $1,500 for building repairs and maintenance.",
+        description: "Paid $1,900 for building repairs and maintenance.",
         journalEntries: [
-            { account: "Repairs and Maintenance Expense", debit: 1500, credit: 0 },
-            { account: "Cash",                            debit: 0,    credit: 1500 }
+            { account: "Repairs and Maintenance Expense", debit: 1900, credit: 0 },
+            { account: "Cash",                            debit: 0,    credit: 1900 }
         ],
         explanation: "Repairs and Maintenance Expense (expense) increases and Cash (asset) decreases. Repairs are expensed immediately (not capitalized)."
     },
@@ -799,10 +799,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Aug 15",
         title: "Pay Employee Salaries (Aug)",
-        description: "Paid $11,000 in employee salaries for August.",
+        description: "Paid $11,500 in employee salaries for August.",
         journalEntries: [
-            { account: "Salaries Expense", debit: 11000, credit: 0 },
-            { account: "Cash",             debit: 0,     credit: 11000 }
+            { account: "Salaries Expense", debit: 11500, credit: 0 },
+            { account: "Cash",             debit: 0,     credit: 11500 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases."
     },
@@ -814,10 +814,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Sep 15",
         title: "Pay Employee Salaries (Sep)",
-        description: "Paid $11,000 in employee salaries for September.",
+        description: "Paid $11,500 in employee salaries for September.",
         journalEntries: [
-            { account: "Salaries Expense", debit: 11000, credit: 0 },
-            { account: "Cash",             debit: 0,     credit: 11000 }
+            { account: "Salaries Expense", debit: 11500, credit: 0 },
+            { account: "Cash",             debit: 0,     credit: 11500 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases."
     },
@@ -829,10 +829,10 @@ window.TRANSACTIONS = [
         category: "Financing",
         date: "Sep 25",
         title: "Declare and Pay Cash Dividends (Q3)",
-        description: "The board declared and paid $5,000 in cash dividends for Q3.",
+        description: "The board declared and paid $5,500 in cash dividends for Q3.",
         journalEntries: [
-            { account: "Dividends", debit: 5000, credit: 0 },
-            { account: "Cash",      debit: 0,    credit: 5000 }
+            { account: "Dividends", debit: 5500, credit: 0 },
+            { account: "Cash",      debit: 0,    credit: 5500 }
         ],
         explanation: "Dividends (contra-equity) increases and Cash (asset) decreases."
     },
@@ -844,10 +844,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Oct 1",
         title: "Pay Accounts Payable for Equipment",
-        description: "Paid $8,000 on accounts payable for equipment purchased in June.",
+        description: "Paid $8,400 on accounts payable for equipment purchased in June.",
         journalEntries: [
-            { account: "Accounts Payable", debit: 8000, credit: 0 },
-            { account: "Cash",             debit: 0,    credit: 8000 }
+            { account: "Accounts Payable", debit: 8400, credit: 0 },
+            { account: "Cash",             debit: 0,    credit: 8400 }
         ],
         explanation: "Accounts Payable (liability) decreases and Cash (asset) decreases."
     },
@@ -859,10 +859,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Oct 15",
         title: "Pay Employee Salaries (Oct)",
-        description: "Paid $11,000 in employee salaries for October.",
+        description: "Paid $11,500 in employee salaries for October.",
         journalEntries: [
-            { account: "Salaries Expense", debit: 11000, credit: 0 },
-            { account: "Cash",             debit: 0,     credit: 11000 }
+            { account: "Salaries Expense", debit: 11500, credit: 0 },
+            { account: "Cash",             debit: 0,     credit: 11500 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases."
     },
@@ -874,10 +874,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Oct 31",
         title: "Pay Miscellaneous Expenses",
-        description: "Paid $600 for various miscellaneous office expenses.",
+        description: "Paid $300 for various miscellaneous office expenses.",
         journalEntries: [
-            { account: "Miscellaneous Expense", debit: 600, credit: 0 },
-            { account: "Cash",                   debit: 0,   credit: 600 }
+            { account: "Miscellaneous Expense", debit: 300, credit: 0 },
+            { account: "Cash",                   debit: 0,   credit: 300 }
         ],
         explanation: "Miscellaneous Expense (expense) increases and Cash (asset) decreases."
     },
@@ -889,10 +889,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Nov 15",
         title: "Pay Employee Salaries (Nov)",
-        description: "Paid $11,000 in employee salaries for November.",
+        description: "Paid $11,500 in employee salaries for November.",
         journalEntries: [
-            { account: "Salaries Expense", debit: 11000, credit: 0 },
-            { account: "Cash",             debit: 0,     credit: 11000 }
+            { account: "Salaries Expense", debit: 11500, credit: 0 },
+            { account: "Cash",             debit: 0,     credit: 11500 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases."
     },
@@ -904,10 +904,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Dec 15",
         title: "Pay Employee Salaries (Dec)",
-        description: "Paid $11,000 in employee salaries for December.",
+        description: "Paid $11,500 in employee salaries for December.",
         journalEntries: [
-            { account: "Salaries Expense", debit: 11000, credit: 0 },
-            { account: "Cash",             debit: 0,     credit: 11000 }
+            { account: "Salaries Expense", debit: 11500, credit: 0 },
+            { account: "Cash",             debit: 0,     credit: 11500 }
         ],
         explanation: "Salaries Expense (expense) increases and Cash (asset) decreases."
     },
@@ -923,10 +923,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 10",
         title: "Perform Services for Cash",
-        description: "Performed consulting services for a client and received $18,000 cash.",
+        description: "Performed consulting services for a client and received $16,000 cash.",
         journalEntries: [
-            { account: "Cash",            debit: 18000, credit: 0 },
-            { account: "Service Revenue", debit: 0,     credit: 18000 }
+            { account: "Cash",            debit: 16000, credit: 0 },
+            { account: "Service Revenue", debit: 0,     credit: 16000 }
         ],
         explanation: "Cash (asset) increases and Service Revenue (revenue) increases. Revenue increases stockholders' equity."
     },
@@ -938,12 +938,12 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 15",
         title: "Perform Services on Account",
-        description: "Performed $24,000 of consulting services for a client on account (payment due in 30 days).",
+        description: "Performed $27,000 of consulting services for a client on account (payment due in 30 days).",
         journalEntries: [
-            { account: "Accounts Receivable", debit: 24000, credit: 0 },
-            { account: "Service Revenue",     debit: 0,     credit: 24000 }
+            { account: "Accounts Receivable", debit: 27000, credit: 0 },
+            { account: "Service Revenue",     debit: 0,     credit: 27000 }
         ],
-        explanation: "Accounts Receivable (asset) increases and Service Revenue (revenue) increases. Revenue is recognized when earned, not when cash is received."
+        explanation: "Accounts Receivable (asset) increases and Service Revenue (revenue) increases. Revenue is recognized when the service is performed (the performance obligation is satisfied), not when cash is received."
     },
     {
         id: 52,
@@ -953,10 +953,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 20",
         title: "Collect Cash from Customers on Account",
-        description: "Received $7,000 cash from customers who previously owed the company.",
+        description: "Received $6,500 cash from customers who previously owed the company.",
         journalEntries: [
-            { account: "Cash",                debit: 7000, credit: 0 },
-            { account: "Accounts Receivable", debit: 0,    credit: 7000 }
+            { account: "Cash",                debit: 6500, credit: 0 },
+            { account: "Accounts Receivable", debit: 0,    credit: 6500 }
         ],
         explanation: "Cash (asset) increases and Accounts Receivable (asset) decreases. This is an asset exchange — no revenue is recorded because it was already recognized."
     },
@@ -968,10 +968,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 5",
         title: "Perform Services for Cash (Feb)",
-        description: "Performed tax preparation services for clients and received $15,000 cash.",
+        description: "Performed tax preparation services for clients and received $19,000 cash.",
         journalEntries: [
-            { account: "Cash",            debit: 15000, credit: 0 },
-            { account: "Service Revenue", debit: 0,     credit: 15000 }
+            { account: "Cash",            debit: 19000, credit: 0 },
+            { account: "Service Revenue", debit: 0,     credit: 19000 }
         ],
         explanation: "Cash (asset) increases and Service Revenue (revenue) increases."
     },
@@ -983,10 +983,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 10",
         title: "Perform Services on Account (Feb)",
-        description: "Performed $28,000 of consulting services on account.",
+        description: "Performed $29,000 of consulting services on account.",
         journalEntries: [
-            { account: "Accounts Receivable", debit: 28000, credit: 0 },
-            { account: "Service Revenue",     debit: 0,     credit: 28000 }
+            { account: "Accounts Receivable", debit: 29000, credit: 0 },
+            { account: "Service Revenue",     debit: 0,     credit: 29000 }
         ],
         explanation: "Accounts Receivable (asset) increases and Service Revenue (revenue) increases."
     },
@@ -998,10 +998,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 18",
         title: "Collect Cash from Customers (Feb)",
-        description: "Received $10,000 cash from customers on their outstanding accounts.",
+        description: "Received $8,500 cash from customers on their outstanding accounts.",
         journalEntries: [
-            { account: "Cash",                debit: 10000, credit: 0 },
-            { account: "Accounts Receivable", debit: 0,     credit: 10000 }
+            { account: "Cash",                debit: 8500, credit: 0 },
+            { account: "Accounts Receivable", debit: 0,     credit: 8500 }
         ],
         explanation: "Cash (asset) increases and Accounts Receivable (asset) decreases."
     },
@@ -1013,10 +1013,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 25",
         title: "Recognize Unearned Revenue (Partial)",
-        description: "Completed $1,200 of services that were paid for in advance (1 of 3 months fulfilled).",
+        description: "Completed $1,600 of services that were paid for in advance (1 of 3 months fulfilled).",
         journalEntries: [
-            { account: "Unearned Revenue", debit: 1200, credit: 0 },
-            { account: "Service Revenue",  debit: 0,    credit: 1200 }
+            { account: "Unearned Revenue", debit: 1600, credit: 0 },
+            { account: "Service Revenue",  debit: 0,    credit: 1600 }
         ],
         explanation: "Unearned Revenue (liability) decreases and Service Revenue (revenue) increases. The obligation is partially fulfilled."
     },
@@ -1028,10 +1028,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 5",
         title: "Perform Services for Cash (Mar)",
-        description: "Performed services and received $21,000 cash.",
+        description: "Performed services and received $22,000 cash.",
         journalEntries: [
-            { account: "Cash",            debit: 21000, credit: 0 },
-            { account: "Service Revenue", debit: 0,     credit: 21000 }
+            { account: "Cash",            debit: 22000, credit: 0 },
+            { account: "Service Revenue", debit: 0,     credit: 22000 }
         ],
         explanation: "Cash (asset) increases and Service Revenue (revenue) increases."
     },
@@ -1043,10 +1043,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 10",
         title: "Perform Services on Account (Mar)",
-        description: "Performed $23,000 of services on account.",
+        description: "Performed $18,500 of services on account.",
         journalEntries: [
-            { account: "Accounts Receivable", debit: 23000, credit: 0 },
-            { account: "Service Revenue",     debit: 0,     credit: 23000 }
+            { account: "Accounts Receivable", debit: 18500, credit: 0 },
+            { account: "Service Revenue",     debit: 0,     credit: 18500 }
         ],
         explanation: "Accounts Receivable (asset) increases and Service Revenue (revenue) increases."
     },
@@ -1058,10 +1058,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 18",
         title: "Collect Cash from Customers (Mar)",
-        description: "Received $14,000 cash from customers on account.",
+        description: "Received $13,500 cash from customers on account.",
         journalEntries: [
-            { account: "Cash",                debit: 14000, credit: 0 },
-            { account: "Accounts Receivable", debit: 0,     credit: 14000 }
+            { account: "Cash",                debit: 13500, credit: 0 },
+            { account: "Accounts Receivable", debit: 0,     credit: 13500 }
         ],
         explanation: "Cash (asset) increases and Accounts Receivable (asset) decreases."
     },
@@ -1073,10 +1073,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Apr 5",
         title: "Perform Services for Cash (Apr)",
-        description: "Performed services and received $17,000 cash.",
+        description: "Performed services and received $16,500 cash.",
         journalEntries: [
-            { account: "Cash",            debit: 17000, credit: 0 },
-            { account: "Service Revenue", debit: 0,     credit: 17000 }
+            { account: "Cash",            debit: 16500, credit: 0 },
+            { account: "Service Revenue", debit: 0,     credit: 16500 }
         ],
         explanation: "Cash (asset) increases and Service Revenue (revenue) increases."
     },
@@ -1088,10 +1088,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Apr 12",
         title: "Perform Services on Account (Apr)",
-        description: "Performed $34,000 of services on account.",
+        description: "Performed $31,000 of services on account.",
         journalEntries: [
-            { account: "Accounts Receivable", debit: 34000, credit: 0 },
-            { account: "Service Revenue",     debit: 0,     credit: 34000 }
+            { account: "Accounts Receivable", debit: 31000, credit: 0 },
+            { account: "Service Revenue",     debit: 0,     credit: 31000 }
         ],
         explanation: "Accounts Receivable (asset) increases and Service Revenue (revenue) increases."
     },
@@ -1103,10 +1103,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Apr 20",
         title: "Collect Cash from Customers (Apr)",
-        description: "Received $12,000 cash from customers on account.",
+        description: "Received $11,500 cash from customers on account.",
         journalEntries: [
-            { account: "Cash",                debit: 12000, credit: 0 },
-            { account: "Accounts Receivable", debit: 0,     credit: 12000 }
+            { account: "Cash",                debit: 11500, credit: 0 },
+            { account: "Accounts Receivable", debit: 0,     credit: 11500 }
         ],
         explanation: "Cash (asset) increases and Accounts Receivable (asset) decreases."
     },
@@ -1118,10 +1118,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "May 10",
         title: "Perform Services for Cash (May)",
-        description: "Performed services and received $23,000 cash.",
+        description: "Performed services and received $21,500 cash.",
         journalEntries: [
-            { account: "Cash",            debit: 23000, credit: 0 },
-            { account: "Service Revenue", debit: 0,     credit: 23000 }
+            { account: "Cash",            debit: 21500, credit: 0 },
+            { account: "Service Revenue", debit: 0,     credit: 21500 }
         ],
         explanation: "Cash (asset) increases and Service Revenue (revenue) increases."
     },
@@ -1133,10 +1133,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "May 20",
         title: "Collect Cash from Customers (May)",
-        description: "Received $15,000 cash from customers on account.",
+        description: "Received $14,500 cash from customers on account.",
         journalEntries: [
-            { account: "Cash",                debit: 15000, credit: 0 },
-            { account: "Accounts Receivable", debit: 0,     credit: 15000 }
+            { account: "Cash",                debit: 14500, credit: 0 },
+            { account: "Accounts Receivable", debit: 0,     credit: 14500 }
         ],
         explanation: "Cash (asset) increases and Accounts Receivable (asset) decreases."
     },
@@ -1148,10 +1148,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jun 10",
         title: "Perform Services for Cash (Jun)",
-        description: "Performed services and received $21,000 cash.",
+        description: "Performed services and received $19,500 cash.",
         journalEntries: [
-            { account: "Cash",            debit: 21000, credit: 0 },
-            { account: "Service Revenue", debit: 0,     credit: 21000 }
+            { account: "Cash",            debit: 19500, credit: 0 },
+            { account: "Service Revenue", debit: 0,     credit: 19500 }
         ],
         explanation: "Cash (asset) increases and Service Revenue (revenue) increases."
     },
@@ -1163,10 +1163,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jun 20",
         title: "Collect Cash from Customers (Jun)",
-        description: "Received $13,000 cash from customers on account.",
+        description: "Received $12,500 cash from customers on account.",
         journalEntries: [
-            { account: "Cash",                debit: 13000, credit: 0 },
-            { account: "Accounts Receivable", debit: 0,     credit: 13000 }
+            { account: "Cash",                debit: 12500, credit: 0 },
+            { account: "Accounts Receivable", debit: 0,     credit: 12500 }
         ],
         explanation: "Cash (asset) increases and Accounts Receivable (asset) decreases."
     },
@@ -1182,10 +1182,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 5",
         title: "Purchase Inventory on Account",
-        description: "Purchased $35,000 of merchandise inventory on account from a supplier.",
+        description: "Purchased $37,000 of merchandise inventory on account from a supplier.",
         journalEntries: [
-            { account: "Inventory",        debit: 35000, credit: 0 },
-            { account: "Accounts Payable", debit: 0,     credit: 35000 }
+            { account: "Inventory",        debit: 37000, credit: 0 },
+            { account: "Accounts Payable", debit: 0,     credit: 37000 }
         ],
         explanation: "Inventory (asset) increases and Accounts Payable (liability) increases. Under the perpetual system, purchases are recorded directly to Inventory."
     },
@@ -1197,14 +1197,14 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 12",
         title: "Sell Merchandise for Cash",
-        description: "Sold merchandise for $25,000 cash. The cost of the merchandise sold was $7,200.",
+        description: "Sold merchandise for $27,000 cash. The cost of the merchandise sold was $7,800.",
         journalEntries: [
-            { account: "Cash",                debit: 25000, credit: 0 },
-            { account: "Sales Revenue",       debit: 0,     credit: 25000 },
-            { account: "Cost of Goods Sold",  debit: 7200,  credit: 0 },
-            { account: "Inventory",           debit: 0,     credit: 7200 }
+            { account: "Cash",                debit: 27000, credit: 0 },
+            { account: "Sales Revenue",       debit: 0,     credit: 27000 },
+            { account: "Cost of Goods Sold",  debit: 7800,  credit: 0 },
+            { account: "Inventory",           debit: 0,     credit: 7800 }
         ],
-        explanation: "Two entries: (1) Cash increases and Sales Revenue increases for the selling price. (2) COGS (expense) increases and Inventory (asset) decreases for the cost. Gross profit = $25,000 − $7,200 = $17,800."
+        explanation: "Two entries: (1) Cash increases and Sales Revenue increases for the selling price. (2) COGS (expense) increases and Inventory (asset) decreases for the cost. Gross profit = $27,000 − $7,800 = $19,200."
     },
     {
         id: 72,
@@ -1214,12 +1214,12 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 18",
         title: "Sell Merchandise on Account",
-        description: "Sold merchandise on account for $42,000. The cost of the merchandise sold was $12,000.",
+        description: "Sold merchandise on account for $44,000. The cost of the merchandise sold was $12,600.",
         journalEntries: [
-            { account: "Accounts Receivable", debit: 42000, credit: 0 },
-            { account: "Sales Revenue",       debit: 0,     credit: 42000 },
-            { account: "Cost of Goods Sold",  debit: 12000, credit: 0 },
-            { account: "Inventory",           debit: 0,     credit: 12000 }
+            { account: "Accounts Receivable", debit: 44000, credit: 0 },
+            { account: "Sales Revenue",       debit: 0,     credit: 44000 },
+            { account: "Cost of Goods Sold",  debit: 12600, credit: 0 },
+            { account: "Inventory",           debit: 0,     credit: 12600 }
         ],
         explanation: "Accounts Receivable increases for selling price, Sales Revenue increases. COGS increases and Inventory decreases for cost."
     },
@@ -1231,10 +1231,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 22",
         title: "Collect Cash from Customers on Account",
-        description: "Received $25,000 cash from customers who purchased merchandise on account.",
+        description: "Received $22,000 cash from customers who purchased merchandise on account.",
         journalEntries: [
-            { account: "Cash",                debit: 25000, credit: 0 },
-            { account: "Accounts Receivable", debit: 0,     credit: 25000 }
+            { account: "Cash",                debit: 22000, credit: 0 },
+            { account: "Accounts Receivable", debit: 0,     credit: 22000 }
         ],
         explanation: "Cash (asset) increases and Accounts Receivable (asset) decreases. No revenue — it was already recorded at the time of sale."
     },
@@ -1246,10 +1246,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 25",
         title: "Purchase Inventory for Cash",
-        description: "Purchased $8,000 of additional merchandise inventory with cash.",
+        description: "Purchased $8,500 of additional merchandise inventory with cash.",
         journalEntries: [
-            { account: "Inventory", debit: 8000, credit: 0 },
-            { account: "Cash",      debit: 0,    credit: 8000 }
+            { account: "Inventory", debit: 8500, credit: 0 },
+            { account: "Cash",      debit: 0,    credit: 8500 }
         ],
         explanation: "Inventory (asset) increases and Cash (asset) decreases. Asset exchange."
     },
@@ -1261,12 +1261,12 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 28",
         title: "Customer Returns Merchandise",
-        description: "A customer returned $4,000 of merchandise. The cost of the returned goods was $1,200. Refund issued in cash.",
+        description: "A customer returned $5,600 of merchandise. The cost of the returned goods was $1,600. Refund issued in cash.",
         journalEntries: [
-            { account: "Sales Returns and Allowances", debit: 4000, credit: 0 },
-            { account: "Cash",                         debit: 0,    credit: 4000 },
-            { account: "Inventory",                    debit: 1200, credit: 0 },
-            { account: "Cost of Goods Sold",           debit: 0,    credit: 1200 }
+            { account: "Sales Returns and Allowances", debit: 5600, credit: 0 },
+            { account: "Cash",                         debit: 0,    credit: 5600 },
+            { account: "Inventory",                    debit: 1600, credit: 0 },
+            { account: "Cost of Goods Sold",           debit: 0,    credit: 1600 }
         ],
         explanation: "Sales Returns (contra-revenue) increases and Cash decreases. Inventory is restored and COGS is reversed for the cost of returned goods."
     },
@@ -1278,10 +1278,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 29",
         title: "Return Defective Inventory to Supplier",
-        description: "Returned $1,500 of defective merchandise to the supplier (purchased on account).",
+        description: "Returned $1,700 of defective merchandise to the supplier (purchased on account).",
         journalEntries: [
-            { account: "Accounts Payable", debit: 1500, credit: 0 },
-            { account: "Inventory",        debit: 0,    credit: 1500 }
+            { account: "Accounts Payable", debit: 1700, credit: 0 },
+            { account: "Inventory",        debit: 0,    credit: 1700 }
         ],
         explanation: "Accounts Payable (liability) decreases and Inventory (asset) decreases. The company owes less and has less inventory."
     },
@@ -1293,10 +1293,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jan 30",
         title: "Pay Freight on Inventory Purchase",
-        description: "Paid $500 freight charges for shipping inventory to the company (FOB shipping point).",
+        description: "Paid $200 freight charges for shipping inventory to the company (FOB shipping point).",
         journalEntries: [
-            { account: "Inventory", debit: 500, credit: 0 },
-            { account: "Cash",      debit: 0,   credit: 500 }
+            { account: "Inventory", debit: 200, credit: 0 },
+            { account: "Cash",      debit: 0,   credit: 200 }
         ],
         explanation: "Inventory (asset) increases and Cash (asset) decreases. Under perpetual inventory, freight-in is added to inventory cost."
     },
@@ -1308,14 +1308,14 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 8",
         title: "Sell Merchandise for Cash (Feb)",
-        description: "Sold merchandise for $32,000 cash. COGS was $9,000.",
+        description: "Sold merchandise for $33,000 cash. COGS was $9,300.",
         journalEntries: [
-            { account: "Cash",                debit: 32000, credit: 0 },
-            { account: "Sales Revenue",       debit: 0,     credit: 32000 },
-            { account: "Cost of Goods Sold",  debit: 9000,  credit: 0 },
-            { account: "Inventory",           debit: 0,     credit: 9000 }
+            { account: "Cash",                debit: 33000, credit: 0 },
+            { account: "Sales Revenue",       debit: 0,     credit: 33000 },
+            { account: "Cost of Goods Sold",  debit: 9300,  credit: 0 },
+            { account: "Inventory",           debit: 0,     credit: 9300 }
         ],
-        explanation: "Cash and Sales Revenue increase. COGS increases and Inventory decreases. Gross profit = $23,000."
+        explanation: "Cash and Sales Revenue increase. COGS increases and Inventory decreases. Gross profit = $23,700."
     },
     {
         id: 79,
@@ -1325,12 +1325,12 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 12",
         title: "Sell Merchandise on Account (Feb)",
-        description: "Sold merchandise on account for $52,000. COGS was $15,000.",
+        description: "Sold merchandise on account for $54,000. COGS was $15,600.",
         journalEntries: [
-            { account: "Accounts Receivable", debit: 52000, credit: 0 },
-            { account: "Sales Revenue",       debit: 0,     credit: 52000 },
-            { account: "Cost of Goods Sold",  debit: 15000, credit: 0 },
-            { account: "Inventory",           debit: 0,     credit: 15000 }
+            { account: "Accounts Receivable", debit: 54000, credit: 0 },
+            { account: "Sales Revenue",       debit: 0,     credit: 54000 },
+            { account: "Cost of Goods Sold",  debit: 15600, credit: 0 },
+            { account: "Inventory",           debit: 0,     credit: 15600 }
         ],
         explanation: "Accounts Receivable and Sales Revenue increase. COGS increases and Inventory decreases."
     },
@@ -1342,10 +1342,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 18",
         title: "Collect Cash from Customers (Feb)",
-        description: "Received $30,000 cash from customers on account.",
+        description: "Received $31,000 cash from customers on account.",
         journalEntries: [
-            { account: "Cash",                debit: 30000, credit: 0 },
-            { account: "Accounts Receivable", debit: 0,     credit: 30000 }
+            { account: "Cash",                debit: 31000, credit: 0 },
+            { account: "Accounts Receivable", debit: 0,     credit: 31000 }
         ],
         explanation: "Cash (asset) increases and Accounts Receivable (asset) decreases."
     },
@@ -1357,10 +1357,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 20",
         title: "Purchase Inventory on Account (Feb)",
-        description: "Purchased $28,000 of merchandise inventory on account.",
+        description: "Purchased $29,000 of merchandise inventory on account.",
         journalEntries: [
-            { account: "Inventory",        debit: 28000, credit: 0 },
-            { account: "Accounts Payable", debit: 0,     credit: 28000 }
+            { account: "Inventory",        debit: 29000, credit: 0 },
+            { account: "Accounts Payable", debit: 0,     credit: 29000 }
         ],
         explanation: "Inventory (asset) increases and Accounts Payable (liability) increases."
     },
@@ -1372,10 +1372,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 22",
         title: "Pay Freight on Purchase (Feb)",
-        description: "Paid $600 freight charges on inventory purchased.",
+        description: "Paid $650 freight charges on inventory purchased.",
         journalEntries: [
-            { account: "Inventory", debit: 600, credit: 0 },
-            { account: "Cash",      debit: 0,   credit: 600 }
+            { account: "Inventory", debit: 650, credit: 0 },
+            { account: "Cash",      debit: 0,   credit: 650 }
         ],
         explanation: "Inventory (asset) increases and Cash (asset) decreases."
     },
@@ -1387,11 +1387,11 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 22",
         title: "Grant Sales Discount to Customer",
-        description: "A customer paid $19,600 within the discount period on a $20,000 invoice (2/10, n/30 terms). Sales discount = $400.",
+        description: "A customer paid $22,050 within the discount period on a $22,500 invoice (2/10, n/30 terms). Sales discount = $450.",
         journalEntries: [
-            { account: "Cash",            debit: 19600, credit: 0 },
-            { account: "Sales Discounts", debit: 400,  credit: 0 },
-            { account: "Accounts Receivable", debit: 0, credit: 20000 }
+            { account: "Cash",            debit: 22050, credit: 0 },
+            { account: "Sales Discounts", debit: 450,  credit: 0 },
+            { account: "Accounts Receivable", debit: 0, credit: 22500 }
         ],
         explanation: "Cash increases by the net amount, Sales Discounts (contra-revenue) records the discount given, and Accounts Receivable decreases by the full invoice amount."
     },
@@ -1403,14 +1403,14 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 8",
         title: "Sell Merchandise for Cash (Mar)",
-        description: "Sold merchandise for $38,000 cash. COGS was $10,800.",
+        description: "Sold merchandise for $39,000 cash. COGS was $11,400.",
         journalEntries: [
-            { account: "Cash",                debit: 38000, credit: 0 },
-            { account: "Sales Revenue",       debit: 0,     credit: 38000 },
-            { account: "Cost of Goods Sold",  debit: 10800, credit: 0 },
-            { account: "Inventory",           debit: 0,     credit: 10800 }
+            { account: "Cash",                debit: 39000, credit: 0 },
+            { account: "Sales Revenue",       debit: 0,     credit: 39000 },
+            { account: "Cost of Goods Sold",  debit: 11400, credit: 0 },
+            { account: "Inventory",           debit: 0,     credit: 11400 }
         ],
-        explanation: "Cash and Sales Revenue increase. COGS increases and Inventory decreases. Gross profit = $27,200."
+        explanation: "Cash and Sales Revenue increase. COGS increases and Inventory decreases. Gross profit = $27,600."
     },
     {
         id: 85,
@@ -1420,12 +1420,12 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 12",
         title: "Sell Merchandise on Account (Mar)",
-        description: "Sold merchandise on account for $46,000. COGS was $13,200.",
+        description: "Sold merchandise on account for $47,000. COGS was $13,800.",
         journalEntries: [
-            { account: "Accounts Receivable", debit: 46000, credit: 0 },
-            { account: "Sales Revenue",       debit: 0,     credit: 46000 },
-            { account: "Cost of Goods Sold",  debit: 13200, credit: 0 },
-            { account: "Inventory",           debit: 0,     credit: 13200 }
+            { account: "Accounts Receivable", debit: 47000, credit: 0 },
+            { account: "Sales Revenue",       debit: 0,     credit: 47000 },
+            { account: "Cost of Goods Sold",  debit: 13800, credit: 0 },
+            { account: "Inventory",           debit: 0,     credit: 13800 }
         ],
         explanation: "Accounts Receivable and Sales Revenue increase. COGS increases and Inventory decreases."
     },
@@ -1437,10 +1437,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 15",
         title: "Pay Accounts Payable to Supplier",
-        description: "Paid $30,000 on accounts payable to merchandise suppliers.",
+        description: "Paid $31,000 on accounts payable to merchandise suppliers.",
         journalEntries: [
-            { account: "Accounts Payable", debit: 30000, credit: 0 },
-            { account: "Cash",             debit: 0,     credit: 30000 }
+            { account: "Accounts Payable", debit: 31000, credit: 0 },
+            { account: "Cash",             debit: 0,     credit: 31000 }
         ],
         explanation: "Accounts Payable (liability) decreases and Cash (asset) decreases."
     },
@@ -1452,10 +1452,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 20",
         title: "Collect Cash from Customers (Mar)",
-        description: "Received $35,000 cash from customers on account.",
+        description: "Received $36,000 cash from customers on account.",
         journalEntries: [
-            { account: "Cash",                debit: 35000, credit: 0 },
-            { account: "Accounts Receivable", debit: 0,     credit: 35000 }
+            { account: "Cash",                debit: 36000, credit: 0 },
+            { account: "Accounts Receivable", debit: 0,     credit: 36000 }
         ],
         explanation: "Cash (asset) increases and Accounts Receivable (asset) decreases."
     },
@@ -1467,10 +1467,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Apr 5",
         title: "Purchase Inventory on Account (Apr)",
-        description: "Purchased $30,000 of merchandise inventory on account.",
+        description: "Purchased $31,500 of merchandise inventory on account.",
         journalEntries: [
-            { account: "Inventory",        debit: 30000, credit: 0 },
-            { account: "Accounts Payable", debit: 0,     credit: 30000 }
+            { account: "Inventory",        debit: 31500, credit: 0 },
+            { account: "Accounts Payable", debit: 0,     credit: 31500 }
         ],
         explanation: "Inventory (asset) increases and Accounts Payable (liability) increases."
     },
@@ -1482,14 +1482,14 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Apr 15",
         title: "Sell Merchandise for Cash (Apr)",
-        description: "Sold merchandise for $34,000 cash. COGS was $9,600.",
+        description: "Sold merchandise for $36,000 cash. COGS was $10,200.",
         journalEntries: [
-            { account: "Cash",                debit: 34000, credit: 0 },
-            { account: "Sales Revenue",       debit: 0,     credit: 34000 },
-            { account: "Cost of Goods Sold",  debit: 9600,  credit: 0 },
-            { account: "Inventory",           debit: 0,     credit: 9600 }
+            { account: "Cash",                debit: 36000, credit: 0 },
+            { account: "Sales Revenue",       debit: 0,     credit: 36000 },
+            { account: "Cost of Goods Sold",  debit: 10200,  credit: 0 },
+            { account: "Inventory",           debit: 0,     credit: 10200 }
         ],
-        explanation: "Cash and Sales Revenue increase. COGS increases and Inventory decreases. Gross profit = $24,400."
+        explanation: "Cash and Sales Revenue increase. COGS increases and Inventory decreases. Gross profit = $25,800."
     },
     {
         id: 90,
@@ -1499,12 +1499,12 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Apr 22",
         title: "Sell Merchandise on Account (Apr)",
-        description: "Sold merchandise on account for $58,000. COGS was $16,800.",
+        description: "Sold merchandise on account for $56,000. COGS was $16,200.",
         journalEntries: [
-            { account: "Accounts Receivable", debit: 58000, credit: 0 },
-            { account: "Sales Revenue",       debit: 0,     credit: 58000 },
-            { account: "Cost of Goods Sold",  debit: 16800, credit: 0 },
-            { account: "Inventory",           debit: 0,     credit: 16800 }
+            { account: "Accounts Receivable", debit: 56000, credit: 0 },
+            { account: "Sales Revenue",       debit: 0,     credit: 56000 },
+            { account: "Cost of Goods Sold",  debit: 16200, credit: 0 },
+            { account: "Inventory",           debit: 0,     credit: 16200 }
         ],
         explanation: "Accounts Receivable and Sales Revenue increase. COGS increases and Inventory decreases."
     },
@@ -1516,10 +1516,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "May 10",
         title: "Collect Cash from Customers (May)",
-        description: "Received $40,000 cash from customers on account.",
+        description: "Received $41,000 cash from customers on account.",
         journalEntries: [
-            { account: "Cash",                debit: 40000, credit: 0 },
-            { account: "Accounts Receivable", debit: 0,     credit: 40000 }
+            { account: "Cash",                debit: 41000, credit: 0 },
+            { account: "Accounts Receivable", debit: 0,     credit: 41000 }
         ],
         explanation: "Cash (asset) increases and Accounts Receivable (asset) decreases."
     },
@@ -1531,10 +1531,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "May 28",
         title: "Pay Freight-Out (Delivery to Customer)",
-        description: "Paid $800 to ship merchandise to a customer (FOB destination).",
+        description: "Paid $950 to ship merchandise to a customer (FOB destination).",
         journalEntries: [
-            { account: "Freight-Out", debit: 800, credit: 0 },
-            { account: "Cash",        debit: 0,   credit: 800 }
+            { account: "Freight-Out", debit: 950, credit: 0 },
+            { account: "Cash",        debit: 0,   credit: 950 }
         ],
         explanation: "Freight-Out (expense) increases and Cash (asset) decreases. Freight-out is a selling expense, not added to inventory."
     },
@@ -1546,10 +1546,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Jun 10",
         title: "Pay Accounts Payable to Supplier (Jun)",
-        description: "Paid $28,000 on accounts payable to merchandise suppliers.",
+        description: "Paid $29,000 on accounts payable to merchandise suppliers.",
         journalEntries: [
-            { account: "Accounts Payable", debit: 28000, credit: 0 },
-            { account: "Cash",             debit: 0,     credit: 28000 }
+            { account: "Accounts Payable", debit: 29000, credit: 0 },
+            { account: "Cash",             debit: 0,     credit: 29000 }
         ],
         explanation: "Accounts Payable (liability) decreases and Cash (asset) decreases."
     },
@@ -1565,10 +1565,10 @@ window.TRANSACTIONS = [
         category: "Adjusting",
         date: "Dec 31",
         title: "Adjust Prepaid Rent (Full Year)",
-        description: "Record rent expense for 12 months. The full $24,000 prepaid rent has been used up.",
+        description: "Record rent expense for 12 months. The full $21,600 prepaid rent has been used up.",
         journalEntries: [
-            { account: "Rent Expense",  debit: 24000, credit: 0 },
-            { account: "Prepaid Rent",  debit: 0,     credit: 24000 }
+            { account: "Rent Expense",  debit: 21600, credit: 0 },
+            { account: "Prepaid Rent",  debit: 0,     credit: 21600 }
         ],
         explanation: "Rent Expense (expense) increases and Prepaid Rent (asset) decreases. The prepaid amount has been 'used up' over 12 months."
     },
@@ -1580,10 +1580,10 @@ window.TRANSACTIONS = [
         category: "Adjusting",
         date: "Dec 31",
         title: "Adjust Prepaid Insurance (Full Year)",
-        description: "Record insurance expense for 12 months. The full $6,000 prepaid insurance has expired.",
+        description: "Record insurance expense for 12 months. The full $6,600 prepaid insurance has expired.",
         journalEntries: [
-            { account: "Insurance Expense",  debit: 6000, credit: 0 },
-            { account: "Prepaid Insurance",  debit: 0,    credit: 6000 }
+            { account: "Insurance Expense",  debit: 6600, credit: 0 },
+            { account: "Prepaid Insurance",  debit: 0,    credit: 6600 }
         ],
         explanation: "Insurance Expense (expense) increases and Prepaid Insurance (asset) decreases."
     },
@@ -1595,10 +1595,10 @@ window.TRANSACTIONS = [
         category: "Adjusting",
         date: "Dec 31",
         title: "Adjust Supplies (Physical Count)",
-        description: "A physical count shows $700 of supplies remaining. Supplies used = $3,700 − $700 = $3,000.",
+        description: "A physical count shows $1,000 of supplies remaining. Supplies used = $3,900 − $1,000 = $2,900.",
         journalEntries: [
-            { account: "Supplies Expense", debit: 3000, credit: 0 },
-            { account: "Supplies",         debit: 0,    credit: 3000 }
+            { account: "Supplies Expense", debit: 2900, credit: 0 },
+            { account: "Supplies",         debit: 0,    credit: 2900 }
         ],
         explanation: "Supplies Expense (expense) increases and Supplies (asset) decreases to reflect the amount of supplies actually consumed."
     },
@@ -1610,10 +1610,10 @@ window.TRANSACTIONS = [
         category: "Adjusting",
         date: "Dec 31",
         title: "Record Depreciation — Building",
-        description: "Record annual depreciation on the building. Cost $120,000, useful life 30 years, straight-line. Annual depreciation = $4,000.",
+        description: "Record annual depreciation on the building. Cost $136,000, useful life 40 years, straight-line. Annual depreciation = $3,400.",
         journalEntries: [
-            { account: "Depreciation Expense - Building",      debit: 4000, credit: 0 },
-            { account: "Accumulated Depreciation - Building",  debit: 0,    credit: 4000 }
+            { account: "Depreciation Expense - Building",      debit: 3400, credit: 0 },
+            { account: "Accumulated Depreciation - Building",  debit: 0,    credit: 3400 }
         ],
         explanation: "Depreciation Expense (expense) increases and Accumulated Depreciation (contra-asset) increases. The building's net book value decreases."
     },
@@ -1625,12 +1625,12 @@ window.TRANSACTIONS = [
         category: "Adjusting",
         date: "Dec 31",
         title: "Record Depreciation — Equipment",
-        description: "Record annual depreciation on equipment. Total cost $26,000, useful life 5 years, straight-line. Annual depreciation = $5,200.",
+        description: "Record annual depreciation on equipment. Total cost $27,400, useful life 5 years, straight-line. Annual depreciation = $4,780.",
         journalEntries: [
-            { account: "Depreciation Expense - Equipment",      debit: 5200, credit: 0 },
-            { account: "Accumulated Depreciation - Equipment",  debit: 0,    credit: 5200 }
+            { account: "Depreciation Expense - Equipment",      debit: 4780, credit: 0 },
+            { account: "Accumulated Depreciation - Equipment",  debit: 0,    credit: 4780 }
         ],
-        explanation: "Depreciation Expense (expense) increases and Accumulated Depreciation (contra-asset) increases."
+        explanation: "Depreciation Expense (expense) increases and Accumulated Depreciation (contra-asset) increases. The $8,400 of equipment bought on Jun 1 is depreciated for 7 months: $19,000 ÷ 5 + $8,400 ÷ 5 × 7/12 = $3,800 + $980 = $4,780."
     },
     {
         id: 105,
@@ -1640,10 +1640,10 @@ window.TRANSACTIONS = [
         category: "Adjusting",
         date: "Dec 31",
         title: "Accrue Interest on Notes Payable",
-        description: "Accrue 12 months of interest on $100,000 note at 6%. Interest = $100,000 × 6% = $6,000.",
+        description: "Accrue 12 months of interest on $90,000 note at 7%. Interest = $90,000 × 7% = $6,300.",
         journalEntries: [
-            { account: "Interest Expense",  debit: 6000, credit: 0 },
-            { account: "Interest Payable",  debit: 0,    credit: 6000 }
+            { account: "Interest Expense",  debit: 6300, credit: 0 },
+            { account: "Interest Payable",  debit: 0,    credit: 6300 }
         ],
         explanation: "Interest Expense (expense) increases and Interest Payable (liability) increases. Interest has been incurred but not yet paid."
     },
@@ -1655,10 +1655,10 @@ window.TRANSACTIONS = [
         category: "Adjusting",
         date: "Dec 31",
         title: "Accrue Salaries Payable",
-        description: "Employees have worked 5 days since the last pay period but haven't been paid yet. Accrued salaries = $3,500.",
+        description: "Employees have worked 6 days since the last pay period but haven't been paid yet. Accrued salaries = $3,300.",
         journalEntries: [
-            { account: "Salaries Expense",  debit: 3500, credit: 0 },
-            { account: "Salaries Payable",  debit: 0,    credit: 3500 }
+            { account: "Salaries Expense",  debit: 3300, credit: 0 },
+            { account: "Salaries Payable",  debit: 0,    credit: 3300 }
         ],
         explanation: "Salaries Expense (expense) increases and Salaries Payable (liability) increases. The expense is recognized in the period it was incurred."
     },
@@ -1670,10 +1670,10 @@ window.TRANSACTIONS = [
         category: "Adjusting",
         date: "Dec 31",
         title: "Recognize Remaining Unearned Revenue",
-        description: "The remaining $2,400 of services for the advance payment customer have been completed.",
+        description: "The remaining $3,200 of services for the advance payment customer have been completed.",
         journalEntries: [
-            { account: "Unearned Revenue", debit: 2400, credit: 0 },
-            { account: "Service Revenue",  debit: 0,    credit: 2400 }
+            { account: "Unearned Revenue", debit: 3200, credit: 0 },
+            { account: "Service Revenue",  debit: 0,    credit: 3200 }
         ],
         explanation: "Unearned Revenue (liability) decreases and Service Revenue (revenue) increases. The performance obligation is fully satisfied."
     },
@@ -1685,10 +1685,10 @@ window.TRANSACTIONS = [
         category: "Adjusting",
         date: "Dec 31",
         title: "Recognize Remaining Unearned Revenue",
-        description: "The full $3,600 of goods/services for the advance payment customer have been delivered.",
+        description: "The full $4,800 of goods/services for the advance payment customer have been delivered.",
         journalEntries: [
-            { account: "Unearned Revenue", debit: 3600, credit: 0 },
-            { account: "Sales Revenue",    debit: 0,    credit: 3600 }
+            { account: "Unearned Revenue", debit: 4800, credit: 0 },
+            { account: "Sales Revenue",    debit: 0,    credit: 4800 }
         ],
         explanation: "Unearned Revenue (liability) decreases and Sales Revenue (revenue) increases."
     },
@@ -1699,13 +1699,13 @@ window.TRANSACTIONS = [
         companyType: "both",
         category: "Adjusting",
         date: "Dec 31",
-        title: "Record Bad Debt Expense",
-        description: "Estimated that $2,000 of accounts receivable will be uncollectible.",
+        title: "Record Credit Loss Expense",
+        description: "Estimated that $2,100 of accounts receivable will be uncollectible.",
         journalEntries: [
-            { account: "Bad Debt Expense",                debit: 2000, credit: 0 },
-            { account: "Allowance for Doubtful Accounts", debit: 0,    credit: 2000 }
+            { account: "Credit Loss Expense",                debit: 2100, credit: 0 },
+            { account: "Allowance for Credit Losses", debit: 0,    credit: 2100 }
         ],
-        explanation: "Bad Debt Expense (expense) increases and Allowance for Doubtful Accounts (contra-asset) increases. Net Accounts Receivable decreases."
+        explanation: "Credit Loss Expense (expense) increases and Allowance for Credit Losses (contra-asset) increases. Net Accounts Receivable decreases."
     },
     {
         id: 110,
@@ -1715,10 +1715,10 @@ window.TRANSACTIONS = [
         category: "Adjusting",
         date: "Dec 31",
         title: "Record Income Tax Expense",
-        description: "Estimated corporate income tax for the year is $8,000.",
+        description: "Estimated corporate income tax for the year is $7,500.",
         journalEntries: [
-            { account: "Income Tax Expense",  debit: 8000, credit: 0 },
-            { account: "Income Tax Payable",  debit: 0,    credit: 8000 }
+            { account: "Income Tax Expense",  debit: 7500, credit: 0 },
+            { account: "Income Tax Payable",  debit: 0,    credit: 7500 }
         ],
         explanation: "Income Tax Expense (expense) increases and Income Tax Payable (liability) increases. C-corporations pay income tax at the entity level."
     },
@@ -1734,10 +1734,10 @@ window.TRANSACTIONS = [
         category: "Closing",
         date: "Dec 31",
         title: "Close Revenue to Income Summary",
-        description: "Close Service Revenue ($227,600) to Income Summary. This transfers total revenue earned during the year into a temporary holding account.",
+        description: "Close Service Revenue ($224,800) to Income Summary. This transfers total revenue earned during the year into a temporary holding account.",
         journalEntries: [
-            { account: "Service Revenue",  debit: 227600, credit: 0 },
-            { account: "Income Summary",   debit: 0,      credit: 227600 }
+            { account: "Service Revenue",  debit: 224800, credit: 0 },
+            { account: "Income Summary",   debit: 0,      credit: 224800 }
         ],
         explanation: "Service Revenue (revenue) is debited to bring its balance to zero. Income Summary (equity) is credited. After this entry, Service Revenue = $0."
     },
@@ -1749,25 +1749,25 @@ window.TRANSACTIONS = [
         category: "Closing",
         date: "Dec 31",
         title: "Close Expenses to Income Summary",
-        description: "Close all expense accounts totaling $200,300 to Income Summary. Each expense account is credited to bring its balance to zero.",
+        description: "Close all expense accounts totaling $202,080 to Income Summary. Each expense account is credited to bring its balance to zero.",
         journalEntries: [
-            { account: "Income Summary",                     debit: 200300, credit: 0 },
-            { account: "Salaries Expense",                   debit: 0,      credit: 129500 },
-            { account: "Rent Expense",                       debit: 0,      credit: 24000 },
-            { account: "Income Tax Expense",                 debit: 0,      credit: 8000 },
-            { account: "Insurance Expense",                  debit: 0,      credit: 6000 },
-            { account: "Interest Expense",                   debit: 0,      credit: 6000 },
-            { account: "Depreciation Expense - Equipment",   debit: 0,      credit: 5200 },
-            { account: "Utilities Expense",                  debit: 0,      credit: 4500 },
-            { account: "Depreciation Expense - Building",    debit: 0,      credit: 4000 },
-            { account: "Property Tax Expense",               debit: 0,      credit: 3600 },
-            { account: "Supplies Expense",                   debit: 0,      credit: 3000 },
-            { account: "Advertising Expense",                debit: 0,      credit: 2400 },
-            { account: "Bad Debt Expense",                   debit: 0,      credit: 2000 },
-            { account: "Repairs and Maintenance Expense",    debit: 0,      credit: 1500 },
-            { account: "Miscellaneous Expense",              debit: 0,      credit: 600 }
+            { account: "Income Summary",                     debit: 202080, credit: 0 },
+            { account: "Salaries Expense",                   debit: 0,      credit: 134300 },
+            { account: "Rent Expense",                       debit: 0,      credit: 21600 },
+            { account: "Income Tax Expense",                 debit: 0,      credit: 7500 },
+            { account: "Insurance Expense",                  debit: 0,      credit: 6600 },
+            { account: "Interest Expense",                   debit: 0,      credit: 6300 },
+            { account: "Depreciation Expense - Equipment",   debit: 0,      credit: 4780 },
+            { account: "Utilities Expense",                  debit: 0,      credit: 4600 },
+            { account: "Depreciation Expense - Building",    debit: 0,      credit: 3400 },
+            { account: "Property Tax Expense",               debit: 0,      credit: 3100 },
+            { account: "Supplies Expense",                   debit: 0,      credit: 2900 },
+            { account: "Advertising Expense",                debit: 0,      credit: 2700 },
+            { account: "Credit Loss Expense",                   debit: 0,      credit: 2100 },
+            { account: "Repairs and Maintenance Expense",    debit: 0,      credit: 1900 },
+            { account: "Miscellaneous Expense",              debit: 0,      credit: 300 }
         ],
-        explanation: "All expense accounts are credited to zero. Income Summary is debited for the total expenses. Income Summary now has a credit balance of $27,300 ($227,600 − $200,300), representing Net Income."
+        explanation: "All expense accounts are credited to zero. Income Summary is debited for the total expenses. Income Summary now has a credit balance of $22,720 ($224,800 − $202,080), representing Net Income."
     },
     {
         id: 202,
@@ -1777,10 +1777,10 @@ window.TRANSACTIONS = [
         category: "Closing",
         date: "Dec 31",
         title: "Close Income Summary to Retained Earnings",
-        description: "Close Income Summary (Net Income of $27,300) to Retained Earnings. Since revenue exceeded expenses, this increases Retained Earnings.",
+        description: "Close Income Summary (Net Income of $22,720) to Retained Earnings. Since revenue exceeded expenses, this increases Retained Earnings.",
         journalEntries: [
-            { account: "Income Summary",    debit: 27300, credit: 0 },
-            { account: "Retained Earnings", debit: 0,     credit: 27300 }
+            { account: "Income Summary",    debit: 22720, credit: 0 },
+            { account: "Retained Earnings", debit: 0,     credit: 22720 }
         ],
         explanation: "Income Summary (equity) is debited to bring its balance to zero. Retained Earnings is credited, increasing stockholders' equity by the net income amount. Income Summary = $0 after this entry."
     },
@@ -1792,10 +1792,10 @@ window.TRANSACTIONS = [
         category: "Closing",
         date: "Dec 31",
         title: "Close Dividends to Retained Earnings",
-        description: "Close Dividends ($15,000) to Retained Earnings. Dividends reduce retained earnings but are not an expense.",
+        description: "Close Dividends ($16,500) to Retained Earnings. Dividends reduce retained earnings but are not an expense.",
         journalEntries: [
-            { account: "Retained Earnings", debit: 15000, credit: 0 },
-            { account: "Dividends",         debit: 0,     credit: 15000 }
+            { account: "Retained Earnings", debit: 16500, credit: 0 },
+            { account: "Dividends",         debit: 0,     credit: 16500 }
         ],
         explanation: "Retained Earnings (equity) is debited and Dividends (contra-equity) is credited to zero. After this entry, Dividends = $0. All temporary accounts are now closed."
     },
@@ -1811,10 +1811,10 @@ window.TRANSACTIONS = [
         category: "Closing",
         date: "Dec 31",
         title: "Close Revenue to Income Summary",
-        description: "Close Sales Revenue ($330,600) to Income Summary. This transfers total revenue earned during the year into a temporary holding account.",
+        description: "Close Sales Revenue ($340,800) to Income Summary. This transfers total revenue earned during the year into a temporary holding account.",
         journalEntries: [
-            { account: "Sales Revenue",    debit: 330600, credit: 0 },
-            { account: "Income Summary",   debit: 0,      credit: 330600 }
+            { account: "Sales Revenue",    debit: 340800, credit: 0 },
+            { account: "Income Summary",   debit: 0,      credit: 340800 }
         ],
         explanation: "Sales Revenue (revenue) is debited to bring its balance to zero. Income Summary (equity) is credited. After this entry, Sales Revenue = $0."
     },
@@ -1826,11 +1826,11 @@ window.TRANSACTIONS = [
         category: "Closing",
         date: "Dec 31",
         title: "Close Contra-Revenue to Income Summary",
-        description: "Close Sales Returns & Allowances ($4,000) and Sales Discounts ($400) to Income Summary.",
+        description: "Close Sales Returns & Allowances ($5,600) and Sales Discounts ($450) to Income Summary.",
         journalEntries: [
-            { account: "Income Summary",                debit: 4400,  credit: 0 },
-            { account: "Sales Returns and Allowances",  debit: 0,     credit: 4000 },
-            { account: "Sales Discounts",               debit: 0,     credit: 400 }
+            { account: "Income Summary",                debit: 6050,  credit: 0 },
+            { account: "Sales Returns and Allowances",  debit: 0,     credit: 5600 },
+            { account: "Sales Discounts",               debit: 0,     credit: 450 }
         ],
         explanation: "Contra-revenue accounts are credited to zero. Income Summary is debited. These accounts reduced net revenue during the year."
     },
@@ -1842,27 +1842,27 @@ window.TRANSACTIONS = [
         category: "Closing",
         date: "Dec 31",
         title: "Close Expenses to Income Summary",
-        description: "Close all expense accounts totaling $293,500 to Income Summary. Each expense account is credited to bring its balance to zero.",
+        description: "Close all expense accounts totaling $298,330 to Income Summary. Each expense account is credited to bring its balance to zero.",
         journalEntries: [
-            { account: "Income Summary",                     debit: 293500, credit: 0 },
-            { account: "Salaries Expense",                   debit: 0,      credit: 129500 },
-            { account: "Cost of Goods Sold",                 debit: 0,      credit: 92400 },
-            { account: "Rent Expense",                       debit: 0,      credit: 24000 },
-            { account: "Income Tax Expense",                 debit: 0,      credit: 8000 },
-            { account: "Insurance Expense",                  debit: 0,      credit: 6000 },
-            { account: "Interest Expense",                   debit: 0,      credit: 6000 },
-            { account: "Depreciation Expense - Equipment",   debit: 0,      credit: 5200 },
-            { account: "Utilities Expense",                  debit: 0,      credit: 4500 },
-            { account: "Depreciation Expense - Building",    debit: 0,      credit: 4000 },
-            { account: "Property Tax Expense",               debit: 0,      credit: 3600 },
-            { account: "Supplies Expense",                   debit: 0,      credit: 3000 },
-            { account: "Advertising Expense",                debit: 0,      credit: 2400 },
-            { account: "Bad Debt Expense",                   debit: 0,      credit: 2000 },
-            { account: "Repairs and Maintenance Expense",    debit: 0,      credit: 1500 },
-            { account: "Freight-Out",                        debit: 0,      credit: 800 },
-            { account: "Miscellaneous Expense",              debit: 0,      credit: 600 }
+            { account: "Income Summary",                     debit: 298330, credit: 0 },
+            { account: "Salaries Expense",                   debit: 0,      credit: 134300 },
+            { account: "Cost of Goods Sold",                 debit: 0,      credit: 95300 },
+            { account: "Rent Expense",                       debit: 0,      credit: 21600 },
+            { account: "Income Tax Expense",                 debit: 0,      credit: 7500 },
+            { account: "Insurance Expense",                  debit: 0,      credit: 6600 },
+            { account: "Interest Expense",                   debit: 0,      credit: 6300 },
+            { account: "Depreciation Expense - Equipment",   debit: 0,      credit: 4780 },
+            { account: "Utilities Expense",                  debit: 0,      credit: 4600 },
+            { account: "Depreciation Expense - Building",    debit: 0,      credit: 3400 },
+            { account: "Property Tax Expense",               debit: 0,      credit: 3100 },
+            { account: "Supplies Expense",                   debit: 0,      credit: 2900 },
+            { account: "Advertising Expense",                debit: 0,      credit: 2700 },
+            { account: "Credit Loss Expense",                   debit: 0,      credit: 2100 },
+            { account: "Repairs and Maintenance Expense",    debit: 0,      credit: 1900 },
+            { account: "Freight-Out",                        debit: 0,      credit: 950 },
+            { account: "Miscellaneous Expense",              debit: 0,      credit: 300 }
         ],
-        explanation: "All expense accounts are credited to zero. Income Summary is debited for total expenses. Income Summary now has a credit balance of $32,700 ($330,600 − $4,400 − $293,500), representing Net Income."
+        explanation: "All expense accounts are credited to zero. Income Summary is debited for total expenses. Income Summary now has a credit balance of $36,420 ($340,800 − $6,050 − $298,330), representing Net Income."
     },
     {
         id: 213,
@@ -1872,10 +1872,10 @@ window.TRANSACTIONS = [
         category: "Closing",
         date: "Dec 31",
         title: "Close Income Summary to Retained Earnings",
-        description: "Close Income Summary (Net Income of $32,700) to Retained Earnings. Since revenue exceeded expenses, this increases Retained Earnings.",
+        description: "Close Income Summary (Net Income of $36,420) to Retained Earnings. Since revenue exceeded expenses, this increases Retained Earnings.",
         journalEntries: [
-            { account: "Income Summary",    debit: 32700, credit: 0 },
-            { account: "Retained Earnings", debit: 0,     credit: 32700 }
+            { account: "Income Summary",    debit: 36420, credit: 0 },
+            { account: "Retained Earnings", debit: 0,     credit: 36420 }
         ],
         explanation: "Income Summary (equity) is debited to bring its balance to zero. Retained Earnings is credited, increasing stockholders' equity by the net income amount. Income Summary = $0 after this entry."
     },
@@ -2455,7 +2455,7 @@ function rFSDetail(){
     const dRev=totRev-bRev,dExp=totExp-bExp,dNI=ni-bNI;
 
     // --- Sort assets in typical B/S order (Cash first → bottom in column-reverse) ---
-    const AORD={'Cash':1,'Accounts Receivable':2,'Allowance for Doubtful Accounts':3,
+    const AORD={'Cash':1,'Accounts Receivable':2,'Allowance for Credit Losses':3,
         'Supplies':4,'Prepaid Rent':5,'Prepaid Insurance':6,'Inventory':7,
         'Equipment':8,'Accumulated Depreciation - Equipment':9,
         'Building':10,'Accumulated Depreciation - Building':11,'Land':12};
