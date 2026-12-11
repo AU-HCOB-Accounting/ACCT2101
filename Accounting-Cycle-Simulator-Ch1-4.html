@@ -330,7 +330,7 @@ window.TRANSACTIONS = [
         category: "Financing",
         date: "Jan 1",
         title: "Issue Common Stock",
-        description: "Three shareholders each invest $60,000 cash in exchange for common stock. The company issues a total of $180,000 in common stock.",
+        description: "Four shareholders each invest $45,000 cash in exchange for common stock. The company issues a total of $180,000 in common stock.",
         journalEntries: [
             { account: "Cash",         debit: 180000, credit: 0 },
             { account: "Common Stock", debit: 0,      credit: 180000 }
@@ -419,7 +419,7 @@ window.TRANSACTIONS = [
     {
         id: 13,
         phase: "operating",
-        order: 103,
+        order: 104.5,
         companyType: "both",
         category: "Operating",
         date: "Jan 6",
@@ -434,7 +434,7 @@ window.TRANSACTIONS = [
     {
         id: 14,
         phase: "operating",
-        order: 110,
+        order: 113.5,
         companyType: "both",
         category: "Operating",
         date: "Jan 25",
@@ -449,7 +449,7 @@ window.TRANSACTIONS = [
     {
         id: 15,
         phase: "operating",
-        order: 111,
+        order: 114.5,
         companyType: "both",
         category: "Operating",
         date: "Jan 28",
@@ -464,7 +464,7 @@ window.TRANSACTIONS = [
     {
         id: 16,
         phase: "operating",
-        order: 112,
+        order: 116.5,
         companyType: "both",
         category: "Operating",
         date: "Jan 30",
@@ -494,7 +494,7 @@ window.TRANSACTIONS = [
     {
         id: 18,
         phase: "operating",
-        order: 130,
+        order: 125.5,
         companyType: "both",
         category: "Operating",
         date: "Feb 15",
@@ -554,7 +554,7 @@ window.TRANSACTIONS = [
     {
         id: 22,
         phase: "operating",
-        order: 155,
+        order: 151,
         companyType: "both",
         category: "Operating",
         date: "Mar 15",
@@ -674,7 +674,7 @@ window.TRANSACTIONS = [
     {
         id: 30,
         phase: "operating",
-        order: 185,
+        order: 189,
         companyType: "both",
         category: "Operating",
         date: "May 31",
@@ -1367,7 +1367,7 @@ window.TRANSACTIONS = [
     {
         id: 82,
         phase: "operating",
-        order: 129,
+        order: 132,
         companyType: "merchandiser",
         category: "Operating",
         date: "Feb 22",
@@ -2298,6 +2298,11 @@ function fsData(){
     const after=computeState(list,s.idx);
     const before=s.idx>0?computeState(list,s.idx-1):{bal:{}};
     const aT=eqTot(after.bal),bT=eqTot(before.bal);
+    // The income statement shows the period's revenues and expenses before closing:
+    // closing entries move them to Retained Earnings but do not change the period's results.
+    const noClose=list.map(t=>t.category==='Closing'?{journalEntries:[]}:t);
+    const isAfter=computeState(noClose,s.idx).bal;
+    const isBefore=s.idx>0?computeState(noClose,s.idx-1).bal:{};
 
     const aItems=[],lItems=[],seItems=[];
     let totRev=0,totExp=0,bRev=0,bExp=0;
@@ -2308,7 +2313,10 @@ function fsData(){
         else if(c==='Liability'&&b!==0)lItems.push({n,v:b,delta});
         else if(c==='Equity')seItems.push({n,v:b,delta,contrib:true});
         else if(c==='Contra-Equity'&&b!==0)seItems.push({n,v:-b,delta:-delta,contra:true});
-        else if(c==='Revenue'){totRev+=b;bRev+=bv;}
+    }
+    for(const[n,b]of Object.entries(isAfter)){
+        const c=AI(n).category,bv=isBefore[n]||0;
+        if(c==='Revenue'){totRev+=b;bRev+=bv;}
         else if(c==='Contra-Revenue'){totRev-=b;bRev-=bv;}
         else if(c==='Expense'){totExp+=b;bExp+=bv;}
     }
