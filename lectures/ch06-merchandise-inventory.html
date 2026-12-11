@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCT 2101 Chapter 6 — Merchandise Inventory</title>
+<meta name="description" content="Inventory principles, specific identification, FIFO, LIFO and weighted-average, perpetual records, LCNRV, inventory errors, turnover and the periodic system.">
+<link rel="stylesheet" href="_assets/deck.css">
+</head>
+<body data-tag="ACCT 2101 · Chapter 6">
+<!-- ACCT 2101 Chapter 6 lecture deck (video/acct2101/textbook_v2/LECTURES_BRIEF.md). Source: ACCT2101_v2/ch06.html.
+     The 780-unit example (Sections 1, 4-6, 12; unnamed on the page): Jan 3 200 @ 55 = 11,000; Mar 2 240 @ 60 = 14,400;
+       Apr 7 340 @ 65 = 22,100; 780 units, 47,500; 550 sold @ 90 = 49,500; 230 left.
+       FIFO COGS 32,550, EI 14,950, GP 16,950 | LIFO 34,700, 12,800, 14,800 | avg 47,500/780 = 60.8974: 33,494, 14,006, 16,006.
+       LCNRV: NRV 45 x 230 = 10,350, write-down 4,600; NRV 68 x 230 = 15,640, no adjustment.
+     The tablet retailer (Sections 7-10, 15; unnamed, no selling price on the page): Aug 1 2 @ 420; Aug 5 buy 4 @ 435;
+       Aug 15 sell 4; Aug 26 buy 14 @ 470; Aug 31 sell 11. GAFS 840 + 8,320 = 9,160 (20 units; 15 sold; 5 left).
+       Specific ID Aug 15: 420 + 1,305 = 1,725. FIFO 1,710 + 5,100 = 6,810, EI 2,350. LIFO 1,740 + 5,170 = 6,910, EI 2,250.
+       Moving average: 430 -> 1,720; 465 -> 5,115; COGS 6,835, EI 2,325. Periodic: FIFO 6,810 / 2,350; LIFO 7,015 / 2,145;
+       average 458: 6,870 / 2,290.
+     Quillstone Learning: cost 3,900, NRV 2,800, write-down 1,100. Ratios: 90,000 / 18,000 = 5; 365 / 5 = 73.
+       Tolliver's Corporation: 2.92 times, 365 / 2.92 = 125 days.
+     Added (not on the page): Nora's Garden Shop two-year inventory error (GP 30,000/29,000 correct vs 32,000/27,000;
+       59,000 both ways); the three perpetual methods side by side; perpetual vs periodic COGS. -->
+<div id="stage">
+
+  <!-- 1 -->
+  <section class="slide cover">
+    <div class="c-text">
+      <p class="kicker">ACCT 2101 · Principles of Accounting I</p>
+      <h1>Merchandise <span class="soft">Inventory</span></h1>
+      <p class="c-sub">Chapter 6 — costing methods, valuation and analysis: which costs become cost of goods sold</p>
+    </div>
+    <div class="c-who">
+      <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+      <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <h2>Today</h2>
+    <p class="sub">What you will be able to do at the end of this chapter</p>
+    <ol class="steps">
+      <li>Identify the accounting <b>principles</b> and <b>controls</b> that apply to merchandise inventory.</li>
+      <li>Determine inventory cost with <b>specific identification, FIFO, LIFO</b> and <b>weighted-average</b> (perpetual system).</li>
+      <li><b>Compare</b> the effects of FIFO, LIFO and weighted-average on the financial statements.</li>
+      <li>Apply the <b>lower-of-cost-or-net realizable value</b> (LCNRV) rule to merchandise inventory.</li>
+      <li>Measure the effects of merchandise <b>inventory errors</b> on the financial statements.</li>
+      <li>Use <b>inventory turnover</b> and <b>days' sales in inventory</b> to evaluate business performance.</li>
+      <li>Describe the <b>periodic</b> inventory system and how it differs from the perpetual system (appendix).</li>
+    </ol>
+    <div class="box key"><span class="lbl">From Chapter 5</span>Chapter 5 covered the mechanics of buying and selling merchandise. This chapter asks: when identical units were bought at <b>different costs</b>, which cost goes to Cost of Goods Sold, and which stays in Merchandise Inventory?</div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide section">
+    <p class="kicker">Part 1</p>
+    <h2>Why inventory costing matters</h2>
+    <p class="sub">Unit costs change over time, so the cost of a sale is not obvious. Four principles and good controls frame the answer.</p>
+    <ul>
+      <li>The two entries from Chapter 5</li>
+      <li>Changing costs and specific identification</li>
+      <li>Four accounting principles and inventory controls</li>
+      <li>Practice 1</li>
+    </ul>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Why costing matters</p>
+    <h2>The entries themselves are straightforward</h2>
+    <p class="sub">A purchase is one entry; a sale is two entries: one for revenue and one for the cost</p>
+    <div class="cols w64">
+      <table class="je">
+        <caption>Merchandise entries from Chapter 5 (perpetual system)</caption>
+        <thead><tr><th scope="col">Event</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Purchase</td><td>Merchandise Inventory</td><td class="n">cost</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Cash or Accounts Payable</td><td class="n"></td><td class="n">cost</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>Sale</td><td>Accounts Receivable</td><td class="n">price</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Sales Revenue</td><td class="n"></td><td class="n">price</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td></td><td>Cost of Goods Sold</td><td class="n">cost</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Merchandise Inventory</td><td class="n"></td><td class="n">cost</td></tr>
+          <tr class="ex"><td></td><td>Sales Revenue is based on the selling price; COGS is based on the cost paid to acquire the goods.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <div>
+        <p>When a company buys a <b>single unit</b> at one price and sells it, Cost of Goods Sold (COGS) is simple: you just use the price you paid.</p>
+        <p>Even when multiple units are bought at the <em>same</em> price, the calculation stays trivial.</p>
+        <div class="box emph"><span class="lbl">The catch</span>In reality, unit costs rarely stay the same. Prices typically increase over time due to inflation.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Why costing matters</p>
+    <h2>The problem: changing costs</h2>
+    <p class="sub">A merchandiser's warehouse holds three identical units, bought at different times and at different costs</p>
+    <div class="cols">
+      <div>
+        <table class="sm">
+          <caption>The warehouse shelf, newest on top (2026)</caption>
+          <thead><tr><th scope="col">Bought</th><th scope="col" class="n">Units</th><th scope="col" class="n">Unit cost</th></tr></thead>
+          <tbody>
+            <tr><td>April 7 (newest)</td><td class="n">1</td><td class="n">$65</td></tr>
+            <tr><td>March 2</td><td class="n">1</td><td class="n">$60</td></tr>
+            <tr><td>January 3 (oldest)</td><td class="n">1</td><td class="n">$55</td></tr>
+          </tbody>
+        </table>
+        <p class="lead">If you sell <b>one</b> unit, what is your Cost of Goods Sold?</p>
+        <div class="chips"><span class="chip">$55?</span><span class="chip">$60?</span><span class="chip">$65?</span></div>
+        <p>The three units are physically identical: you cannot tell them apart once they are on the shelf.</p>
+      </div>
+      <figure class="illus">
+        <div class="img-ph" data-src="images/ch06/fig-6-1-identical-boxes.webp"><b>Picture to come</b>Three identical boxes stacked on a warehouse shelf; nothing shows which one arrived first.</div>
+        <figcaption>Same product, three different costs.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Why costing matters</p>
+    <h2>Tracking each unit works only for a few items</h2>
+    <p class="sub">Specific identification for unique, high-value items; an assumption for everything else</p>
+    <ul>
+      <li>For a very small number of unique, high-value items (cars, fine jewelry, real estate), it is possible to physically track exactly which item was sold. This is called <span class="term">specific identification</span>.</li>
+      <li>Most merchandisers deal with hundreds or thousands of identical units. Physically tracking each unit is impractical.</li>
+    </ul>
+    <div class="box emph"><span class="lbl">Think about it</span>Suppose you purchased 200 units at $55, 240 units at $60 and 340 units at $65. You now have 780 identical units and sell 550 of them. Your sales revenue is easy to calculate (550 × $90 = $49,500), but which costs do you assign to those 550 units? You cannot physically identify which specific units left the warehouse.</div>
+    <div class="box key"><span class="lbl">Key point</span>This is the fundamental problem that <b>cost flow assumptions</b> solve (Part 2).</div>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Principles</p>
+    <h2>Four principles for inventory <span class="part">1 of 2</span></h2>
+    <p class="sub">They govern how companies account for and report merchandise inventory</p>
+    <div class="chips"><span class="chip on">Consistency</span><span class="chip on">Disclosure</span><span class="chip">Materiality</span><span class="chip">Conservatism</span></div>
+    <div class="cols">
+      <div>
+        <h3>Consistency principle</h3>
+        <p>A business should use the same accounting methods and procedures from period to period. Once a company selects an inventory costing method (FIFO, LIFO or weighted-average), it must continue using that method consistently.</p>
+        <p>A company cannot switch from LIFO to FIFO simply to boost reported earnings. Changes are technically permitted, but they occur very infrequently and require specific justification disclosed in the notes to the financial statements.</p>
+      </div>
+      <div>
+        <h3>Disclosure principle</h3>
+        <p>Financial statements should report enough information for outsiders to make knowledgeable decisions.</p>
+        <p>Beyond the amounts for Cost of Goods Sold and Ending Inventory, a company must clearly state in the notes to the financial statements <em>which</em> inventory costing method it used to arrive at those figures.</p>
+        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 6 · Section 2 — Accounting Principles for Inventory</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Principles</p>
+    <h2>Four principles for inventory <span class="part">2 of 2</span></h2>
+    <p class="sub">They govern how companies account for and report merchandise inventory</p>
+    <div class="chips"><span class="chip">Consistency</span><span class="chip">Disclosure</span><span class="chip on">Materiality</span><span class="chip on">Conservatism</span></div>
+    <div class="cols">
+      <div>
+        <h3>Materiality concept</h3>
+        <p>A company must perform strictly proper accounting only for items that are significant (<em>material</em>) to the business's overall financial situation.</p>
+        <p>Would you apply a complex perpetual inventory system to track ten pencils that cost less than a dollar each? Of course not. Low-cost office supplies are simply expensed as supplies expense rather than tracked through a formal inventory system.</p>
+      </div>
+      <div>
+        <h3>Accounting conservatism</h3>
+        <p>When two or more possible values exist, a business should report the least favorable figures. Record an asset at the lowest reasonable amount and a liability at the highest reasonable amount. This principle directly underlies the LCNRV rule (Part 4).</p>
+        <div class="box emph"><span class="lbl">The guiding rule</span>Anticipate no gains, but provide for all probable losses.</div>
+      </div>
+    </div>
+    <p class="note">The FASB's current conceptual framework (2010) does not list conservatism as a qualitative characteristic, because deliberately understating amounts conflicts with neutrality, but specific rules such as LCNRV still reflect this caution.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Controls</p>
+    <h2>Control over merchandise inventory</h2>
+    <p class="sub">Purchases and sales of inventory must be properly authorized and accounted for by the accounting system</p>
+    <div class="cols w64">
+      <div>
+        <p>Effective controls include:</p>
+        <ul>
+          <li>Ensuring inventory is purchased with <b>proper authorization</b>.</li>
+          <li>Tracking and documenting the <b>receipt</b> of inventory.</li>
+          <li>Recording <b>damaged inventory</b> properly.</li>
+          <li>Performing <b>physical counts</b> of inventory at least annually.</li>
+          <li>Properly recording and <b>removing inventory</b> from the books when it is sold.</li>
+        </ul>
+        <div class="box key"><span class="lbl">Why it matters here</span>The physical count comes back twice in this chapter: an error in the count misstates two years of income (Part 5), and the periodic system needs the count to find ending inventory (appendix).</div>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch06/fig-6-2-inventory-count.webp"><b>Picture to come</b>Two employees count boxes in a stockroom, one with a clipboard, one with a handheld scanner.</div>
+        <figcaption>A physical count checks the records against what is really on the shelves.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <h2>Practice — which principle?</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 1</span>A sporting-goods retailer has used LIFO for years. This year its manager wants to switch to FIFO only because FIFO would report higher earnings. Which principle stands in the way?</p>
+      <ul class="choices">
+        <li><b>A.</b> Materiality</li>
+        <li class="correct"><b>B.</b> Consistency</li>
+        <li><b>C.</b> Conservatism</li>
+        <li><b>D.</b> Disclosure</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> A company cannot switch from LIFO to FIFO simply to boost reported earnings. A change is technically permitted but rare, and it needs a specific justification disclosed in the notes.</p>
+        <p class="look">In the textbook: Chapter 6 · Section 2 — Accounting Principles for Inventory.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide section">
+    <p class="kicker">Part 2</p>
+    <h2>Cost flow assumptions</h2>
+    <p class="sub">When units cannot be told apart, an assumption decides which costs go to COGS and which stay in ending inventory.</p>
+    <ul>
+      <li>Four costing methods, and what they assume</li>
+      <li>FIFO, LIFO and weighted-average on one example: 780 units</li>
+      <li>Comparing the three results</li>
+      <li>Practice 2–5</li>
+    </ul>
+  </section>
+
+  <!-- 12 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Costing methods</p>
+    <h2>Four inventory costing methods</h2>
+    <p class="sub">Because tracking each unit is nearly impossible in large quantities, accountants use logical approximations</p>
+    <table class="sm">
+      <caption>The four methods GAAP permits</caption>
+      <thead><tr><th scope="col">Method</th><th scope="col">Assumption</th><th scope="col">Typical use</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Specific identification</th><td>Each unit is tracked individually</td><td>Unique, high-value items (cars, jewelry, real estate)</td></tr>
+        <tr><th scope="row">FIFO (first-in, first-out)</th><td>First units purchased are the first sold</td><td>Perishable goods; the most common method</td></tr>
+        <tr><th scope="row">LIFO (last-in, first-out)</th><td>Last units purchased are the first sold</td><td>Tax advantages in inflationary periods</td></tr>
+        <tr><th scope="row">Weighted-average</th><td>All units carry a blended average cost</td><td>Commodity-type goods, large homogeneous batches</td></tr>
+      </tbody>
+    </table>
+    <div class="box term"><span class="lbl">Term</span><b>Cost flow assumption</b>: a logical method used to determine which inventory costs are assigned to Cost of Goods Sold and which remain in Ending Inventory when individual units cannot be specifically identified. FIFO, LIFO and weighted-average are cost flow assumptions; specific identification is <em>not</em> an assumption, because the actual unit cost is known.</div>
+  </section>
+
+  <!-- 13 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Costing methods</p>
+    <h2>Costs flow, not goods</h2>
+    <p class="sub">How each assumption assigns the costs (Figure 6-1 of the textbook, as a table)</p>
+    <table class="sm">
+      <caption>Where the costs go, by method</caption>
+      <thead><tr><th scope="col">Method</th><th scope="col">Costs sent to COGS first</th><th scope="col">Costs left in ending inventory</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">FIFO</th><td>The oldest costs</td><td>The newest costs</td></tr>
+        <tr><th scope="row">LIFO</th><td>The newest costs</td><td>The oldest costs</td></tr>
+        <tr><th scope="row">Weighted-average</th><td>One blended average cost per unit</td><td>The same blended average cost per unit</td></tr>
+      </tbody>
+    </table>
+    <p class="lead">Cost flow assumptions describe the flow of <em>costs</em>, not the physical flow of goods. Under LIFO, you are not literally selling the newest goods first: you are <em>assuming</em> that the newest costs are transferred to COGS first for accounting purposes.</p>
+    <div class="box key"><span class="lbl">Key point</span>The physical movement of goods in the warehouse is irrelevant to the cost flow assumption chosen.</div>
+  </section>
+
+  <!-- 14: the facts slide for the 780-unit example -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The 780-unit example</p>
+    <h2>The 780-unit example — the facts</h2>
+    <p class="sub">A company has 780 units available for sale, purchased in three batches at rising costs. It sells 550 of them at $90 each</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Purchases, 2026</caption>
+        <thead><tr><th scope="col">Purchase date</th><th scope="col" class="n">Units</th><th scope="col" class="n">Unit cost</th><th scope="col" class="n">Total cost</th></tr></thead>
+        <tbody>
+          <tr><td>January 3</td><td class="n">200</td><td class="n">$55</td><td class="n">$11,000</td></tr>
+          <tr><td>March 2</td><td class="n">240</td><td class="n">$60</td><td class="n">$14,400</td></tr>
+          <tr><td>April 7</td><td class="n">340</td><td class="n">$65</td><td class="n">$22,100</td></tr>
+          <tr class="strong"><td>Goods available for sale</td><td class="n sum">780</td><td class="n"></td><td class="n sum dbl">$47,500</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <dl class="kv">
+          <dt>Units sold</dt><dd>550, at $90 each</dd>
+          <dt>Sales revenue</dt><dd>550 × $90 = $49,500</dd>
+          <dt>Units left</dt><dd>780 − 550 = 230</dd>
+        </dl>
+        <div class="box key"><span class="lbl">The question</span>Which costs go with the 550 units sold, and which stay with the 230 units left?</div>
+      </div>
+    </div>
+    <div class="formula sm">Goods available for sale − Cost of goods sold = Ending inventory</div>
+    <p class="note">This example is used for FIFO, LIFO and weighted-average on the next slides, and again for LCNRV in Part 4.</p>
+  </section>
+
+  <!-- 15: build - FIFO peels layers from the oldest; then ending inventory; then the inventory equation -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The 780-unit example</p>
+    <h2>FIFO — the oldest costs go to COGS first</h2>
+    <p class="sub">780 units available ($47,500); 550 sold. "Peel off" costs starting from the oldest layer</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>FIFO cost of goods sold: 550 units</caption>
+        <thead><tr><th scope="col">Layer</th><th scope="col" class="n">Units</th><th scope="col" class="n">Unit cost</th><th scope="col" class="n">Total</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Jan 3 (oldest)</td><td class="n">200</td><td class="n">$55</td><td class="n">$11,000</td></tr>
+          <tr class="frag" data-step="2"><td>Mar 2</td><td class="n">240</td><td class="n">$60</td><td class="n">$14,400</td></tr>
+          <tr class="frag" data-step="3"><td>Apr 7 (newest)</td><td class="n">110</td><td class="n">$65</td><td class="n">$7,150</td></tr>
+          <tr class="strong frag" data-step="4"><td>FIFO COGS</td><td class="n sum">550</td><td class="n"></td><td class="n sum dbl">$32,550</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>FIFO ending inventory: the 230 newest units</caption>
+        <thead><tr><th scope="col">Layer</th><th scope="col" class="n">Units</th><th scope="col" class="n">Unit cost</th><th scope="col" class="n">Total</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="5"><td>Apr 7 (340 − 110)</td><td class="n">230</td><td class="n">$65</td><td class="n">$14,950</td></tr>
+          <tr class="strong frag" data-step="5"><td>FIFO ending inventory</td><td class="n sum">230</td><td class="n"></td><td class="n sum dbl">$14,950</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="eqn sm frag" data-step="6">
+      <div class="eb"><span class="eh">Goods available for sale</span><span class="ev">47,500</span></div>
+      <span class="eop">−</span>
+      <div class="eb l"><span class="eh">Cost of goods sold</span><span class="ev">32,550</span></div>
+      <span class="eop">=</span>
+      <div class="eb e"><span class="eh">Ending inventory</span><span class="ev">14,950</span></div>
+    </div>
+    <p class="result frag" data-step="6">The inventory equation checks: $47,500 − $32,550 = $14,950. Since the oldest goods are sold first, the units left are the newest.</p>
+  </section>
+
+  <!-- 16: build - LIFO peels layers from the newest -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The 780-unit example</p>
+    <h2>LIFO — the newest costs go to COGS first</h2>
+    <p class="sub">Same 780 units ($47,500) and 550 sold. Now start from the newest layer</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>LIFO cost of goods sold: 550 units</caption>
+        <thead><tr><th scope="col">Layer</th><th scope="col" class="n">Units</th><th scope="col" class="n">Unit cost</th><th scope="col" class="n">Total</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Apr 7 (newest)</td><td class="n">340</td><td class="n">$65</td><td class="n">$22,100</td></tr>
+          <tr class="frag" data-step="2"><td>Mar 2 (550 − 340)</td><td class="n">210</td><td class="n">$60</td><td class="n">$12,600</td></tr>
+          <tr class="strong frag" data-step="3"><td>LIFO COGS</td><td class="n sum">550</td><td class="n"></td><td class="n sum dbl">$34,700</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>LIFO ending inventory: the 230 oldest units</caption>
+        <thead><tr><th scope="col">Layer</th><th scope="col" class="n">Units</th><th scope="col" class="n">Unit cost</th><th scope="col" class="n">Total</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="4"><td>Jan 3 (oldest)</td><td class="n">200</td><td class="n">$55</td><td class="n">$11,000</td></tr>
+          <tr class="frag" data-step="4"><td>Mar 2 (240 − 210)</td><td class="n">30</td><td class="n">$60</td><td class="n">$1,800</td></tr>
+          <tr class="strong frag" data-step="5"><td>LIFO ending inventory</td><td class="n sum">230</td><td class="n"></td><td class="n sum dbl">$12,800</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="box key"><span class="lbl">Key point</span>Since the newest goods were sold first, the units that remain carry the <b>oldest</b> costs.</div>
+    <p class="result frag" data-step="6">Verification: $47,500 − $34,700 = $12,800. LIFO COGS is $2,150 higher than FIFO's $32,550.</p>
+  </section>
+
+  <!-- 17: build - one blended average, applied to both COGS and ending inventory -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The 780-unit example</p>
+    <h2>Weighted-average — one blended unit cost</h2>
+    <p class="sub">Same 780 units ($47,500) and 550 sold. Divide total cost by total units</p>
+    <div class="formula sm">Average unit cost = <span class="frac"><span>Total cost of goods available for sale</span><span class="sr-only"> divided by </span><span>Total units available for sale</span></span> = <span class="frac"><span>$47,500</span><span class="sr-only"> divided by </span><span>780</span></span> ≈ $60.90</div>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Weighted-average: COGS and ending inventory</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Units</th><th scope="col" class="n">Unit cost</th><th scope="col" class="n">Total</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Cost of goods sold</td><td class="n">550</td><td class="n">$60.90</td><td class="n">$33,494</td></tr>
+          <tr class="frag" data-step="2"><td>Ending inventory</td><td class="n">230</td><td class="n">$60.90</td><td class="n">$14,006</td></tr>
+          <tr class="strong frag" data-step="3"><td>Goods available for sale</td><td class="n sum">780</td><td class="n"></td><td class="n sum dbl">$47,500</td></tr>
+        </tbody>
+      </table>
+      <div class="box warn"><span class="lbl">Rounding</span>$60.90 is rounded. The totals use the unrounded average ($60.8974), so they add up to $47,500: 550 × $60.8974 = $33,494 and 230 × $60.8974 = $14,006.</div>
+    </div>
+    <p class="result frag" data-step="3">This single average cost is applied to both COGS and Ending Inventory: $33,494 + $14,006 = $47,500.</p>
+  </section>
+
+  <!-- 18 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The 780-unit example</p>
+    <h2>Three methods, one set of facts</h2>
+    <p class="sub">Sales revenue is $49,500 under every method; gross profit = $49,500 − COGS</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>The 780-unit example under three methods</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">FIFO</th><th scope="col" class="n">Weighted-average</th><th scope="col" class="n">LIFO</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Sales revenue</th><td class="n">$49,500</td><td class="n">$49,500</td><td class="n">$49,500</td></tr>
+          <tr><th scope="row">Cost of goods sold</th><td class="n">$32,550</td><td class="n">$33,494</td><td class="n">$34,700</td></tr>
+          <tr class="strong"><th scope="row">Gross profit</th><td class="n sum">$16,950</td><td class="n sum">$16,006</td><td class="n sum">$14,800</td></tr>
+          <tr><th scope="row">Ending inventory</th><td class="n">$14,950</td><td class="n">$14,006</td><td class="n">$12,800</td></tr>
+        </tbody>
+      </table>
+      <div class="box emph"><span class="lbl">Think about it</span>Why does FIFO always produce the <em>highest</em> gross profit when costs are rising? FIFO assigns the oldest, <em>cheapest</em> costs to COGS: a lower expense means higher profit. LIFO does the opposite and pushes the newest, <em>most expensive</em> costs into COGS, producing the lowest profit. The weighted-average method always falls in between.</div>
+    </div>
+    <p class="note">This is a direct mathematical consequence of rising purchase prices, not a coincidence.</p>
+  </section>
+
+  <!-- 19 -->
+  <section class="slide">
+    <h2>Practice — two quick ones</h2>
+    <p class="sub">True or false; open each answer on its own</p>
+    <div class="cols">
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 2</span>A store that uses LIFO must physically sell its newest goods first.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> LIFO describes the flow of costs, not goods: the newest costs are assumed to go to COGS first.</p></div>
+      </div>
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 3</span>Specific identification is a cost flow assumption, like FIFO.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> It needs no assumption: the actual cost of each unit sold is known.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 20 -->
+  <section class="slide">
+    <h2>Practice — FIFO cost of goods sold</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 4</span>Mia's Surf Shop began by issuing common stock for $10,000 cash. It then bought 10 surfboards at $200 each and later 10 more at $220 each, paying cash both times. It sold 12 boards. Under FIFO, what are cost of goods sold and ending inventory?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <table class="sm compact">
+          <caption>Mia's Surf Shop, FIFO</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col">Layers</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Cost of goods sold (12 boards)</td><td>10 × $200 + 2 × $220</td><td class="n">$2,440</td></tr>
+            <tr><td>Ending inventory (8 boards)</td><td>8 × $220 (the newest)</td><td class="n">$1,760</td></tr>
+            <tr class="strong"><td>Goods available for sale (20 boards)</td><td>$2,000 + $2,200</td><td class="n sum dbl">$4,200</td></tr>
+          </tbody>
+        </table>
+        <p>The oldest boards' cost goes to COGS first. Check: $2,440 + $1,760 = $4,200. Cash after the purchases: $10,000 − $4,200 = $5,800.</p>
+        <p class="look">In the textbook: Chapter 6 · Section 4 — FIFO: Conceptual Example.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 21 -->
+  <section class="slide">
+    <h2>Practice — LIFO ending inventory</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 5</span>Mia's Surf Shop (stock issued for $10,000 cash) bought 10 surfboards at $200, then 10 at $220, and sold 12. Under <b>LIFO</b>, what is ending inventory?</p>
+      <ul class="choices">
+        <li class="correct"><b>A.</b> $1,600</li>
+        <li><b>B.</b> $1,680</li>
+        <li><b>C.</b> $1,760</li>
+        <li><b>D.</b> $2,600</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>A.</b> The 12 sold carry the newest costs (10 × $220 + 2 × $200 = $2,600 COGS, choice D), so the 8 left carry the oldest: 8 × $200 = $1,600. B is weighted-average (8 × $4,200 ÷ 20 = 8 × $210); C is FIFO (8 × $220).</p>
+        <p class="look">In the textbook: Chapter 6 · Sections 5–6 — LIFO and Weighted-Average: Conceptual Examples.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 22 -->
+  <section class="slide section">
+    <p class="kicker">Part 3</p>
+    <h2>Perpetual records: four methods on one month</h2>
+    <p class="sub">In a perpetual system, COGS is calculated at the time of each sale, not at the end of the period.</p>
+    <ul>
+      <li>The tablet retailer's August</li>
+      <li>Specific identification</li>
+      <li>FIFO, LIFO and moving weighted-average records</li>
+      <li>Practice 6–9</li>
+    </ul>
+  </section>
+
+  <!-- 23: the facts slide for the tablet retailer -->
+  <section class="slide">
+    <p class="kicker">Part 3 · The tablet retailer</p>
+    <h2>The tablet retailer — every August event</h2>
+    <p class="sub">A tablet retailer starts August with 2 tablets on hand. Nothing else happens in August</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>The tablet retailer, August 2026</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Transaction</th><th scope="col" class="n">Units</th><th scope="col" class="n">Unit cost</th><th scope="col" class="n">Total cost</th></tr></thead>
+        <tbody>
+          <tr><td class="nw">Aug 1</td><td>Beginning inventory</td><td class="n">2</td><td class="n">$420</td><td class="n">$840</td></tr>
+          <tr><td class="nw">Aug 5</td><td>Purchase</td><td class="n">4</td><td class="n">$435</td><td class="n">$1,740</td></tr>
+          <tr><td class="nw">Aug 15</td><td>Sale</td><td class="n">4</td><td class="n"></td><td class="n"></td></tr>
+          <tr><td class="nw">Aug 26</td><td>Purchase</td><td class="n">14</td><td class="n">$470</td><td class="n">$6,580</td></tr>
+          <tr><td class="nw">Aug 31</td><td>Sale</td><td class="n">11</td><td class="n"></td><td class="n"></td></tr>
+        </tbody>
+      </table>
+      <div>
+        <dl class="kv">
+          <dt>Available</dt><dd>2 + 4 + 14 = 20 units</dd>
+          <dt>Cost</dt><dd>$840 + $1,740 + $6,580 = $9,160</dd>
+          <dt>Sold</dt><dd>4 + 11 = 15 units</dd>
+          <dt>Left</dt><dd>20 − 15 = 5 units</dd>
+        </dl>
+        <div class="box key"><span class="lbl">The record</span>A perpetual inventory record has three column groups: <b>Purchases</b>, <b>Cost of goods sold</b> and <b>Inventory on hand</b>. Here each cell reads units × unit cost = total.</div>
+      </div>
+    </div>
+    <p class="note">The same August is used for specific identification, FIFO, LIFO and the moving weighted-average below, and for the periodic system in Part 5.</p>
+  </section>
+
+  <!-- 24: build - the two units' known costs, then the total -->
+  <section class="slide">
+    <p class="kicker">Part 3 · The tablet retailer</p>
+    <h2>Specific identification — the August 15 sale</h2>
+    <p class="sub">On hand: 2 at $420 and 4 at $435. The customer picked 1 unit from the original batch and 3 from the new batch</p>
+    <div class="cols w64">
+      <div>
+        <p>This method tracks the <em>actual</em> cost of each individual unit. Because you know exactly which unit was sold, no assumption is necessary. It is typically used for unique, high-value items such as automobiles, jewelry or real estate.</p>
+        <table class="sm compact">
+          <caption>Cost of the 4 units sold on August 15, 2026</caption>
+          <thead><tr><th scope="col">Unit picked</th><th scope="col" class="n">Units</th><th scope="col" class="n">Unit cost</th><th scope="col" class="n">Cost</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>From beginning inventory</td><td class="n">1</td><td class="n">$420</td><td class="n">$420</td></tr>
+            <tr class="frag" data-step="2"><td>From the Aug 5 purchase</td><td class="n">3</td><td class="n">$435</td><td class="n">$1,305</td></tr>
+            <tr class="strong frag" data-step="3"><td>Cost of goods sold</td><td class="n sum">4</td><td class="n"></td><td class="n sum dbl">$1,725</td></tr>
+          </tbody>
+        </table>
+        <p class="result frag" data-step="3">COGS = (1 × $420) + (3 × $435) = $1,725. You simply look up the known cost of each unit that left. Still on hand: 1 × $420 + 1 × $435 = $855.</p>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch06/fig-6-3-jewelry-case.webp"><b>Picture to come</b>A jeweler lifts one ring from a display case in which every piece carries its own small tag.</div>
+        <figcaption>Unique, high-value items can be tracked one by one.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 25 -->
+  <section class="slide">
+    <h2>Practice — specific identification</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 6</span>Dev's Guitar Shop began by issuing common stock for $15,000 cash. It bought three different handmade guitars for cash: guitar A for $1,200, guitar B for $1,350 and guitar C for $1,500. A customer bought guitars B and C. Under specific identification, what is cost of goods sold?</p>
+      <ul class="choices">
+        <li><b>A.</b> $2,550</li>
+        <li><b>B.</b> $2,700</li>
+        <li class="correct"><b>C.</b> $2,850</li>
+        <li><b>D.</b> $4,050</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Look up the two guitars that left: $1,350 + $1,500 = $2,850. Guitar A ($1,200) stays in ending inventory. A uses the two oldest (a FIFO idea), B the average ($1,350 × 2), D all three.</p>
+        <p class="look">In the textbook: Chapter 6 · Section 7 — Specific Identification Method.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 26: build - the FIFO record fills in event by event; each sale's cost is worked at the side -->
+  <section class="slide">
+    <p class="kicker">Part 3 · The tablet retailer</p>
+    <h2>Back to the tablet retailer — the FIFO record</h2>
+    <p class="sub">Aug 1: 2 on hand at $420 · Aug 5: bought 4 at $435 · Aug 15: sold 4 · Aug 26: bought 14 at $470 · Aug 31: sold 11</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Perpetual inventory record — FIFO, August 2026</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col" class="n">Purchases</th><th scope="col" class="n">Cost of goods sold</th><th scope="col" class="n">Inventory on hand</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td class="nw">Aug 1</td><td class="n"></td><td class="n"></td><td class="n">2 × $420 = $840</td></tr>
+          <tr class="frag" data-step="2"><td class="nw">Aug 5</td><td class="n">4 × $435 = $1,740</td><td class="n"></td><td class="n">2 × $420 = $840</td></tr>
+          <tr class="frag" data-step="2"><td></td><td class="n"></td><td class="n"></td><td class="n">4 × $435 = $1,740</td></tr>
+          <tr class="frag" data-step="3"><td class="nw">Aug 15</td><td class="n"></td><td class="n">2 × $420 = $840</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td></td><td class="n"></td><td class="n">2 × $435 = $870</td><td class="n">2 × $435 = $870</td></tr>
+          <tr class="frag" data-step="4"><td class="nw">Aug 26</td><td class="n">14 × $470 = $6,580</td><td class="n"></td><td class="n">2 × $435 = $870</td></tr>
+          <tr class="frag" data-step="4"><td></td><td class="n"></td><td class="n"></td><td class="n">14 × $470 = $6,580</td></tr>
+          <tr class="frag" data-step="5"><td class="nw">Aug 31</td><td class="n"></td><td class="n">2 × $435 = $870</td><td class="n"></td></tr>
+          <tr class="frag" data-step="5"><td></td><td class="n"></td><td class="n">9 × $470 = $4,230</td><td class="n">5 × $470 = $2,350</td></tr>
+          <tr class="strong frag" data-step="6"><td>Totals</td><td class="n sum">$8,320</td><td class="n sum">$6,810</td><td class="n sum">5 units = $2,350</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <table class="sm compact">
+          <caption>Cost of each sale, oldest layers first</caption>
+          <thead><tr><th scope="col">Sale</th><th scope="col" class="n">COGS</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="3"><td>Aug 15, 4 units: all 2 at $420, then 2 at $435</td><td class="n">$1,710</td></tr>
+            <tr class="frag" data-step="5"><td>Aug 31, 11 units: 2 at $435 (that layer is used up), then 9 at $470</td><td class="n">$5,100</td></tr>
+            <tr class="strong frag" data-step="6"><td>August COGS</td><td class="n sum dbl">$6,810</td></tr>
+          </tbody>
+        </table>
+        <div class="box key"><span class="lbl">FIFO, perpetual</span>At each sale, the oldest costs still on hand go to COGS. A purchase needs no COGS calculation: it simply adds a new layer.</div>
+      </div>
+    </div>
+    <p class="result frag" data-step="6">FIFO: COGS $1,710 + $5,100 = $6,810; ending inventory 5 × $470 = $2,350.</p>
+  </section>
+
+  <!-- 27: build - the two halves of the check -->
+  <section class="slide">
+    <p class="kicker">Part 3 · The tablet retailer</p>
+    <h2>FIFO — checking the record, recording the cost</h2>
+    <p class="sub">Beginning inventory $840; purchases $1,740 + $6,580 = $8,320; FIFO COGS $6,810; ending inventory $2,350</p>
+    <div class="eqn sm frag" data-step="1">
+      <div class="eb"><span class="eh">Beginning inventory</span><span class="ev">840</span></div>
+      <span class="eop">+</span>
+      <div class="eb l"><span class="eh">Purchases</span><span class="ev">8,320</span></div>
+      <span class="eop">=</span>
+      <div class="eb e"><span class="eh">Goods available for sale</span><span class="ev">9,160</span></div>
+    </div>
+    <div class="eqn sm frag" data-step="2">
+      <div class="eb e"><span class="eh">Goods available for sale</span><span class="ev">9,160</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Cost of goods sold</span><span class="ev">6,810</span></div>
+      <span class="eop">+</span>
+      <div class="eb"><span class="eh">Ending inventory</span><span class="ev">2,350</span></div>
+    </div>
+    <div class="cols">
+      <table class="je compact">
+        <caption>The cost entry for each sale (FIFO)</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Aug 15</td><td>Cost of Goods Sold</td><td class="n">1,710</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Merchandise Inventory</td><td class="n"></td><td class="n">1,710</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>Aug 31</td><td>Cost of Goods Sold</td><td class="n">5,100</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Merchandise Inventory</td><td class="n"></td><td class="n">5,100</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <p>Each sale also has its revenue entry at the selling price (Accounts Receivable or Cash, Sales Revenue). The costing method changes only the cost entry.</p>
+        <p class="note">The purchases (Aug 5 and Aug 26) debit Merchandise Inventory at cost under every method.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 28: build - the LIFO record fills in event by event -->
+  <section class="slide">
+    <p class="kicker">Part 3 · The tablet retailer</p>
+    <h2>The tablet retailer — the LIFO record</h2>
+    <p class="sub">Aug 1: 2 on hand at $420 · Aug 5: bought 4 at $435 · Aug 15: sold 4 · Aug 26: bought 14 at $470 · Aug 31: sold 11</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Perpetual inventory record — LIFO, August 2026</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col" class="n">Purchases</th><th scope="col" class="n">Cost of goods sold</th><th scope="col" class="n">Inventory on hand</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td class="nw">Aug 1</td><td class="n"></td><td class="n"></td><td class="n">2 × $420 = $840</td></tr>
+          <tr class="frag" data-step="2"><td class="nw">Aug 5</td><td class="n">4 × $435 = $1,740</td><td class="n"></td><td class="n">2 × $420 = $840</td></tr>
+          <tr class="frag" data-step="2"><td></td><td class="n"></td><td class="n"></td><td class="n">4 × $435 = $1,740</td></tr>
+          <tr class="frag" data-step="3"><td class="nw">Aug 15</td><td class="n"></td><td class="n">4 × $435 = $1,740</td><td class="n">2 × $420 = $840</td></tr>
+          <tr class="frag" data-step="4"><td class="nw">Aug 26</td><td class="n">14 × $470 = $6,580</td><td class="n"></td><td class="n">2 × $420 = $840</td></tr>
+          <tr class="frag" data-step="4"><td></td><td class="n"></td><td class="n"></td><td class="n">14 × $470 = $6,580</td></tr>
+          <tr class="frag" data-step="5"><td class="nw">Aug 31</td><td class="n"></td><td class="n">11 × $470 = $5,170</td><td class="n">2 × $420 = $840</td></tr>
+          <tr class="frag" data-step="5"><td></td><td class="n"></td><td class="n"></td><td class="n">3 × $470 = $1,410</td></tr>
+          <tr class="strong frag" data-step="6"><td>Totals</td><td class="n sum">$8,320</td><td class="n sum">$6,910</td><td class="n sum">5 units = $2,250</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <table class="sm compact">
+          <caption>Cost of each sale, newest layer first</caption>
+          <thead><tr><th scope="col">Sale</th><th scope="col" class="n">COGS</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="3"><td>Aug 15, 4 units: the newest are the 4 bought Aug 5 at $435</td><td class="n">$1,740</td></tr>
+            <tr class="frag" data-step="5"><td>Aug 31, 11 units: the newest layer is Aug 26 (14 at $470); take 11</td><td class="n">$5,170</td></tr>
+            <tr class="strong frag" data-step="6"><td>August COGS</td><td class="n sum dbl">$6,910</td></tr>
+          </tbody>
+        </table>
+        <div class="box key"><span class="lbl">LIFO, perpetual</span>At each sale, the newest costs available <em>at that date</em> go to COGS. The 2 units at $420 are never reached.</div>
+      </div>
+    </div>
+    <p class="result frag" data-step="6">LIFO: COGS $6,910; ending inventory 2 × $420 + 3 × $470 = $840 + $1,410 = $2,250. Check: $6,910 + $2,250 = $9,160.</p>
+  </section>
+
+  <!-- 29 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · The tablet retailer</p>
+    <h2>Same entries, different amounts</h2>
+    <p class="sub">The cost entries for August 15 and August 31 under FIFO and under LIFO</p>
+    <div class="cols">
+      <table class="je compact">
+        <caption>FIFO (COGS $6,810)</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Aug 15</td><td>Cost of Goods Sold</td><td class="n">1,710</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Merchandise Inventory</td><td class="n"></td><td class="n">1,710</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>Aug 31</td><td>Cost of Goods Sold</td><td class="n">5,100</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Merchandise Inventory</td><td class="n"></td><td class="n">5,100</td></tr>
+        </tbody>
+      </table>
+      <table class="je compact">
+        <caption>LIFO (COGS $6,910)</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Aug 15</td><td>Cost of Goods Sold</td><td class="n">1,740</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Merchandise Inventory</td><td class="n"></td><td class="n">1,740</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>Aug 31</td><td>Cost of Goods Sold</td><td class="n">5,170</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Merchandise Inventory</td><td class="n"></td><td class="n">5,170</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="box emph"><span class="lbl">Think about it</span>The journal entry <em>format</em> is identical under FIFO and LIFO; only the dollar amounts differ. The debit to Cost of Goods Sold and the credit to Merchandise Inventory change because the costing method determines which cost layers are assumed to be sold.</div>
+    <p class="note">Practice building these perpetual inventory records until you are comfortable calculating COGS and Ending Inventory under both methods.</p>
+  </section>
+
+  <!-- 30: build - the average is recomputed at each purchase; each sale uses the current average -->
+  <section class="slide">
+    <p class="kicker">Part 3 · The tablet retailer</p>
+    <h2>The tablet retailer — the moving weighted-average record</h2>
+    <p class="sub">The average unit cost is recalculated every time a new purchase is made. It does <em>not</em> change when a sale occurs</p>
+    <div class="formula sm">New average unit cost = <span class="frac"><span>Total cost of inventory on hand</span><span class="sr-only"> divided by </span><span>Total units on hand</span></span></div>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Perpetual inventory record — moving weighted-average, August 2026</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col" class="n">Purchases</th><th scope="col" class="n">Cost of goods sold</th><th scope="col" class="n">Inventory on hand</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td class="nw">Aug 1</td><td class="n"></td><td class="n"></td><td class="n">2 × $420.00 = $840</td></tr>
+          <tr class="frag" data-step="2"><td class="nw">Aug 5</td><td class="n">4 × $435 = $1,740</td><td class="n"></td><td class="n">6 × $430.00 = $2,580</td></tr>
+          <tr class="frag" data-step="3"><td class="nw">Aug 15</td><td class="n"></td><td class="n">4 × $430.00 = $1,720</td><td class="n">2 × $430.00 = $860</td></tr>
+          <tr class="frag" data-step="4"><td class="nw">Aug 26</td><td class="n">14 × $470 = $6,580</td><td class="n"></td><td class="n">16 × $465.00 = $7,440</td></tr>
+          <tr class="frag" data-step="5"><td class="nw">Aug 31</td><td class="n"></td><td class="n">11 × $465.00 = $5,115</td><td class="n">5 × $465.00 = $2,325</td></tr>
+          <tr class="strong frag" data-step="6"><td>Totals</td><td class="n sum">$8,320</td><td class="n sum">$6,835</td><td class="n sum">5 units = $2,325</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>The average, step by step</caption>
+        <thead><tr><th scope="col">Event</th><th scope="col" class="n">Result</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="2"><td>After Aug 5: ($840 + $1,740) ÷ (2 + 4) = $2,580 ÷ 6</td><td class="n">$430.00</td></tr>
+          <tr class="frag" data-step="3"><td>Aug 15 sale: 4 × $430.00; left 2 × $430.00 = $860</td><td class="n">$1,720</td></tr>
+          <tr class="frag" data-step="4"><td>After Aug 26: ($860 + $6,580) ÷ (2 + 14) = $7,440 ÷ 16</td><td class="n">$465.00</td></tr>
+          <tr class="frag" data-step="5"><td>Aug 31 sale: 11 × $465.00; left 5 × $465.00 = $2,325</td><td class="n">$5,115</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="result frag" data-step="6">Moving average: COGS $1,720 + $5,115 = $6,835; ending inventory $2,325. Check: $6,835 + $2,325 = $9,160.</p>
+  </section>
+
+  <!-- 31: build - each method's row, then the pattern -->
+  <section class="slide">
+    <p class="kicker">Part 3 · The tablet retailer</p>
+    <h2>The tablet retailer — three records side by side</h2>
+    <p class="sub">Goods available for sale $9,160 (20 units) under every method; 15 units sold, 5 left. Unit costs rose from $420 to $470</p>
+    <table class="sm">
+      <caption>August 2026 results by method (perpetual system)</caption>
+      <thead><tr><th scope="col">Method</th><th scope="col" class="n">Cost of goods sold: Aug 15 + Aug 31</th><th scope="col" class="n">Ending inventory (5 units)</th></tr></thead>
+      <tbody>
+        <tr class="frag" data-step="1"><th scope="row">FIFO</th><td class="n">$1,710 + $5,100 = $6,810</td><td class="n">$2,350</td></tr>
+        <tr class="frag" data-step="2"><th scope="row">Moving weighted-average</th><td class="n">$1,720 + $5,115 = $6,835</td><td class="n">$2,325</td></tr>
+        <tr class="frag" data-step="3"><th scope="row">LIFO</th><td class="n">$1,740 + $5,170 = $6,910</td><td class="n">$2,250</td></tr>
+      </tbody>
+    </table>
+    <p>Each row checks: COGS + ending inventory = $9,160 ($6,810 + $2,350; $6,835 + $2,325; $6,910 + $2,250).</p>
+    <p class="note">Specific identification was shown for the August 15 sale only ($1,725), because it depends on which units each customer picks.</p>
+    <p class="result frag" data-step="4">Costs were rising: FIFO has the lowest COGS and the highest ending inventory, LIFO the reverse, and the average falls in between. Part 4 explains why.</p>
+  </section>
+
+  <!-- 32 -->
+  <section class="slide">
+    <h2>Practice — a FIFO record</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="3">
+      <p><span class="qn">Practice 7</span>Ben's Bike Shop began in March 2026 by issuing common stock for $5,000 cash and uses a perpetual system. Mar 3: bought 10 helmets at $30 each, for cash. Mar 10: sold 6 helmets. Mar 18: bought 6 helmets at $35 each, for cash. Mar 25: sold 8 helmets. Under <b>FIFO</b>, what is the cost of each sale, and what is ending inventory?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <table class="sm compact">
+          <caption>Ben's Bike Shop, FIFO, March 2026</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col">Layers</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Mar 10 sale (6)</td><td>6 × $30 (only one layer on hand)</td><td class="n">$180</td></tr>
+            <tr><td>Mar 25 sale (8)</td><td>4 × $30 (the rest of the oldest layer) + 4 × $35</td><td class="n">$260</td></tr>
+            <tr class="strong"><td>Total COGS</td><td></td><td class="n sum">$440</td></tr>
+            <tr><td>Ending inventory (2)</td><td>2 × $35</td><td class="n">$70</td></tr>
+          </tbody>
+        </table>
+        <p>Check: purchases $300 + $210 = $510 = COGS $440 + ending inventory $70.</p>
+        <p class="look">In the textbook: Chapter 6 · Section 8 — FIFO Under the Perpetual System.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 33 -->
+  <section class="slide">
+    <h2>Practice — a LIFO sale</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 8</span>Ben's Bike Shop (stock issued for $5,000 cash; perpetual system): Mar 3 bought 10 helmets at $30; Mar 10 sold 6; Mar 18 bought 6 at $35; Mar 25 sold 8. Under <b>LIFO</b>, what is the cost of goods sold for the <b>March 25</b> sale?</p>
+      <ul class="choices">
+        <li><b>A.</b> $260</li>
+        <li><b>B.</b> $264</li>
+        <li class="correct"><b>C.</b> $270</li>
+        <li><b>D.</b> $280</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Newest first: all 6 at $35 = $210, then 2 of the 4 left at $30 = $60; total $270. Ending inventory is 2 × $30 = $60. A is FIFO, B the moving average, and D (8 × $35) uses more $35 helmets than were bought.</p>
+        <p class="look">In the textbook: Chapter 6 · Section 9 — LIFO Under the Perpetual System.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 34 -->
+  <section class="slide">
+    <h2>Practice — the moving average</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 9</span>Ben's Bike Shop (stock issued for $5,000 cash; perpetual system): Mar 3 bought 10 helmets at $30; Mar 10 sold 6; Mar 18 bought 6 at $35; Mar 25 sold 8. Under the <b>moving weighted-average</b> method, what is the average unit cost after March 18, the cost of the March 25 sale, and ending inventory?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p>Mar 10: the average is still $30, so COGS = 6 × $30 = $180 and 4 × $30 = $120 is left.</p>
+        <p>After Mar 18: ($120 + 6 × $35) ÷ (4 + 6) = $330 ÷ 10 = <b>$33.00</b>.</p>
+        <p>Mar 25: 8 × $33.00 = <b>$264</b>. Ending inventory: 2 × $33.00 = <b>$66</b>. Check: $180 + $264 + $66 = $510.</p>
+        <p class="look">In the textbook: Chapter 6 · Section 10 — Weighted-Average Under the Perpetual System.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 35 -->
+  <section class="slide section">
+    <p class="kicker">Part 4</p>
+    <h2>Effects on the statements, and LCNRV</h2>
+    <p class="sub">The method changes the income statement and the balance sheet; LCNRV keeps inventory from being overstated.</p>
+    <ul>
+      <li>Effects on the income statement and the balance sheet</li>
+      <li>Lower-of-cost-or-net realizable value</li>
+      <li>Write-downs, and why there are no write-ups</li>
+      <li>Practice 10–11</li>
+    </ul>
+  </section>
+
+  <!-- 36 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Effects on the statements</p>
+    <h2>Effects on the income statement</h2>
+    <p class="sub">Assuming inventory costs are rising (the most common business environment, due to inflation)</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Income statement effects when costs are rising (Figure 6-2 of the textbook, part 1)</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">FIFO</th><th scope="col">Weighted-average</th><th scope="col">LIFO</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">COGS</th><td>Lowest</td><td>Middle</td><td>Highest</td></tr>
+          <tr><th scope="row">Gross profit</th><td>Highest</td><td>Middle</td><td>Lowest</td></tr>
+          <tr><th scope="row">Net income</th><td>Highest</td><td>Middle</td><td>Lowest</td></tr>
+          <tr><th scope="row">Income tax</th><td>Highest</td><td>Middle</td><td>Lowest</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <p>Companies may prefer <b>FIFO</b> to show higher profitability to investors and lenders.</p>
+        <p>They may prefer <b>LIFO</b> because lower reported net income results in <b>lower income tax payments</b>: a real cash savings.</p>
+        <div class="box key"><span class="lbl">In numbers</span>The 780-unit example: COGS $32,550 (FIFO), $33,494 (average), $34,700 (LIFO); gross profit $16,950, $16,006, $14,800.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 37 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Effects on the statements</p>
+    <h2>Effects on the balance sheet</h2>
+    <p class="sub">What stays in ending inventory is the mirror image of what went to COGS</p>
+    <table class="sm">
+      <caption>Balance sheet effects when costs are rising (Figure 6-2 of the textbook, part 2)</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col">FIFO</th><th scope="col">Weighted-average</th><th scope="col">LIFO</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Ending inventory</th><td>Highest</td><td>Middle</td><td>Lowest</td></tr>
+        <tr><th scope="row">Reflects current costs?</th><td>Yes: the newest costs remain</td><td>Partially</td><td>No: the oldest costs remain</td></tr>
+      </tbody>
+    </table>
+    <p>Under FIFO, the inventory left on the balance sheet consists of the newest, highest-cost purchases, so it closely reflects current replacement costs. Under LIFO, the oldest, cheapest costs are left in ending inventory, which can be significantly outdated compared to current market prices.</p>
+    <div class="box emph"><span class="lbl">Think about it</span>These patterns are direct mathematical consequences of rising costs. Under FIFO, old (cheap) costs go to COGS and new (expensive) costs stay on the balance sheet; under LIFO, the reverse. If prices were <em>falling</em>, the patterns would flip entirely. The weighted-average method always lands in the middle because it blends all costs together.</div>
+  </section>
+
+  <!-- 38 -->
+  <section class="slide">
+    <h2>Practice — rising costs</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 10</span>Purchase costs rose steadily all year. Which method reports both the <b>lowest income tax</b> and the <b>lowest ending inventory</b>?</p>
+      <ul class="choices">
+        <li><b>A.</b> FIFO</li>
+        <li class="correct"><b>B.</b> LIFO</li>
+        <li><b>C.</b> Weighted-average</li>
+        <li><b>D.</b> All three report the same amounts</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> LIFO sends the newest, most expensive costs to COGS: the highest COGS, so the lowest net income and income tax. The oldest, cheapest costs stay in ending inventory. FIFO is the opposite; the average lies in between.</p>
+        <p class="look">In the textbook: Chapter 6 · Section 11 — Comparing Effects on the Financial Statements.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 39 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · LCNRV</p>
+    <h2>Lower-of-cost-or-net realizable value</h2>
+    <p class="sub">After ending inventory is costed, test whether its net realizable value has dropped below its recorded cost</p>
+    <div class="cols w64">
+      <div>
+        <div class="box term"><span class="lbl">Term</span><b>LCNRV</b>: under current GAAP (ASU 2015-11), inventory measured using FIFO or weighted-average must be reported at the lower of its historical cost or its net realizable value (NRV = estimated selling price minus estimated costs to complete and sell). For inventory measured using LIFO, the traditional lower-of-cost-or-market (LCM) rule with replacement cost still applies. In either case, if NRV (or market, under LIFO) falls below cost, the inventory must be written down.</div>
+        <p>The <b>conservatism principle</b> prevents a company from overstating its assets.</p>
+      </div>
+      <ul class="tree">
+        <li><span class="q">1. Cost</span> — ending inventory from the cost flow assumption</li>
+        <li><span class="q">2. NRV</span> — estimated selling price − estimated costs to complete and sell</li>
+        <li><span class="q">3. Is NRV below cost?</span>
+          <ul>
+            <li>Yes: write down to NRV (debit COGS, credit Merchandise Inventory) <span class="ans stop">write down</span></li>
+            <li>No, NRV equals or exceeds cost: no adjustment <span class="ans go">keep cost</span></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <p class="note">The decision on the right is Figure 6-4 of the textbook.</p>
+  </section>
+
+  <!-- 40: build - cost vs NRV, the lower one, the write-down, the entry -->
+  <section class="slide">
+    <p class="kicker">Part 4 · LCNRV</p>
+    <h2>Back to the 780-unit example — NRV drops below cost</h2>
+    <p class="sub">FIFO ending inventory: 230 units at $65 = $14,950. Market conditions push NRV down to $45 per unit</p>
+    <div class="cols">
+      <table class="sm">
+        <caption>LCNRV test for the 230 units</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Per unit</th><th scope="col" class="n">Total</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Historical cost (FIFO)</td><td class="n">$65</td><td class="n">$14,950</td></tr>
+          <tr class="frag glow" data-step="2" data-on="3"><td>Net realizable value</td><td class="n">$45</td><td class="n">$10,350</td></tr>
+          <tr class="strong frag" data-step="4"><td>Write-down: $14,950 − $10,350</td><td class="n"></td><td class="n sum dbl">$4,600</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <table class="je compact">
+          <caption>Adjusting entry — inventory write-down</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="5"><td>Year end</td><td>Cost of Goods Sold</td><td class="n">4,600</td><td class="n"></td></tr>
+            <tr class="frag" data-step="6"><td></td><td class="ind">Merchandise Inventory</td><td class="n"></td><td class="n">4,600</td></tr>
+            <tr class="ex frag" data-step="6"><td></td><td>Write down inventory to the lower NRV; the loss goes through COGS.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="result frag" data-step="7">Choose the <b>lower</b> amount: $10,350. The inventory is written down by $4,600, and the balance sheet shows $10,350.</p>
+  </section>
+
+  <!-- 41: build - the Quillstone entry -->
+  <section class="slide">
+    <p class="kicker">Part 4 · LCNRV</p>
+    <h2>When NRV is above cost — and one more write-down</h2>
+    <p class="sub">Left: a separate case with no earlier write-down, NRV $68 per unit. Right: Quillstone Learning</p>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>The 780-unit example: 230 units, NRV $68</caption>
+          <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Total</th></tr></thead>
+          <tbody>
+            <tr class="glow" data-on="1"><td>Historical cost: 230 × $65</td><td class="n">$14,950</td></tr>
+            <tr><td>Net realizable value: 230 × $68</td><td class="n">$15,640</td></tr>
+          </tbody>
+        </table>
+        <p><b>No adjustment is made.</b> You do not write <em>up</em> the value of inventory: that would anticipate a gain before a sale occurs and violate the conservatism principle. The inventory stays at its historical cost of $14,950.</p>
+      </div>
+      <div>
+        <p>Quillstone Learning paid $3,900 for inventory. By December 31, 2026, its net realizable value has fallen to $2,800. LCNRV requires reporting inventory at $2,800: a write-down of $3,900 − $2,800 = $1,100.</p>
+        <table class="je compact">
+          <caption>Quillstone Learning — adjusting entry</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="2"><td>Dec 31</td><td>Cost of Goods Sold</td><td class="n">1,100</td><td class="n"></td></tr>
+            <tr class="frag" data-step="3"><td></td><td class="ind">Merchandise Inventory</td><td class="n"></td><td class="n">1,100</td></tr>
+          </tbody>
+        </table>
+        <p class="note frag" data-step="3">The balance sheet now shows inventory at the lower net realizable value of $2,800.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 42 -->
+  <section class="slide">
+    <h2>Practice — an LCNRV entry</h2>
+    <p class="sub">Write the entry first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 11</span>Owen's Shoe Store began in 2026 by issuing common stock for $20,000 cash and uses FIFO. At December 31, 2026, its ending inventory cost $8,000 and its net realizable value is $7,400. Write the adjusting entry. What entry would it make if net realizable value were $8,300 instead?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <table class="je compact">
+          <caption>Adjusting entry, December 31, 2026 — inventory write-down</caption>
+          <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Cost of Goods Sold</td><td class="n">600</td><td class="n"></td></tr>
+            <tr><td class="ind">Merchandise Inventory</td><td class="n"></td><td class="n">600</td></tr>
+          </tbody>
+        </table>
+        <p>Write-down $8,000 − $7,400 = $600; inventory is reported at $7,400. If NRV were $8,300, it is above cost: <b>no entry</b>, and inventory stays at $8,000 (no write-up).</p>
+        <p class="look">In the textbook: Chapter 6 · Section 12 — Lower-of-Cost-or-Net Realizable Value (LCNRV).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 43 -->
+  <section class="slide section">
+    <p class="kicker">Part 5</p>
+    <h2>Errors, ratios and the periodic system</h2>
+    <p class="sub">A counting error ripples over two years; two ratios measure how fast inventory sells; the periodic system finds COGS at year end.</p>
+    <ul>
+      <li>Effects of inventory errors over two periods</li>
+      <li>Inventory turnover and days' sales in inventory</li>
+      <li>Appendix: the periodic inventory system</li>
+      <li>Practice 12–14, then a mixed review</li>
+    </ul>
+  </section>
+
+  <!-- 44 -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Inventory errors</p>
+    <h2>Inventory errors ripple over two periods</h2>
+    <p class="sub">An error in counting or recording inventory affects COGS, gross profit and net income in two accounting periods</p>
+    <div class="cols">
+      <div>
+        <div class="formula sm">Beginning inventory + Net purchases = Cost of goods available for sale</div>
+        <div class="formula sm">Cost of goods available for sale − Ending inventory = Cost of goods sold</div>
+        <p>If goods available for sale is correct but ending inventory is misstated, COGS is automatically wrong in the <b>opposite</b> direction.</p>
+      </div>
+      <ol class="flow v">
+        <li><b>Period 1</b>Ending inventory is misstated, so Period 1 COGS is wrong the other way</li>
+        <li><b>Into Period 2</b>Period 1's ending inventory is Period 2's beginning inventory</li>
+        <li class="navy"><b>Period 2</b>If Period 2's ending inventory is correct, COGS is wrong in the reverse direction; the two errors offset</li>
+      </ol>
+    </div>
+    <p class="note">The flow on the right is Figure 6-3 of the textbook.</p>
+  </section>
+
+  <!-- 45 -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Inventory errors</p>
+    <h2>Two scenarios, two periods</h2>
+    <p class="sub">Read each column down: ending inventory, then COGS, then profit</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>Ending inventory overstated</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">Period 1 (error year)</th><th scope="col">Period 2 (next year)</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Ending inventory</th><td>Overstated ↑</td><td>Correct</td></tr>
+          <tr><th scope="row">Beginning inventory</th><td>Correct</td><td>Overstated ↑</td></tr>
+          <tr><th scope="row">COGS</th><td>Understated ↓</td><td>Overstated ↑</td></tr>
+          <tr><th scope="row">Gross profit</th><td>Overstated ↑</td><td>Understated ↓</td></tr>
+          <tr><th scope="row">Net income</th><td>Overstated ↑</td><td>Understated ↓</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>Ending inventory understated</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">Period 1 (error year)</th><th scope="col">Period 2 (next year)</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Ending inventory</th><td>Understated ↓</td><td>Correct</td></tr>
+          <tr><th scope="row">Beginning inventory</th><td>Correct</td><td>Understated ↓</td></tr>
+          <tr><th scope="row">COGS</th><td>Overstated ↑</td><td>Understated ↓</td></tr>
+          <tr><th scope="row">Gross profit</th><td>Understated ↓</td><td>Overstated ↑</td></tr>
+          <tr><th scope="row">Net income</th><td>Understated ↓</td><td>Overstated ↑</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="box key"><span class="lbl">Key point</span><b>COGS and ending inventory move in opposite directions.</b> If ending inventory is overstated, COGS is understated (too much was subtracted from goods available for sale). A smaller expense means gross profit and net income are overstated.</div>
+    <div class="box emph"><span class="lbl">Think about it</span>The error <b>self-corrects</b> after two periods (when Period 2's ending inventory is correct, as in both tables): Period 1's misstatement of net income is exactly offset in Period 2. But each year's statements are materially misstated, which is why accurate physical counts are critical.</div>
+  </section>
+
+  <!-- 46: build - 2026 correct vs reported, then 2027, then the two-year total -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Inventory errors</p>
+    <h2>An inventory error in numbers: Nora's Garden Shop</h2>
+    <p class="sub">Opened January 2, 2026 (common stock $60,000 cash). The December 31, 2026 count recorded $12,000; the true amount was $10,000</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>2026 (error year): purchases $50,000, sales $70,000</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Correct</th><th scope="col" class="n">With the error</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Beginning inventory</td><td class="n">0</td><td class="n">0</td></tr>
+          <tr class="frag" data-step="1"><td>+ Purchases</td><td class="n">50,000</td><td class="n">50,000</td></tr>
+          <tr class="frag glow" data-step="1" data-on="2"><td>− Ending inventory</td><td class="n">(10,000)</td><td class="n">(12,000)</td></tr>
+          <tr class="frag" data-step="2"><td>= COGS</td><td class="n sum">40,000</td><td class="n sum">38,000</td></tr>
+          <tr class="strong frag" data-step="3"><td>Gross profit (70,000 − COGS)</td><td class="n">30,000</td><td class="n">32,000</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>2027 (next year): purchases $60,000, sales $85,000</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Correct</th><th scope="col" class="n">With the error</th></tr></thead>
+        <tbody>
+          <tr class="frag glow" data-step="4" data-on="5"><td>Beginning inventory</td><td class="n">10,000</td><td class="n">12,000</td></tr>
+          <tr class="frag" data-step="4"><td>+ Purchases</td><td class="n">60,000</td><td class="n">60,000</td></tr>
+          <tr class="frag" data-step="4"><td>− Ending inventory (counted right)</td><td class="n">(14,000)</td><td class="n">(14,000)</td></tr>
+          <tr class="frag" data-step="5"><td>= COGS</td><td class="n sum">56,000</td><td class="n sum">58,000</td></tr>
+          <tr class="strong frag" data-step="6"><td>Gross profit (85,000 − COGS)</td><td class="n">29,000</td><td class="n">27,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="result frag" data-step="7">2026 gross profit is overstated by $2,000 and 2027's is understated by $2,000. Two-year total: $30,000 + $29,000 = $59,000 correct; $32,000 + $27,000 = $59,000 with the error.</p>
+  </section>
+
+  <!-- 47 -->
+  <section class="slide">
+    <h2>Practice — an understated count</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 12</span>At December 31, 2026, a company's physical count missed one shelf, so ending inventory was <b>understated</b> by $3,000. The error was never found. The 2027 ending inventory and all other amounts are correct; ignore income taxes. What is the effect on net income?</p>
+      <ul class="choices">
+        <li><b>A.</b> 2026 overstated by $3,000; 2027 understated by $3,000</li>
+        <li class="correct"><b>B.</b> 2026 understated by $3,000; 2027 overstated by $3,000</li>
+        <li><b>C.</b> 2026 understated by $3,000; 2027 correct</li>
+        <li><b>D.</b> Both years understated by $3,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Ending inventory too low → 2026 COGS too high → 2026 net income understated. That ending inventory is 2027's beginning inventory, so 2027 COGS is too low and net income overstated (2027's own ending inventory is correct). Over two years the errors cancel.</p>
+        <p class="look">In the textbook: Chapter 6 · Section 13 — Effects of Inventory Errors.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 48: build - the two ratios on the textbook's numbers -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Ratios</p>
+    <h2>Inventory turnover and days' sales in inventory</h2>
+    <p class="sub">Two key ratios help evaluate how efficiently a company manages its inventory</p>
+    <div class="cols">
+      <div>
+        <div class="formula sm">Inventory turnover = <span class="frac"><span>Cost of goods sold</span><span class="sr-only"> divided by </span><span>Average merchandise inventory</span></span></div>
+        <div class="formula sm">Average merchandise inventory = (Beginning inventory + Ending inventory) ÷ 2</div>
+        <div class="formula sm">Days' sales in inventory = <span class="frac"><span>365</span><span class="sr-only"> divided by </span><span>Inventory turnover</span></span></div>
+      </div>
+      <div>
+        <table class="sm compact">
+          <caption>Example: COGS $90,000; average merchandise inventory $18,000</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Result</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Inventory turnover: $90,000 ÷ $18,000</td><td class="n">5 times</td></tr>
+            <tr class="frag" data-step="2"><td>Days' sales in inventory: 365 ÷ 5</td><td class="n">73 days</td></tr>
+          </tbody>
+        </table>
+        <p class="result frag" data-step="3">The company buys and completely sells out its inventory 5 times a year: on average, 73 days from purchasing inventory to selling it.</p>
+      </div>
+    </div>
+    <ul>
+      <li><b>Turnover</b> measures how rapidly a company sells its inventory. Higher: inventory sells quickly and the business operates efficiently. Low: difficulty selling inventory, or overstocking.</li>
+      <li><b>Days' sales in inventory</b>: how many days on average it takes to sell inventory from the time it is purchased. A higher turnover naturally produces fewer days.</li>
+    </ul>
+  </section>
+
+  <!-- 49 -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Ratios</p>
+    <h2>Tolliver's Corporation — reading the ratios</h2>
+    <p class="sub">From Tolliver's Corporation's financial statements: inventory turnover (COGS ÷ average inventory) = 2.92 times per year</p>
+    <div class="cols w64">
+      <div>
+        <div class="formula sm">Days' sales in inventory = <span class="frac"><span>365</span><span class="sr-only"> divided by </span><span>2.92</span></span> = 125 days</div>
+        <p>Tolliver's turns over its inventory about 3 times per year: it takes approximately 125 days on average from purchasing merchandise to selling it.</p>
+        <p>Evaluate this ratio against <b>industry averages</b>: different types of retailers have very different turnover rates.</p>
+        <div class="box emph"><span class="lbl">Think about it</span>The two ratios are inverses of each other, measured in different units. Turnover says "how many times per year"; days' sales in inventory converts that into "how many days per cycle". Together they show how efficiently a company converts its inventory investment into sales.</div>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch06/fig-6-4-fast-and-slow-shelves.webp"><b>Picture to come</b>A busy grocery aisle with shoppers beside a quiet furniture showroom with one browsing customer.</div>
+        <figcaption>Groceries sell in days; furniture can sit for months.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 50 -->
+  <section class="slide">
+    <h2>Practice — turnover and days</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 13</span>Pia's Hardware issued common stock for $300,000 cash in 2026 and bought $30,000 of inventory for cash, its only 2026 transactions. In 2027 it bought $260,000 of inventory for cash, and the December 31, 2027 count shows $50,000 on hand. Compute 2027 cost of goods sold, inventory turnover and days' sales in inventory.</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p>COGS: $30,000 + $260,000 − $50,000 = $240,000. Average inventory: ($30,000 + $50,000) ÷ 2 = $40,000.</p>
+        <p>Turnover: $240,000 ÷ $40,000 = <b>6 times</b>. Days' sales in inventory: 365 ÷ 6 = 60.8, about <b>61 days</b>.</p>
+        <p>Pia's sells its inventory faster than the textbook example (5 times, 73 days).</p>
+        <p class="look">In the textbook: Chapter 6 · Section 14 — Inventory Turnover &amp; Days' Sales in Inventory.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 51 -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Appendix: periodic system</p>
+    <h2>The periodic inventory system</h2>
+    <p class="sub">Everything so far used the perpetual system (COGS at each sale). Under the periodic system, the timing is completely different</p>
+    <div class="cols w64">
+      <div>
+        <p>When a sale is made, you do <em>not</em> record Cost of Goods Sold; you record only the sales revenue. No running inventory balance is kept. At the <b>end of the accounting period</b>, you:</p>
+        <ol class="steps">
+          <li>Perform a <b>physical count</b> to find how many units remain.</li>
+          <li>Calculate <b>ending inventory</b> by applying a cost flow assumption to the remaining units.</li>
+          <li>Calculate <b>COGS for the whole period</b> at once with the inventory equation.</li>
+        </ol>
+      </div>
+      <div>
+        <div class="box term"><span class="lbl">Terms</span><b>Perpetual inventory system</b>: continuously tracks inventory and calculates COGS at the time of each sale.<br><b>Periodic inventory system</b>: calculates COGS only at the end of the period; a physical count determines ending inventory.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 52: build - each method at period end, then the result -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Appendix: periodic system</p>
+    <h2>Back to the tablet retailer — the periodic system</h2>
+    <p class="sub">Beginning 2 at $420; purchases 4 at $435 and 14 at $470: 20 units, $9,160. The count shows 5 units left, so 15 were sold</p>
+    <table class="sm">
+      <caption>Periodic system, August 2026: one calculation at period end</caption>
+      <thead><tr><th scope="col">Method</th><th scope="col">Ending inventory (5 units)</th><th scope="col">Cost of goods sold (15 units)</th></tr></thead>
+      <tbody>
+        <tr class="frag" data-step="1"><th scope="row">FIFO</th><td>The 5 newest: 5 × $470 = $2,350</td><td>$9,160 − $2,350 = $6,810</td></tr>
+        <tr class="frag" data-step="2"><th scope="row">LIFO</th><td>The 5 oldest: 2 × $420 + 3 × $435 = $840 + $1,305 = $2,145</td><td>The 15 newest: 14 × $470 + 1 × $435 = $7,015</td></tr>
+        <tr class="frag" data-step="3"><th scope="row">Weighted-average</th><td>One average: $9,160 ÷ 20 = $458.00; 5 × $458.00 = $2,290</td><td>15 × $458.00 = $6,870</td></tr>
+      </tbody>
+    </table>
+    <p class="result frag" data-step="4">FIFO matches the perpetual result exactly ($6,810). Periodic LIFO ($7,015) differs from perpetual LIFO ($6,910), and the periodic average ($6,870) differs from the moving average ($6,835).</p>
+  </section>
+
+  <!-- 53 -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Appendix: periodic system</p>
+    <h2>Perpetual vs. periodic: key differences</h2>
+    <p class="sub">Same tablet retailer, same costs; only the timing of the COGS calculation changes</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>How the two systems differ</caption>
+        <thead><tr><th scope="col">Feature</th><th scope="col">Perpetual</th><th scope="col">Periodic</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">When is COGS calculated?</th><td>At the time of each sale</td><td>At the end of the period</td></tr>
+          <tr><th scope="row">Running inventory balance?</th><td>Yes: continuously updated</td><td>No: known only after a physical count</td></tr>
+          <tr><th scope="row">Physical count needed?</th><td>To verify records (shrinkage check)</td><td>Required to find ending inventory</td></tr>
+          <tr><th scope="row">FIFO results the same?</th><td colspan="2">Yes: always identical</td></tr>
+          <tr><th scope="row">LIFO / average the same?</th><td colspan="2">No: the timing of the calculation causes differences</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <table class="sm compact">
+          <caption>The tablet retailer's August COGS</caption>
+          <thead><tr><th scope="col">Method</th><th scope="col" class="n">Perpetual</th><th scope="col" class="n">Periodic</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">FIFO</th><td class="n">$6,810</td><td class="n">$6,810</td></tr>
+            <tr><th scope="row">LIFO</th><td class="n">$6,910</td><td class="n">$7,015</td></tr>
+            <tr><th scope="row">Weighted-average</th><td class="n">$6,835</td><td class="n">$6,870</td></tr>
+          </tbody>
+        </table>
+        <div class="box key"><span class="lbl">Why</span>FIFO assigns the oldest costs to COGS whatever the timing. Under LIFO, the "newest" cost at each sale date may differ from the "newest" cost at period end; the periodic average is computed once instead of after every purchase.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 54 -->
+  <section class="slide">
+    <h2>Practice — a periodic average</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 14</span>Tara's Candle Shop began in 2026 by issuing common stock for $5,000 cash and uses the periodic system. During 2026 it bought 100 candles at $4 and then 300 candles at $6, paying cash. The year-end count shows 80 candles on hand. Under periodic <b>weighted-average</b>, what is ending inventory?</p>
+      <ul class="choices">
+        <li><b>A.</b> $320</li>
+        <li class="correct"><b>B.</b> $440</li>
+        <li><b>C.</b> $480</li>
+        <li><b>D.</b> $1,760</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Goods available: $400 + $1,800 = $2,200 for 400 candles; average $5.50. Ending inventory 80 × $5.50 = $440; COGS 320 × $5.50 = $1,760 (choice D). A is periodic LIFO (80 × $4), C is FIFO (80 × $6).</p>
+        <p class="look">In the textbook: Chapter 6 · Section 15 — Appendix: The Periodic Inventory System.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 55 -->
+  <section class="slide">
+    <h2>Review — a first year of COGS</h2>
+    <p class="sub">Mixed review: work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 15</span>Hugo's Tea Shop opened on January 2, 2026, by issuing common stock for $80,000 cash. During 2026 it bought tea for $52,000 cash and sold tea to customers for $75,000. The December 31 physical count shows tea costing $9,000 on hand. What are 2026 cost of goods sold and gross profit? What would happen to gross profit if the count had been overstated?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p>Goods available: beginning inventory 0 (a new shop) + purchases $52,000 = $52,000. COGS = $52,000 − $9,000 = <b>$43,000</b>. Gross profit = $75,000 − $43,000 = <b>$32,000</b>.</p>
+        <p>An overstated count would understate COGS and <b>overstate</b> 2026 gross profit by the same amount (and understate 2027's, if the 2027 ending inventory is counted correctly).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 56 -->
+  <section class="slide">
+    <h2>Review — which statement is true?</h2>
+    <p class="sub">Mixed review: answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 16</span>Which statement is true?</p>
+      <ul class="choices">
+        <li><b>A.</b> Under the moving weighted-average method, the average unit cost changes after every sale.</li>
+        <li><b>B.</b> If net realizable value rises above cost, inventory is written up to net realizable value.</li>
+        <li class="correct"><b>C.</b> If ending inventory is overstated, COGS is understated and net income is overstated.</li>
+        <li><b>D.</b> LIFO gives the same COGS under the perpetual and the periodic systems.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> A: the average changes only after a purchase. B: inventory is never written up. D: that is true of FIFO; the tablet retailer's LIFO COGS was $6,910 perpetual and $7,015 periodic.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 57 -->
+  <section class="slide">
+    <h2>Wrap-up</h2>
+    <p class="sub">Six things to take away from Chapter 6</p>
+    <ol class="steps">
+      <li>When identical units cost different amounts, a <b>cost flow assumption</b> (FIFO, LIFO, weighted-average) assigns costs to COGS and ending inventory. <b>Specific identification</b> tracks actual costs.</li>
+      <li>In a <b>perpetual</b> system, COGS is figured at each sale; the moving average changes only after a purchase. Always check: beginning inventory + purchases = COGS + ending inventory.</li>
+      <li>With <b>rising costs</b>: FIFO gives the lowest COGS and the highest gross profit and ending inventory; LIFO the reverse (and lower income tax); weighted-average lies in between.</li>
+      <li><b>LCNRV</b>: if NRV falls below cost, debit COGS and credit Merchandise Inventory. If NRV is above cost, no adjustment: never write up.</li>
+      <li>An <b>ending inventory error</b> moves COGS the opposite way and reverses in the next period if that period's ending inventory is correct. <b>Turnover</b> = COGS ÷ average inventory; <b>days' sales</b> = 365 ÷ turnover.</li>
+      <li>The <b>periodic</b> system finds COGS once, at period end, after a physical count. FIFO gives the same result as perpetual; LIFO and weighted-average may differ.</li>
+    </ol>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 6 · Chapter Summary and Key Terms</div>
+  </section>
+
+</div>
+<script src="_assets/deck.js"></script>
+</body>
+</html>

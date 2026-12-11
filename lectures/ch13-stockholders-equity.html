@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCT 2101 Chapter 13 — Stockholders' Equity</title>
+<meta name="description" content="Corporations, classes of stock, issuing stock at par, at a premium, no-par and for assets, treasury stock, cash dividends, EPS and the equity section.">
+<link rel="stylesheet" href="_assets/deck.css">
+</head>
+<body data-tag="ACCT 2101 · Chapter 13">
+<!-- ACCT 2101 Chapter 13 lecture deck (video/acct2101/textbook_v2/LECTURES_BRIEF.md). Source: ACCT2101_v2/ch13.html.
+     Quillstone Learning, Inc. (the page's running company, founded December 1, 2026):
+       charter: 40,000,000 shares of $1 par common; 1,500 shares of preferred
+       Dec 1, 2026   issued 24,000 common at $1 (par)                Cash 24,000 / Common Stock 24,000
+       Jan 15, 2027  issued 4,000 common at $9                        Cash 36,000 / Common Stock 4,000, APIC-Common 32,000
+                     partial balance sheet (RE assumed 3,600): 28,000 + 32,000 = 60,000; + 3,600 = 63,600
+       what-if       no-par: 24,000 + 36,000 = 60,000 all Common Stock; $1 stated value: 4,000 + 32,000
+       (no date)     furniture for 6,000 common, stock fair value 22,000   Furniture 22,000 / CS 6,000, APIC 16,000
+       Feb 3, 2027   800 preferred, $25 par, 8%, at $32               Cash 25,600 / PS 20,000, APIC-Preferred 5,600
+                     partial balance sheet: 20,000 + 5,600 + 34,000 + 48,000 = 107,600; + 3,600 = 111,200
+       later         repurchased 500 common as treasury stock (cost not given on the page)
+       May 1, 2027   declared $0.04 x 33,500 = 1,340 (preferred 800 x $2 = 1,600 not in the page's entries)
+       May 15        record date, no entry; May 30, 2027 paid 1,340; Dec 31, 2027 closed Cash Dividends to RE
+     Added (not on the page): Leo's Coffee Roasters, Inc., 2026 (treasury stock at cost and a full equity section):
+       Jan 5 10,000 common $1 par at $12 = 120,000 (CS 10,000, APIC 110,000); Feb 10 500 preferred $100 par 6% at $110
+       = 55,000 (PS 50,000, APIC 5,000); Sep 1 bought back 800 common at $15 = 12,000; RE 30,000 (given);
+       paid-in 175,000; total SE 175,000 + 30,000 - 12,000 = 193,000; shares 10,000 issued, 9,200 outstanding.
+     Ines's Garden Center, Inc., 2026 (EPS with preferred dividends): (86,000 - 2,000 x $2) / ((38,000 + 42,000) / 2)
+       = 82,000 / 40,000 = $2.05. Quillstone full May 1 declaration with preferred: 1,600 + 1,340 = 2,940. -->
+<div id="stage">
+
+  <!-- 1 -->
+  <section class="slide cover">
+    <div class="c-text">
+      <p class="kicker">ACCT 2101 · Principles of Accounting I</p>
+      <h1>Stockholders' <span class="soft">Equity</span></h1>
+      <p class="c-sub">Chapter 13 — corporations, issuing stock, cash dividends and earnings per share</p>
+    </div>
+    <div class="c-who">
+      <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+      <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <h2>Today</h2>
+    <p class="sub">What you will be able to do at the end of this chapter</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li>Identify the <b>characteristics of a corporation</b>.</li>
+        <li><b>Journalize the issuance of stock</b>: common and preferred, at par, at a premium, no-par, and for assets other than cash.</li>
+        <li>Account for <b>cash dividends</b>, including the declaration, record and payment dates.</li>
+        <li>Compute and interpret <b>earnings per share</b> (EPS).</li>
+        <li>Read the <b>stockholders' equity section</b> of the balance sheet, including treasury stock.</li>
+      </ol>
+      <div>
+        <div class="box key"><span class="lbl">From earlier chapters</span>Assets = Liabilities + Stockholders' Equity. So far, equity has been Common Stock and Retained Earnings. This chapter looks inside the right side of the equation.</div>
+        <h3>The accounts of this chapter</h3>
+        <div class="chips"><span class="chip on">Common Stock</span><span class="chip on">Paid-in Capital in Excess of Par</span><span class="chip on">Preferred Stock</span><span class="chip">Treasury Stock</span><span class="chip">Cash Dividends</span><span class="chip">Dividends Payable</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide">
+    <p class="kicker">Opening</p>
+    <h2>Stockholders' equity: the owners' claim</h2>
+    <p class="sub">The right side of the accounting equation, in two broad categories</p>
+    <div class="eqn">
+      <div class="eb">
+        <span class="eh">Assets</span>
+        <span class="ep">Cash</span><span class="ep">Furniture</span><span class="ep">…</span>
+      </div>
+      <span class="eop">=</span>
+      <div class="eb l">
+        <span class="eh">Liabilities</span>
+        <span class="ep">Notes Payable</span><span class="ep">Dividends Payable</span><span class="ep">…</span>
+      </div>
+      <span class="eop">+</span>
+      <div class="eb e">
+        <span class="eh">Stockholders' equity</span>
+        <span class="ep">Contributed capital (paid-in capital)</span>
+        <span class="ep in">Common Stock (and possibly a premium account)</span>
+        <span class="ep">Earned capital</span>
+        <span class="ep in">Retained Earnings</span>
+      </div>
+    </div>
+    <div class="cols">
+      <div>
+        <p><b>Stockholders' equity</b> is the owners' claim on the assets of a corporation. It reveals how a company is funded, how profits are shared, and how investors evaluate corporate performance.</p>
+      </div>
+      <div>
+        <p><b>Contributed capital</b>: money invested by stockholders in exchange for shares of stock. <b>Earned capital</b>: profits accumulated over time that have not been distributed as dividends.</p>
+        <div class="formula sm">Ending R/E = Beginning R/E + Net Income − Dividends</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide section">
+    <p class="kicker">Part 1</p>
+    <h2>The corporation and its stock</h2>
+    <p class="sub">What makes a corporation different, and the words used for its shares.</p>
+    <ul>
+      <li>Characteristics, advantages and disadvantages</li>
+      <li>Authorized, issued, outstanding and treasury stock</li>
+      <li>Stockholders' rights; common and preferred stock; par value</li>
+      <li>Practice 1–4</li>
+    </ul>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · The corporation</p>
+    <h2>What is a corporation?</h2>
+    <p class="sub">A business that the law treats as separate from its owners</p>
+    <div class="cols w64">
+      <div>
+        <p class="lead">A <span class="term">corporation</span> is a business organized under state law as a <em>separate legal entity</em>, distinct from its owners.</p>
+        <p>Corporations dominate business activity in the United States: most well-known companies, from Apple to Walmart, are corporations. They tend to be large multinational businesses, though a corporation can also have just a single stockholder.</p>
+        <div class="box term"><span class="lbl">Terms</span><b>Corporation</b>: a business organized under state law that is a separate legal entity from its owners. It is created by filing a certificate of formation (or articles of incorporation) with a state, which grants a <b>corporate charter</b>. <b>Stockholder</b> (shareholder): an owner of a corporation.</div>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch13/fig-13-1-corporate-charter.webp"><b>Picture to come</b>A founder receives a sealed charter from a clerk at a state office counter.</div>
+        <figcaption>The state grants the charter; the corporation is born.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · The corporation</p>
+    <h2>Characteristics of corporations <span class="part">1 of 2</span></h2>
+    <p class="sub">What distinguishes a corporation from sole proprietorships and partnerships</p>
+    <table class="sm">
+      <caption>Characteristics of a corporation</caption>
+      <thead><tr><th scope="col">Characteristic</th><th scope="col">Description</th></tr></thead>
+      <tbody>
+        <tr><td class="nw"><b>Separate legal entity</b></td><td>Organized independently of its owners. It can own property, enter contracts, sue and be sued in its own name.</td></tr>
+        <tr><td class="nw"><b>Number of owners</b></td><td>One or more stockholders. A <em>public</em> corporation's stock trades on exchanges like the NYSE or NASDAQ; a <em>private</em> (closely held) corporation's stock is not publicly traded.</td></tr>
+        <tr><td class="nw"><b>No personal liability</b></td><td>Stockholders are not personally liable for the corporation's debts. Their risk is limited to the amount they invested.</td></tr>
+        <tr><td class="nw"><b>Lack of mutual agency</b></td><td>Individual stockholders cannot bind the corporation to a contract. Unlike in a partnership, one owner cannot commit the business without authority.</td></tr>
+      </tbody>
+    </table>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 13 · Section 1 — What Is a Corporation?</div>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · The corporation</p>
+    <h2>Characteristics of corporations <span class="part">2 of 2</span></h2>
+    <p class="sub">What distinguishes a corporation from sole proprietorships and partnerships</p>
+    <table class="sm">
+      <caption>Characteristics of a corporation (continued)</caption>
+      <thead><tr><th scope="col">Characteristic</th><th scope="col">Description</th></tr></thead>
+      <tbody>
+        <tr><td class="nw"><b>Indefinite life</b></td><td>A continuous (indefinite) life. The death or departure of a stockholder does not dissolve the business.</td></tr>
+        <tr><td class="nw"><b>Taxation</b></td><td>A separate taxable entity. Income is taxed at the corporate level and again when distributed to stockholders as dividends: <b>double taxation</b>.</td></tr>
+        <tr><td class="nw"><b>Capital accumulation</b></td><td>Can raise large amounts of capital by issuing stock to many investors through an Initial Public Offering (IPO): a financing advantage over other business forms.</td></tr>
+      </tbody>
+    </table>
+    <div class="box emph"><span class="lbl">Think about it</span>Double taxation is the biggest disadvantage of the corporate form. The corporation pays income tax on its earnings, and then stockholders pay personal income tax on the dividends they receive: the same dollar of profit is taxed twice. Corporations remain the dominant form of business because their ability to raise capital and limit personal liability outweighs the tax disadvantage.</div>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · The corporation</p>
+    <h2>Advantages and disadvantages of corporations</h2>
+    <p class="sub">The same characteristics, sorted by whether they help or hurt</p>
+    <div class="cols">
+      <div class="box key"><span class="lbl">Advantages</span>
+        <ul>
+          <li>Can raise more money than proprietorships or partnerships</li>
+          <li>Continuous (indefinite) life</li>
+          <li>Easy transfer of ownership (buying and selling stock)</li>
+          <li>No mutual agency among stockholders</li>
+          <li>Stockholders have limited liability</li>
+        </ul>
+      </div>
+      <div class="box warn"><span class="lbl">Disadvantages</span>
+        <ul>
+          <li>Ownership and management are often separated</li>
+          <li>Earnings may be subject to double taxation</li>
+          <li>Government regulation is expensive</li>
+          <li>Start-up costs are higher than other business forms</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Stockholders take part in management only by voting, including the election of the Board of Directors (see stockholders' rights, a few slides on).</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide">
+    <h2>Practice — limited liability</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 1</span>A corporation cannot repay a $200,000 bank loan. Lucas, one of its stockholders, paid $5,000 for his shares. What is the most Lucas can lose?</p>
+      <ul class="choices">
+        <li><b>A.</b> $200,000, the whole loan</li>
+        <li class="correct"><b>B.</b> $5,000, the amount he invested</li>
+        <li><b>C.</b> $205,000, the loan plus his investment</li>
+        <li><b>D.</b> A share of the loan in proportion to his ownership</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Stockholders are not personally liable for the corporation's debts; their risk is limited to the amount they invested. The bank's claim is against the corporation, a separate legal entity.</p>
+        <p class="look">In the textbook: Chapter 13 · Section 1 — What Is a Corporation?</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Stockholders' equity basics</p>
+    <h2>Authorized, issued, outstanding and treasury stock</h2>
+    <p class="sub">The corporate charter sets the maximum; the issued shares are either outstanding or in the treasury</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Categories of stock</caption>
+        <thead><tr><th scope="col">Category</th><th scope="col">Meaning</th></tr></thead>
+        <tbody>
+          <tr><td class="nw"><b>Authorized</b></td><td>The maximum number of shares the corporation is legally permitted to issue, as specified in the corporate charter</td></tr>
+          <tr><td class="nw"><b>Issued</b></td><td>Shares actually issued (sold) by the corporation; always less than or equal to authorized</td></tr>
+          <tr><td class="nw"><b>Outstanding</b></td><td>Shares currently held by outside stockholders (investors): the stock that "matters" for dividends and voting</td></tr>
+          <tr><td class="nw"><b>Treasury</b></td><td>Shares previously issued but repurchased by the company: issued, but <em>not</em> outstanding</td></tr>
+        </tbody>
+      </table>
+      <div class="box key"><span class="lbl">Corporate charter</span>When a corporation is created, the state grants it a corporate charter (articles of incorporation). The charter specifies the maximum number of shares the corporation is allowed to issue: the authorized stock.</div>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Issued stock</span><span class="ep">Sold by the corporation; never more than authorized</span></div>
+      <span class="eop">=</span>
+      <div class="eb e"><span class="eh">Outstanding stock</span><span class="ep">Held by stockholders</span></div>
+      <span class="eop">+</span>
+      <div class="eb l"><span class="eh">Treasury stock</span><span class="ep">Repurchased by the company</span></div>
+    </div>
+    <p class="note">The same equality, as the textbook writes it: <b>Outstanding stock = Issued stock − Treasury stock</b>.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Stockholders' equity basics</p>
+    <h2>Stockholders' rights</h2>
+    <p class="sub">A stock certificate (paper or electronic) is the evidence of ownership; four basic rights come with it</p>
+    <table class="sm compact">
+      <caption>The four basic rights (unless a right is withheld by contract)</caption>
+      <thead><tr><th scope="col">Right</th><th scope="col">Description</th></tr></thead>
+      <tbody>
+        <tr><td class="nw"><b>Vote</b></td><td>Each share of common stock carries one vote, at annual meetings, including the election of the Board of Directors. This is the <em>only</em> way stockholders participate in management.</td></tr>
+        <tr><td class="nw"><b>Dividends</b></td><td>A proportionate share of any dividend that the Board of Directors declares. Dividends are <em>not</em> automatic: the board must declare them.</td></tr>
+        <tr><td class="nw"><b>Liquidation</b></td><td>If the corporation goes out of business, a proportionate share of any assets remaining <em>after all creditors have been paid</em>.</td></tr>
+        <tr><td class="nw"><b>Preemptive right</b></td><td>The right to maintain one's proportional ownership when new shares are issued; usually withheld by contract in most corporations.</td></tr>
+      </tbody>
+    </table>
+    <div class="box emph"><span class="lbl">Think about it</span>Owning stock does <b>not</b> guarantee dividends. Dividends are declared at the discretion of the Board of Directors, and a company may choose to reinvest its profits instead. Stockholders have the <em>right</em> to receive dividends if declared, but declaration is not guaranteed.</div>
+  </section>
+
+  <!-- 12 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Stockholders' equity basics</p>
+    <h2>Classes of stock and par value</h2>
+    <p class="sub">Every corporation must issue common stock; it may also issue preferred stock</p>
+    <table class="sm compact">
+      <caption>Key terms</caption>
+      <thead><tr><th scope="col">Term</th><th scope="col">Meaning</th></tr></thead>
+      <tbody>
+        <tr><td class="nw"><b>Common stock</b></td><td>The basic ownership stock of a corporation. Common stockholders have voting rights and receive dividends after preferred stockholders.</td></tr>
+        <tr><td class="nw"><b>Preferred stock</b></td><td>Gives its owners advantages over common stockholders, such as priority in receiving dividends and assets upon liquidation. Preferred stockholders typically give up voting rights in exchange.</td></tr>
+        <tr><td class="nw"><b>Par value</b></td><td>An arbitrary amount assigned by the company to each share. It has no relation to the stock's market value; most companies set it very low (e.g., $1 or even $0.01).</td></tr>
+        <tr><td class="nw"><b>No-par stock</b></td><td>Stock that has no par value assigned to it.</td></tr>
+        <tr><td class="nw"><b>Stated value</b></td><td>An amount assigned to no-par stock that functions like par value for accounting purposes.</td></tr>
+      </tbody>
+    </table>
+    <div class="box key"><span class="lbl">Key point</span>Par value is a bookkeeping amount per share, not a price. What a share sells for is a separate number: the issue price (Part 2).</div>
+  </section>
+
+  <!-- 13 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Stockholders' equity basics</p>
+    <h2>Two sources of stockholders' equity</h2>
+    <p class="sub">State law requires them to be reported separately: some capital must be maintained and cannot be used for dividends</p>
+    <table class="sm">
+      <caption>Paid-in capital and retained earnings</caption>
+      <thead><tr><th scope="col"></th><th scope="col">1. Paid-in capital</th><th scope="col">2. Retained earnings</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Also called</th><td>Contributed capital</td><td>Earned capital</td></tr>
+        <tr><th scope="row">What it is</th><td>Amounts received from stockholders in exchange for stock</td><td>Equity earned through profitable operations that has not been distributed as dividends</td></tr>
+        <tr><th scope="row">Where it comes from</th><td><em>Externally</em> generated: transactions with investors</td><td><em>Internally</em> generated: the corporation's own business activities</td></tr>
+        <tr><th scope="row">Main account</th><td>Common Stock (the main source of paid-in capital)</td><td>Retained Earnings</td></tr>
+      </tbody>
+    </table>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 13 · Section 2 — Stockholders' Equity Basics</div>
+  </section>
+
+  <!-- 14 -->
+  <section class="slide">
+    <h2>Practice — outstanding shares</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 2</span>Priya's Robotics, Inc.'s charter authorizes 100,000 shares of common stock. The company has issued 60,000 shares for cash at $5 per share and later bought back 4,000 of them as treasury stock at $6 per share. How many shares are outstanding?</p>
+      <ul class="choices">
+        <li><b>A.</b> 100,000</li>
+        <li><b>B.</b> 60,000</li>
+        <li class="correct"><b>C.</b> 56,000</li>
+        <li><b>D.</b> 96,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Outstanding = issued − treasury = 60,000 − 4,000 = 56,000. Authorized (100,000) is only the most the charter allows; D wrongly starts from it. B forgets that treasury shares are not outstanding.</p>
+        <p class="look">In the textbook: Chapter 13 · Section 2 — Stockholders' Equity Basics.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 15 -->
+  <section class="slide">
+    <h2>Practice — two quick ones</h2>
+    <p class="sub">True or false; open each answer on its own</p>
+    <div class="cols">
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 3</span>Owning common stock guarantees a dividend every year.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> The Board of Directors decides whether to declare a dividend; stockholders share in it only if one is declared.</p></div>
+      </div>
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 4</span>A stock's par value is the price it trades for on the stock exchange.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> Par value is an arbitrary amount the company assigns to each share; it has no relation to market value.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 16 -->
+  <section class="slide section">
+    <p class="kicker">Part 2</p>
+    <h2>Issuing stock</h2>
+    <p class="sub">One rule runs through every entry: the stock account is recorded at par; the rest is paid-in capital in excess of par.</p>
+    <ul>
+      <li>Issue price and market price</li>
+      <li>Quillstone Learning: at par, at a premium, no-par, stated value</li>
+      <li>Stock for furniture; preferred stock; the equity section</li>
+      <li>Practice 5–8</li>
+    </ul>
+  </section>
+
+  <!-- 17 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Issuing stock</p>
+    <h2>Issue price and market price</h2>
+    <p class="sub">The corporation records the issuance, not the trading that follows</p>
+    <div class="cols w64">
+      <div>
+        <ul>
+          <li>Companies raise capital by issuing stock, directly to investors or through an <span class="term">underwriter</span>: a firm that handles the issuance of stock to the public and assumes some of the risk by agreeing to buy unsold shares.</li>
+          <li>Stocks of public companies trade on exchanges such as the New York Stock Exchange (NYSE) or the NASDAQ Stock Market.</li>
+          <li>The <span class="term">issue price</span> is the amount a corporation receives when it first issues stock. Later market price changes are <em>not</em> recorded on the corporation's balance sheet.</li>
+        </ul>
+        <div class="box emph"><span class="lbl">Think about it</span>After the initial sale, the stock may trade at $50, $100, or $5 on the open market. None of those changes affect the corporation's books: it already received its cash at issuance.</div>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch13/fig-13-2-first-sale.webp"><b>Picture to come</b>Investors hand money to a company once; afterward they trade shares among themselves.</div>
+        <figcaption>The company receives cash only at the first sale.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 18: facts slide for the running example -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning</p>
+    <h2>Quillstone Learning, Inc. — every fact we will use</h2>
+    <p class="sub">A corporation founded on December 1, 2026; the same facts return in Parts 2 and 3</p>
+    <table class="sm">
+      <caption>Quillstone Learning: charter, stock transactions and assumptions</caption>
+      <thead><tr><th scope="col">When</th><th scope="col">Fact</th></tr></thead>
+      <tbody>
+        <tr><td class="nw">Charter</td><td>Authorizes 40,000,000 shares of $1 par common stock and 1,500 shares of preferred stock</td></tr>
+        <tr><td class="nw">Dec 1, 2026</td><td>Issues 24,000 common shares at the par value of $1 per share (its first transaction)</td></tr>
+        <tr><td class="nw">Jan 15, 2027</td><td>Issues 4,000 more common shares at $9 per share. Retained Earnings on this date: $3,600 (assumed)</td></tr>
+        <tr><td class="nw">By Feb 3, 2027</td><td>Receives furniture for 6,000 common shares; the shares have a fair value of $22,000 (no date given)</td></tr>
+        <tr><td class="nw">Feb 3, 2027</td><td>Issues 800 shares of $25 par, 8% preferred stock at $32 per share. Retained Earnings still $3,600</td></tr>
+        <tr><td class="nw">Before May 1, 2027</td><td>Repurchases 500 of its common shares as treasury stock (no price given)</td></tr>
+        <tr><td class="nw">May 2027</td><td>Declares (May 1), records (May 15) and pays (May 30) a $0.04 per share cash dividend on common stock</td></tr>
+        <tr><td class="nw">What if</td><td>Two variations of the same issuances: the common stock is no-par, or it has a $1 stated value</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Every Quillstone amount in this deck comes from this table.</p>
+  </section>
+
+  <!-- 19: build - the founding entry and the equation from zero -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning</p>
+    <h2>December 1, 2026 — issuing common stock at par</h2>
+    <p class="sub">Quillstone issues 24,000 shares of its $1 par common stock at the par value of $1 per share</p>
+    <div class="cols w64">
+      <table class="je compact">
+        <caption>Journal entry — December 1, 2026</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Dec&nbsp;1</td><td>Cash</td><td class="n">24,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td></td><td class="ind">Common Stock—$1 Par Value</td><td class="n"></td><td class="n">24,000</td></tr>
+          <tr class="ex frag" data-step="2"><td></td><td>Issued 24,000 shares of common stock at par ($1 × 24,000 shares).</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <div class="box key"><span class="lbl">Key point</span>When stock is issued at exactly its par value, the entry is straightforward. For par value stock, the Common Stock account is always recorded at <b>par value</b>.</div>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ev">0</span>
+        <span class="ed frag" data-step="1"><span>Cash</span><span>+24,000</span></span>
+        <span class="et frag" data-step="3">24,000</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ev">0</span><span class="et frag" data-step="3">0</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ev">0</span>
+        <span class="ed frag" data-step="2"><span>Common Stock</span><span>+24,000</span></span>
+        <span class="et frag" data-step="3">24,000</span></div>
+    </div>
+    <p class="result frag" data-step="3">Cash received = 24,000 shares × $1 = $24,000. Issued at par, so the entire amount goes to Common Stock: 24,000 = 0 + 24,000.</p>
+  </section>
+
+  <!-- 20: build - each amount of the premium entry with its calculation -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning</p>
+    <h2>January 15, 2027 — issuing common stock at a premium</h2>
+    <p class="sub">Quillstone issues 4,000 more shares of its $1 par common stock at a market price of $9 per share</p>
+    <div class="cols w64">
+      <table class="je compact">
+        <caption>Journal entry — January 15, 2027</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Jan&nbsp;15</td><td>Cash</td><td class="n">36,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td></td><td class="ind">Common Stock—$1 Par Value</td><td class="n"></td><td class="n">4,000</td></tr>
+          <tr class="frag" data-step="3"><td></td><td class="ind">Paid-in Capital in Excess of Par—Common</td><td class="n"></td><td class="n">32,000</td></tr>
+          <tr class="ex frag" data-step="3"><td></td><td>Issued 4,000 shares of $1 par common stock at $9 per share.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>Where each amount comes from</caption>
+        <thead><tr><th scope="col">Calculation</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Cash: 4,000 shares × $9 issue price</td><td class="n">36,000</td></tr>
+          <tr class="frag" data-step="2"><td>Common Stock: 4,000 × $1 par</td><td class="n">4,000</td></tr>
+          <tr class="frag" data-step="3"><td>Premium: 4,000 × ($9 − $1 = $8)</td><td class="n">32,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cols">
+      <div class="box term"><span class="lbl">Terms</span>The amount above par is a <b>premium</b>. It is recorded in <b>Paid-in Capital in Excess of Par—Common</b>, also known as Additional Paid-in Capital (APIC). A premium is <em>not</em> a gain, income or profit: it is another type of paid-in capital.</div>
+      <div class="box emph"><span class="lbl">Think about it</span>The golden rule for stock issuance: for par value stock, <b>Common Stock is always recorded at par value</b>, whatever the market price or the issue price. Any amount over par goes to Paid-in Capital in Excess of Par.</div>
+    </div>
+    <p class="result frag" data-step="4">Debits 36,000 = credits 4,000 + 32,000.</p>
+  </section>
+
+  <!-- 21: build - the equity section fills in, each line with its source -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning</p>
+    <h2>The stockholders' equity section after two issuances</h2>
+    <p class="sub">28,000 shares issued (24,000 + 4,000) of 40,000,000 authorized; Retained Earnings of $3,600 assumed</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Quillstone Learning, Inc. — Balance Sheet (Partial), January 15, 2027</caption>
+        <thead><tr><th scope="col">Stockholders' equity</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td class="ind">Common Stock, $1 Par Value; 40,000,000 shares authorized, 28,000 shares issued and outstanding</td><td class="n">$28,000</td></tr>
+          <tr class="frag" data-step="2"><td class="ind">Paid-in Capital in Excess of Par—Common</td><td class="n">32,000</td></tr>
+          <tr class="frag" data-step="3"><td class="ind">Total Paid-in Capital</td><td class="n sum">$60,000</td></tr>
+          <tr class="frag" data-step="4"><td class="ind">Retained Earnings</td><td class="n">3,600</td></tr>
+          <tr class="strong frag" data-step="5"><td>Total Stockholders' Equity</td><td class="n sum dbl">$63,600</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>How each line is made up</caption>
+        <thead><tr><th scope="col">Line</th><th scope="col">Source</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Common Stock</td><td>(24,000 + 4,000) shares × $1</td></tr>
+          <tr class="frag" data-step="2"><td>Excess of par</td><td>Jan 15 premium, 4,000 × $8</td></tr>
+          <tr class="frag" data-step="3"><td>Paid-in</td><td>28,000 + 32,000: all cash received, 24,000 + 36,000</td></tr>
+          <tr class="frag" data-step="4"><td>Retained Earnings</td><td>Assumed</td></tr>
+          <tr class="frag" data-step="5"><td>Total</td><td>60,000 + 3,600</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note frag" data-step="5">Each stock line shows its par value, the shares authorized and the shares issued and outstanding.</p>
+  </section>
+
+  <!-- 22 -->
+  <section class="slide">
+    <h2>Practice — stock issued above par</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 5</span>Ravi's Print Shop, Inc. issues 2,000 shares of its $2 par common stock at $15 per share. Which journal entry records the issuance?</p>
+      <ul class="choices">
+        <li><b>A.</b> <span class="dc dr">Dr</span> Cash 30,000 · <span class="dc cr">Cr</span> Common Stock 30,000</li>
+        <li class="correct"><b>B.</b> <span class="dc dr">Dr</span> Cash 30,000 · <span class="dc cr">Cr</span> Common Stock 4,000 · <span class="dc cr">Cr</span> Paid-in Capital in Excess of Par—Common 26,000</li>
+        <li><b>C.</b> <span class="dc dr">Dr</span> Cash 30,000 · <span class="dc cr">Cr</span> Common Stock 4,000 · <span class="dc cr">Cr</span> Gain on Issuance of Stock 26,000</li>
+        <li><b>D.</b> <span class="dc dr">Dr</span> Cash 4,000 · <span class="dc cr">Cr</span> Common Stock 4,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Cash 2,000 × $15 = 30,000. Common Stock at par: 2,000 × $2 = 4,000. The premium 2,000 × $13 = 26,000 is paid-in capital, not a gain (C). A ignores par; D records only par, not the cash received.</p>
+        <p class="look">Same pattern as Quillstone's January 15, 2027 entry.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 23 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning</p>
+    <h2>Back to Quillstone — what if the stock were no-par?</h2>
+    <p class="sub">The same two issuances: 24,000 shares for $1 per share, later 4,000 shares for $9 per share; no par value</p>
+    <div class="cols w64">
+      <table class="je compact">
+        <caption>Journal entries — no-par common stock</caption>
+        <thead><tr><th scope="col">Issue</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>1st</td><td>Cash</td><td class="n">24,000</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Common Stock—No Par Value</td><td class="n"></td><td class="n">24,000</td></tr>
+          <tr class="ex"><td></td><td>Issued 24,000 shares of no-par common stock at $1 per share.</td><td></td><td></td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>2nd</td><td>Cash</td><td class="n">36,000</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Common Stock—No Par Value</td><td class="n"></td><td class="n">36,000</td></tr>
+          <tr class="ex"><td></td><td>Issued 4,000 shares of no-par common stock at $9 per share.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>Paid-in capital either way</caption>
+        <thead><tr><th scope="col">Account</th><th scope="col" class="n">$1 par</th><th scope="col" class="n">No-par</th></tr></thead>
+        <tbody>
+          <tr><td>Common Stock</td><td class="n">28,000</td><td class="n">60,000</td></tr>
+          <tr><td>Excess of par</td><td class="n">32,000</td><td class="n">—</td></tr>
+          <tr class="strong"><td>Total paid-in capital</td><td class="n sum dbl">60,000</td><td class="n sum dbl">60,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="box key"><span class="lbl">Key point</span>With no-par stock, the entire amount received goes directly to Common Stock. There is no par value, so there can be no "excess of par", and no Paid-in Capital in Excess of Par account is needed. Total paid-in capital is the same $60,000 (24,000 + 36,000); it all sits in one account.</div>
+  </section>
+
+  <!-- 24 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning</p>
+    <h2>And what if the stock had a $1 stated value?</h2>
+    <p class="sub">Quillstone issues 4,000 shares of $1 stated value common stock for $9 per share</p>
+    <div class="cols w64">
+      <table class="je compact">
+        <caption>Journal entry — stated value common stock</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td></td><td>Cash</td><td class="n">36,000</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Common Stock—$1 Stated Value</td><td class="n"></td><td class="n">4,000</td></tr>
+          <tr><td></td><td class="ind">Paid-in Capital in Excess of Stated Value—Common</td><td class="n"></td><td class="n">32,000</td></tr>
+          <tr class="ex"><td></td><td>Issued 4,000 shares of $1 stated value stock at $9 per share.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>4,000 shares at $9, three ways (credits)</caption>
+        <thead><tr><th scope="col">Stock</th><th scope="col" class="n">Common Stock</th><th scope="col" class="n">Excess account</th></tr></thead>
+        <tbody>
+          <tr><td>$1 par</td><td class="n">4,000</td><td class="n">32,000</td></tr>
+          <tr><td>No-par</td><td class="n">36,000</td><td class="n">—</td></tr>
+          <tr><td>$1 stated value</td><td class="n">4,000</td><td class="n">32,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="box key"><span class="lbl">Key point</span>Accounting for stated value stock is virtually identical to par value stock. Only the names change: the account says "Stated Value" instead of "Par Value", and the excess goes to <b>Paid-in Capital in Excess of Stated Value—Common</b>.</div>
+    <p class="note">The textbook gives no date for this variation. Each row of the small table totals the $36,000 received.</p>
+  </section>
+
+  <!-- 25 -->
+  <section class="slide">
+    <h2>Practice — no-par stock</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 6</span>Sofia's Candle Shop, Inc. issues 5,000 shares of no-par common stock (no stated value) for $7 per share. How much is credited to Common Stock?</p>
+      <ul class="choices">
+        <li><b>A.</b> $0</li>
+        <li><b>B.</b> $5,000</li>
+        <li class="correct"><b>C.</b> $35,000</li>
+        <li><b>D.</b> $30,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> With no-par stock the entire amount received goes to Common Stock: 5,000 × $7 = 35,000. There is no excess-of-par account, so nothing is split off (B and D treat it as $1 par stock).</p>
+        <p class="look">In the textbook: Chapter 13 · Section 3 — Issuing Stock (Issuing No-Par Common Stock).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 26: build - non-cash asset, each amount with its calculation, then the equation -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning</p>
+    <h2>Back to Quillstone — stock for furniture</h2>
+    <p class="sub">Quillstone receives furniture in exchange for 6,000 shares of its $1 par common stock, which have a fair value of $22,000</p>
+    <div class="cols w64">
+      <div>
+        <table class="je compact">
+          <caption>Journal entry — no date given in the textbook</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td></td><td>Furniture</td><td class="n">22,000</td><td class="n"></td></tr>
+            <tr class="frag" data-step="2"><td></td><td class="ind">Common Stock—$1 Par Value</td><td class="n"></td><td class="n">6,000</td></tr>
+            <tr class="frag" data-step="3"><td></td><td class="ind">Paid-in Capital in Excess of Par—Common</td><td class="n"></td><td class="n">16,000</td></tr>
+            <tr class="ex frag" data-step="3"><td></td><td>Issued 6,000 shares of $1 par stock (fair value $22,000) in exchange for furniture.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+        <div class="box key"><span class="lbl">Key point</span>Stock can be issued for equipment, land or furniture. The asset is recorded at the <b>fair value of the stock issued</b>; Common Stock is still recorded at par, and any excess goes to APIC.</div>
+      </div>
+      <div>
+        <table class="sm compact">
+          <caption>Where each amount comes from</caption>
+          <thead><tr><th scope="col">Calculation</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Furniture: fair value of the stock issued</td><td class="n">22,000</td></tr>
+            <tr class="frag" data-step="2"><td>Common Stock: 6,000 × $1 par</td><td class="n">6,000</td></tr>
+            <tr class="frag" data-step="3"><td>APIC: 22,000 − 6,000</td><td class="n">16,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="eqn sm frag" data-step="4">
+      <div class="eb"><span class="eh">Assets</span><span class="ed"><span>Furniture</span><span>+22,000</span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ed"><span>No change</span><span>0</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ed"><span>Common Stock</span><span>+6,000</span></span><span class="ed"><span>Excess of par</span><span>+16,000</span></span></div>
+    </div>
+    <p class="result frag" data-step="4">The contributed asset is recorded at the stock's fair value, not at cost to the contributor. No cash changes hands.</p>
+  </section>
+
+  <!-- 27: build - preferred stock issuance -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning</p>
+    <h2>February 3, 2027 — issuing preferred stock</h2>
+    <p class="sub">Quillstone (authorized 1,500 preferred shares) issues 800 shares of $25 par, 8% preferred stock at $32 per share</p>
+    <div class="cols w46">
+      <div>
+        <p>Preferred stock follows the same pattern as common stock. The difference is a <span class="term">stated dividend rate</span>: the annual dividend preference per share, calculated on the <b>par value</b>, not the market price.</p>
+        <div class="formula sm">8% × $25 par = <b>$2 per share</b> each year</div>
+        <div class="box key"><span class="lbl">Key point</span>Preferred stockholders are entitled to $2 per share in dividends <em>before</em> common stockholders receive anything.</div>
+      </div>
+      <div>
+        <table class="sm compact">
+          <caption>Where each amount comes from</caption>
+          <thead><tr><th scope="col">Calculation</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Cash: 800 shares × $32</td><td class="n">25,600</td></tr>
+            <tr class="frag" data-step="2"><td>Preferred Stock: 800 × $25 par</td><td class="n">20,000</td></tr>
+            <tr class="frag" data-step="3"><td>Excess of par: 800 × ($32 − $25 = $7)</td><td class="n">5,600</td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Journal entry — February 3, 2027</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Feb&nbsp;3</td><td>Cash</td><td class="n">25,600</td><td class="n"></td></tr>
+            <tr class="frag" data-step="2"><td></td><td class="ind">Preferred Stock—$25 Par Value</td><td class="n"></td><td class="n">20,000</td></tr>
+            <tr class="frag" data-step="3"><td></td><td class="ind">Paid-in Capital in Excess of Par—Preferred</td><td class="n"></td><td class="n">5,600</td></tr>
+            <tr class="ex frag" data-step="3"><td></td><td>Issued 800 shares of $25 par, 8% preferred stock at $32 per share.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+        <p class="result frag" data-step="4">Debits 25,600 = credits 20,000 + 5,600. Preferred Stock at par; the excess has its own "—Preferred" account.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 28: build - the full equity section, line by line with sources -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning</p>
+    <h2>The equity section with common and preferred stock</h2>
+    <p class="sub">Preferred is listed first; 34,000 common shares issued and outstanding; Retained Earnings still $3,600</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Quillstone Learning, Inc. — Balance Sheet (Partial), February 3, 2027</caption>
+        <thead><tr><th scope="col">Stockholders' equity</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td class="ind">Preferred Stock, $25 Par Value, 8%; 1,500 shares authorized, 800 shares issued and outstanding</td><td class="n">$20,000</td></tr>
+          <tr class="frag" data-step="1"><td class="ind">Paid-in Capital in Excess of Par—Preferred</td><td class="n">5,600</td></tr>
+          <tr class="frag" data-step="2"><td class="ind">Common Stock, $1 Par Value; 40,000,000 shares authorized, 34,000 shares issued and outstanding</td><td class="n">34,000</td></tr>
+          <tr class="frag" data-step="2"><td class="ind">Paid-in Capital in Excess of Par—Common</td><td class="n">48,000</td></tr>
+          <tr class="frag" data-step="3"><td class="ind">Total Paid-in Capital</td><td class="n sum">$107,600</td></tr>
+          <tr class="frag" data-step="4"><td class="ind">Retained Earnings</td><td class="n">3,600</td></tr>
+          <tr class="strong frag" data-step="4"><td>Total Stockholders' Equity</td><td class="n sum dbl">$111,200</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>How each line is made up</caption>
+        <thead><tr><th scope="col">Line</th><th scope="col">Source</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Preferred</td><td>Feb 3: 800 × $25; 800 × $7</td></tr>
+          <tr class="frag" data-step="2"><td>Common</td><td>(24,000 + 4,000 + 6,000) × $1</td></tr>
+          <tr class="frag" data-step="2"><td>Excess</td><td>32,000 (Jan 15) + 16,000 (furniture)</td></tr>
+          <tr class="frag" data-step="3"><td>Paid-in</td><td>20,000 + 5,600 + 34,000 + 48,000</td></tr>
+          <tr class="frag" data-step="4"><td>Total</td><td>107,600 + 3,600</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 29 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Summary</p>
+    <h2>Summary of stock issuance methods</h2>
+    <p class="sub">The stock account takes par (or stated) value; everything above it is paid-in capital in excess</p>
+    <table class="sm compact">
+      <caption>Issuing stock: what is debited and what is credited</caption>
+      <thead><tr><th scope="col">Situation</th><th scope="col">Debit</th><th scope="col">Credit</th></tr></thead>
+      <tbody>
+        <tr><td>Common, at par</td><td>Cash (shares × price)</td><td>Common Stock (shares × par)</td></tr>
+        <tr><td>Common, above par</td><td>Cash (shares × price)</td><td>Common Stock (shares × par); Paid-in Capital in Excess of Par—Common (the rest)</td></tr>
+        <tr><td>No-par common</td><td>Cash (shares × price)</td><td>Common Stock (the entire amount received)</td></tr>
+        <tr><td>Stated value common</td><td>Cash (shares × price)</td><td>Common Stock (shares × stated value); Paid-in Capital in Excess of Stated Value—Common</td></tr>
+        <tr><td>For a non-cash asset</td><td>The asset (fair value of the stock issued)</td><td>Common Stock (shares × par); Paid-in Capital in Excess of Par—Common</td></tr>
+        <tr><td>Preferred</td><td>Cash (shares × price)</td><td>Preferred Stock (shares × par); Paid-in Capital in Excess of Par—Preferred</td></tr>
+      </tbody>
+    </table>
+    <div class="box key"><span class="lbl">Key point</span>A premium is not a gain, income or profit: it is paid-in capital. The corporation records the issuance only, not later changes in the market price.</div>
+  </section>
+
+  <!-- 30 -->
+  <section class="slide">
+    <h2>Practice — stock for land</h2>
+    <p class="sub">Write the entry first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 7</span>On March 2, 2026, Ben's Landscaping, Inc. receives a parcel of land in exchange for 3,000 shares of its $5 par common stock. The shares have a fair value of $40,000. Write the journal entry.</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <table class="je compact">
+          <caption>March 2, 2026 — land received for stock</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Mar&nbsp;2</td><td>Land</td><td class="n">40,000</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Common Stock—$5 Par Value</td><td class="n"></td><td class="n">15,000</td></tr>
+            <tr><td></td><td class="ind">Paid-in Capital in Excess of Par—Common</td><td class="n"></td><td class="n">25,000</td></tr>
+          </tbody>
+        </table>
+        <p>Land at the fair value of the stock issued, 40,000. Common Stock at par: 3,000 × $5 = 15,000. The rest, 40,000 − 15,000 = 25,000, is paid-in capital in excess of par.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 31 -->
+  <section class="slide">
+    <h2>Practice — preferred stock</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 8</span>Hana's Florist, Inc. issues 1,000 shares of $50 par, 6% preferred stock at $56 per share. What is the annual dividend preference per preferred share, and how much is credited to Preferred Stock?</p>
+      <ul class="choices">
+        <li><b>A.</b> $3.36 per share; $56,000</li>
+        <li class="correct"><b>B.</b> $3.00 per share; $50,000</li>
+        <li><b>C.</b> $3.00 per share; $56,000</li>
+        <li><b>D.</b> $6.00 per share; $50,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> The rate applies to par: 6% × $50 = $3.00 (not to the $56 price, as in A). Preferred Stock is recorded at par: 1,000 × $50 = 50,000; the other 1,000 × $6 = 6,000 goes to Paid-in Capital in Excess of Par—Preferred.</p>
+        <p class="look">In the textbook: Chapter 13 · Section 3 — Issuing Stock (Issuing Preferred Stock).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 32 -->
+  <section class="slide section">
+    <p class="kicker">Part 3</p>
+    <h2>Treasury stock and cash dividends</h2>
+    <p class="sub">Buying back shares and paying dividends both send cash to stockholders and lower stockholders' equity.</p>
+    <ul>
+      <li>Treasury stock: issued but not outstanding</li>
+      <li>Three dividend dates and their entries</li>
+      <li>Preferred dividends come first</li>
+      <li>Practice 9–13</li>
+    </ul>
+  </section>
+
+  <!-- 33: build - treasury stock purchase (an added example) -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Treasury stock (an added example)</p>
+    <h2>Treasury stock: buying back the company's own shares</h2>
+    <p class="sub">Leo's Coffee Roasters, Inc., 2026. Its charter authorizes 50,000 shares of $1 par common and 1,000 shares of $100 par, 6% preferred</p>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>Leo's Coffee Roasters: stock transactions in 2026</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Transaction</th></tr></thead>
+          <tbody>
+            <tr><td class="nw">Jan 5</td><td>Issues 10,000 common shares at $12: Cash 120,000 (Common Stock 10,000; excess of par 110,000)</td></tr>
+            <tr><td class="nw">Feb 10</td><td>Issues 500 preferred shares at $110: Cash 55,000 (Preferred Stock 50,000; excess of par 5,000)</td></tr>
+            <tr><td class="nw">Sep 1</td><td>Buys back 800 of its common shares at $15 per share</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <table class="je compact">
+          <caption>Journal entry — September 1, 2026</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Sep&nbsp;1</td><td>Treasury Stock</td><td class="n">12,000</td><td class="n"></td></tr>
+            <tr class="frag" data-step="2"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">12,000</td></tr>
+            <tr class="ex frag" data-step="2"><td></td><td>Bought back 800 common shares at $15 (800 × $15).</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+        <div class="box key"><span class="lbl">Key point</span>Treasury Stock is recorded at <b>cost</b>, what the company paid. It has a debit balance and is shown as a <b>deduction</b> in stockholders' equity: not an asset, not an expense. Treasury shares do not vote and do not receive dividends.</div>
+      </div>
+    </div>
+    <div class="eqn sm frag" data-step="3">
+      <div class="eb"><span class="eh">Assets</span><span class="ed"><span>Cash</span><span>−12,000</span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ed"><span>No change</span><span>0</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ed"><span>Treasury Stock</span><span>−12,000</span></span></div>
+    </div>
+    <p class="result frag" data-step="3">10,000 issued − 800 treasury = 9,200 shares outstanding. Cash from stock: 120,000 + 55,000 − 12,000 = 163,000.</p>
+  </section>
+
+  <!-- 34 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Cash dividends</p>
+    <h2>Cash dividends and legal capital</h2>
+    <p class="sub">The Board of Directors has sole authority to declare dividends</p>
+    <div class="cols w64">
+      <div>
+        <p class="lead">A profitable corporation may distribute some of its earnings to stockholders as <span class="term">dividends</span>, a redistribution of the company's earnings to its owners. Dividends are never automatic.</p>
+        <p>Many states restrict using the <b>par or stated value</b> of issued stock for dividends (the rules vary by state). In the accounts, dividends are paid from <b>retained earnings</b>, the company's accumulated profits.</p>
+        <div class="box term"><span class="lbl">Terms</span><b>Dividend</b>: a distribution of a corporation's earnings to its stockholders. Cash dividends reduce both assets (Cash) and equity (Retained Earnings). <b>Legal capital</b>: the portion of stockholders' equity that cannot be distributed as dividends, typically equal to the par or stated value of issued stock.</div>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch13/fig-13-3-board-vote.webp"><b>Picture to come</b>A board of directors around a table, hands raised in a vote.</div>
+        <figcaption>Only the board can declare a dividend.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 35 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Cash dividends</p>
+    <h2>Three important dividend dates</h2>
+    <p class="sub">A corporation declares a dividend before paying it; Quillstone's dates in 2027</p>
+    <ol class="flow">
+      <li><b>May 1 · Declaration date</b>The board announces the dividend; a liability is created</li>
+      <li class="stop"><b>May 15 · Date of record</b>Cutoff that determines which stockholders receive the dividend; no journal entry</li>
+      <li><b>May 30 · Payment date</b>Cash is distributed to the stockholders</li>
+    </ol>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>The entry on each date</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Journal entry</th></tr></thead>
+        <tbody>
+          <tr><td>Declaration</td><td><span class="dc dr">Dr</span> Cash Dividends · <span class="dc cr">Cr</span> Dividends Payable</td></tr>
+          <tr><td>Record</td><td>None</td></tr>
+          <tr><td>Payment</td><td><span class="dc dr">Dr</span> Dividends Payable · <span class="dc cr">Cr</span> Cash</td></tr>
+        </tbody>
+      </table>
+      <div class="box emph"><span class="lbl">Think about it</span><b>No journal entry is recorded on the date of record.</b> It is simply the cutoff date to determine who owns the stock and will receive the dividend check. Entries are made only on the declaration date and the payment date.</div>
+    </div>
+  </section>
+
+  <!-- 36: build - outstanding shares, then the dividend -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning</p>
+    <h2>Back to Quillstone — how big is the dividend?</h2>
+    <p class="sub">34,000 common shares issued, 500 repurchased as treasury stock. May 1, 2027: the board declares $0.04 per share</p>
+    <div class="cols">
+      <div>
+        <table class="sm">
+          <caption>Common dividend, declared May 1, 2027</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Common shares issued (24,000 + 4,000 + 6,000)</td><td class="n">34,000</td></tr>
+            <tr class="frag" data-step="2"><td>Less: treasury shares</td><td class="n">(500)</td></tr>
+            <tr class="frag" data-step="3"><td>Outstanding shares</td><td class="n sum">33,500</td></tr>
+            <tr class="strong frag" data-step="4"><td>Dividend: $0.04 × 33,500</td><td class="n sum dbl">$1,340</td></tr>
+          </tbody>
+        </table>
+        <div class="eqn sm frag" data-step="3">
+          <div class="eb"><span class="eh">Issued</span><span class="ev">34,000</span></div>
+          <span class="eop">=</span>
+          <div class="eb e"><span class="eh">Outstanding</span><span class="ev">33,500</span></div>
+          <span class="eop">+</span>
+          <div class="eb l"><span class="eh">Treasury</span><span class="ev">500</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="box warn"><span class="lbl">Watch out</span>Dividends are paid only on <b>outstanding shares</b>. A corporation never pays dividends on treasury stock.</div>
+        <div class="box emph"><span class="lbl">Keep in mind</span>The preferred stockholders also receive their $2 per share dividend (800 × $2 = $1,600), which must be paid before any common dividend. To keep the example simple, the next three slides show only the common dividend.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 37: build - declaration entry and its effect -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning</p>
+    <h2>Step 1 — the declaration date (May 1, 2027)</h2>
+    <p class="sub">The board declares $0.04 × 33,500 shares = $1,340; the dividend becomes a liability today</p>
+    <table class="je">
+      <caption>Journal entry — May 1, 2027</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+      <tbody>
+        <tr class="frag" data-step="1"><td>May&nbsp;1</td><td>Cash Dividends</td><td class="n">1,340</td><td class="n"></td></tr>
+        <tr class="frag" data-step="2"><td></td><td class="ind">Dividends Payable—Common</td><td class="n"></td><td class="n">1,340</td></tr>
+        <tr class="ex frag" data-step="2"><td></td><td>Declared cash dividend: $0.04 × 33,500 shares = $1,340.</td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ed"><span>No change</span><span>0</span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ed frag" data-step="2"><span>Dividends Payable—Common</span><span>+1,340</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ed frag" data-step="1"><span>Cash Dividends</span><span>−1,340</span></span></div>
+    </div>
+    <p class="result frag" data-step="3">Effect: equity decreases (Cash Dividends will reduce Retained Earnings at closing); liabilities increase (Dividends Payable); assets are unchanged.</p>
+    <p class="note">Cash Dividends is debited because it lowers equity, like the Dividends account of earlier chapters.</p>
+  </section>
+
+  <!-- 38 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning</p>
+    <h2>Steps 2 and 3 — the date of record and the payment date</h2>
+    <p class="sub">May 15, 2027: no entry. May 30, 2027: Quillstone pays the $1,340 it owes its common stockholders</p>
+    <div class="cols w46">
+      <div class="box key"><span class="lbl">Step 2 · May 15</span><b>No journal entry.</b> This date simply identifies which stockholders will receive the dividend.</div>
+      <table class="je compact">
+        <caption>Step 3 · journal entry — May 30, 2027</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>May&nbsp;30</td><td>Dividends Payable—Common</td><td class="n">1,340</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">1,340</td></tr>
+          <tr class="ex"><td></td><td>Paid cash dividend to common stockholders.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ed"><span>Cash</span><span>−1,340</span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ed"><span>Dividends Payable—Common</span><span>−1,340</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ed"><span>No change</span><span>0</span></span></div>
+    </div>
+    <div class="box key"><span class="lbl">Key point</span>Effect of the payment: assets decrease (Cash) and liabilities decrease (Dividends Payable). Equity is unchanged: the equity reduction already occurred at declaration.</div>
+  </section>
+
+  <!-- 39: build - closing entry posts to Cash Dividends; then the net effect -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning</p>
+    <h2>Step 4 — closing Cash Dividends (December 31, 2027)</h2>
+    <p class="sub">Cash Dividends is a temporary account, like revenues and expenses: it is closed to Retained Earnings at year-end</p>
+    <table class="je">
+      <caption>Closing entry — December 31, 2027</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+      <tbody>
+        <tr class="frag" data-step="1"><td>Dec&nbsp;31</td><td>Retained Earnings</td><td class="n">1,340</td><td class="n"></td></tr>
+        <tr class="frag" data-step="2"><td></td><td class="ind">Cash Dividends</td><td class="n"></td><td class="n">1,340</td></tr>
+        <tr class="ex frag" data-step="2"><td></td><td>Closed Cash Dividends to Retained Earnings.</td><td></td><td></td></tr>
+      </tbody>
+    </table>
+      <div class="taccts sm">
+        <div class="tacct">
+          <p class="tt">Cash Dividends</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span>
+              <div class="te"><span class="tl">May 1</span><span>1,340</span></div>
+            </div>
+            <div class="ts"><span class="tsl">Credit</span>
+              <div class="te frag" data-step="2"><span class="tl">Dec 31</span><span>1,340</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="tacct">
+          <p class="tt">Dividends&nbsp;Payable&#8288;—&#8288;Common</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span>
+              <div class="te"><span class="tl">May 30</span><span>1,340</span></div>
+            </div>
+            <div class="ts"><span class="tsl">Credit</span>
+              <div class="te"><span class="tl">May 1</span><span>1,340</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    <div class="eqn sm frag" data-step="3">
+      <div class="eb"><span class="eh">Assets, whole process</span><span class="ed"><span>Cash</span><span>−1,340</span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ed"><span>+1,340 then −1,340</span><span>0</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ed"><span>Retained Earnings</span><span>−1,340</span></span></div>
+    </div>
+    <p class="result frag" data-step="3">Net effect of the whole dividend process: assets (Cash) and stockholders' equity (Retained Earnings) both decrease by $1,340. Both T-accounts are back to zero.</p>
+  </section>
+
+  <!-- 40: build - the full declaration with the preferred dividend first (an added example) -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning (an added step)</p>
+    <h2>Back to Quillstone — the whole declaration, preferred first</h2>
+    <p class="sub">The textbook's entries show only the common dividend. With the 800 preferred shares ($2 each) included, May 1, 2027 looks like this</p>
+    <div class="cols w46">
+      <div>
+        <table class="sm compact">
+          <caption>Dividends declared May 1, 2027</caption>
+          <thead><tr><th scope="col">Who, in order</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>1. Preferred: 800 × $2 (8% × $25 par)</td><td class="n">1,600</td></tr>
+            <tr class="frag" data-step="2"><td>2. Common: 33,500 × $0.04</td><td class="n">1,340</td></tr>
+            <tr class="strong frag" data-step="3"><td>Total declared</td><td class="n sum dbl">2,940</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+      <table class="je compact">
+        <caption>Journal entry — May 1, 2027, both classes</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="4"><td>May&nbsp;1</td><td>Cash Dividends</td><td class="n">2,940</td><td class="n"></td></tr>
+          <tr class="frag" data-step="5"><td></td><td class="ind">Dividends Payable—Preferred</td><td class="n"></td><td class="n">1,600</td></tr>
+          <tr class="frag" data-step="5"><td></td><td class="ind">Dividends Payable—Common</td><td class="n"></td><td class="n">1,340</td></tr>
+          <tr class="tot frag" data-step="5"><td></td><td>Total</td><td class="n">2,940</td><td class="n">2,940</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <div class="box key"><span class="lbl">Key point</span>When the board declares a total, the preferred stockholders receive their full preference first; the common stockholders share what is left, per <b>outstanding</b> share. Here: 2,940 − 1,600 = 1,340 = $0.04 × 33,500.</div>
+  </section>
+
+  <!-- 41 -->
+  <section class="slide">
+    <h2>Practice — the date of record</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 9</span>Which journal entry does a corporation record on the <b>date of record</b> of a cash dividend?</p>
+      <ul class="choices">
+        <li><b>A.</b> <span class="dc dr">Dr</span> Cash Dividends · <span class="dc cr">Cr</span> Dividends Payable</li>
+        <li><b>B.</b> <span class="dc dr">Dr</span> Dividends Payable · <span class="dc cr">Cr</span> Cash</li>
+        <li><b>C.</b> <span class="dc dr">Dr</span> Retained Earnings · <span class="dc cr">Cr</span> Cash Dividends</li>
+        <li class="correct"><b>D.</b> No journal entry</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>D.</b> The date of record only sets which stockholders receive the dividend. A is the declaration entry, B the payment entry, and C the closing entry at year-end.</p>
+        <p class="look">In the textbook: Chapter 13 · Section 4 — Cash Dividends.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 42 -->
+  <section class="slide">
+    <h2>Practice — preferred first, then common</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 10</span>Carmen's Bakery, Inc. began by issuing, for cash at par, 1,000 shares of $50 par, 6% preferred stock and 20,000 shares of $1 par common stock; it has no treasury stock. Its Retained Earnings is $25,000. The board declares cash dividends of $9,000 in total. How much goes to the preferred stockholders, how much to the common stockholders, and how much per common share?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>Preferred $3,000</b>: 6% × $50 par = $3 per share × 1,000 shares, paid first.</p>
+        <p><b>Common $6,000</b>: 9,000 − 3,000. <b>$0.30 per common share</b>: 6,000 ÷ 20,000 outstanding shares.</p>
+        <p class="look">Same order as Quillstone's full May 1 declaration (preferred 1,600, then common 1,340).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 43 -->
+  <section class="slide">
+    <h2>Practice — the declaration entry</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 11</span>Elena's Fitness, Inc. issued 45,000 common shares for cash at $10 per share and later bought back 5,000 of them as treasury stock at $12 per share. Its Retained Earnings is $80,000. On June 1, 2026, the board declares a $0.30 per share cash dividend, payable June 30. Which entry records the declaration?</p>
+      <ul class="choices">
+        <li><b>A.</b> <span class="dc dr">Dr</span> Cash Dividends 13,500 · <span class="dc cr">Cr</span> Dividends Payable—Common 13,500</li>
+        <li class="correct"><b>B.</b> <span class="dc dr">Dr</span> Cash Dividends 12,000 · <span class="dc cr">Cr</span> Dividends Payable—Common 12,000</li>
+        <li><b>C.</b> <span class="dc dr">Dr</span> Cash Dividends 12,000 · <span class="dc cr">Cr</span> Cash 12,000</li>
+        <li><b>D.</b> <span class="dc dr">Dr</span> Dividends Payable—Common 12,000 · <span class="dc cr">Cr</span> Cash 12,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Only outstanding shares get the dividend: (45,000 − 5,000) × $0.30 = 12,000. A uses issued shares. C skips the liability: no cash moves until June 30. D is the June 30 payment entry.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 44 -->
+  <section class="slide">
+    <h2>Practice — two quick ones</h2>
+    <p class="sub">True or false; open each answer on its own</p>
+    <div class="cols">
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 12</span>Declaring a cash dividend reduces total assets.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> At declaration a liability goes up and equity goes down; assets are unchanged. Cash falls on the payment date.</p></div>
+      </div>
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 13</span>Treasury shares receive a dividend when the board declares one.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> Treasury stock is issued but not outstanding; it does not vote and does not receive dividends.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 45 -->
+  <section class="slide section">
+    <p class="kicker">Part 4</p>
+    <h2>Earnings per share and the equity section</h2>
+    <p class="sub">One number that lets investors compare companies of different sizes, and the order in which equity is reported.</p>
+    <ul>
+      <li>The EPS formula and why preferred dividends are subtracted</li>
+      <li>Average shares outstanding</li>
+      <li>The complete stockholders' equity section</li>
+      <li>Practice 14, then a mixed review</li>
+    </ul>
+  </section>
+
+  <!-- 46 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Earnings per share</p>
+    <h2>Earnings per share (EPS)</h2>
+    <p class="sub">How much net income the corporation earned for each share of common stock outstanding</p>
+    <p class="lead">Companies differ dramatically in size, so comparing total net income is not meaningful. $10 million of net income with 1 million shares outstanding is very different from $10 million with 100 million shares.</p>
+    <div class="formula">EPS = <span class="frac"><span>Net income − Preferred dividends</span><span class="sr-only"> divided by </span><span>Average number of common shares outstanding</span></span></div>
+    <div class="cols">
+      <ul>
+        <li>EPS is the most widely used of all financial statistics.</li>
+        <li>It is reported on the final segment of every public corporation's income statement.</li>
+      </ul>
+      <div class="box emph"><span class="lbl">Think about it</span>Why subtract preferred dividends? Preferred stockholders have a <em>prior claim</em> on earnings. EPS measures the earnings available to <b>common</b> stockholders: whatever remains after the preferred stockholders receive their stated dividends.</div>
+    </div>
+  </section>
+
+  <!-- 47: build - Tolliver's, two steps -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Earnings per share</p>
+    <h2>EPS for Tolliver's Corporation, fiscal 2026</h2>
+    <p class="sub">Net income $722 million; preferred dividends $0; common shares outstanding 198 million at the beginning, 182 million at the end</p>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>Tolliver's Corporation, fiscal 2026</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Net Income</td><td class="n">$722 million</td></tr>
+            <tr><td>Preferred Dividends</td><td class="n">$0</td></tr>
+            <tr><td>Common Shares Outstanding (Beginning)</td><td class="n">198 million</td></tr>
+            <tr><td>Common Shares Outstanding (Ending)</td><td class="n">182 million</td></tr>
+          </tbody>
+        </table>
+        <div class="box key"><span class="lbl">Why the average?</span>Net income is a <b>flow</b>: it accumulates over the whole period, while shares outstanding change (issuances, repurchases). The average matches the earnings with the shares outstanding while they were earned. Strictly, GAAP uses a <b>weighted</b> average; averaging beginning and ending shares is a common approximation.</div>
+      </div>
+      <div>
+        <table class="sm">
+          <caption>Two steps</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Result</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>1. Average shares: (198 + 182) ÷ 2</td><td class="n">190 million</td></tr>
+            <tr class="strong frag" data-step="2"><td>2. EPS: ($722M − $0) ÷ 190M</td><td class="n sum dbl">$3.80</td></tr>
+          </tbody>
+        </table>
+        <div class="formula sm frag" data-step="2">EPS = <span class="frac"><span>$722M − $0</span><span class="sr-only"> divided by </span><span>190M</span></span> = $3.80 per share</div>
+        <p class="result frag" data-step="3">Tolliver's earned $3.80 for every share of common stock outstanding. Investors compare it with prior years (is EPS growing?) and that growth with competitors.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 48: build - EPS with preferred dividends (an added example) -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Earnings per share (an added example)</p>
+    <h2>EPS when there are preferred dividends</h2>
+    <p class="sub">Ines's Garden Center, Inc., 2026: net income $86,000; 2,000 shares of $25 par, 8% preferred, full year's dividend declared; common shares outstanding 38,000 at the beginning, 42,000 at the end</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Ines's Garden Center — EPS, 2026</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Preferred dividends: 2,000 × (8% × $25 = $2)</td><td class="n">$4,000</td></tr>
+          <tr class="frag" data-step="2"><td>Earnings for common stockholders: 86,000 − 4,000</td><td class="n">$82,000</td></tr>
+          <tr class="frag" data-step="3"><td>Average common shares: (38,000 + 42,000) ÷ 2</td><td class="n">40,000</td></tr>
+          <tr class="strong frag" data-step="4"><td>EPS: 82,000 ÷ 40,000</td><td class="n sum dbl">$2.05</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box key"><span class="lbl">Key point</span>The numerator subtracts the <b>preferred</b> dividends only. The denominator counts <b>common</b> shares only, and only outstanding ones (treasury shares are not outstanding).</div>
+        <p class="note frag" data-step="4">Without the subtraction, EPS would be overstated: 86,000 ÷ 40,000 = $2.15.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 49 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Earnings per share</p>
+    <h2>Interpreting EPS</h2>
+    <p class="sub">EPS alone does not tell you whether a stock is a good investment; you must consider the context</p>
+    <ol class="steps">
+      <li><b>Trend analysis</b>: is EPS increasing or decreasing over time? A rising EPS trend signals improving profitability.</li>
+      <li><b>Industry comparison</b>: compare EPS <em>growth</em> with peers rather than the dollar level of EPS. Companies have different numbers of shares, so a higher EPS than a peer's does not by itself mean better performance.</li>
+      <li><b>Price context</b>: EPS must be evaluated relative to the stock price (the price/earnings ratio, covered in more advanced courses).</li>
+    </ol>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 13 · Section 5 — Earnings Per Share (EPS)</div>
+  </section>
+
+  <!-- 50 -->
+  <section class="slide">
+    <h2>Practice — earnings per share</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 14</span>Nadia's Outdoor Gear, Inc. reports net income of $150,000 for 2026 and declared $10,000 of preferred dividends. Common shares outstanding were 30,000 at the beginning of the year and 40,000 at the end. Compute EPS using the average of beginning and ending shares.</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>$4.00 per share.</b> Average shares (30,000 + 40,000) ÷ 2 = 35,000. Earnings for common 150,000 − 10,000 = 140,000. EPS 140,000 ÷ 35,000 = $4.00.</p>
+        <p class="look">In the textbook: Chapter 13 · Section 5 — Earnings Per Share (EPS).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 51 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Reporting stockholders' equity</p>
+    <h2>The stockholders' equity section: the standard order</h2>
+    <p class="sub">A complete picture of how the corporation is funded by its owners</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li><b>Preferred Stock</b> (at par value): listed first</li>
+        <li>Paid-in Capital in Excess of Par—Preferred</li>
+        <li><b>Common Stock</b> (at par value)</li>
+        <li>Paid-in Capital in Excess of Par—Common</li>
+        <li><b>Total Paid-in Capital</b> (subtotal of items 1–4)</li>
+        <li><b>Retained Earnings</b></li>
+        <li><b>Less: Treasury Stock</b> (if any, shown as a deduction)</li>
+        <li><b>Total Stockholders' Equity</b></li>
+      </ol>
+      <div>
+        <div class="box key"><span class="lbl">Each stock line discloses</span>The par (or stated) value per share, the number of shares authorized, and the number issued and outstanding. If treasury stock exists, the number issued and the number outstanding differ.</div>
+        <div class="box emph"><span class="lbl">Think about it</span>Preferred Stock comes before Common Stock because preferred stockholders have priority rights: dividends first and assets first in liquidation. The reporting order reflects this priority.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 52: build - the complete equity section with treasury stock -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Leo's Coffee Roasters</p>
+    <h2>Back to Leo's Coffee Roasters — the complete equity section</h2>
+    <p class="sub">Dec 31, 2026: 500 preferred and 10,000 common shares issued; 800 common shares bought back for $12,000; Retained Earnings $30,000 (given)</p>
+    <div class="cols w64">
+      <div>
+      <table class="sm compact">
+        <caption>Leo's Coffee Roasters, Inc. — Balance Sheet (Partial), December 31, 2026</caption>
+        <thead><tr><th scope="col">Stockholders' equity</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td class="ind">Preferred Stock, $100 Par Value, 6%; 1,000 shares authorized, 500 shares issued and outstanding</td><td class="n">$50,000</td></tr>
+          <tr class="frag" data-step="1"><td class="ind">Paid-in Capital in Excess of Par—Preferred</td><td class="n">5,000</td></tr>
+          <tr class="frag" data-step="2"><td class="ind">Common Stock, $1 Par Value; 50,000 shares authorized, 10,000 shares issued, 9,200 outstanding</td><td class="n">10,000</td></tr>
+          <tr class="frag" data-step="2"><td class="ind">Paid-in Capital in Excess of Par—Common</td><td class="n">110,000</td></tr>
+          <tr class="frag" data-step="3"><td class="ind">Total Paid-in Capital</td><td class="n sum">$175,000</td></tr>
+          <tr class="frag" data-step="4"><td class="ind">Retained Earnings</td><td class="n">30,000</td></tr>
+          <tr class="frag" data-step="5"><td class="ind">Less: Treasury Stock (800 common shares, at cost)</td><td class="n">(12,000)</td></tr>
+          <tr class="strong frag" data-step="6"><td>Total Stockholders' Equity</td><td class="n sum dbl">$193,000</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div>
+        <table class="sm compact">
+          <caption>How the totals are made up</caption>
+          <thead><tr><th scope="col">Total</th><th scope="col">Parts</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="3"><td>Paid-in</td><td>50,000 + 5,000 + 10,000 + 110,000</td></tr>
+            <tr class="frag" data-step="6"><td>Equity</td><td>175,000 + 30,000 − 12,000</td></tr>
+          </tbody>
+        </table>
+        <div class="box key"><span class="lbl">Key point</span>Common Stock stays at 10,000 (issued shares × par). The buyback appears only in the Treasury Stock line, and it is why issued (10,000) and outstanding (9,200) differ.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 53 -->
+  <section class="slide">
+    <h2>Review — totals in the equity section</h2>
+    <p class="sub">Mixed review: answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 15</span>Felix's Brewing, Inc. reports Preferred Stock $40,000; Paid-in Capital in Excess of Par—Preferred $4,000; Common Stock $25,000; Paid-in Capital in Excess of Par—Common $175,000; Retained Earnings $60,000; Treasury Stock $18,000. What are total paid-in capital and total stockholders' equity?</p>
+      <ul class="choices">
+        <li><b>A.</b> Paid-in $244,000; equity $322,000</li>
+        <li class="correct"><b>B.</b> Paid-in $244,000; equity $286,000</li>
+        <li><b>C.</b> Paid-in $226,000; equity $286,000</li>
+        <li><b>D.</b> Paid-in $65,000; equity $107,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Paid-in: 40,000 + 4,000 + 25,000 + 175,000 = 244,000. Equity: 244,000 + 60,000 − 18,000 = 286,000. A adds treasury stock instead of deducting it; C takes it out of paid-in capital; D counts only the par amounts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 54 -->
+  <section class="slide">
+    <h2>Review — which transaction lowers both sides?</h2>
+    <p class="sub">Mixed review: answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 16</span>Which transaction <b>decreases both</b> total assets and total stockholders' equity?</p>
+      <ul class="choices">
+        <li><b>A.</b> Issuing common stock for cash</li>
+        <li><b>B.</b> Declaring a cash dividend</li>
+        <li><b>C.</b> Paying a cash dividend declared earlier</li>
+        <li class="correct"><b>D.</b> Buying back the company's own shares for cash</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>D.</b> Cash goes down and Treasury Stock, a deduction from equity, goes up. A raises both sides. B lowers equity but raises a liability, with assets unchanged. C lowers assets and a liability, with equity unchanged.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 55 -->
+  <section class="slide">
+    <h2>Wrap-up</h2>
+    <p class="sub">Five things to take away from Chapter 13</p>
+    <ol class="steps">
+      <li>A <b>corporation</b> is a separate legal entity: limited liability, indefinite life, easy transfer of ownership and the ability to raise capital. Its main disadvantage is <b>double taxation</b>.</li>
+      <li><b>Outstanding = issued − treasury</b>, and issued is never more than authorized. Votes and dividends go to outstanding shares only.</li>
+      <li>Par value stock: the stock account at <b>par</b>, the rest to <b>Paid-in Capital in Excess of Par</b> (not a gain). No-par: everything to Common Stock. A non-cash asset is recorded at the stock's fair value.</li>
+      <li><b>Cash dividends</b>: declaration (Dr Cash Dividends, Cr Dividends Payable), record (no entry), payment (Dr Dividends Payable, Cr Cash). Preferred dividends come before common.</li>
+      <li><b>EPS</b> = (net income − preferred dividends) ÷ average common shares outstanding. The equity section lists preferred, common, total paid-in capital, retained earnings, less treasury stock.</li>
+    </ol>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 13 · Chapter Summary and Key Terms</div>
+  </section>
+
+</div>
+<script src="_assets/deck.js"></script>
+</body>
+</html>

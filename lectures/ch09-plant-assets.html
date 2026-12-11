@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCT 2101 Chapter 9 — Plant Assets</title>
+<meta name="description" content="Plant assets: measuring cost, lump-sum purchases, capital vs. revenue expenditures, three depreciation methods, asset turnover and disposals.">
+<link rel="stylesheet" href="_assets/deck.css">
+</head>
+<body data-tag="ACCT 2101 · Chapter 9">
+<!-- ACCT 2101 Chapter 9 lecture deck (video/acct2101/textbook_v2/LECTURES_BRIEF.md). Source: ACCT2101_v2/ch09.html.
+     Page examples (names, dates and numbers as on the page; Quillstone Learning is the textbook's running company,
+     in business since Dec 1, 2026, so its dates are 2027 and later):
+       Land, Aug 1, 2027: 55,000 note + cash 3,500 + 1,600 + 6,200 + 1,200 = 67,500 (cash 12,500)
+       Land improvements, Aug 15, 2027: 26,000 cash
+       Lump sum, Aug 1, 2027: 130,000 note; FMV 48,000 + 112,000 = 160,000 -> 30% / 70% -> 39,000 / 91,000
+       Engine 3,400 -> Truck; tires 700 -> Repairs and Maintenance Expense
+       Equipment A: 110,000 - 22,000 = 88,000
+       Truck, Jan 1, 2027: 43,500, residual 1,500, 5 years, 140,000 miles (28,000 / 45,000 / 31,000 / 23,000 / 13,000)
+         SL 8,400 a year; UOP 0.30 a mile; DDB 40%: 17,400 / 10,440 / 6,264 / 3,758 / plug 4,138; all total 42,000
+         partial year (in service Jul 1, 2027): 8,400 x 6/12 = 4,200
+         new estimate at start of 2029: (26,700 - 1,500) / 4 = 6,300
+         sold after 4 years (AD 33,600, BV 9,900): 12,400 -> gain 2,500; 7,800 -> loss 2,100
+       Partial balance sheet: 35,000 + (84,000 - 350) + (27,000 - 450) = 145,200
+       Tolliver's (millions): 19,740 / ((14,500 + 13,700) / 2 = 14,100) = 1.40
+     Added: Leo's Print Shop press (cost 26,800; sold Mar 31, 2029 for 13,000: loss 800), Sofia's Coffee Roasters
+     (DDB reaches the floor in year 3), the truck's T-accounts after two years, and the practice businesses. -->
+<div id="stage">
+
+  <!-- 1 -->
+  <section class="slide cover">
+    <div class="c-text">
+      <p class="kicker">ACCT 2101 · Principles of Accounting I</p>
+      <h1>Plant <span class="soft">Assets</span></h1>
+      <p class="c-sub">Chapter 9 — measuring a plant asset's cost, depreciating it three ways, and recording its sale</p>
+    </div>
+    <div class="c-who">
+      <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+      <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <h2>Today</h2>
+    <p class="sub">What you will be able to do at the end of this chapter</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li><b>Measure the cost</b> of property, plant, and equipment.</li>
+        <li>Account for depreciation using the <b>straight-line</b>, <b>units-of-production</b>, and <b>double-declining-balance</b> methods.</li>
+        <li>Use the <b>asset turnover ratio</b> to evaluate business performance.</li>
+        <li>Record the <b>disposal</b> of a plant asset, with its gain or loss.</li>
+      </ol>
+      <div>
+        <div class="box key"><span class="lbl">Every asset has a story</span>A delivery truck costs $43,500 and will serve the business for five years. Expensing all $43,500 in the year of purchase would distort income: the first year would look unprofitable while the truck keeps generating revenue for years. Instead, accounting <b>spreads</b> the cost over the truck's useful life. That is <b>depreciation</b>, the heart of this chapter.</div>
+        <h3>The life cycle of a plant asset</h3>
+        <div class="chips"><span class="chip on">1 Acquisition</span><span class="chip on">2 Usage</span><span class="chip on">3 Disposal</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide section">
+    <p class="kicker">Part 1</p>
+    <h2>Acquiring plant assets</h2>
+    <p class="sub">What counts as PP&amp;E, and exactly which costs go into an asset's price tag.</p>
+    <ul>
+      <li>What property, plant, and equipment are, and their life cycle</li>
+      <li>The cost of land, land improvements, buildings, equipment and furniture</li>
+      <li>Lump-sum (basket) purchases</li>
+      <li>Capital vs. revenue expenditures</li>
+      <li>Practice 1–5</li>
+    </ul>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Property, plant, and equipment</p>
+    <h2>What are property, plant, and equipment?</h2>
+    <p class="sub">Assets in the non-current section of the balance sheet that meet all three of these characteristics</p>
+    <div class="cols w64">
+      <div>
+        <ol class="steps">
+          <li><b>Long-term (non-current)</b>: expected to last longer than one year or one operating cycle, whichever is longer. Not meant for quick conversion to cash, unlike supplies or inventory.</li>
+          <li><b>Tangible</b>: it has physical substance; you can touch and see it. This separates PP&amp;E from intangible assets such as patents or copyrights.</li>
+          <li><b>Used in operations</b>: actively used in day-to-day business. A long-term tangible asset the company holds but does <em>not</em> use is a long-term investment, not PP&amp;E.</li>
+        </ol>
+        <div class="box emph"><span class="lbl">Think about it</span>Land bought five years ago and never used for any business purpose is long-term and tangible, but <b>not used in operations</b>. It is a long-term investment, not PP&amp;E. All three conditions must be met at the same time.</div>
+      </div>
+      <div>
+        <figure class="illus sm">
+          <div class="img-ph" data-src="images/ch09/fig-9-1-plant-assets.webp"><b>Picture to come</b>A small company's building, delivery truck, equipment and fenced, paved lot.</div>
+          <figcaption>Land, a building, a truck, equipment: all used to run the business.</figcaption>
+        </figure>
+        <div class="box term"><span class="lbl">Term</span><b>PP&amp;E</b>: long-lived, tangible assets used in the operations of a business. Also called <em>plant assets</em>, <em>operational assets</em> or <em>fixed assets</em>.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Property, plant, and equipment</p>
+    <h2>The life cycle of a plant asset</h2>
+    <p class="sub">Every plant asset goes through three stages. This life cycle is the key to the whole chapter</p>
+    <ol class="flow">
+      <li><b>1. Acquisition</b>Determine and record the cost of the asset. What costs are included?</li>
+      <li class="navy"><b>2. Usage</b>Allocate the cost over the asset's useful life through depreciation. Record capital vs. revenue expenditures.</li>
+      <li><b>3. Disposal</b>Remove the asset from the books and recognize any gain or loss.</li>
+    </ol>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Where each stage is in this chapter</caption>
+        <thead><tr><th scope="col">Stage</th><th scope="col">Questions it answers</th><th scope="col">Part</th></tr></thead>
+        <tbody>
+          <tr><td>Acquisition</td><td>What is the asset's cost? How is one price split among several assets?</td><td>1</td></tr>
+          <tr><td>Usage</td><td>How much depreciation each year? Is a later cost an asset or an expense?</td><td>1, 2, 3</td></tr>
+          <tr><td>Disposal</td><td>What comes off the books? Is there a gain or a loss?</td><td>4</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box key"><span class="lbl">One truck, the whole way</span>A delivery truck follows this cycle through the chapter: bought for $43,500, depreciated three ways, and finally sold.</div>
+        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 9 · Section 1 — What Are Property, Plant, and Equipment?</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide">
+    <h2>Practice — is it PP&amp;E?</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 1</span>Which of these is <b>property, plant, and equipment</b> for the company that owns it?</p>
+      <ul class="choices">
+        <li><b>A.</b> Land bought five years ago and never used for any business purpose</li>
+        <li class="correct"><b>B.</b> A delivery van the company drives every day to serve its customers</li>
+        <li><b>C.</b> A patent on the company's product design</li>
+        <li><b>D.</b> Office supplies on the storeroom shelf</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> The van is long-term, tangible and used in operations. A is not used in operations (a long-term investment), C has no physical substance (an intangible asset), and D is a current asset that is used up quickly.</p>
+        <p class="look">In the textbook: Chapter 9 · Section 1 — What Are Property, Plant, and Equipment?</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Measuring cost</p>
+    <h2>The cost principle: every cost to get the asset ready</h2>
+    <p class="sub">The acquisition stage: a plant asset is recorded at its historical cost, the actual amount paid</p>
+    <p class="lead">A company records a plant asset at its <span class="term">historical cost</span>. This follows the <span class="term">cost principle</span>: acquired assets are recorded at their actual cost. And "cost" is not just the purchase price.</p>
+    <div class="formula">Cost of a plant asset = Purchase price + <b>all</b> costs necessary to get it ready for its intended use</div>
+    <div class="cols">
+      <div>
+        <p>That includes taxes, commissions, transportation, installation, testing, and any other amount required to prepare the asset for service.</p>
+      </div>
+      <div class="box term"><span class="lbl">Term</span><b>Capitalize</b>: to debit (increase) an asset account rather than record the amount as an expense. A capitalized cost becomes part of the asset's recorded cost on the balance sheet.</div>
+    </div>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 9 · Section 2 — The Acquisition Stage: Measuring the Cost of PP&amp;E</div>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Measuring cost</p>
+    <h2>The cost of land</h2>
+    <p class="sub">Every amount the purchaser pays to prepare the land for its intended use is capitalized into Land</p>
+    <div class="cols">
+      <div>
+        <h3>What goes into the Land account</h3>
+        <ul class="tight">
+          <li>Purchase price</li>
+          <li>Brokerage commissions</li>
+          <li>Survey and legal fees</li>
+          <li>Delinquent property taxes (back taxes assumed by the buyer)</li>
+          <li>Title transfer fees</li>
+          <li>Cost of clearing the land (removing old structures, grading)</li>
+        </ul>
+      </div>
+      <div>
+        <table class="sm compact">
+          <caption>Example facts: Quillstone Learning buys land, August 1, 2027</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col">Paid by</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Purchase price of the land</td><td>Note payable</td><td class="n">55,000</td></tr>
+            <tr><td>Delinquent property taxes</td><td>Cash</td><td class="n">3,500</td></tr>
+            <tr><td>Transfer taxes</td><td>Cash</td><td class="n">1,600</td></tr>
+            <tr><td>Removal of old building</td><td>Cash</td><td class="n">6,200</td></tr>
+            <tr><td>Survey fee</td><td>Cash</td><td class="n">1,200</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Quillstone Learning is the e-learning company that runs through the textbook; it has been in business since December 1, 2026.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9: build - each cost posts to the Land T-account, then the journal entry fills in -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Measuring cost</p>
+    <h2>Quillstone's land — building up the cost</h2>
+    <p class="sub">Aug 1, 2027: price $55,000 by a note payable; back taxes, transfer taxes, demolition and survey paid in cash</p>
+    <div class="cols w46">
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Land</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span>
+              <div class="te frag" data-step="1"><span class="tl">Price</span><span>55,000</span></div>
+              <div class="te frag" data-step="2"><span class="tl">Back taxes</span><span>3,500</span></div>
+              <div class="te frag" data-step="3"><span class="tl">Transfer</span><span>1,600</span></div>
+              <div class="te frag" data-step="4"><span class="tl">Removal</span><span>6,200</span></div>
+              <div class="te frag" data-step="5"><span class="tl">Survey</span><span>1,200</span></div>
+            </div>
+            <div class="ts"><span class="tsl">Credit</span></div>
+            <div class="tbal dr frag" data-step="6"><span class="tl">Bal.</span><span>67,500<span class="sr-only"> debit balance</span></span></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <table class="je">
+          <caption>Journal entry</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="7"><td>Aug 1, 2027</td><td>Land</td><td class="n">67,500</td><td class="n"></td></tr>
+            <tr class="frag" data-step="8"><td></td><td class="ind">Notes Payable</td><td class="n"></td><td class="n">55,000</td></tr>
+            <tr class="frag" data-step="9"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">12,500</td></tr>
+            <tr class="ex frag" data-step="9"><td></td><td>To record purchase of land with note payable and cash.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+        <p class="result frag" data-step="10">Land is capitalized at $67,500: every one of these costs was necessary to get the land ready for its intended use. Cash paid: 3,500 + 1,600 + 6,200 + 1,200 = 12,500.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Measuring cost</p>
+    <h2>Land vs. land improvements</h2>
+    <p class="sub">Two entirely separate asset accounts</p>
+    <div class="cols w64">
+      <div>
+        <table class="sm compact">
+          <caption>A crucial distinction</caption>
+          <thead><tr><th scope="col">Feature</th><th scope="col">Land</th><th scope="col">Land Improvements</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Useful life</th><td>Unlimited (infinite)</td><td>Limited (finite)</td></tr>
+            <tr><th scope="row">Depreciated?</th><td><b>Never</b></td><td><b>Yes</b>, subject to depreciation</td></tr>
+            <tr><th scope="row">Includes</th><td>Purchase price, brokerage commissions, surveys, clearing costs</td><td>Fencing, paving, sprinkler systems, lighting, signs, landscaping</td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Quillstone Learning, August 15, 2027: $26,000 cash for fences, paving, lighting and signs on the new land</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Aug 15, 2027</td><td>Land Improvements</td><td class="n">26,000</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">26,000</td></tr>
+            <tr class="ex"><td></td><td>To record purchase of land improvements for cash.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <figure class="illus sm">
+          <div class="img-ph" data-src="images/ch09/fig-9-2-land-improvements.webp"><b>Picture to come</b>A lot with a new fence, a paved parking area, light poles and a blank sign.</div>
+          <figcaption>The fence, paving, lights and sign wear out; the ground under them does not.</figcaption>
+        </figure>
+        <p>The improvements will be depreciated over their estimated useful life. The land itself stays at $67,500 and is never depreciated, because it lasts forever.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Measuring cost</p>
+    <h2>The cost of buildings, equipment and furniture</h2>
+    <p class="sub">Purchase price plus every cost to get the asset ready for its intended use</p>
+    <div class="cols">
+      <div>
+        <h3>Buildings</h3>
+        <h4>Constructing a building</h4>
+        <ul class="tight">
+          <li>Architectural fees and building permits</li>
+          <li>Contractor charges</li>
+          <li>Materials, labor, and miscellaneous costs</li>
+        </ul>
+        <h4>Purchasing an existing building</h4>
+        <ul class="tight">
+          <li>Purchase price</li>
+          <li>Renovation costs to get it ready for its intended use</li>
+        </ul>
+        <h3>Furniture and fixtures</h3>
+        <p>Desks, chairs, file cabinets, display racks, shelving: price (less any discounts) plus shipping and assembly.</p>
+      </div>
+      <div>
+        <h3>Machinery and equipment</h3>
+        <ul class="tight">
+          <li>Purchase price (less any discounts)</li>
+          <li>Transportation charges</li>
+          <li>Insurance while in transit</li>
+          <li>Sales tax and other taxes</li>
+          <li>Purchase commission</li>
+          <li>Installation costs</li>
+          <li>Testing costs (prior to use of the asset)</li>
+        </ul>
+        <div class="box warn"><span class="lbl">Watch out</span>Installation and testing are capitalized: without them the equipment cannot operate. Once it is up and running, <b>ongoing</b> insurance, taxes, repairs and maintenance are expensed as incurred.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12: build - each cost is sorted into the asset or an expense; the expense rows are struck out -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Measuring cost · Added example</p>
+    <h2>Which costs go into the equipment?</h2>
+    <p class="sub">Leo's Print Shop issued common stock for $50,000 cash on Jan 2, 2026, then bought a printing press; every cost was paid in cash</p>
+    <table class="sm compact">
+      <caption>Leo's Print Shop — costs paid for the printing press, January 2026</caption>
+      <thead><tr><th scope="col">Cost paid</th><th scope="col" class="n">Amount</th><th scope="col">Where it goes, and why</th></tr></thead>
+      <tbody>
+        <tr><td>Purchase price $24,000, less a $1,000 discount</td><td class="n">23,000</td><td class="frag" data-step="1">Equipment: the price, less the discount</td></tr>
+        <tr><td>Sales tax</td><td class="n">1,380</td><td class="frag" data-step="2">Equipment: needed to acquire it</td></tr>
+        <tr><td>Transportation to the shop</td><td class="n">600</td><td class="frag" data-step="2">Equipment: needed to get it in place</td></tr>
+        <tr><td>Insurance while in transit</td><td class="n">120</td><td class="frag" data-step="2">Equipment: needed to get it in place</td></tr>
+        <tr><td>Installation</td><td class="n">1,400</td><td class="frag" data-step="3">Equipment: it cannot operate without it</td></tr>
+        <tr><td>Testing before first use</td><td class="n">300</td><td class="frag" data-step="3">Equipment: it cannot operate without it</td></tr>
+        <tr><td class="strike" data-on="4">Insurance after the press was running</td><td class="n strike" data-on="4">900</td><td class="frag" data-step="4">Expense: ongoing cost, not part of the asset</td></tr>
+        <tr><td class="strike" data-on="4">A repair in its first month of use</td><td class="n strike" data-on="4">250</td><td class="frag" data-step="4">Expense: ongoing cost, not part of the asset</td></tr>
+        <tr class="strong frag" data-step="5"><td>Cost of the press (debit Equipment)</td><td class="n sum dbl">26,800</td><td>23,000 + 1,380 + 600 + 120 + 1,400 + 300</td></tr>
+      </tbody>
+    </table>
+    <p class="note frag" data-step="5">The press went into use on January 5, 2026. The $1,150 of insurance and repair is expensed in 2026. Cash left: 50,000 − 26,800 − 900 − 250 = 22,050. Leo's press comes back in Part 4, when it is sold.</p>
+  </section>
+
+  <!-- 13 -->
+  <section class="slide">
+    <h2>Practice — the cost of land</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 2</span>Nora's Garden Center began by issuing common stock for $100,000 cash. It then bought land for $40,000 cash and also paid a brokerage commission of $2,400, a survey fee of $800, $1,800 to remove an old shed, a title transfer fee of $500 and $5,000 for a new fence. What is the cost of the <b>land</b>?</p>
+      <ul class="choices">
+        <li><b>A.</b> $40,000</li>
+        <li><b>B.</b> $42,400</li>
+        <li class="correct"><b>C.</b> $45,500</li>
+        <li><b>D.</b> $50,500</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Land = 40,000 + 2,400 + 800 + 1,800 + 500 = 45,500. The fence has a limited life, so its $5,000 goes to <b>Land Improvements</b> (D wrongly adds it to Land). Cash left: 100,000 − 45,500 − 5,000 = 49,500.</p>
+        <p class="look">In the textbook: Chapter 9 · Section 2 — The Acquisition Stage: Measuring the Cost of PP&amp;E.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Lump-sum purchases</p>
+    <h2>Lump-sum (basket) purchases</h2>
+    <p class="sub">One price for several assets, but each asset is still recorded in its own account</p>
+    <div class="cols w64">
+      <div>
+        <p>Sometimes a company pays a <b>single price</b> for several different assets as a group: a <span class="term">lump-sum purchase</span>, or <span class="term">basket purchase</span>. How do we divide that one price among the assets?</p>
+        <div class="box term"><span class="lbl">Term</span><b>Relative-market-value method</b>: allocate the total cost of a lump-sum purchase among the assets according to each asset's proportion of the total appraised fair market value.</div>
+        <div class="box emph"><span class="lbl">Think about it</span>Why can a company buy $160,000 of assets for $130,000? The buyer typically gets a <b>discount</b> by buying several assets together. The accounting question is simply how to split that discounted price fairly.</div>
+      </div>
+      <table class="sm">
+        <caption>Example facts: Quillstone Learning, August 1, 2027</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Price paid for land and a building together (note payable)</td><td class="n">130,000</td></tr>
+          <tr><td>Land, appraised fair market value</td><td class="n">48,000</td></tr>
+          <tr><td>Building, appraised fair market value</td><td class="n">112,000</td></tr>
+          <tr class="sub"><td>Total appraised value: 48,000 + 112,000</td><td class="n">160,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 15: build - percentages, allocated costs, then the entry -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Lump-sum purchases</p>
+    <h2>Quillstone's basket — splitting $130,000</h2>
+    <p class="sub">Aug 1, 2027: a $130,000 note payable for land (appraised at $48,000) and a building (appraised at $112,000)</p>
+    <table class="sm">
+      <caption>Step 1: each asset's share of the total fair market value, applied to the price paid</caption>
+      <thead><tr><th scope="col">Asset</th><th scope="col" class="n">Fair market value</th><th scope="col">Percentage</th><th scope="col">Allocated cost</th></tr></thead>
+      <tbody>
+        <tr><td>Land</td><td class="n">48,000</td><td class="frag" data-step="1">48,000 ÷ 160,000 = 30%</td><td class="frag" data-step="2">130,000 × 30% = <b>39,000</b></td></tr>
+        <tr><td>Building</td><td class="n">112,000</td><td class="frag" data-step="1">112,000 ÷ 160,000 = 70%</td><td class="frag" data-step="2">130,000 × 70% = <b>91,000</b></td></tr>
+        <tr class="tot"><td>Total</td><td class="n">160,000</td><td class="frag" data-step="1">100%</td><td class="frag" data-step="2">130,000</td></tr>
+      </tbody>
+    </table>
+    <div class="cols">
+      <table class="je compact">
+        <caption>Step 2: the journal entry</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="3"><td>Aug 1, 2027</td><td>Land</td><td class="n">39,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="4"><td></td><td>Building</td><td class="n">91,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="5"><td></td><td class="ind">Notes Payable</td><td class="n"></td><td class="n">130,000</td></tr>
+        </tbody>
+      </table>
+      <p class="result frag" data-step="6">Each asset is <b>not</b> recorded at its own fair market value. Total debits equal the price paid ($130,000), not the appraised total ($160,000).</p>
+    </div>
+  </section>
+
+  <!-- 16 -->
+  <section class="slide">
+    <h2>Practice — a basket of three assets</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 3</span>Ivy's Bakery began by issuing common stock for $200,000 cash. It then paid $150,000 cash for land, a building and equipment together. Appraised values: land $40,000, building $100,000, equipment $60,000. At what cost is the <b>building</b> recorded?</p>
+      <ul class="choices">
+        <li><b>A.</b> $50,000</li>
+        <li><b>B.</b> $60,000</li>
+        <li class="correct"><b>C.</b> $75,000</li>
+        <li><b>D.</b> $100,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Total appraised value 40,000 + 100,000 + 60,000 = 200,000; building 100,000 ÷ 200,000 = 50%; 150,000 × 50% = 75,000. Land gets 20% (30,000) and equipment 30% (45,000): 30,000 + 75,000 + 45,000 = 150,000, the price paid. D is the appraised value, not the cost.</p>
+        <p class="look">In the textbook: Chapter 9 · Section 3 — Lump-Sum (Basket) Purchases.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 17 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · After acquisition</p>
+    <h2>Capital vs. revenue expenditures</h2>
+    <p class="sub">During the usage stage a company will inevitably spend more money on the asset; each amount falls into one of two categories</p>
+    <table class="sm">
+      <caption>Two kinds of later spending on a plant asset</caption>
+      <thead><tr><th scope="col">Feature</th><th scope="col">Capital expenditure</th><th scope="col">Revenue expenditure</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">What it does</th><td>Increases the asset's <b>capacity or efficiency</b>, or <b>extends its useful life</b></td><td>Simply <b>maintains</b> the asset in normal working order</td></tr>
+        <tr><th scope="row">Also called</th><td>Extraordinary repairs</td><td>Ordinary repairs</td></tr>
+        <tr><th scope="row">Debited to</th><td>An <b>asset</b> account (capitalized)</td><td>An <b>expense</b> account</td></tr>
+        <tr><th scope="row">Reported on</th><td>The balance sheet</td><td>The income statement</td></tr>
+        <tr><th scope="row">Example</th><td>Rebuilding a truck's engine ($3,400) extends its life → debit Truck</td><td>Replacing a truck's tires ($700) maintains normal use → debit Repairs and Maintenance Expense</td></tr>
+      </tbody>
+    </table>
+    <div class="box key"><span class="lbl">Always ask</span>"Does this spending <b>extend the life</b> or <b>improve the capacity</b> of the asset?" If yes, capitalize it. If no, expense it.</div>
+  </section>
+
+  <!-- 18 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · After acquisition</p>
+    <h2>An engine rebuild vs. new tires</h2>
+    <p class="sub">Quillstone Learning, scenario A: $3,400 to completely rebuild the engine of a five-year-old delivery truck. Scenario B: $700 cash for new tires on the same truck</p>
+    <div class="cols">
+      <div>
+        <table class="je compact">
+          <caption>A: extends the life beyond the original estimate (capital expenditure)</caption>
+          <thead><tr><th scope="col">Entry</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>A</td><td>Truck</td><td class="n">3,400</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">3,400</td></tr>
+            <tr class="ex"><td></td><td>To record cost of rebuilding engine on truck.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <table class="je compact">
+          <caption>B: routine maintenance (revenue expenditure)</caption>
+          <thead><tr><th scope="col">Entry</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>B</td><td>Repairs and Maintenance Expense</td><td class="n">700</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">700</td></tr>
+            <tr class="ex"><td></td><td>To record repairs and maintenance costs incurred.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="box warn"><span class="lbl">Think about it</span>Misclassifying creates serious errors. Treat a capital expenditure as an expense and you <b>overstate expenses</b> (understating net income) and <b>understate assets</b> on the balance sheet. Capitalize an ordinary repair and the opposite errors occur.</div>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 9 · Section 4 — Capital vs. Revenue Expenditures</div>
+  </section>
+
+  <!-- 19 -->
+  <section class="slide">
+    <h2>Practice — two quick ones</h2>
+    <p class="sub">True or false; open each answer on its own</p>
+    <div class="cols">
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 4</span>Rebuilding a delivery van's engine so that it lasts three more years is debited to an expense account.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> It extends the van's useful life: a capital expenditure, debited to the asset (Van).</p></div>
+      </div>
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 5</span>Recording a capital expenditure as an expense understates both net income and total assets.</p>
+        <ul class="choices two"><li class="correct"><b>A.</b> True</li><li><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>True.</b> Expenses are overstated, so net income is understated, and the asset that should have been debited is understated.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 20 -->
+  <section class="slide section">
+    <p class="kicker">Part 2</p>
+    <h2>Depreciation: three methods</h2>
+    <p class="sub">The usage stage: spreading an asset's cost over the years it helps earn revenue.</p>
+    <ul>
+      <li>What depreciation is, and what it is not</li>
+      <li>Depreciable cost and book value</li>
+      <li>Straight-line, units-of-production and double-declining-balance on one truck</li>
+      <li>Comparing the methods</li>
+      <li>Practice 6–9</li>
+    </ul>
+  </section>
+
+  <!-- 21 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Depreciation</p>
+    <h2>What depreciation is, and what it is not</h2>
+    <p class="sub">The most important idea of the usage stage. You first met it in Chapter 3 as a deferred expense (an adjusting entry)</p>
+    <div class="cols w64">
+      <div>
+        <div class="box term"><span class="lbl">Term</span><b>Depreciation</b>: a systematic and rational process of allocating the cost of a plant asset to expense over its useful life. It follows the <b>matching principle</b>: as the asset is used to generate revenue, part of its cost is matched against that revenue as an expense.</div>
+        <ul>
+          <li>All plant assets <b>except land</b> are depreciated. Land is permanent: a building can collapse and a truck can wear out, but the land beneath them endures.</li>
+          <li>Depreciation is <b>allocation</b>, not <b>valuation</b>: book value is not meant to show current market value.</li>
+          <li>Depreciation has <b>nothing to do with cash</b>: no money is set aside to replace the asset.</li>
+          <li>An asset can become <b>obsolete</b> before it wears out, when a newer asset does the job more efficiently.</li>
+        </ul>
+      </div>
+      <figure class="illus">
+        <div class="img-ph" data-src="images/ch09/fig-9-3-truck-over-the-years.webp"><b>Picture to come</b>The same delivery truck three times along a road: new, a few years on, and old and worn.</div>
+        <figcaption>The truck's cost is spread over the years it is used.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 22 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Depreciation</p>
+    <h2>Three factors in computing depreciation</h2>
+    <p class="sub">One is a known fact; two are management estimates</p>
+    <table class="sm">
+      <caption>What every depreciation method needs</caption>
+      <thead><tr><th scope="col">Factor</th><th scope="col">What it is</th><th scope="col">Fact or estimate?</th></tr></thead>
+      <tbody>
+        <tr><td>1. Capitalized cost</td><td>The historical cost of the asset, found in the acquisition stage</td><td>A known, factual amount</td></tr>
+        <tr><td>2. Estimated useful life</td><td>How long the company expects to use the asset in operations: in years, units produced, miles driven or hours used</td><td>An estimate</td></tr>
+        <tr><td>3. Estimated residual value (salvage value)</td><td>The expected cash value of the asset at the end of its useful life</td><td>An estimate</td></tr>
+      </tbody>
+    </table>
+    <div class="box emph"><span class="lbl">Think about it</span>Only the capitalized cost is a known, historical fact. Useful life and residual value are estimates, so depreciation itself is an estimate. That is one reason book value does not equal market value.</div>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 9 · Section 5 — Introduction to Depreciation</div>
+  </section>
+
+  <!-- 23 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Depreciation</p>
+    <h2>Depreciable cost vs. book value</h2>
+    <p class="sub">Two terms that students often confuse</p>
+    <div class="cols">
+      <div>
+        <div class="formula sm">Depreciable cost = Cost − Estimated residual value</div>
+        <p>The <b>maximum total</b> depreciation recorded over the asset's whole useful life. It does not change from year to year.</p>
+      </div>
+      <div>
+        <div class="formula sm">Book value = Cost − Accumulated depreciation</div>
+        <p>The asset's <b>remaining unallocated cost</b> at any point in time. It decreases every year as depreciation accumulates.</p>
+      </div>
+    </div>
+    <h3>Equipment A: cost $110,000, residual value $22,000</h3>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Cost</span><span class="ev">110,000</span><span class="ep">What was paid for Equipment A</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Depreciable cost</span><span class="ev">88,000</span><span class="ep">Total depreciation over the life</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Residual value</span><span class="ev">22,000</span><span class="ep">Book value at the end: the floor</span></div>
+    </div>
+    <p class="result">Depreciable cost = 110,000 − 22,000 = 88,000. When accumulated depreciation reaches 88,000, book value = 110,000 − 88,000 = 22,000, the residual value. You never depreciate below it.</p>
+  </section>
+
+  <!-- 24: the facts slide for the truck (used through Part 4) -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The Quillstone truck</p>
+    <h2>The Quillstone truck — every fact we will use</h2>
+    <p class="sub">Quillstone Learning buys a delivery truck on January 1, 2027. Its year ends on December 31</p>
+    <div class="cols">
+      <table class="sm">
+        <caption>The truck</caption>
+        <thead><tr><th scope="col">Fact</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Cost</td><td class="n">$43,500</td></tr>
+          <tr><td>Less: estimated residual value</td><td class="n">(1,500)</td></tr>
+          <tr class="strong"><td>Depreciable cost</td><td class="n sum">$42,000</td></tr>
+          <tr><td>Estimated useful life</td><td class="n">5 years</td></tr>
+          <tr><td>Estimated total miles over the life</td><td class="n">140,000</td></tr>
+        </tbody>
+      </table>
+      <table class="sm">
+        <caption>Miles the truck is driven</caption>
+        <thead><tr><th scope="col">Year</th><th scope="col" class="n">Miles</th></tr></thead>
+        <tbody>
+          <tr><td>2027 (year 1)</td><td class="n">28,000</td></tr>
+          <tr><td>2028 (year 2)</td><td class="n">45,000</td></tr>
+          <tr><td>2029 (year 3)</td><td class="n">31,000</td></tr>
+          <tr><td>2030 (year 4)</td><td class="n">23,000</td></tr>
+          <tr><td>2031 (year 5)</td><td class="n">13,000</td></tr>
+          <tr class="strong"><td>Total</td><td class="n sum dbl">140,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">The same truck is used for all three methods, for a partial year (placed in service on July 1, 2027 instead), for a new estimate at the start of 2029, and for its sale after four years.</p>
+  </section>
+
+  <!-- 25 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Straight-line</p>
+    <h2>The straight-line method</h2>
+    <p class="sub">An equal amount of depreciation expense in each year of the useful life: the simplest and most commonly used method</p>
+    <div class="formula">Straight-line depreciation = <span class="frac"><span>Cost − Residual value</span><span class="sr-only"> divided by </span><span>Useful life</span></span> = <span class="frac"><span>43,500 − 1,500</span><span class="sr-only"> divided by </span><span>5</span></span> = <b>$8,400 per year</b></div>
+    <div class="cols w64">
+      <table class="je">
+        <caption>Recorded each December 31</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Dec 31</td><td>Depreciation Expense—Truck</td><td class="n">8,400</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Accumulated Depreciation—Truck</td><td class="n"></td><td class="n">8,400</td></tr>
+          <tr class="ex"><td></td><td>To record annual straight-line depreciation on truck.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <div class="box key"><span class="lbl">From Chapter 3</span>Accumulated Depreciation—Truck is a <b>contra-asset</b> account: it collects the depreciation recorded to date. The Truck account itself is not reduced when depreciation is recorded.</div>
+    </div>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 9 · Section 6 — The Straight-Line Method</div>
+  </section>
+
+  <!-- 26: build - the schedule fills in year by year -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Straight-line</p>
+    <h2>Straight-line schedule — year by year</h2>
+    <p class="sub">Truck: cost $43,500, residual $1,500, 5 years: $8,400 every year</p>
+    <table class="sm compact">
+      <caption>Straight-line depreciation schedule, 2027–2031 (book value = 43,500 − accumulated depreciation)</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col" class="n">Depre&shy;ciation expense</th><th scope="col" class="n">Accu&shy;mulated depre&shy;ciation</th><th scope="col" class="n">Book value</th></tr></thead>
+      <tbody>
+        <tr><td>Jan 1, 2027</td><td class="n">—</td><td class="n">—</td><td class="n">43,500</td></tr>
+        <tr class="frag" data-step="1"><td>Dec 31, 2027</td><td class="n">8,400</td><td class="n">8,400</td><td class="n">35,100</td></tr>
+        <tr class="frag" data-step="2"><td>Dec 31, 2028</td><td class="n">8,400</td><td class="n">16,800</td><td class="n">26,700</td></tr>
+        <tr class="frag" data-step="3"><td>Dec 31, 2029</td><td class="n">8,400</td><td class="n">25,200</td><td class="n">18,300</td></tr>
+        <tr class="frag" data-step="4"><td>Dec 31, 2030</td><td class="n">8,400</td><td class="n">33,600</td><td class="n">9,900</td></tr>
+        <tr class="frag" data-step="5"><td>Dec 31, 2031</td><td class="n">8,400</td><td class="n">42,000</td><td class="n">1,500</td></tr>
+      </tbody>
+    </table>
+    <p class="result frag" data-step="6">Three patterns: the expense is <b>constant</b> at 8,400; accumulated depreciation <b>rises steadily</b> to 42,000; book value <b>falls steadily</b> and ends at 1,500, exactly the residual value.</p>
+  </section>
+
+  <!-- 27: build - the 2028 entry posts to the T-accounts; book value from the ledger -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Straight-line · Added example</p>
+    <h2>The truck in the ledger after two years</h2>
+    <p class="sub">Dec 31, 2028: the second $8,400 entry is posted. The 2027 entry is already in Accumulated Depreciation</p>
+    <div class="cols w64">
+      <table class="je compact">
+        <caption>Dec 31, 2028 entry</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Dec 31, 2028</td><td>Depreciation Expense—Truck</td><td class="n">8,400</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td></td><td class="ind">Accumulated Depreciation—Truck</td><td class="n"></td><td class="n">8,400</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="formula sm frag" data-step="4">Book value = 43,500 − 16,800 = <b>26,700</b></div>
+        <p class="note frag" data-step="4">Subtract the <b>total</b> accumulated depreciation from the <b>original</b> cost. Subtracting each year's depreciation from last year's book value gives the same answer, but Book value = Cost − Accumulated depreciation is the true formula.</p>
+      </div>
+    </div>
+    <div class="taccts sm">
+      <div class="tacct">
+        <p class="tt">Truck</p>
+        <div class="tb">
+          <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Jan 1</span><span>43,500</span></div></div>
+          <div class="ts"><span class="tsl">Credit</span></div>
+          <div class="tbal dr"><span class="tl">Bal.</span><span>43,500<span class="sr-only"> debit balance</span></span></div>
+        </div>
+      </div>
+      <div class="tacct">
+        <p class="tt">Accum. Depr.—Truck</p>
+        <div class="tb">
+          <div class="ts"><span class="tsl">Debit</span></div>
+          <div class="ts"><span class="tsl">Credit</span>
+            <div class="te"><span class="tl">2027</span><span>8,400</span></div>
+            <div class="te frag" data-step="2"><span class="tl">2028</span><span>8,400</span></div>
+          </div>
+          <div class="tbal cr frag" data-step="3"><span class="tl">Bal.</span><span>16,800<span class="sr-only"> credit balance</span></span></div>
+        </div>
+      </div>
+      <div class="tacct">
+        <p class="tt">Depr. Expense—Truck</p>
+        <div class="tb">
+          <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="1"><span class="tl">2028</span><span>8,400</span></div></div>
+          <div class="ts"><span class="tsl">Credit</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="note">Depreciation Expense shows only 2028: an expense account is closed at the end of each year (Chapter 4). Accumulated Depreciation is not closed; it keeps growing, on its credit side.</p>
+  </section>
+
+  <!-- 28 -->
+  <section class="slide">
+    <h2>Practice — straight-line</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 6</span>Ben's Bakery began on January 1, 2026, by issuing common stock for $80,000 cash, and that day bought an oven for $26,000 cash. The oven's residual value is $2,000 and its useful life is 6 years. Using straight-line, what are the annual depreciation and the oven's book value on December 31, 2027?</p>
+      <ul class="choices">
+        <li class="correct"><b>A.</b> $4,000 a year; book value $18,000</li>
+        <li><b>B.</b> $4,000 a year; book value $16,000</li>
+        <li><b>C.</b> $4,333 a year; book value $17,334</li>
+        <li><b>D.</b> $4,000 a year; book value $22,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>A.</b> (26,000 − 2,000) ÷ 6 = 4,000. Two years: accumulated depreciation 8,000; book value = 26,000 − 8,000 = 18,000. B subtracts from the depreciable cost instead of the cost, C ignores the residual value, and D counts only one year.</p>
+        <p class="look">In the textbook: Chapter 9 · Section 6 — The Straight-Line Method.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 29 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Units-of-production</p>
+    <h2>Back to the truck — the units-of-production method</h2>
+    <p class="sub">Truck: cost $43,500, residual $1,500, 140,000 miles in total. Depreciation as a function of use, not of time</p>
+    <p>Straight-line allocates a constant amount based on <em>time</em>. Units-of-production allocates a varying amount each year based on the asset's <b>actual usage</b>. When usage varies a lot from year to year, it better matches expenses with revenues.</p>
+    <div class="cols">
+      <div class="formula sm">Step 1: Depreciation per unit = <span class="frac"><span>Cost − Residual value</span><span class="sr-only"> divided by </span><span>Total estimated units of production</span></span></div>
+      <div class="formula sm">Step 2: Depreciation expense = Depreciation per unit × Actual units used this year</div>
+    </div>
+    <div class="formula">Truck, step 1: <span class="frac"><span>43,500 − 1,500</span><span class="sr-only"> divided by </span><span>140,000 miles</span></span> = <b>$0.30 per mile</b></div>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 9 · Section 7 — The Units-of-Production Method</div>
+  </section>
+
+  <!-- 30: build - the schedule fills in year by year -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Units-of-production</p>
+    <h2>Units-of-production schedule — year by year</h2>
+    <p class="sub">Step 2 for the truck: $0.30 per mile × the miles driven each year</p>
+    <table class="sm compact">
+      <caption>Units-of-production depreciation schedule, 2027–2031</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col" class="n">Miles driven</th><th scope="col" class="n">Depre&shy;ciation expense (miles × $0.30)</th><th scope="col" class="n">Accu&shy;mulated depre&shy;ciation</th><th scope="col" class="n">Book value</th></tr></thead>
+      <tbody>
+        <tr><td>Jan 1, 2027</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">43,500</td></tr>
+        <tr class="frag" data-step="1"><td>Dec 31, 2027</td><td class="n">28,000</td><td class="n">8,400</td><td class="n">8,400</td><td class="n">35,100</td></tr>
+        <tr class="frag" data-step="2"><td>Dec 31, 2028</td><td class="n">45,000</td><td class="n">13,500</td><td class="n">21,900</td><td class="n">21,600</td></tr>
+        <tr class="frag" data-step="3"><td>Dec 31, 2029</td><td class="n">31,000</td><td class="n">9,300</td><td class="n">31,200</td><td class="n">12,300</td></tr>
+        <tr class="frag" data-step="4"><td>Dec 31, 2030</td><td class="n">23,000</td><td class="n">6,900</td><td class="n">38,100</td><td class="n">5,400</td></tr>
+        <tr class="frag" data-step="5"><td>Dec 31, 2031</td><td class="n">13,000</td><td class="n">3,900</td><td class="n">42,000</td><td class="n">1,500</td></tr>
+      </tbody>
+    </table>
+    <p class="result frag" data-step="6">The expense <b>varies</b> each year with usage, but accumulated depreciation still reaches 42,000 and the final book value still equals the $1,500 residual value, just like straight-line.</p>
+  </section>
+
+  <!-- 31 -->
+  <section class="slide">
+    <h2>Practice — units-of-production</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 7</span>Mia's Landscaping began by issuing common stock for $60,000 cash and bought a commercial mower for $14,000 cash. Its residual value is $2,000, and it is expected to run 4,000 hours in total. In 2026 it ran 900 hours. What is the units-of-production depreciation for 2026, and the mower's book value at the end of 2026?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>Depreciation $2,700.</b> Step 1: (14,000 − 2,000) ÷ 4,000 hours = $3 per hour. Step 2: $3 × 900 hours = 2,700.</p>
+        <p><b>Book value $11,300</b> = 14,000 − 2,700. The hours, not the calendar, decide the expense.</p>
+        <p class="look">In the textbook: Chapter 9 · Section 7 — The Units-of-Production Method.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 32 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Double-declining-balance</p>
+    <h2>Back to the truck — the double-declining-balance method</h2>
+    <p class="sub">Truck: cost $43,500, residual $1,500, 5 years. An accelerated method: more expense in the early years, less in the later years</p>
+    <p>DDB suits assets that produce more revenue or are more efficient when they are new, such as computers or advanced machinery. It multiplies the asset's <b>decreasing book value</b> by a constant rate that is <b>twice</b> the straight-line rate.</p>
+    <div class="formula">DDB depreciation = Beginning book value × <span class="frac"><span>2</span><span class="sr-only"> divided by </span><span>Useful life</span></span></div>
+    <div class="cols w64">
+      <ol class="steps">
+        <li><b>Residual value is NOT subtracted</b> in the formula. Unlike straight-line and units-of-production, DDB ignores residual value when computing the annual expense.</li>
+        <li>The <b>book value decreases</b> each year (accumulated depreciation grows), so the expense naturally declines: hence "declining balance."</li>
+      </ol>
+      <div>
+        <div class="formula sm">Truck: DDB rate = 2 ÷ 5 = 0.40, or <b>40% per year</b></div>
+        <div class="box term"><span class="lbl">Term</span><b>Accelerated depreciation</b>: any method that expenses more of an asset's cost early in its life and less later.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 33: build - years 1 to 4 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Double-declining-balance</p>
+    <h2>DDB schedule — the first four years</h2>
+    <p class="sub">Truck: 40% of each year's beginning book value; the $1,500 residual value is not subtracted</p>
+    <table class="sm compact">
+      <caption>Double-declining-balance depreciation schedule, 2027–2030</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Compu&shy;tation (book value × 2/5)</th><th scope="col" class="n">Depre&shy;ciation expense</th><th scope="col" class="n">Accu&shy;mulated depre&shy;ciation</th><th scope="col" class="n">Book value</th></tr></thead>
+      <tbody>
+        <tr><td>Jan 1, 2027</td><td>—</td><td class="n">—</td><td class="n">—</td><td class="n">43,500</td></tr>
+        <tr class="frag" data-step="1"><td>Dec 31, 2027</td><td>43,500 × 2/5</td><td class="n">17,400</td><td class="n">17,400</td><td class="n">26,100</td></tr>
+        <tr class="frag" data-step="2"><td>Dec 31, 2028</td><td>(43,500 − 17,400) × 2/5 = 26,100 × 2/5</td><td class="n">10,440</td><td class="n">27,840</td><td class="n">15,660</td></tr>
+        <tr class="frag" data-step="3"><td>Dec 31, 2029</td><td>(43,500 − 27,840) × 2/5 = 15,660 × 2/5</td><td class="n">6,264</td><td class="n">34,104</td><td class="n">9,396</td></tr>
+        <tr class="frag" data-step="4"><td>Dec 31, 2030</td><td>(43,500 − 34,104) × 2/5 = 9,396 × 2/5 = 3,758.40</td><td class="n">3,758</td><td class="n">37,862</td><td class="n">5,638</td></tr>
+      </tbody>
+    </table>
+    <p class="result frag" data-step="5">After 2030 the book value is 5,638, with one year left. The residual value of 1,500 is the floor, so the final year needs a check (next slide).</p>
+    <p class="note">2030 is rounded to the dollar: 3,758.40 → 3,758.</p>
+  </section>
+
+  <!-- 34: build - the formula fails in the last year (struck), the plug replaces it -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Double-declining-balance</p>
+    <h2>The final year: a plug, not the formula</h2>
+    <p class="sub">Dec 31, 2031: beginning book value 5,638; the truck's life ends this year; residual value 1,500</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Checking year 5</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Result</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Apply the formula: 5,638 × 40%</td><td class="n strike" data-on="3">2,255.20</td></tr>
+          <tr class="frag" data-step="2"><td>Book value left: 5,638 − 2,255.20, still above 1,500 at the end of the truck's life. We cannot do this</td><td class="n strike" data-on="3">3,382.80</td></tr>
+          <tr class="frag glow" data-step="3" data-on="3"><td>Plug: beginning book value − residual value = 5,638 − 1,500</td><td class="n">4,138</td></tr>
+          <tr class="strong frag" data-step="4"><td>Ending book value: 5,638 − 4,138, exactly the residual value</td><td class="n sum dbl">1,500</td></tr>
+        </tbody>
+      </table>
+      <div class="box emph"><span class="lbl">Think about it</span>DDB always requires a check of the final year. If the formula would push book value <b>below</b> the residual value, or in the final year leave it <b>above</b>, stop and use the plug instead. This is the most common mistake students make. The residual value is the floor.</div>
+    </div>
+    <table class="sm compact frag" data-step="4">
+      <caption>The last row of the DDB schedule</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Compu&shy;tation</th><th scope="col" class="n">Depre&shy;ciation expense</th><th scope="col" class="n">Accu&shy;mulated depre&shy;ciation</th><th scope="col" class="n">Book value</th></tr></thead>
+      <tbody>
+        <tr><td>Dec 31, 2031</td><td>Plug: 5,638 − 1,500</td><td class="n">4,138</td><td class="n">37,862 + 4,138 = 42,000</td><td class="n">1,500</td></tr>
+      </tbody>
+    </table>
+    <p class="note frag" data-step="4">Accumulated depreciation reaches 42,000, the same total depreciable cost as the other two methods.</p>
+  </section>
+
+  <!-- 35: build - DDB reaches the residual value before the last year -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Double-declining-balance · Added example</p>
+    <h2>When DDB reaches the floor early</h2>
+    <p class="sub">Sofia's Coffee Roasters issued common stock for $50,000 cash on Jan 1, 2026, and bought a roaster for $20,000 cash: residual $4,000, 4 years, DDB rate 2 ÷ 4 = 50%</p>
+    <table class="sm compact">
+      <caption>Sofia's roaster — double-declining-balance schedule, 2026–2029</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Compu&shy;tation</th><th scope="col" class="n">Depre&shy;ciation expense</th><th scope="col" class="n">Accu&shy;mulated depre&shy;ciation</th><th scope="col" class="n">Book value</th></tr></thead>
+      <tbody>
+        <tr><td>Jan 1, 2026</td><td>—</td><td class="n">—</td><td class="n">—</td><td class="n">20,000</td></tr>
+        <tr class="frag" data-step="1"><td>Dec 31, 2026</td><td>20,000 × 50%</td><td class="n">10,000</td><td class="n">10,000</td><td class="n">10,000</td></tr>
+        <tr class="frag" data-step="2"><td>Dec 31, 2027</td><td>10,000 × 50%</td><td class="n">5,000</td><td class="n">15,000</td><td class="n">5,000</td></tr>
+        <tr class="frag" data-step="3"><td>Dec 31, 2028</td><td>Formula: 5,000 × 50%, but book value 2,500 is below the 4,000 floor</td><td class="n strike" data-on="4">2,500</td><td class="n strike" data-on="4">17,500</td><td class="n strike" data-on="4">2,500</td></tr>
+        <tr class="frag glow" data-step="4" data-on="4"><td>Dec 31, 2028</td><td>Limit: book value − residual value = 5,000 − 4,000</td><td class="n">1,000</td><td class="n">16,000</td><td class="n">4,000</td></tr>
+        <tr class="frag" data-step="5"><td>Dec 31, 2029</td><td>Book value is already at the floor</td><td class="n">0</td><td class="n">16,000</td><td class="n">4,000</td></tr>
+      </tbody>
+    </table>
+    <p class="result frag" data-step="6">Total depreciation 10,000 + 5,000 + 1,000 = 16,000 = depreciable cost (20,000 − 4,000). The floor can stop DDB before the last year; after that, no more depreciation is recorded.</p>
+  </section>
+
+  <!-- 36 -->
+  <section class="slide">
+    <h2>Practice — double-declining-balance</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 8</span>Eli's Photo Lab began on January 1, 2026, by issuing common stock for $40,000 cash, and that day bought a printer for $12,000 cash. Residual value $1,000; useful life 4 years; double-declining-balance. What is the depreciation for <b>2027</b>?</p>
+      <ul class="choices">
+        <li><b>A.</b> $6,000</li>
+        <li class="correct"><b>B.</b> $3,000</li>
+        <li><b>C.</b> $2,750</li>
+        <li><b>D.</b> $2,500</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Rate 2 ÷ 4 = 50%. 2026: 12,000 × 50% = 6,000 (book value 6,000). 2027: 6,000 × 50% = 3,000 (book value 3,000, still above the 1,000 floor). A is 2026; C is straight-line or subtracts the residual first; D subtracts the residual from the book value.</p>
+        <p class="look">In the textbook: Chapter 9 · Section 8 — The Double-Declining-Balance Method.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 37 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Comparing methods</p>
+    <h2>Back to the truck — comparing the three methods</h2>
+    <p class="sub">Truck: cost $43,500, residual $1,500, 5 years, 140,000 miles. Different patterns each year; the same total</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Truck — depreciation expense by method, 2027–2031</caption>
+        <thead><tr><th scope="col">Year</th><th scope="col" class="n">Straight-line</th><th scope="col" class="n">Units-of-production</th><th scope="col" class="n">Double-declining-balance</th></tr></thead>
+        <tbody>
+          <tr><td>2027</td><td class="n">8,400</td><td class="n">8,400</td><td class="n">17,400</td></tr>
+          <tr><td>2028</td><td class="n">8,400</td><td class="n">13,500</td><td class="n">10,440</td></tr>
+          <tr><td>2029</td><td class="n">8,400</td><td class="n">9,300</td><td class="n">6,264</td></tr>
+          <tr><td>2030</td><td class="n">8,400</td><td class="n">6,900</td><td class="n">3,758</td></tr>
+          <tr><td>2031</td><td class="n">8,400</td><td class="n">3,900</td><td class="n">4,138</td></tr>
+          <tr class="strong"><td>Total</td><td class="n sum dbl">42,000</td><td class="n sum dbl">42,000</td><td class="n sum dbl">42,000</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box key"><span class="lbl">Key point</span>The choice of method affects <b>when</b> the expense is recognized, not <b>how much</b> in total: $42,000 under every method.</div>
+        <p>Straight-line is flat. Units-of-production follows the miles. DDB is highest in the first year and falls, except the final-year plug.</p>
+      </div>
+    </div>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 9 · Section 9 — Comparing Depreciation Methods</div>
+  </section>
+
+  <!-- 38 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Comparing methods</p>
+    <h2>Which method should a company use?</h2>
+    <p class="sub">The one that best matches the asset's expense pattern against the revenue it helps generate</p>
+    <table class="sm">
+      <caption>The three methods at a glance</caption>
+      <thead><tr><th scope="col">Method</th><th scope="col">Pattern</th><th scope="col">Best for</th></tr></thead>
+      <tbody>
+        <tr><td>Straight-line</td><td>Equal amount each year: depreciation is constant</td><td>Assets that generate revenue evenly over time (e.g., buildings)</td></tr>
+        <tr><td>Units-of-production</td><td>Varies with usage: depreciation fluctuates</td><td>Assets whose wear depends on how much they are used (vehicles by miles, machinery by hours)</td></tr>
+        <tr><td>Double-declining-balance</td><td>Higher early, lower later: accelerated, front-loaded</td><td>Assets that produce more revenue when new and lose efficiency quickly (computers, technology)</td></tr>
+      </tbody>
+    </table>
+    <div class="box emph"><span class="lbl">Think about it</span>The answer depends on the <b>asset itself</b>. A building used steadily for 40 years? Straight-line. A delivery truck whose mileage varies dramatically by year? Units-of-production. A computer that becomes obsolete quickly? Double-declining-balance.</div>
+  </section>
+
+  <!-- 39 -->
+  <section class="slide">
+    <h2>Practice — choosing a method</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 9</span>A printing press runs 3,000 hours in a busy year and only 500 hours in a slow year, depending on orders. Which depreciation method best matches its expense to its use?</p>
+      <ul class="choices">
+        <li><b>A.</b> Straight-line</li>
+        <li class="correct"><b>B.</b> Units-of-production</li>
+        <li><b>C.</b> Double-declining-balance</li>
+        <li><b>D.</b> No depreciation until the press wears out</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Its wear depends on how much it runs, and the hours vary a lot from year to year: units-of-production makes depreciation a function of use. Straight-line charges the same amount in a busy and a slow year, and DDB front-loads the expense regardless of use.</p>
+        <p class="look">In the textbook: Chapter 9 · Section 9 — Comparing Depreciation Methods.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 40 -->
+  <section class="slide section">
+    <p class="kicker">Part 3</p>
+    <h2>Partial years, new estimates and reporting</h2>
+    <p class="sub">Assets are bought mid-year, estimates change, and the balance sheet shows book value.</p>
+    <ul>
+      <li>Partial-year depreciation</li>
+      <li>Changing depreciation estimates</li>
+      <li>Reporting PP&amp;E on the balance sheet</li>
+      <li>The asset turnover ratio</li>
+      <li>Practice 10–12</li>
+    </ul>
+  </section>
+
+  <!-- 41: build - the proration, then the entry -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Partial years</p>
+    <h2>Partial-year depreciation — back to the truck</h2>
+    <p class="sub">Truck: cost $43,500, residual $1,500, 5 years, straight-line. Suppose it was placed in service on July 1, 2027, not January 1</p>
+    <div class="cols w46">
+      <div>
+        <p>Companies buy assets at any point in the year. Depreciation is then prorated for the part of the year the asset was actually in service.</p>
+        <div class="box key"><span class="lbl">Modified half-month convention</span>
+          <ul>
+            <li>Bought <b>on or before the 15th</b>: record depreciation for that <b>entire month</b>.</li>
+            <li>Bought <b>after the 15th</b>: <b>skip</b> that month and begin the following month.</li>
+          </ul>
+        </div>
+        <div class="box emph"><span class="lbl">Think about it</span>This applies to disposals too: record depreciation only up to the date of disposal, not for the entire year.</div>
+      </div>
+      <div>
+        <table class="sm compact">
+          <caption>2027 depreciation</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Full annual depreciation: (43,500 − 1,500) ÷ 5</td><td class="n">8,400</td></tr>
+            <tr class="frag" data-step="2"><td>Months in service in 2027: July through December</td><td class="n">6</td></tr>
+            <tr class="strong frag" data-step="3"><td>2027 depreciation: 8,400 × 6/12</td><td class="n sum dbl">4,200</td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Journal entry</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="4"><td>Dec 31, 2027</td><td>Depreciation Expense—Truck</td><td class="n">4,200</td><td class="n"></td></tr>
+            <tr class="frag" data-step="5"><td></td><td class="ind">Accumulated Depreciation—Truck</td><td class="n"></td><td class="n">4,200</td></tr>
+            <tr class="ex frag" data-step="5"><td></td><td>To record six months of straight-line depreciation on truck.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 42 -->
+  <section class="slide">
+    <h2>Practice — bought after the 15th</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 10</span>Noah's Moving began by issuing common stock for $90,000 cash. On September 20, 2026, it bought a truck for $50,000 cash: residual value $5,000, useful life 5 years, straight-line, modified half-month convention, year end December 31. What is the depreciation for 2026?</p>
+      <ul class="choices">
+        <li><b>A.</b> $3,000</li>
+        <li class="correct"><b>B.</b> $2,250</li>
+        <li><b>C.</b> $2,500</li>
+        <li><b>D.</b> $9,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Annual: (50,000 − 5,000) ÷ 5 = 9,000. Bought after the 15th, so September is skipped: October–December = 3 months. 9,000 × 3/12 = 2,250. A counts September; C ignores the residual value; D is a full year.</p>
+        <p class="look">In the textbook: Chapter 9 · Section 10 — Partial-Year Depreciation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 43: build - book value, then the revised amount -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Changing estimates</p>
+    <h2>Back to the truck — changing an estimate</h2>
+    <p class="sub">Truck: cost $43,500, residual $1,500, straight-line $8,400 a year for two full years. At the start of 2029, Quillstone expects four more years (6 in total); residual still $1,500</p>
+    <p>Useful life and residual value are estimates. When they are revised, the company does <b>not</b> go back and restate prior years. It recalculates depreciation for the <b>current and future years</b>.</p>
+    <div class="formula sm">Revised depreciation = <span class="frac"><span>Remaining book value − New residual value</span><span class="sr-only"> divided by </span><span>New remaining useful life</span></span></div>
+    <table class="sm compact">
+      <caption>The truck's revised depreciation, from 2029</caption>
+      <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+      <tbody>
+        <tr class="frag" data-step="1"><td>Accumulated depreciation after two years: 8,400 × 2</td><td class="n">16,800</td></tr>
+        <tr class="frag" data-step="2"><td>Remaining book value: 43,500 − 16,800</td><td class="n">26,700</td></tr>
+        <tr class="strong frag" data-step="3"><td>Revised depreciation: (26,700 − 1,500) ÷ 4 remaining years</td><td class="n sum dbl">6,300 a year</td></tr>
+      </tbody>
+    </table>
+    <p class="result frag" data-step="4">From 2029 on, $6,300 a year; the two years at $8,400 are not corrected. By the end of 2032: 16,800 + 4 × 6,300 = 42,000, and book value is 1,500.</p>
+  </section>
+
+  <!-- 44 -->
+  <section class="slide">
+    <h2>Practice — a new estimate</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 11</span>Zoe's Food Truck began on January 1, 2026, by issuing common stock for $70,000 cash, and that day bought a truck for $31,000 cash: residual value $1,000, useful life 6 years, straight-line ($5,000 a year). At the start of 2028, Zoe expects the truck to last 3 more years, with a residual value of $3,000. What is the depreciation for 2028?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>$6,000.</b> After two years: accumulated depreciation 5,000 × 2 = 10,000; book value 31,000 − 10,000 = 21,000. Revised: (21,000 − 3,000) ÷ 3 = 6,000 a year for 2028–2030.</p>
+        <p>The $5,000 recorded in 2026 and in 2027 is not restated.</p>
+        <p class="look">In the textbook: Chapter 9 · Section 11 — Changing Depreciation Estimates.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 45 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Reporting</p>
+    <h2>Reporting PP&amp;E on the balance sheet</h2>
+    <p class="sub">Plant assets are reported at book value: cost minus accumulated depreciation</p>
+    <div class="cols">
+      <div>
+        <ol class="steps">
+          <li><b>Detailed presentation</b>: each asset category with its cost, less accumulated depreciation, at net book value.</li>
+          <li><b>Summary presentation</b>: one "Property, Plant, and Equipment, Net" amount, with the details in the notes to the financial statements.</li>
+        </ol>
+        <div class="box key"><span class="lbl">Key point</span><b>Land</b> is reported at its full historical cost with no accumulated depreciation. It is never depreciated, because it has an unlimited useful life.</div>
+      </div>
+      <div>
+        <table class="sm compact">
+          <caption>Balance Sheet (Partial) — PP&amp;E Section, detailed presentation</caption>
+          <thead><tr><th scope="col">Property, Plant, and Equipment</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Land</td><td class="n">35,000</td></tr>
+            <tr><td>Building</td><td class="n">84,000</td></tr>
+            <tr><td class="ind">Less: Accumulated Depreciation</td><td class="n">(350)</td></tr>
+            <tr><td class="ind">Building, net</td><td class="n sum">83,650</td></tr>
+            <tr><td>Furniture</td><td class="n">27,000</td></tr>
+            <tr><td class="ind">Less: Accumulated Depreciation</td><td class="n">(450)</td></tr>
+            <tr><td class="ind">Furniture, net</td><td class="n sum">26,550</td></tr>
+            <tr class="strong"><td>Property, Plant, and Equipment, Net</td><td class="n sum dbl">145,200</td></tr>
+          </tbody>
+        </table>
+        <p class="note">35,000 + 83,650 + 26,550 = 145,200. A summary presentation would show only the last line.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 46 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Asset turnover</p>
+    <h2>The asset turnover ratio</h2>
+    <p class="sub">How efficiently a company uses its total assets to generate sales revenue</p>
+    <div class="formula">Asset turnover ratio = <span class="frac"><span>Net sales revenue</span><span class="sr-only"> divided by </span><span>Average total assets</span></span></div>
+    <div class="formula sm">Average total assets = <span class="frac"><span>Beginning total assets + Ending total assets</span><span class="sr-only"> divided by </span><span>2</span></span></div>
+    <p>A <b>higher</b> ratio means the company generates more sales per dollar of assets invested: a sign of greater efficiency.</p>
+    <div class="box emph"><span class="lbl">Think about it</span>Why <b>average</b> total assets instead of ending assets? The balance sheet is a snapshot at one point in time, while net sales revenue covers the <em>entire</em> year. Averaging the beginning and ending balances approximates the assets available throughout the year, which makes the comparison fair.</div>
+  </section>
+
+  <!-- 47: build - average, ratio, comparison -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Asset turnover</p>
+    <h2>Tolliver's Corporation — its asset turnover</h2>
+    <p class="sub">From the annual report (amounts in millions): net sales revenue $19,740; total assets $14,500 at the beginning of the year and $13,700 at the end</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Tolliver's asset turnover (in millions)</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Result</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Average total assets: (14,500 + 13,700) ÷ 2</td><td class="n">14,100</td></tr>
+          <tr class="strong frag" data-step="2"><td>Asset turnover: 19,740 ÷ 14,100</td><td class="n sum dbl">1.40 times</td></tr>
+          <tr class="frag" data-step="3"><td>Industry average</td><td class="n">1.8 times</td></tr>
+        </tbody>
+      </table>
+      <div class="formula sm frag" data-step="2"><span class="frac"><span>19,740</span><span class="sr-only"> divided by </span><span>14,100</span></span> = 1.40</div>
+    </div>
+    <p class="result frag" data-step="3">Tolliver's generated $1.40 in net sales for every $1.00 of assets. Against an industry average of 1.8, it is below average and should look for ways to increase net sales or decrease its asset base.</p>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 9 · Section 13 — The Asset Turnover Ratio</div>
+  </section>
+
+  <!-- 48 -->
+  <section class="slide">
+    <h2>Practice — asset turnover</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 12</span>For 2026, Ella's Fitness Studio reports net sales revenue of $450,000. Its total assets were $280,000 at the beginning of 2026 and $320,000 at the end. What is its asset turnover ratio?</p>
+      <ul class="choices">
+        <li><b>A.</b> 1.41 times</li>
+        <li class="correct"><b>B.</b> 1.50 times</li>
+        <li><b>C.</b> 1.61 times</li>
+        <li><b>D.</b> 0.67 times</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Average total assets (280,000 + 320,000) ÷ 2 = 300,000; 450,000 ÷ 300,000 = 1.50: $1.50 of sales for every $1.00 of assets. A uses ending assets, C beginning assets, and D turns the ratio upside down.</p>
+        <p class="look">In the textbook: Chapter 9 · Section 13 — The Asset Turnover Ratio.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 49 -->
+  <section class="slide section">
+    <p class="kicker">Part 4</p>
+    <h2>Disposal: taking a plant asset off the books</h2>
+    <p class="sub">Update depreciation, remove the asset and its accumulated depreciation, and recognize any gain or loss.</p>
+    <ul>
+      <li>Three steps, and a plug for the gain or loss</li>
+      <li>The truck sold at a gain, and at a loss</li>
+      <li>A sale during the year</li>
+      <li>Practice 13–14, then a mixed review</li>
+    </ul>
+  </section>
+
+  <!-- 50 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Disposal</p>
+    <h2>Disposing of a plant asset</h2>
+    <p class="sub">Selling it, discarding it or trading it in: the asset must be removed from the books</p>
+    <div class="cols">
+      <div>
+        <ol class="steps">
+          <li><b>Update depreciation</b> through the date of disposal, so the book value is current.</li>
+          <li><b>Record the disposal</b>: remove both the asset's cost and its accumulated depreciation.</li>
+          <li><b>Recognize any gain or loss</b>: the difference between the cash received and the book value at disposal.</li>
+        </ol>
+        <div class="box key"><span class="lbl">Gain or loss?</span>Cash received <b>&gt;</b> book value → Gain on Disposal (credit).<br>Cash received <b>&lt;</b> book value → Loss on Disposal (debit).<br>Cash received <b>=</b> book value → no gain or loss.</div>
+      </div>
+      <div>
+        <table class="sm compact">
+          <caption>The disposal entry, line by line</caption>
+          <thead><tr><th scope="col">Line</th><th scope="col">Side</th><th scope="col">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Cash</td><td><span class="dc dr">Debit</span></td><td>The amount received</td></tr>
+            <tr><td>Accumulated Depreciation</td><td><span class="dc dr">Debit</span></td><td>Total depreciation recorded over the life (removes the contra account)</td></tr>
+            <tr><td>Loss on Disposal, if any</td><td><span class="dc dr">Debit</span></td><td>Plug to balance</td></tr>
+            <tr><td>The asset account</td><td><span class="dc cr">Credit</span></td><td>Its original historical cost (removes the asset)</td></tr>
+            <tr><td>Gain on Disposal, if any</td><td><span class="dc cr">Credit</span></td><td>Plug to balance</td></tr>
+          </tbody>
+        </table>
+        <p class="note">A gain or loss on disposal is reported on the income statement.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 51: build - book value and gain, then the entry row by row, then debits = credits as blocks -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Disposal</p>
+    <h2>Back to the truck — sold at a gain</h2>
+    <p class="sub">Quillstone sells the truck after 4 years for $12,400 cash. Accumulated depreciation: 4 × $8,400 = $33,600 (straight-line)</p>
+    <div class="cols w46">
+      <table class="sm compact">
+        <caption>Gain on disposal</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Book value: 43,500 − 33,600</td><td class="n">9,900</td></tr>
+          <tr class="frag" data-step="2"><td>Cash received</td><td class="n">12,400</td></tr>
+          <tr class="strong frag" data-step="3"><td>Gain: 12,400 − 9,900</td><td class="n sum dbl">2,500</td></tr>
+        </tbody>
+      </table>
+      <table class="je compact">
+        <caption>Journal entry</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="4"><td>Dec 31, 2030</td><td>Cash</td><td class="n">12,400</td><td class="n"></td></tr>
+          <tr class="frag" data-step="5"><td></td><td>Accumulated Depreciation—Truck</td><td class="n">33,600</td><td class="n"></td></tr>
+          <tr class="frag" data-step="6"><td></td><td class="ind">Truck</td><td class="n"></td><td class="n">43,500</td></tr>
+          <tr class="frag" data-step="7"><td></td><td class="ind">Gain on Disposal</td><td class="n"></td><td class="n">2,500</td></tr>
+          <tr class="ex frag" data-step="7"><td></td><td>To record sale of truck at a gain.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="eqn sm frag" data-step="8">
+      <div class="eb"><span class="eh">Total debits</span><span class="ed"><span>Cash</span><span>12,400</span></span><span class="ed"><span>Accumulated Depreciation</span><span>33,600</span></span><span class="et">46,000</span></div>
+      <span class="eop">=</span>
+      <div class="eb e"><span class="eh">Total credits</span><span class="ed"><span>Truck</span><span>43,500</span></span><span class="ed"><span>Gain on Disposal</span><span>2,500</span></span><span class="et">46,000</span></div>
+    </div>
+    <p class="note frag" data-step="8">Truck and Accumulated Depreciation—Truck are both back to zero. Four full years of depreciation (2027–2030) were already recorded, so step 1 has nothing to add.</p>
+  </section>
+
+  <!-- 52: build - the same truck sold at a loss -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Disposal</p>
+    <h2>The same truck sold at a loss</h2>
+    <p class="sub">Suppose instead the truck was sold after 4 years for only $7,800 cash. Accumulated depreciation is still $33,600</p>
+    <div class="cols w46">
+      <table class="sm compact">
+        <caption>Loss on disposal</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Book value: 43,500 − 33,600</td><td class="n">9,900</td></tr>
+          <tr class="frag" data-step="2"><td>Cash received</td><td class="n">7,800</td></tr>
+          <tr class="strong frag" data-step="3"><td>Loss: 9,900 − 7,800</td><td class="n sum dbl">2,100</td></tr>
+        </tbody>
+      </table>
+      <table class="je compact">
+        <caption>Journal entry</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="4"><td>Dec 31, 2030</td><td>Cash</td><td class="n">7,800</td><td class="n"></td></tr>
+          <tr class="frag" data-step="5"><td></td><td>Accumulated Depreciation—Truck</td><td class="n">33,600</td><td class="n"></td></tr>
+          <tr class="frag" data-step="6"><td></td><td>Loss on Disposal</td><td class="n">2,100</td><td class="n"></td></tr>
+          <tr class="frag" data-step="7"><td></td><td class="ind">Truck</td><td class="n"></td><td class="n">43,500</td></tr>
+          <tr class="ex frag" data-step="7"><td></td><td>To record sale of truck at a loss.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="eqn sm frag" data-step="8">
+      <div class="eb"><span class="eh">Total debits</span><span class="ed"><span>Cash</span><span>7,800</span></span><span class="ed"><span>Accumulated Depreciation</span><span>33,600</span></span><span class="ed"><span>Loss on Disposal</span><span>2,100</span></span><span class="et">43,500</span></div>
+      <span class="eop">=</span>
+      <div class="eb e"><span class="eh">Total credits</span><span class="ed"><span>Truck</span><span>43,500</span></span><span class="et">43,500</span></div>
+    </div>
+    <p class="note frag" data-step="8">The loss is a debit, so it is listed with the debits, before the credit to Truck.</p>
+  </section>
+
+  <!-- 53: build - step 1 (update depreciation), then the sale -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Disposal · Added example</p>
+    <h2>Back to Leo's Print Shop — a sale during the year</h2>
+    <p class="sub">Press: cost $26,800, in use from Jan 5, 2026; straight-line, residual $2,800, 6 years = $4,000 a year. Sold on Mar 31, 2029 for $13,000 cash</p>
+    <div class="cols w46">
+      <table class="sm compact">
+        <caption>Book value on the date of sale</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Accumulated depreciation, Dec 31, 2028: 4,000 × 3 years</td><td class="n">12,000</td></tr>
+          <tr class="frag" data-step="2"><td>Step 1, update: Jan–Mar 2029, 4,000 × 3/12</td><td class="n">1,000</td></tr>
+          <tr class="frag" data-step="4"><td>Accumulated depreciation at the sale</td><td class="n sum">13,000</td></tr>
+          <tr class="frag" data-step="4"><td>Book value: 26,800 − 13,000</td><td class="n">13,800</td></tr>
+          <tr class="strong frag" data-step="5"><td>Loss: 13,800 − 13,000 cash</td><td class="n sum dbl">800</td></tr>
+        </tbody>
+      </table>
+      <table class="je compact">
+        <caption>Journal entries, March 31, 2029</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="2"><td>Mar 31, 2029</td><td>Depreciation Expense—Equipment</td><td class="n">1,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td></td><td class="ind">Accumulated Depreciation—Equipment</td><td class="n"></td><td class="n">1,000</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="6"><td>Mar 31, 2029</td><td>Cash</td><td class="n">13,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="7"><td></td><td>Accumulated Depreciation—Equipment</td><td class="n">13,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="8"><td></td><td>Loss on Disposal</td><td class="n">800</td><td class="n"></td></tr>
+          <tr class="frag" data-step="9"><td></td><td class="ind">Equipment</td><td class="n"></td><td class="n">26,800</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="result frag" data-step="10">Debits 13,000 + 13,000 + 800 = 26,800 = credit. Skip step 1 and the book value would be stale (14,800) and the loss 1,800: the 1,000 of 2029 depreciation would hide inside the loss.</p>
+  </section>
+
+  <!-- 54 -->
+  <section class="slide">
+    <h2>Practice — write the disposal entry</h2>
+    <p class="sub">Write the entry first, then open the answer</p>
+    <div class="qbox" data-min="3">
+      <p><span class="qn">Practice 13</span>Ruby's Catering began on January 1, 2026, by issuing common stock for $30,000 cash, and that day bought a van for $24,000 cash: residual value $4,000, useful life 5 years, straight-line. On December 31, 2028, after recording 2028 depreciation, it sold the van for $10,000 cash. Write the entry for the sale.</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <table class="je compact">
+          <caption>December 31, 2028 — sale of the van</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Dec 31, 2028</td><td>Cash</td><td class="n">10,000</td><td class="n"></td></tr>
+            <tr><td></td><td>Accumulated Depreciation—Van</td><td class="n">12,000</td><td class="n"></td></tr>
+            <tr><td></td><td>Loss on Disposal</td><td class="n">2,000</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Van</td><td class="n"></td><td class="n">24,000</td></tr>
+          </tbody>
+        </table>
+        <p>(24,000 − 4,000) ÷ 5 = 4,000 a year; three years (2026–2028) = 12,000. Book value 24,000 − 12,000 = 12,000; cash 10,000 is less, so a loss of 2,000. Debits 24,000 = credit 24,000.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 55 -->
+  <section class="slide">
+    <h2>Practice — discarding an asset</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 14</span>Iris's Flower Shop began in 2026 by issuing common stock for $25,000 cash and bought a flower cooler for $5,000 cash. At the end of 2029, after that year's depreciation, Accumulated Depreciation on the cooler is $4,600, and Iris throws the cooler away. No cash is received. Which entry records the disposal?</p>
+      <ul class="choices">
+        <li><b>A.</b> <span class="dc dr">Dr</span> Loss on Disposal 400 · <span class="dc cr">Cr</span> Equipment 400</li>
+        <li class="correct"><b>B.</b> <span class="dc dr">Dr</span> Accumulated Depreciation 4,600, Loss on Disposal 400 · <span class="dc cr">Cr</span> Equipment 5,000</li>
+        <li><b>C.</b> <span class="dc dr">Dr</span> Accumulated Depreciation 4,600 · <span class="dc cr">Cr</span> Equipment 4,600</li>
+        <li><b>D.</b> <span class="dc dr">Dr</span> Equipment 5,000 · <span class="dc cr">Cr</span> Accumulated Depreciation 4,600, Gain on Disposal 400</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Remove both the cost (5,000) and the accumulated depreciation (4,600). Book value is 400 and the cash received is 0, so the loss is 400. A and C leave part of the asset on the books; D adds to the asset instead of removing it.</p>
+        <p class="look">In the textbook: Chapter 9 · Section 14 — Disposal of Plant Assets.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 56 -->
+  <section class="slide">
+    <h2>Review — one truck, three book values</h2>
+    <p class="sub">Mixed review: answer first, then open the answer</p>
+    <div class="qbox" data-min="3">
+      <p><span class="qn">Practice 15</span>Back to the Quillstone truck: cost $43,500, residual value $1,500, 5-year life, 140,000 miles in total; driven 28,000 miles in 2027 and 45,000 miles in 2028. Which method leaves the <b>lowest</b> book value on December 31, 2028, and what is it?</p>
+      <ul class="choices">
+        <li><b>A.</b> Straight-line, $26,700</li>
+        <li><b>B.</b> Units-of-production, $21,600</li>
+        <li class="correct"><b>C.</b> Double-declining-balance, $15,660</li>
+        <li><b>D.</b> All three give the same book value, because total depreciation is the same</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Straight-line: 43,500 − 2 × 8,400 = 26,700. Units-of-production: 73,000 miles × $0.30 = 21,900, so 43,500 − 21,900 = 21,600. DDB: 43,500 − (17,400 + 10,440) = 15,660. The totals over the whole life are equal (D), but the timing is not.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 57 -->
+  <section class="slide">
+    <h2>Review — what depreciation is</h2>
+    <p class="sub">Mixed review: answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 16</span>Which statement about depreciation is <b>true</b>?</p>
+      <ul class="choices">
+        <li><b>A.</b> Book value shows what the asset could be sold for today.</li>
+        <li><b>B.</b> Recording depreciation sets cash aside to replace the asset.</li>
+        <li><b>C.</b> Under double-declining-balance, residual value is subtracted from cost before the rate is applied.</li>
+        <li class="correct"><b>D.</b> Straight-line, units-of-production and double-declining-balance record the same total depreciation over the asset's life.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>D.</b> All three record the depreciable cost in total; only the timing differs. Depreciation is allocation, not valuation (A), has nothing to do with cash (B), and DDB ignores residual value in the formula, using it only as the floor (C).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 58 -->
+  <section class="slide">
+    <h2>Wrap-up</h2>
+    <p class="sub">Six things to take away from Chapter 9</p>
+    <ol class="steps">
+      <li><b>PP&amp;E</b> is long-term, tangible and used in operations. Its cost is the purchase price plus every amount to get it ready for its intended use. <b>Land</b> is never depreciated; land improvements are.</li>
+      <li>A <b>lump-sum purchase</b> splits the price paid by relative market values. <b>Capital expenditures</b> are debited to the asset; <b>revenue expenditures</b> are expensed.</li>
+      <li>Depreciation <b>allocates</b> cost; it does not value the asset. Depreciable cost = cost − residual value; book value = cost − accumulated depreciation; the residual value is the floor.</li>
+      <li><b>Straight-line</b>: equal each year. <b>Units-of-production</b>: follows use. <b>DDB</b>: book value × 2/life, then check the final year for the plug. All three give the same total.</li>
+      <li><b>Partial years</b> are prorated by months in service. A <b>change in estimate</b> affects only the current and future years.</li>
+      <li><b>Asset turnover</b> = net sales ÷ average total assets. At <b>disposal</b>: update depreciation, remove the cost and the accumulated depreciation, and record any gain or loss.</li>
+    </ol>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 9 · Chapter Summary and Key Terms</div>
+  </section>
+
+</div>
+<script src="_assets/deck.js"></script>
+</body>
+</html>

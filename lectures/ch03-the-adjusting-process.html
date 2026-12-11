@@ -1,0 +1,1585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCT 2101 Chapter 3 — The Adjusting Process</title>
+<meta name="description" content="Accrual vs. cash basis, revenue recognition and matching, deferrals and accruals, depreciation, and the adjusted trial balance.">
+<link rel="stylesheet" href="_assets/deck.css">
+</head>
+<body data-tag="ACCT 2101 · Chapter 3">
+<!-- ACCT 2101 Chapter 3 lecture deck (video/acct2101/textbook_v2/LECTURES_BRIEF.md). Source: ACCT2101_v2/ch03.html.
+     Running example Quillstone Learning, December 2026 (first month; continues in Chapter 4). Page facts: Dec 1 stock 24,000;
+     Dec 1 insurance 1,650 for six months; Dec 1 advance 750 for six months; Dec 1 prepaid rent 5,100 for three months;
+     Dec 1 building 84,000 for a five-year 3% note; Dec 2 furniture 27,000 on account (5 yr, $0 salvage); Dec 15 salaries 2,200;
+     Dec 15 hired at 2,800 a month from Dec 16, due Jan 15. The other December transactions come from
+     video/acct2101/textbook_v2/chains/service_chain.md D9 (the chain behind ch04's numbers; not printed on any page):
+     Dec 3 supplies 1,300 on account (count 800); Dec 10 services for cash 10,000; Dec 12 services on account 6,200;
+     Dec 22 collected 3,800; Dec 26 paid 5,000 on account; Dec 28 utilities 240; Dec 30 dividends 6,000.
+     Cash 24,000 - 1,650 + 750 - 5,100 + 10,000 - 2,200 + 3,800 - 5,000 - 240 - 6,000 = 18,360 (never negative).
+     Unadjusted TB 148,250 = 148,250. Adjustments (a) rent 1,700 (b) insurance 275 (c) advance 125 (d) supplies 500
+     (e) furniture 450 (f) building 350 (g) accrued revenue 1,400 (h) salaries 2,200 (i) interest 210 = 7,210.
+     Adjusted TB 152,860 = 152,860 (= ch04: revenue 17,725, expenses 8,125, NI 9,600). 152,860 - 148,250 = 4,610 = e+f+g+h+i. -->
+<div id="stage">
+
+  <!-- 1 -->
+  <section class="slide cover">
+    <div class="c-text">
+      <p class="kicker">ACCT 2101 · Principles of Accounting I</p>
+      <h1>The Adjusting <span class="soft">Process</span></h1>
+      <p class="c-sub">Chapter 3 — deferrals, accruals and the adjusted trial balance: bringing the accounts up to date before the statements</p>
+    </div>
+    <div class="c-who">
+      <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+      <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <h2>Today</h2>
+    <p class="sub">What you will be able to do at the end of this chapter</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li>Differentiate between <b>cash-basis</b> and <b>accrual-basis</b> accounting.</li>
+        <li>Define and apply the <b>time period concept</b>, the <b>revenue recognition principle</b> and the <b>matching principle</b>.</li>
+        <li>Explain the purpose of <b>adjusting entries</b> and journalize them for <b>deferrals</b> and <b>accruals</b>.</li>
+        <li>Explain the purpose of and prepare an <b>adjusted trial balance</b>.</li>
+        <li>Identify the <b>impact</b> of adjusting entries on the financial statements.</li>
+      </ol>
+      <div class="box key"><span class="lbl">From Chapter 2</span>The trial balance you prepared in Chapter 2 is technically an <b>unadjusted trial balance</b>: it is prepared <em>before</em> any end-of-period adjustments. This chapter adds the adjustments that turn it into an <b>adjusted trial balance</b>, the basis for accurate financial statements.</div>
+    </div>
+    <ol class="flow">
+      <li><b>Unadjusted trial balance</b>From Chapter 2</li>
+      <li class="navy"><b>Adjusting entries</b>This chapter</li>
+      <li><b>Adjusted trial balance</b>Debits still = credits</li>
+      <li><b>Financial statements</b>Prepared from it</li>
+    </ol>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide section">
+    <p class="kicker">Part 1</p>
+    <h2>Accrual accounting and its principles</h2>
+    <p class="sub">When is revenue recorded, and when is an expense recorded? Not simply when the cash moves.</p>
+    <ul>
+      <li>Accrual basis vs. cash basis</li>
+      <li>The time period concept and the matching principle</li>
+      <li>The five-step revenue recognition process</li>
+      <li>Practice 1–4</li>
+    </ul>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Accrual vs. cash basis</p>
+    <h2>Accrual-basis vs. cash-basis accounting</h2>
+    <p class="sub">To understand why adjustments are needed, first compare the two methods</p>
+    <table class="sm">
+      <caption>Two methods of recognizing revenues and expenses</caption>
+      <thead><tr><th scope="col">Question</th><th scope="col">Accrual-basis accounting</th><th scope="col">Cash-basis accounting</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Revenue is recognized</th><td>when <b>a performance obligation is satisfied</b></td><td>when <b>cash is received</b></td></tr>
+        <tr><th scope="row">Expenses are recognized</th><td>when <b>incurred</b></td><td>when <b>cash is paid</b></td></tr>
+        <tr><th scope="row">GAAP</th><td><b>Required by GAAP</b> for all public companies</td><td>Not allowed under GAAP</td></tr>
+        <tr><th scope="row">Use</th><td>Provides a more accurate picture of a company's financial performance</td><td>Simpler method; used by some small private businesses</td></tr>
+      </tbody>
+    </table>
+    <p>Under accrual-basis accounting, the actual timing of cash flows does <em>not</em> dictate when revenues or expenses are recognized. Cash-basis accounting is simpler and may be used by small private companies, such as sole proprietorships or local retailers, but it does not conform to GAAP.</p>
+    <div class="box key"><span class="lbl">Key point</span>This course teaches GAAP-compliant financial accounting, so you must thoroughly understand and apply the <b>accrual</b> method.</div>
+  </section>
+
+  <!-- 5: build - the months fill in, then the equal totals -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Quillstone Learning</p>
+    <h2>Quillstone Learning — one payment, one receipt, two methods</h2>
+    <p class="sub">Dec 1, 2026: pays $1,650 for six months of insurance and receives $750 for six months of services</p>
+    <p>Quillstone Learning, an e-learning company and the running example of this chapter and the next, begins operations on <b>December 1, 2026</b>, by issuing 24,000 shares of $1 par common stock for $24,000 cash; every other account starts at zero.</p>
+    <table class="sm compact">
+      <caption>Quillstone Learning — expense and revenue recognized each month, December 2026 – May 2027</caption>
+      <thead>
+        <tr><th scope="col" rowspan="2">Month</th><th scope="colgroup" colspan="2" class="n">Insurance expense</th><th scope="colgroup" colspan="2" class="n">Service revenue</th></tr>
+        <tr><th scope="col" class="n">Cash basis</th><th scope="col" class="n">Accrual basis</th><th scope="col" class="n">Cash basis</th><th scope="col" class="n">Accrual basis</th></tr>
+      </thead>
+      <tbody>
+        <tr class="frag" data-step="1"><td>December 2026</td><td class="n">1,650</td><td class="n">275</td><td class="n">750</td><td class="n">125</td></tr>
+        <tr class="frag" data-step="2"><td>January 2027</td><td class="n">0</td><td class="n">275</td><td class="n">0</td><td class="n">125</td></tr>
+        <tr class="frag" data-step="2"><td>February 2027</td><td class="n">0</td><td class="n">275</td><td class="n">0</td><td class="n">125</td></tr>
+        <tr class="frag" data-step="2"><td>March 2027</td><td class="n">0</td><td class="n">275</td><td class="n">0</td><td class="n">125</td></tr>
+        <tr class="frag" data-step="2"><td>April 2027</td><td class="n">0</td><td class="n">275</td><td class="n">0</td><td class="n">125</td></tr>
+        <tr class="frag" data-step="2"><td>May 2027</td><td class="n">0</td><td class="n">275</td><td class="n">0</td><td class="n">125</td></tr>
+        <tr class="strong frag" data-step="3"><td>Total, six months</td><td class="n sum dbl">1,650</td><td class="n sum dbl">1,650</td><td class="n sum dbl">750</td><td class="n sum dbl">750</td></tr>
+      </tbody>
+    </table>
+    <p class="result frag" data-step="3">Over six months the totals are identical (6 × 275 = 1,650; 6 × 125 = 750); only the timing differs. Statements are prepared for each period: that is why the time period concept exists, and why GAAP requires accrual-basis accounting.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Key principles</p>
+    <h2>Two principles about timing</h2>
+    <p class="sub">The reporting period decides how much revenue and expense belongs in it</p>
+    <div class="cols">
+      <div>
+        <h3>The time period concept</h3>
+        <p>The <span class="term">time period concept</span> (also called the <em>periodicity assumption</em>) assumes that the life of a business can be divided into specific time periods, such as months, quarters or years, and that meaningful financial statements can be prepared for each period.</p>
+        <p>Without it, there would be virtually no need to differentiate between cash-basis and accrual-basis accounting. Knowing your reporting period tells you how much revenue and expense to record within that window.</p>
+        <div class="box term"><span class="lbl">Term</span><b>Fiscal year</b>: any 12 consecutive months chosen as the accounting year; it may or may not coincide with the calendar year.</div>
+      </div>
+      <div>
+        <h3>The matching principle</h3>
+        <p>The <span class="term">matching principle</span> (expense recognition principle) says expenses must be matched to the accounting period in which they helped generate revenue.</p>
+        <p>"Matching" does <b>not</b> mean matching exact dollar amounts of revenues and expenses to each other. It means matching the <em>timing</em>: record an expense in the same period that it contributed to generating revenue.</p>
+        <div class="box key"><span class="lbl">The goal</span>An accurate net income or net loss for each reporting period.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Key principles</p>
+    <h2>The revenue recognition principle (ASC 606)</h2>
+    <p class="sub">Since 2018, GAAP has followed ASC 606, a five-step process for recognizing revenue</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li><b>Identify the contract</b> with the customer: a formal agreement creating enforceable rights and obligations.</li>
+        <li><b>Identify the performance obligations</b> in the contract: what specific goods or services must be delivered.</li>
+        <li><b>Determine the transaction price</b>: the amount the company expects to receive.</li>
+        <li><b>Allocate the transaction price</b> to each performance obligation.</li>
+        <li><b>Recognize revenue</b> when (or as) each performance obligation is satisfied.</li>
+      </ol>
+      <div>
+        <div class="box emph"><span class="lbl">Before ASC 606</span>The rule was simply "recognize revenue when earned." Now the process is more structured, but highly logical.</div>
+        <div class="box key"><span class="lbl">Key point</span>Step 5 is the accrual-basis rule from the last slides: revenue follows the satisfied performance obligation, not the cash.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8: build - the allocation, one step at a time -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Key principles</p>
+    <h2>Step 4 — allocating a bundled price</h2>
+    <p class="sub">Service A (standalone selling price $270) and Service B ($90) are bundled for a lump-sum price of $240. Only Service A has been delivered</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Revenue to recognize when only Service A is satisfied</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Total standalone selling price: 270 + 90</td><td class="n">$360</td></tr>
+          <tr class="frag" data-step="2"><td>Service A's share: 270 ÷ 360</td><td class="n">75%</td></tr>
+          <tr class="strong frag" data-step="3"><td>Revenue for Service A: 75% × 240</td><td class="n sum dbl">$180</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="formula sm">Revenue for A = <span class="frac"><span>270</span><span class="sr-only"> divided by </span><span>270 + 90</span></span> × 240</div>
+        <p class="note">Each service's share of the contract price follows its standalone selling price.</p>
+        <div class="box warn"><span class="lbl">Watch out</span>Do not recognize $270, Service A's standalone price. The contract price is $240, and it is shared by the two services in proportion to their standalone prices.</div>
+      </div>
+    </div>
+    <p class="result frag" data-step="4">Recognize $180 now. The other 25% × 240 = $60 belongs to Service B, which has not been delivered yet.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide">
+    <h2>Practice — cash basis or accrual basis?</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 1</span>Lina's Dance Studio began on September 1, 2026, by issuing common stock for $8,000 cash. The same day it received $1,200 for a 12-month class pass (September 2026 through August 2027). How much revenue does September show under the cash basis and under the accrual basis?</p>
+      <ul class="choices">
+        <li><b>A.</b> Cash basis $0; accrual basis $1,200</li>
+        <li class="correct"><b>B.</b> Cash basis $1,200; accrual basis $100</li>
+        <li><b>C.</b> Cash basis $100; accrual basis $1,200</li>
+        <li><b>D.</b> Cash basis $1,200; accrual basis $1,200</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> The cash basis records the whole $1,200 when the cash comes in. The accrual basis records only the classes provided in September: $1,200 ÷ 12 = $100. The other $1,100 is still owed to the customer as classes.</p>
+        <p class="look">In the textbook: Chapter 3 · Section 1 — Accrual-Basis Accounting vs. Cash-Basis Accounting.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <h2>Practice — a bundled contract</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 2</span>Marco's Web Design signs one contract for two services: building a website (standalone selling price $2,400) and one year of site updates (standalone selling price $600). The contract price for both is $2,700. The website is finished; no updates have been done yet. How much revenue does Marco recognize?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>$2,160.</b> Total standalone price 2,400 + 600 = 3,000. The website's share is 2,400 ÷ 3,000 = 80%, so revenue is 80% × 2,700 = 2,160, not 2,400. The other 20% × 2,700 = $540 is recognized as the updates are done.</p>
+        <p class="look">In the textbook: Chapter 3 · Section 2 — Key Accounting Principles.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide">
+    <h2>Practice — two quick ones</h2>
+    <p class="sub">True or false; open each answer on its own</p>
+    <div class="cols">
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 3</span>The matching principle means each dollar of revenue must be matched with an equal dollar of expense.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> Matching is about timing: record an expense in the period it helped generate revenue.</p></div>
+      </div>
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 4</span>A company's fiscal year must run from January 1 to December 31.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> A fiscal year is any 12 consecutive months; it may or may not match the calendar year.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12 -->
+  <section class="slide section">
+    <p class="kicker">Part 2</p>
+    <h2>Adjusting entries: why, the rules and the four types</h2>
+    <p class="sub">Some events never produce an invoice. Adjusting entries record them at the end of the period.</p>
+    <ul>
+      <li>Why the unadjusted trial balance is incomplete</li>
+      <li>Three rules every adjusting entry follows</li>
+      <li>Deferrals and accruals</li>
+      <li>Practice 5</li>
+    </ul>
+  </section>
+
+  <!-- 13 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Why adjust</p>
+    <h2>Why adjusting entries are needed</h2>
+    <p class="sub">Example: on October 1, 2026, a company buys a one-year insurance policy for $1,560</p>
+    <div class="cols w64">
+      <div>
+        <p>The unadjusted trial balance lists revenues and expenses, but these amounts are <em>incomplete</em>. Some events, such as the gradual expiration of insurance coverage or the earning of revenue over time, are not triggered by a visible daily transaction or an invoice.</p>
+        <p>On October 1 the company records a debit to Prepaid Insurance and a credit to Cash for $1,560. At that moment the whole amount is an asset: no coverage has been used yet. By December 31, three months of coverage are consumed ($1,560 ÷ 12 = $130 a month).</p>
+        <p class="note">Used by December 31: 3 months × $130 = $390</p>
+        <div class="chips"><span class="chip on">Oct</span><span class="chip on">Nov</span><span class="chip on">Dec</span></div>
+        <p class="note">Still to come: 9 months × $130 = $1,170</p>
+        <div class="chips"><span class="chip">Jan</span><span class="chip">Feb</span><span class="chip">Mar</span><span class="chip">Apr</span><span class="chip">May</span><span class="chip">Jun</span><span class="chip">Jul</span><span class="chip">Aug</span><span class="chip">Sep</span></div>
+      </div>
+      <div>
+        <figure class="illus sm">
+          <div class="img-ph" data-src="images/ch03/fig-3-1-hourglass-policy.webp"><b>Picture to come</b>An hourglass with sand partly run down, beside a closed folder with a shield on its cover.</div>
+          <figcaption>Coverage is used up as time passes, with no invoice.</figcaption>
+        </figure>
+        <div class="box key"><span class="lbl">The adjustment</span>December 31: debit Insurance Expense $390, credit Prepaid Insurance $390. Prepaid Insurance then shows $1,170, the remaining nine months.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The rules</p>
+    <h2>Three rules for adjusting entries</h2>
+    <p class="sub">Every adjusting entry shares three characteristics. Whenever you prepare one, double-check all three</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li><b>Timing.</b> Adjusting entries are recorded at the <em>end</em> of each accounting period, right before the financial statements are prepared.</li>
+        <li><b>Accounts involved.</b> Every adjusting entry includes exactly <b>one income statement account</b> (a revenue or an expense) and exactly <b>one balance sheet account</b> (an asset or a liability).</li>
+        <li><b>No Cash.</b> Adjusting entries <b>never</b> involve the Cash account. If your adjusting entry includes Cash, it is incorrect.</li>
+      </ol>
+      <div class="box key"><span class="lbl">Check: the insurance entry</span>December 31: end of the period, yes. Insurance Expense, an income statement account, yes. Prepaid Insurance, a balance sheet account (an asset), yes. No Cash, correct.</div>
+    </div>
+    <div class="box warn"><span class="lbl">Common error</span>Crediting Cash in an adjusting entry. The cash moved on another date (or will move later) and was recorded (or will be recorded) by a regular entry on that date.</div>
+  </section>
+
+  <!-- 15 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Four types</p>
+    <h2>Four types of adjusting entries</h2>
+    <p class="sub">Two categories, two subcategories each. Look at when the cash moves compared with when the revenue or expense is recognized</p>
+    <table class="sm compact">
+      <caption>Deferrals and accruals</caption>
+      <thead><tr><th scope="col">Category</th><th scope="col">Revenue</th><th scope="col">Expense</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Deferrals<br>cash first</th><td><b>Deferred revenue</b><br><span class="dc dr">Dr</span> Unearned Revenue · <span class="dc cr">Cr</span> Revenue</td><td><b>Deferred expense</b><br><span class="dc dr">Dr</span> Expense · <span class="dc cr">Cr</span> Asset (or contra-asset)</td></tr>
+        <tr><th scope="row">Accruals<br>recognize first</th><td><b>Accrued revenue</b><br><span class="dc dr">Dr</span> Accounts Receivable · <span class="dc cr">Cr</span> Revenue</td><td><b>Accrued expense</b><br><span class="dc dr">Dr</span> Expense · <span class="dc cr">Cr</span> Payable</td></tr>
+      </tbody>
+    </table>
+    <h3>Deferrals: cash first, recognize later</h3>
+    <ol class="flow">
+      <li><b>Cash moves</b>Received or paid first</li>
+      <li><b>Time passes</b>The service is provided or used</li>
+      <li class="navy"><b>Adjusting entry</b>Recognize the revenue or expense</li>
+    </ol>
+    <h3>Accruals: recognize first, cash later</h3>
+    <ol class="flow">
+      <li><b>Service provided or used</b>No cash yet</li>
+      <li class="navy"><b>Adjusting entry</b>Recognize the revenue or expense</li>
+      <li><b>Cash moves</b>Received or paid later</li>
+    </ol>
+  </section>
+
+  <!-- 16 -->
+  <section class="slide">
+    <h2>Practice — which type?</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 5</span>On December 31, 2026, which situation calls for an <b>accrued expense</b> adjustment?</p>
+      <ul class="choices">
+        <li><b>A.</b> A customer paid in November for three months of lessons that start in December.</li>
+        <li class="correct"><b>B.</b> Employees worked December 28–31; they will be paid on January 4, 2027.</li>
+        <li><b>C.</b> A one-year insurance policy was paid for on October 1.</li>
+        <li><b>D.</b> Services were performed in December; the customer will be billed in January.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> The wages are incurred in December and paid later: an accrued expense (debit Salaries Expense, credit Salaries Payable). A is a deferred revenue, C a deferred expense, and D an accrued revenue.</p>
+        <p class="look">In the textbook: Chapter 3 · Section 4 — Categories of Adjusting Entries.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 17 -->
+  <section class="slide section">
+    <p class="kicker">Part 3</p>
+    <h2>Deferrals</h2>
+    <p class="sub">The cash moved first. At the end of the period, the adjusting entry recognizes the part earned or used.</p>
+    <ul>
+      <li>Deferred revenue: unearned revenue</li>
+      <li>Quillstone Learning's December facts</li>
+      <li>Prepaid rent, prepaid insurance and supplies</li>
+      <li>Depreciation, contra-assets and book value</li>
+      <li>Practice 6–11</li>
+    </ul>
+  </section>
+
+  <!-- 18 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Deferred revenue</p>
+    <h2>Deferred revenue (unearned revenue)</h2>
+    <p class="sub">Cash is received before the revenue is earned</p>
+    <div class="cols w64">
+      <div>
+        <p><span class="term">Deferred revenue</span> arises when a company receives cash <em>before</em> it has earned the revenue. At the time of receipt, the company records a <b>liability</b>: it owes the customer a product, a service or a refund. As the company fulfills its obligation over time, the liability decreases and revenue is recognized.</p>
+        <p><b>Example.</b> A magazine company receives a one-year subscription fee of $1,920 on October 1 (Year 1). The subscriber may receive the service from October 1 (Year 1) through September 30 (Year 2).</p>
+        <table class="je">
+          <caption>Initial transaction, October 1 (Year 1)</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Oct 1</td><td>Cash</td><td class="n">1,920</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Unearned Service Revenue</td><td class="n"></td><td class="n">1,920</td></tr>
+            <tr class="ex"><td></td><td>Received one-year subscription in advance.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <figure class="illus sm">
+          <div class="img-ph" data-src="images/ch03/fig-3-2-magazine-subscription.webp"><b>Picture to come</b>A mailbox holding three magazines, with a taller stack still waiting to be delivered.</div>
+          <figcaption>Paid for twelve issues; three delivered so far.</figcaption>
+        </figure>
+        <div class="box key"><span class="lbl">A liability settled by work</span>Unearned Service Revenue is a liability. Unlike most liabilities, which are settled by paying cash, it is settled by <em>performing the required services</em>.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 19: build - the calculation, the entry row by row, the T-accounts receive the posting -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Deferred revenue</p>
+    <h2>The magazine subscription — the December 31 adjustment</h2>
+    <p class="sub">$1,920 received October 1 (Year 1) for 12 months. By December 31, three months of service have been provided</p>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>Revenue earned by December 31</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Per month: 1,920 ÷ 12</td><td class="n">160</td></tr>
+            <tr class="strong frag" data-step="2"><td>October, November, December: 3 × 160</td><td class="n sum dbl">480</td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Adjusting entry, December 31 (Year 1)</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="3"><td>Dec 31</td><td>Unearned Service Revenue</td><td class="n">480</td><td class="n"></td></tr>
+            <tr class="frag" data-step="4"><td></td><td class="ind">Service Revenue</td><td class="n"></td><td class="n">480</td></tr>
+            <tr class="ex frag" data-step="4"><td></td><td>To recognize three months of earned revenue.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Unearned Service Revenue</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span>
+                <div class="te frag" data-step="3"><span class="tl">Dec 31</span><span>480</span></div>
+              </div>
+              <div class="ts"><span class="tsl">Credit</span>
+                <div class="te"><span class="tl">Oct 1</span><span>1,920</span></div>
+              </div>
+              <div class="tbal cr frag" data-step="5"><span class="tl">Bal.</span><span>1,440<span class="sr-only"> credit balance</span></span></div>
+            </div>
+          </div>
+          <div class="tacct">
+            <p class="tt">Service Revenue</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span></div>
+              <div class="ts"><span class="tsl">Credit</span>
+                <div class="te frag" data-step="4"><span class="tl">Dec 31</span><span>480</span></div>
+              </div>
+              <div class="tbal cr frag" data-step="5"><span class="tl">Bal.</span><span>480<span class="sr-only"> credit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="box emph"><span class="lbl">Think about it</span>The October 1 entry is a standard entry based on visible transaction data. The December 31 entry reflects activity that happened over time with no triggering event. Because this is a deferred <em>revenue</em> adjustment, it involves a revenue account.</div>
+      </div>
+    </div>
+    <p class="result frag" data-step="5">Why debit Unearned Service Revenue? Three months of the obligation are fulfilled, so the liability decreases. The remaining $1,440 (1,920 − 480) is the nine months of service still owed.</p>
+  </section>
+
+  <!-- 20: the facts slide for Quillstone Learning (used through Parts 3-5) -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning</p>
+    <h2>Quillstone Learning — every December fact <span class="part">1 of 2</span></h2>
+    <p class="sub">Quillstone began on December 1, 2026; every other account started at zero. December transactions, part 1</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>December 1–3</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Transaction</th></tr></thead>
+        <tbody>
+          <tr><td class="nw">Dec 1</td><td>Issued 24,000 shares of $1 par common stock for $24,000 cash</td></tr>
+          <tr><td class="nw">Dec 1</td><td>Paid $1,650 for insurance covering six months, December–May</td></tr>
+          <tr><td class="nw">Dec 1</td><td>Received $750 for services to be performed over six months, December–May</td></tr>
+          <tr><td class="nw">Dec 1</td><td>Prepaid three months of office rent, $5,100</td></tr>
+          <tr><td class="nw">Dec 1</td><td>Bought an $84,000 building with a five-year loan (note payable) at 3% annual interest, interest paid once a year</td></tr>
+          <tr><td class="nw">Dec 2</td><td>Bought furniture for $27,000 on account; 5-year useful life, $0 salvage value</td></tr>
+          <tr><td class="nw">Dec 3</td><td>Bought supplies on account, $1,300</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>December 10–15</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Transaction</th></tr></thead>
+        <tbody>
+          <tr><td class="nw">Dec 10</td><td>Performed services for cash, $10,000</td></tr>
+          <tr><td class="nw">Dec 12</td><td>Performed services on account, $6,200</td></tr>
+          <tr><td class="nw">Dec 15</td><td>Paid salaries for December 1–15, $2,200. The monthly salary is $4,400: half on the 15th, half on the first day of the next month</td></tr>
+          <tr><td class="nw">Dec 15</td><td>Hired to provide e-learning services beginning December 16, at $2,800 a month; payment due January 15 (no entry on December 15)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 21 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning</p>
+    <h2>Quillstone Learning — every December fact <span class="part">2 of 2</span></h2>
+    <p class="sub">December transactions, part 2, and what Quillstone knows on December 31, 2026</p>
+    <div class="cols w37">
+      <table class="sm compact">
+        <caption>December 22–30</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Transaction</th></tr></thead>
+        <tbody>
+          <tr><td class="nw">Dec 22</td><td>Collected $3,800 on account</td></tr>
+          <tr><td class="nw">Dec 26</td><td>Paid $5,000 on account</td></tr>
+          <tr><td class="nw">Dec 28</td><td>Paid utilities, $240</td></tr>
+          <tr><td class="nw">Dec 30</td><td>Paid cash dividends, $6,000</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>December 31: facts for the adjustments</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">What has happened by December 31</th></tr></thead>
+        <tbody>
+          <tr><td>Rent</td><td>One of the three prepaid months has passed</td></tr>
+          <tr><td>Insurance</td><td>One of the six months of coverage has expired</td></tr>
+          <tr><td>Advance</td><td>One of the six months of prepaid services has been provided</td></tr>
+          <tr><td>Supplies</td><td>A count finds $800 of supplies on hand</td></tr>
+          <tr><td>Furniture</td><td>One month of its 5-year life has been used</td></tr>
+          <tr><td>Building</td><td>Depreciation is $350 a month</td></tr>
+          <tr><td>New client</td><td>Services from December 16 to 31 have been provided; nothing billed or collected</td></tr>
+          <tr><td>Salaries</td><td>Employees worked December 16–31; they will be paid on January 1</td></tr>
+          <tr><td>Interest</td><td>One month of interest has built up on the $84,000 note</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Every payment on account ($5,000) is less than what was bought on account ($27,000 + $1,300), every collection ($3,800) is less than what was billed ($6,200), and Cash never goes below zero. It ends December at $18,360.</p>
+  </section>
+
+  <!-- 22: build - the adjustment, the T-account, the equation -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning</p>
+    <h2>Quillstone — the $750 received in advance</h2>
+    <p class="sub">Dec 1: received $750 for six months of services, December–May. By December 31, one month has been provided</p>
+    <div class="cols">
+      <div>
+        <table class="je compact">
+          <caption>Quillstone's journal</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Dec 1</td><td>Cash</td><td class="n">750</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Unearned Revenue</td><td class="n"></td><td class="n">750</td></tr>
+            <tr class="ex"><td></td><td>Received six months of service fees in advance.</td><td></td><td></td></tr>
+            <tr class="gap"><td colspan="4"></td></tr>
+            <tr class="frag" data-step="1"><td>Dec 31</td><td>Unearned Revenue</td><td class="n">125</td><td class="n"></td></tr>
+            <tr class="frag" data-step="2"><td></td><td class="ind">Service Revenue</td><td class="n"></td><td class="n">125</td></tr>
+            <tr class="ex frag" data-step="2"><td></td><td>Adjusting entry: one month earned, 750 ÷ 6.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Unearned Revenue</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span>
+              <div class="te frag" data-step="1"><span class="tl">Dec 31</span><span>125</span></div>
+            </div>
+            <div class="ts"><span class="tsl">Credit</span>
+              <div class="te"><span class="tl">Dec 1</span><span>750</span></div>
+            </div>
+            <div class="tbal cr frag" data-step="3"><span class="tl">Bal.</span><span>625<span class="sr-only"> credit balance</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ed"><span>No change</span><span></span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ed frag" data-step="1"><span>Unearned Revenue</span><span>−125</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ed frag" data-step="2"><span>Service Revenue</span><span>+125</span></span></div>
+    </div>
+    <p class="result frag" data-step="3">Unearned Revenue falls to $625 (750 − 125): the five months, January–May, still owed. A deferred revenue adjustment moves an amount from a liability into revenue.</p>
+  </section>
+
+  <!-- 23 -->
+  <section class="slide">
+    <h2>Practice — lessons paid in advance</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 6</span>Kenji's Guitar Lessons began on November 1, 2026, by issuing common stock for $5,000 cash. The same day a student paid $2,400 in advance for 12 months of lessons, November 2026 through October 2027. Which adjusting entry does Kenji record on December 31, 2026?</p>
+      <ul class="choices">
+        <li><b>A.</b> <span class="dc dr">Dr</span> Cash 400 · <span class="dc cr">Cr</span> Service Revenue 400</li>
+        <li class="correct"><b>B.</b> <span class="dc dr">Dr</span> Unearned Revenue 400 · <span class="dc cr">Cr</span> Service Revenue 400</li>
+        <li><b>C.</b> <span class="dc dr">Dr</span> Service Revenue 2,000 · <span class="dc cr">Cr</span> Unearned Revenue 2,000</li>
+        <li><b>D.</b> <span class="dc dr">Dr</span> Unearned Revenue 200 · <span class="dc cr">Cr</span> Service Revenue 200</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Two of the 12 months (November and December) are earned: 2,400 ÷ 12 × 2 = 400. The liability goes down (debit), revenue goes up (credit), and $2,000 stays in Unearned Revenue for the ten months still owed. A uses Cash, which an adjusting entry never does; D counts only December.</p>
+        <p class="look">In the textbook: Chapter 3 · Section 5 — Deferred Revenue (Unearned Revenue).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 24 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Deferred expenses</p>
+    <h2>Deferred expenses (prepaid expenses)</h2>
+    <p class="sub">Cash is paid before the expense is incurred</p>
+    <p><span class="term">Deferred expenses</span> arise when a company pays cash <em>before</em> the expense is incurred. At the time of payment, the item is recorded as an <b>asset</b>. As time passes and the asset is consumed, it transitions into an expense.</p>
+    <ol class="flow">
+      <li><b>Pay cash</b>Before the benefit is used</li>
+      <li><b>Record an asset</b>Prepaid Rent, Prepaid Insurance, Supplies, Equipment</li>
+      <li><b>Use it up</b>Months pass; supplies are used; equipment wears</li>
+      <li class="navy"><b>Adjusting entry</b>Debit the expense; credit the asset (or a contra-asset)</li>
+    </ol>
+    <table class="sm compact">
+      <caption>Common deferred expenses in this chapter</caption>
+      <thead><tr><th scope="col">Asset recorded at payment</th><th scope="col">Expense when used</th><th scope="col">How the used part is measured</th></tr></thead>
+      <tbody>
+        <tr><td>Prepaid Rent</td><td>Rent Expense</td><td>The months that have passed</td></tr>
+        <tr><td>Prepaid Insurance</td><td>Insurance Expense</td><td>The months of coverage that have expired</td></tr>
+        <tr><td>Supplies</td><td>Supplies Expense</td><td>What was available minus a physical count of what is left</td></tr>
+        <tr><td>Equipment, furniture, buildings (PP&amp;E)</td><td>Depreciation Expense</td><td>The cost spread over the useful life; the credit goes to Accumulated Depreciation</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 25: build - one-third of the prepayment becomes rent expense -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning</p>
+    <h2>Back to Quillstone — prepaid rent</h2>
+    <p class="sub">Dec 1, 2026: Quillstone prepaid three months of office rent for $5,100. By December 31, one month has passed</p>
+    <div class="cols">
+      <div>
+        <table class="je compact">
+          <caption>Quillstone's journal</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Dec 1</td><td>Prepaid Rent</td><td class="n">5,100</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">5,100</td></tr>
+            <tr class="ex"><td></td><td>Prepaid three months of office rent.</td><td></td><td></td></tr>
+            <tr class="gap"><td colspan="4"></td></tr>
+            <tr class="frag" data-step="2"><td>Dec 31</td><td>Rent Expense</td><td class="n">1,700</td><td class="n"></td></tr>
+            <tr class="frag" data-step="3"><td></td><td class="ind">Prepaid Rent</td><td class="n"></td><td class="n">1,700</td></tr>
+            <tr class="ex frag" data-step="3"><td></td><td>To recognize one month of rent expense.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+        <p class="note frag" data-step="1">One month of three: 5,100 ÷ 3 = 1,700 has been consumed.</p>
+        <div class="box warn"><span class="lbl">Not an adjusting entry</span>The December 1 entry is a standard transaction recorded on the date the cash is paid. Adjusting entries are made only at the period's <em>end</em>.</div>
+      </div>
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Prepaid Rent</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span>
+                <div class="te"><span class="tl">Dec 1</span><span>5,100</span></div>
+              </div>
+              <div class="ts"><span class="tsl">Credit</span>
+                <div class="te frag" data-step="3"><span class="tl">Dec 31</span><span>1,700</span></div>
+              </div>
+              <div class="tbal dr frag" data-step="4"><span class="tl">Bal.</span><span>3,400<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+          <div class="tacct">
+            <p class="tt">Rent Expense</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span>
+                <div class="te frag" data-step="2"><span class="tl">Dec 31</span><span>1,700</span></div>
+              </div>
+              <div class="ts"><span class="tsl">Credit</span></div>
+              <div class="tbal dr frag" data-step="4"><span class="tl">Bal.</span><span>1,700<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="eqn sm">
+          <div class="eb"><span class="eh">Assets</span><span class="ed frag" data-step="3"><span>Prepaid Rent</span><span>−1,700</span></span></div>
+          <span class="eop">=</span>
+          <div class="eb l"><span class="eh">Liabilities</span><span class="ed"><span>No change</span><span></span></span></div>
+          <span class="eop">+</span>
+          <div class="eb e"><span class="eh">Equity</span><span class="ed frag" data-step="2"><span>Rent Expense</span><span>−1,700</span></span></div>
+        </div>
+      </div>
+    </div>
+    <p class="result frag" data-step="4">After the adjustment Prepaid Rent shows $3,400 (5,100 − 1,700): the two months of rent remaining. Rent Expense shows December's $1,700.</p>
+  </section>
+
+  <!-- 26: build - the same policy as slide 13, now as an entry and a T-account -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Deferred expenses</p>
+    <h2>Back to the October insurance policy — entry and T-account</h2>
+    <p class="sub">Oct 1, 2026: a one-year policy for $1,560, coverage through September 30, 2027. Three months (Oct, Nov, Dec) have elapsed</p>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>Insurance expired by December 31</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Per month: 1,560 ÷ 12</td><td class="n">130</td></tr>
+            <tr class="strong frag" data-step="2"><td>Three months: 3 × 130</td><td class="n sum dbl">390</td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Journal</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Oct 1</td><td>Prepaid Insurance</td><td class="n">1,560</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">1,560</td></tr>
+            <tr class="gap"><td colspan="4"></td></tr>
+            <tr class="frag" data-step="3"><td>Dec 31</td><td>Insurance Expense</td><td class="n">390</td><td class="n"></td></tr>
+            <tr class="frag" data-step="4"><td></td><td class="ind">Prepaid Insurance</td><td class="n"></td><td class="n">390</td></tr>
+            <tr class="ex frag" data-step="4"><td></td><td>To recognize three months of expired insurance.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Prepaid Insurance</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span>
+                <div class="te"><span class="tl">Oct 1</span><span>1,560</span></div>
+              </div>
+              <div class="ts"><span class="tsl">Credit</span>
+                <div class="te frag" data-step="4"><span class="tl">Dec 31</span><span>390</span></div>
+              </div>
+              <div class="tbal dr frag" data-step="5"><span class="tl">Bal.</span><span>1,170<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <p class="result frag" data-step="5">The ending balance of $1,170 (1,560 − 390) reflects the remaining nine months of coverage.</p>
+        <div class="box emph"><span class="lbl">Think about it</span>Name the accounts carefully. You cannot write "Insurance" for both the debit and the credit: <b>Insurance Expense</b> is the expense (income statement); <b>Prepaid Insurance</b> is the asset (balance sheet).</div>
+        <p class="note">Quillstone's policy works the same way: $1,650 ÷ 6 = $275 for December, which leaves Prepaid Insurance at $1,650 − $275 = $1,375.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 27 -->
+  <section class="slide">
+    <h2>Practice — a prepaid insurance policy</h2>
+    <p class="sub">Write the entry first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 7</span>Priya's Catering began on August 1, 2026, by issuing common stock for $20,000 cash. On September 1, 2026, it paid $3,000 for a one-year insurance policy (September 2026 through August 2027). Write the December 31, 2026 adjusting entry, and give the Prepaid Insurance balance after it.</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <table class="je compact">
+          <caption>December 31, 2026 — adjusting entry</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Dec 31</td><td>Insurance Expense</td><td class="n">1,000</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Prepaid Insurance</td><td class="n"></td><td class="n">1,000</td></tr>
+          </tbody>
+        </table>
+        <p>Four months (September–December) have expired: 3,000 ÷ 12 = 250 a month × 4 = 1,000. <b>Prepaid Insurance: 3,000 − 1,000 = $2,000</b>, the eight months still to come.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 28: build - total available, the count, the amount used, then the entry and the balance -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Deferred expenses</p>
+    <h2>Supplies — count what is left</h2>
+    <p class="sub">A company had $60 of supplies at the beginning of the period and bought $170 more with cash. On December 31, 2026, a physical count finds $40</p>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>Supplies used during the period</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Available: beginning 60 + purchases 170</td><td class="n">230</td></tr>
+            <tr class="frag" data-step="2"><td>Less: counted on hand</td><td class="n">(40)</td></tr>
+            <tr class="strong frag" data-step="3"><td>Used = Supplies Expense</td><td class="n sum dbl">190</td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Adjusting entry, December 31</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="3"><td>Dec 31</td><td>Supplies Expense</td><td class="n">190</td><td class="n"></td></tr>
+            <tr class="frag" data-step="4"><td></td><td class="ind">Supplies</td><td class="n"></td><td class="n">190</td></tr>
+            <tr class="ex frag" data-step="4"><td></td><td>To record supplies used during the period.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Supplies</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span>
+                <div class="te"><span class="tl">Beg.</span><span>60</span></div>
+                <div class="te"><span class="tl">Purch.</span><span>170</span></div>
+              </div>
+              <div class="ts"><span class="tsl">Credit</span>
+                <div class="te frag" data-step="4"><span class="tl">Adj.</span><span>190</span></div>
+              </div>
+              <div class="tbal dr frag" data-step="5"><span class="tl">Bal.</span><span>40<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="box key"><span class="lbl">The key</span><b>Supplies Expense = Beginning balance + Purchases − Ending physical count.</b> Your books say $230, but you only have $40: the $190 difference is what you used up.</div>
+        <p class="result frag" data-step="5">The adjusted balance, $40, now matches the physical count of supplies on hand.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 29 -->
+  <section class="slide">
+    <h2>Back to Quillstone — practice on supplies</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 8</span>Back to Quillstone Learning: it had no supplies before December 3, when it bought $1,300 of supplies on account. On December 31, 2026, a count finds $800 of supplies on hand. Which adjusting entry does Quillstone record?</p>
+      <ul class="choices">
+        <li><b>A.</b> <span class="dc dr">Dr</span> Supplies Expense 800 · <span class="dc cr">Cr</span> Supplies 800</li>
+        <li class="correct"><b>B.</b> <span class="dc dr">Dr</span> Supplies Expense 500 · <span class="dc cr">Cr</span> Supplies 500</li>
+        <li><b>C.</b> <span class="dc dr">Dr</span> Supplies 500 · <span class="dc cr">Cr</span> Supplies Expense 500</li>
+        <li><b>D.</b> <span class="dc dr">Dr</span> Supplies Expense 500 · <span class="dc cr">Cr</span> Accounts Payable 500</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Used = beginning 0 + purchases 1,300 − count 800 = 500. The expense goes up (debit) and the asset goes down (credit), so Supplies shows the $800 actually on hand. A records what is left, not what was used; D repeats the purchase, which was recorded on December 3.</p>
+        <p class="look">In the textbook: Chapter 3 · Section 6 — Deferred Expenses (Prepaid Expenses), 6.3 Supplies.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 30 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Depreciation</p>
+    <h2>Depreciation and the contra-asset account</h2>
+    <p class="sub">Equipment is not credited directly when its cost becomes an expense</p>
+    <div class="cols w64">
+      <div>
+        <p>When a company purchases equipment, the cost is recorded as an asset. Unlike prepaid expenses or supplies, equipment is not credited directly when recognizing the expense. Instead, we use a special <span class="term">contra-asset account</span> called <b>Accumulated Depreciation</b>.</p>
+        <dl class="kv">
+          <dt>Depreciation</dt><dd>The allocation of a plant asset's cost over its useful life.</dd>
+          <dt>Salvage value (residual value)</dt><dd>The expected value of the asset at the end of its useful life.</dd>
+          <dt>Book value (carrying value)</dt><dd>Cost − Accumulated Depreciation: the net value reported on the balance sheet.</dd>
+          <dt>Contra-asset account</dt><dd>An account paired with a related asset whose normal balance is the <em>opposite</em> (credit) of the asset's normal balance (debit). Accumulated Depreciation is the primary example.</dd>
+        </dl>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch03/fig-3-3-desk-over-the-years.webp"><b>Picture to come</b>The same office desk three times, from new to well worn.</div>
+        <figcaption>Equipment is used up over its useful life.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 31: build - the depreciation base, the annual amount, the entry -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Depreciation</p>
+    <h2>Straight-line depreciation</h2>
+    <p class="sub">Example: on January 1 (Year 1), a company buys equipment for $15,000 cash. Useful life 6 years, $0 salvage value</p>
+    <div class="formula">Annual depreciation = <span class="frac"><span>Cost − Salvage value</span><span class="sr-only"> divided by </span><span>Useful life</span></span></div>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>Annual depreciation</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Depreciation base: 15,000 − 0</td><td class="n">15,000</td></tr>
+            <tr class="strong frag" data-step="2"><td>Per year: 15,000 ÷ 6 years</td><td class="n sum dbl">2,500</td></tr>
+          </tbody>
+        </table>
+        <div class="box warn"><span class="lbl">Do not confuse</span>The numerator, Cost − Salvage value, is the <b>depreciation base</b>. It is not the book value: they are entirely different concepts.</div>
+      </div>
+      <div>
+        <table class="je compact">
+          <caption>Adjusting entry, December 31 (Year 1)</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="3"><td>Dec 31</td><td>Depreciation Expense</td><td class="n">2,500</td><td class="n"></td></tr>
+            <tr class="frag" data-step="4"><td></td><td class="ind">Accumulated Depreciation</td><td class="n"></td><td class="n">2,500</td></tr>
+          </tbody>
+        </table>
+        <p class="result frag" data-step="5">Equipment still shows its $15,000 cost. Accumulated Depreciation (a credit balance) is $2,500, so book value is 15,000 − 2,500 = $12,500.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 32 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Depreciation</p>
+    <h2>Book value over the useful life</h2>
+    <p class="sub">The same equipment: cost $15,000, depreciation $2,500 a year for 6 years</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>Decline in book value under straight-line depreciation (cost stays $15,000)</caption>
+        <thead><tr><th scope="col">End of</th><th scope="col" class="n">Depreciation expense</th><th scope="col" class="n">Accumulated depreciation</th><th scope="col" class="n">Book value</th></tr></thead>
+        <tbody>
+          <tr><td>Year 1</td><td class="n">2,500</td><td class="n">2,500</td><td class="n">12,500</td></tr>
+          <tr><td>Year 2</td><td class="n">2,500</td><td class="n">5,000</td><td class="n">10,000</td></tr>
+          <tr><td>Year 3</td><td class="n">2,500</td><td class="n">7,500</td><td class="n">7,500</td></tr>
+          <tr><td>Year 4</td><td class="n">2,500</td><td class="n">10,000</td><td class="n">5,000</td></tr>
+          <tr><td>Year 5</td><td class="n">2,500</td><td class="n">12,500</td><td class="n">2,500</td></tr>
+          <tr><td>Year 6</td><td class="n">2,500</td><td class="n">15,000</td><td class="n">0</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box emph"><span class="lbl">Think about it</span><b>Why not credit Equipment directly?</b> The original cost recorded in Equipment is not reduced by depreciation. Keeping the asset (historical cost) and its Accumulated Depreciation in separate accounts lets users see both the original investment and how much has been allocated to expense to date.</div>
+        <div class="box key"><span class="lbl">Key point</span>Book value decreases only through the increase in Accumulated Depreciation. Each row: book value = 15,000 − accumulated depreciation.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 33: build - annual, then monthly, then the entry and the book value -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning</p>
+    <h2>Back to Quillstone — one month of depreciation on furniture</h2>
+    <p class="sub">Dec 2, 2026: furniture bought for $27,000 on account; 5-year useful life, $0 salvage value. December needs one month</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>Depreciation for December</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Per year: (27,000 − 0) ÷ 5</td><td class="n">5,400</td></tr>
+          <tr class="strong frag" data-step="2"><td>One month: 5,400 ÷ 12</td><td class="n sum dbl">450</td></tr>
+        </tbody>
+      </table>
+      <div class="taccts sm">
+        <div class="tacct">
+          <p class="tt">Furniture</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span>
+              <div class="te"><span class="tl">Dec 2</span><span>27,000</span></div>
+            </div>
+            <div class="ts"><span class="tsl">Credit</span></div>
+            <div class="tbal dr"><span class="tl">Bal.</span><span>27,000<span class="sr-only"> debit balance</span></span></div>
+          </div>
+        </div>
+        <div class="tacct">
+          <p class="tt">Accum. Depr.—Furniture</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span></div>
+            <div class="ts"><span class="tsl">Credit</span>
+              <div class="te frag" data-step="4"><span class="tl">Dec 31</span><span>450</span></div>
+            </div>
+            <div class="tbal cr frag" data-step="5"><span class="tl">Bal.</span><span>450<span class="sr-only"> credit balance</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <table class="je compact">
+      <caption>Adjusting entry, December 31, 2026</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+      <tbody>
+        <tr class="frag" data-step="3"><td>Dec 31</td><td>Depreciation Expense—Furniture</td><td class="n">450</td><td class="n"></td></tr>
+        <tr class="frag" data-step="4"><td></td><td class="ind">Accumulated Depreciation—Furniture</td><td class="n"></td><td class="n">450</td></tr>
+        <tr class="ex frag" data-step="4"><td></td><td>One month of depreciation on furniture.</td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <p class="result frag" data-step="5">Book value on December 31 = $27,000 − $450 = <b>$26,550</b>. The Furniture account still shows its $27,000 cost.</p>
+  </section>
+
+  <!-- 34 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning</p>
+    <h2>Quillstone's property, plant and equipment on the balance sheet</h2>
+    <p class="sub">Both the original cost and the accumulated depreciation stay visible. The building's December depreciation is $350</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>Quillstone Learning — PP&amp;E section of the balance sheet, December 31, 2026</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Amount</th><th scope="col" class="n">Net</th></tr></thead>
+        <tbody>
+          <tr><td>Building</td><td class="n">$84,000</td><td class="n"></td></tr>
+          <tr><td class="ind">Less: Accumulated Depreciation</td><td class="n">(350)</td><td class="n"></td></tr>
+          <tr><td class="ind">Net building</td><td class="n"></td><td class="n sum">$83,650</td></tr>
+          <tr><td>Furniture</td><td class="n">27,000</td><td class="n"></td></tr>
+          <tr><td class="ind">Less: Accumulated Depreciation</td><td class="n">(450)</td><td class="n"></td></tr>
+          <tr><td class="ind">Net furniture</td><td class="n"></td><td class="n sum">26,550</td></tr>
+          <tr class="strong"><td>Total net PP&amp;E: 83,650 + 26,550</td><td class="n"></td><td class="n sum dbl">$110,200</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <table class="je compact">
+          <caption>Building, adjusting entry, December 31</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Dec 31</td><td>Depreciation Expense—Building</td><td class="n">350</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Accumulated Depreciation—Building</td><td class="n"></td><td class="n">350</td></tr>
+          </tbody>
+        </table>
+        <div class="box warn"><span class="lbl">Structural difference</span><b>Supplies:</b> credit the asset account directly (Supplies Expense / Supplies).<br><b>Equipment:</b> credit a contra-asset account (Depreciation Expense / Accumulated Depreciation). The adjustment never reduces the Equipment account itself.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 35 -->
+  <section class="slide">
+    <h2>Practice — part-year depreciation</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 9</span>Diego's Moving Co. began on October 1, 2026, by issuing common stock for $50,000 cash. The same day it paid $30,000 cash for a truck with a 5-year useful life and a $6,000 salvage value. Using straight-line depreciation, what is depreciation expense for 2026, and what is the truck's book value on December 31, 2026?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>Depreciation expense $1,200.</b> Per year: (30,000 − 6,000) ÷ 5 = 4,800. October–December is 3 months: 4,800 × 3/12 = 1,200 (debit Depreciation Expense, credit Accumulated Depreciation).</p>
+        <p><b>Book value $28,800</b> = cost 30,000 − accumulated depreciation 1,200. The salvage value is not subtracted: book value = cost − accumulated depreciation.</p>
+        <p class="look">In the textbook: Chapter 3 · Section 6 — Deferred Expenses (Prepaid Expenses), 6.4 Depreciation (Property, Plant &amp; Equipment).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 36 -->
+  <section class="slide">
+    <h2>Practice — two quick ones</h2>
+    <p class="sub">True or false; open each answer on its own</p>
+    <div class="cols">
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 10</span>Accumulated Depreciation is an asset account with a normal debit balance.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> It is a contra-asset: paired with an asset, with the opposite (credit) normal balance.</p></div>
+      </div>
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 11</span>The depreciation base (cost − salvage value) is another name for book value.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> Book value is cost − accumulated depreciation, the net amount on the balance sheet.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 37 -->
+  <section class="slide section">
+    <p class="kicker">Part 4</p>
+    <h2>Accruals</h2>
+    <p class="sub">The revenue is earned or the expense is incurred first; the cash comes later.</p>
+    <ul>
+      <li>Accrued revenue: earned, not yet collected</li>
+      <li>Accrued salaries, and the payday question</li>
+      <li>Accrued interest: principal × rate × time</li>
+      <li>All four types side by side</li>
+      <li>Practice 12–14</li>
+    </ul>
+  </section>
+
+  <!-- 38: build - the half month, the entry, then the three rules checked one by one -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Accrued revenue</p>
+    <h2>Back to Quillstone — accrued service revenue</h2>
+    <p class="sub">Dec 15: hired to provide e-learning services beginning Dec 16, at $2,800 a month; payment due January 15, 2027</p>
+    <p><span class="term">Accrued revenue</span> arises when a company has performed a service but has <em>not yet received cash</em>. Because the revenue has been earned, it must be recognized at the end of the period even though no cash has been collected.</p>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>Revenue earned by December 31</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="strong frag" data-step="1"><td>December 16–31 is half a month: 2,800 ÷ 2</td><td class="n sum dbl">1,400</td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Adjusting entry, December 31, 2026</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="2"><td>Dec 31</td><td>Accounts Receivable</td><td class="n">1,400</td><td class="n"></td></tr>
+            <tr class="frag" data-step="3"><td></td><td class="ind">Service Revenue</td><td class="n"></td><td class="n">1,400</td></tr>
+            <tr class="ex frag" data-step="3"><td></td><td>To recognize half-month of earned revenue.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h3>Check the three rules</h3>
+        <ol class="steps">
+          <li class="glow" data-on="4">End of period? <b>Yes</b>, December 31.</li>
+          <li class="glow" data-on="5">One income statement account? <b>Yes</b>, Service Revenue. One balance sheet account? <b>Yes</b>, Accounts Receivable, an asset.</li>
+          <li class="glow" data-on="6">No Cash? <b>Correct.</b></li>
+        </ol>
+        <div class="eqn sm">
+          <div class="eb"><span class="eh">Assets</span><span class="ed frag" data-step="2"><span>A/R</span><span>+1,400</span></span></div>
+          <span class="eop">=</span>
+          <div class="eb l"><span class="eh">Liabilities</span><span class="ed"><span>No change</span><span></span></span></div>
+          <span class="eop">+</span>
+          <div class="eb e"><span class="eh">Equity</span><span class="ed frag" data-step="3"><span>Revenue</span><span>+1,400</span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 39 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Accrued revenue</p>
+    <h2>Accrued revenue — the cash arrives on January 15</h2>
+    <p class="sub">Jan 15, 2027: the client pays $2,800 for December 16 – January 15</p>
+    <ol class="flow">
+      <li><b>Dec 16–31</b>Service provided: $1,400 earned</li>
+      <li class="navy"><b>Dec 31 adjusting entry</b>A/R and December revenue, $1,400</li>
+      <li><b>Jan 1–15</b>Service provided: $1,400 earned</li>
+      <li><b>Jan 15</b>$2,800 cash received</li>
+    </ol>
+    <div class="cols">
+      <table class="je compact">
+        <caption>Cash collection, January 15, 2027</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Jan 15</td><td>Cash</td><td class="n">2,800</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Accounts Receivable</td><td class="n"></td><td class="n">1,400</td></tr>
+          <tr><td></td><td class="ind">Service Revenue</td><td class="n"></td><td class="n">1,400</td></tr>
+          <tr class="ex"><td></td><td>Received payment: $1,400 clears the December receivable; $1,400 recognizes January 1–15 revenue.</td><td></td><td></td></tr>
+          <tr class="tot"><td></td><td>Total</td><td class="n">2,800</td><td class="n">2,800</td></tr>
+        </tbody>
+      </table>
+      <div class="box key"><span class="lbl">Key point</span>The cash arrives once, but the revenue lands in the month it is earned: $1,400 in December (by the adjusting entry) and $1,400 in January (by the collection entry). The January 15 entry is a regular entry, so it may involve Cash.</div>
+    </div>
+  </section>
+
+  <!-- 40 -->
+  <section class="slide">
+    <h2>Practice — work done, not yet billed</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 12</span>Hana's Bookkeeping began on December 1, 2026, by issuing common stock for $4,000 cash. On December 16 it started monthly bookkeeping for a client at $1,800 a month; the client will pay on January 15, 2027, for December 16 – January 15. Which adjusting entry does Hana record on December 31, 2026?</p>
+      <ul class="choices">
+        <li><b>A.</b> <span class="dc dr">Dr</span> Cash 900 · <span class="dc cr">Cr</span> Service Revenue 900</li>
+        <li><b>B.</b> <span class="dc dr">Dr</span> Accounts Receivable 1,800 · <span class="dc cr">Cr</span> Service Revenue 1,800</li>
+        <li class="correct"><b>C.</b> <span class="dc dr">Dr</span> Accounts Receivable 900 · <span class="dc cr">Cr</span> Service Revenue 900</li>
+        <li><b>D.</b> No entry until the cash arrives</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Half a month is earned in December: 1,800 ÷ 2 = 900, and the client owes it, so Accounts Receivable (an asset) goes up. No Cash in an adjusting entry (not A); only the earned half (not B); accrual accounting records revenue when it is earned (not D).</p>
+        <p class="look">In the textbook: Chapter 3 · Section 7 — Accrued Revenue.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 41: build - three entries in date order; Salaries Expense collects the full month -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Accrued expenses</p>
+    <h2>Back to Quillstone — accrued salaries</h2>
+    <p class="sub">Monthly salary $4,400: half ($2,200) paid on the 15th, half on the first day of the next month</p>
+    <p><span class="term">Accrued expenses</span> are expenses a business has incurred but has <em>not yet paid</em>. Common examples: salaries and wages, interest and utilities.</p>
+    <ol class="flow">
+      <li><b>Dec 1–15 worked</b>Paid Dec 15: $2,200</li>
+      <li class="navy"><b>Dec 16–31 worked</b>Not paid by Dec 31: accrue $2,200</li>
+      <li><b>Jan 1, 2027</b>Pay the December 16–31 half: $2,200</li>
+    </ol>
+    <div class="cols w64">
+      <table class="je compact">
+        <caption>Quillstone's journal</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Dec 15</td><td>Salaries Expense</td><td class="n">2,200</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">2,200</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="1"><td>Dec 31</td><td>Salaries Expense</td><td class="n">2,200</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td></td><td class="ind">Salaries Payable</td><td class="n"></td><td class="n">2,200</td></tr>
+          <tr class="ex frag" data-step="2"><td></td><td>Adjusting entry: to accrue salaries for Dec. 16–31.</td><td></td><td></td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="3"><td>Jan 1</td><td>Salaries Payable</td><td class="n">2,200</td><td class="n"></td></tr>
+          <tr class="frag" data-step="4"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">2,200</td></tr>
+          <tr class="ex frag" data-step="4"><td></td><td>Paid accrued salaries from December.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Salaries Expense</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span>
+                <div class="te"><span class="tl">Dec 15</span><span>2,200</span></div>
+                <div class="te frag" data-step="1"><span class="tl">Dec 31</span><span>2,200</span></div>
+              </div>
+              <div class="ts"><span class="tsl">Credit</span></div>
+              <div class="tbal dr frag" data-step="5"><span class="tl">Bal.</span><span>4,400<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <p class="result frag" data-step="5">December carries the full month: 2,200 + 2,200 = 4,400. The January 1 payment settles the liability; it is not January's expense.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 42 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Accrued expenses</p>
+    <h2>What if there is only one payday a month?</h2>
+    <p class="sub">Suppose Quillstone pays $4,400 on January 15, 2027, covering December 16 – January 15</p>
+    <div class="cols">
+      <div>
+        <p>Does the December 31 adjusting entry change? <b>No.</b> By December 31, the employees have still worked half the pay period (Dec. 16–31). Regardless of when the exact payday falls in January, you must still accrue <b>$2,200</b> of salary expense in December to reflect the expense incurred in the current period.</p>
+        <ol class="flow">
+          <li><b>Dec 16–31</b>Worked: $2,200, December expense (accrued)</li>
+          <li><b>Jan 1–15</b>Worked: $2,200, January expense</li>
+          <li><b>Jan 15</b>Pay $4,400</li>
+        </ol>
+      </div>
+      <div>
+        <table class="je compact">
+          <caption>Journal with one payday</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Dec 31</td><td>Salaries Expense</td><td class="n">2,200</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Salaries Payable</td><td class="n"></td><td class="n">2,200</td></tr>
+            <tr class="gap"><td colspan="4"></td></tr>
+            <tr><td>Jan 15</td><td>Salaries Payable</td><td class="n">2,200</td><td class="n"></td></tr>
+            <tr><td></td><td>Salaries Expense</td><td class="n">2,200</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">4,400</td></tr>
+            <tr class="ex"><td></td><td>Pays December's accrued half and January's first half.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+        <div class="box key"><span class="lbl">Key point</span>The adjusting entry follows the work done, not the payday.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 43 -->
+  <section class="slide">
+    <h2>Practice — a payday after year-end</h2>
+    <p class="sub">Write the entry first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 13</span>Leo's Car Wash began on December 1, 2026, by issuing common stock for $15,000 cash. Its crew earns $2,500 for a five-day week, Monday through Friday, paid every Friday. December 31, 2026, is a Thursday. What adjusting entry does Leo record on December 31?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <table class="je compact">
+          <caption>December 31, 2026 — adjusting entry</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Dec 31</td><td>Salaries Expense</td><td class="n">2,000</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Salaries Payable</td><td class="n"></td><td class="n">2,000</td></tr>
+          </tbody>
+        </table>
+        <p>Per day: 2,500 ÷ 5 = 500. Monday, December 28, through Thursday, December 31, is 4 days × 500 = <b>2,000</b>, worked in December but paid on Friday, January 1, 2027.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 44: build - principal x rate x time, then the entry -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Accrued expenses</p>
+    <h2>Back to Quillstone — accrued interest</h2>
+    <p class="sub">Dec 1, 2026: bought an $84,000 building with a five-year loan at 3% annual interest, interest paid once a year</p>
+    <div class="formula">Interest = Principal × Rate × Time</div>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>Interest for December</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>One year: 84,000 × 3%</td><td class="n">2,520</td></tr>
+            <tr class="strong frag" data-step="2"><td>One month: 2,520 × 1/12</td><td class="n sum dbl">210</td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Adjusting entry, December 31, 2026</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="3"><td>Dec 31</td><td>Interest Expense</td><td class="n">210</td><td class="n"></td></tr>
+            <tr class="frag" data-step="4"><td></td><td class="ind">Interest Payable</td><td class="n"></td><td class="n">210</td></tr>
+            <tr class="ex frag" data-step="4"><td></td><td>To accrue one month of interest on building loan.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="box warn"><span class="lbl">Common mistake</span>The interest rate given in a problem is an <b>annual</b> rate unless the problem says otherwise. For part of a year (one month, three months), you <em>must</em> multiply by the fraction of the year. Forgetting to divide by 12 is one of the most common errors.</div>
+        <p class="result frag" data-step="4">The interest is not paid until next December 1, but December's $210 was incurred in December and is recognized now.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 45 -->
+  <section class="slide">
+    <h2>Practice — interest on a note</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 14</span>Grace's Florist began on November 1, 2026, by issuing common stock for $10,000 cash. The same day it borrowed $12,000 from a bank on a note at 6% annual interest; the interest is paid when the note is repaid in one year. How much interest should Grace accrue on December 31, 2026?</p>
+      <ul class="choices">
+        <li><b>A.</b> $60</li>
+        <li class="correct"><b>B.</b> $120</li>
+        <li><b>C.</b> $720</li>
+        <li><b>D.</b> $1,440</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> 12,000 × 6% × 2/12 = 120 for November and December (debit Interest Expense, credit Interest Payable). $720 is a full year (no fraction of the year); $60 is one month only; $1,440 multiplies by 2 instead of 2/12.</p>
+        <p class="look">In the textbook: Chapter 3 · Section 8 — Accrued Expenses, 8.2 Accrued Interest Expense.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 46 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Summary</p>
+    <h2>Summary of all four types</h2>
+    <p class="sub">Deferrals: cash first. Accruals: recognize first</p>
+    <table class="sm">
+      <caption>Adjusting entries by type</caption>
+      <thead><tr><th scope="col">Type</th><th scope="col">Cash timing</th><th scope="col">Adjusting entry</th><th scope="col">Balance sheet account</th></tr></thead>
+      <tbody>
+        <tr class="hd"><td colspan="4">Deferrals (cash first)</td></tr>
+        <tr><th scope="row">Deferred revenue</th><td>Cash received first</td><td><span class="dc dr">Dr</span> Unearned Revenue<br><span class="dc cr">Cr</span> Revenue</td><td>Liability decreases</td></tr>
+        <tr><th scope="row">Deferred expense</th><td>Cash paid first</td><td><span class="dc dr">Dr</span> Expense<br><span class="dc cr">Cr</span> Asset (or contra-asset)</td><td>Asset decreases</td></tr>
+        <tr class="hd"><td colspan="4">Accruals (recognize first)</td></tr>
+        <tr><th scope="row">Accrued revenue</th><td>Cash received later</td><td><span class="dc dr">Dr</span> Accounts Receivable<br><span class="dc cr">Cr</span> Revenue</td><td>Asset increases</td></tr>
+        <tr><th scope="row">Accrued expense</th><td>Cash paid later</td><td><span class="dc dr">Dr</span> Expense<br><span class="dc cr">Cr</span> Payable</td><td>Liability increases</td></tr>
+      </tbody>
+    </table>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 3 · Section 9 — Summary of All Adjusting Entry Types</div>
+  </section>
+
+  <!-- 47 -->
+  <section class="slide section">
+    <p class="kicker">Part 5</p>
+    <h2>The adjusted trial balance and its uses</h2>
+    <p class="sub">After every adjusting entry is journalized and posted, list the balances again. Then see what a missing adjustment does.</p>
+    <ul>
+      <li>Quillstone's unadjusted trial balance and its nine adjustments</li>
+      <li>The adjusted trial balance and the worksheet</li>
+      <li>The impact of omitting an adjustment</li>
+      <li>Appendix: another way to record deferrals</li>
+      <li>Practice 15–16</li>
+    </ul>
+  </section>
+
+  <!-- 48 -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Quillstone Learning</p>
+    <h2>Back to Quillstone — the unadjusted trial balance</h2>
+    <p class="sub">Every December transaction from the two facts slides, posted. No adjusting entries yet</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Quillstone Learning — Unadjusted Trial Balance, December 31, 2026</caption>
+        <thead><tr><th scope="col">Account</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Cash</td><td class="n">18,360</td><td class="n"></td></tr>
+          <tr><td>Accounts Receivable</td><td class="n">2,400</td><td class="n"></td></tr>
+          <tr><td>Prepaid Rent</td><td class="n">5,100</td><td class="n"></td></tr>
+          <tr><td>Prepaid Insurance</td><td class="n">1,650</td><td class="n"></td></tr>
+          <tr><td>Supplies</td><td class="n">1,300</td><td class="n"></td></tr>
+          <tr><td>Furniture</td><td class="n">27,000</td><td class="n"></td></tr>
+          <tr><td>Building</td><td class="n">84,000</td><td class="n"></td></tr>
+          <tr><td>Accounts Payable</td><td class="n"></td><td class="n">23,300</td></tr>
+          <tr><td>Unearned Revenue</td><td class="n"></td><td class="n">750</td></tr>
+          <tr><td>Notes Payable</td><td class="n"></td><td class="n">84,000</td></tr>
+          <tr><td>Common Stock</td><td class="n"></td><td class="n">24,000</td></tr>
+          <tr><td>Dividends</td><td class="n">6,000</td><td class="n"></td></tr>
+          <tr><td>Service Revenue</td><td class="n"></td><td class="n">16,200</td></tr>
+          <tr><td>Salaries Expense</td><td class="n">2,200</td><td class="n"></td></tr>
+          <tr><td>Utilities Expense</td><td class="n">240</td><td class="n"></td></tr>
+          <tr class="strong"><td>Total</td><td class="n sum dbl">148,250</td><td class="n sum dbl">148,250</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box term"><span class="lbl">Term</span><b>Adjusted trial balance</b>: prepared after all adjusting entries are journalized and posted. It confirms that debits still equal credits, ensures balance sheet items are properly valued, and is the basis for the financial statements.</div>
+        <div class="box warn"><span class="lbl">Still incomplete</span>Prepaid Rent, Prepaid Insurance and Supplies still show what was bought, not what is left. No depreciation, no accrued revenue, salaries or interest yet.</div>
+        <p class="note">A/R 6,200 − 3,800 = 2,400. A/P 27,000 + 1,300 − 5,000 = 23,300. Service Revenue 10,000 + 6,200 = 16,200.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 49 -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Quillstone Learning</p>
+    <h2>Back to Quillstone — the nine December 31 adjustments</h2>
+    <p class="sub">Every one has one income statement account and one balance sheet account, and none uses Cash</p>
+    <table class="sm compact">
+      <caption>Quillstone Learning — adjusting entries, December 31, 2026</caption>
+      <thead><tr><th scope="col">Adjustment and how it is computed</th><th scope="col">Entry</th><th scope="col" class="n">Amount</th></tr></thead>
+      <tbody>
+        <tr class="hd"><td colspan="3">Deferrals</td></tr>
+        <tr><td>(a) Rent, one of three months: 5,100 ÷ 3</td><td><span class="dc dr">Dr</span> Rent Expense · <span class="dc cr">Cr</span> Prepaid Rent</td><td class="n">1,700</td></tr>
+        <tr><td>(b) Insurance, one of six months: 1,650 ÷ 6</td><td><span class="dc dr">Dr</span> Insurance Expense · <span class="dc cr">Cr</span> Prepaid Insurance</td><td class="n">275</td></tr>
+        <tr><td>(c) Advance earned, one of six months: 750 ÷ 6</td><td><span class="dc dr">Dr</span> Unearned Revenue · <span class="dc cr">Cr</span> Service Revenue</td><td class="n">125</td></tr>
+        <tr><td>(d) Supplies used: 1,300 − 800</td><td><span class="dc dr">Dr</span> Supplies Expense · <span class="dc cr">Cr</span> Supplies</td><td class="n">500</td></tr>
+        <tr><td>(e) Furniture, one month: 27,000 ÷ 5 ÷ 12</td><td><span class="dc dr">Dr</span> Depreciation Expense—Furniture · <span class="dc cr">Cr</span> Accumulated Depreciation—Furniture</td><td class="n">450</td></tr>
+        <tr><td>(f) Building, one month</td><td><span class="dc dr">Dr</span> Depreciation Expense—Building · <span class="dc cr">Cr</span> Accumulated Depreciation—Building</td><td class="n">350</td></tr>
+        <tr class="hd"><td colspan="3">Accruals</td></tr>
+        <tr><td>(g) Services Dec 16–31: 2,800 ÷ 2</td><td><span class="dc dr">Dr</span> Accounts Receivable · <span class="dc cr">Cr</span> Service Revenue</td><td class="n">1,400</td></tr>
+        <tr><td>(h) Salaries Dec 16–31: 4,400 ÷ 2</td><td><span class="dc dr">Dr</span> Salaries Expense · <span class="dc cr">Cr</span> Salaries Payable</td><td class="n">2,200</td></tr>
+        <tr><td>(i) Interest, one month: 84,000 × 3% × 1/12</td><td><span class="dc dr">Dr</span> Interest Expense · <span class="dc cr">Cr</span> Interest Payable</td><td class="n">210</td></tr>
+        <tr class="strong"><td colspan="2">Total of the adjustments: 1,700 + 275 + 125 + 500 + 450 + 350 + 1,400 + 2,200 + 210</td><td class="n sum dbl">7,210</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 50: build - the change each adjustment made, then the subtotal -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Adjusted trial balance</p>
+    <h2>Back to Quillstone — the adjusted trial balance <span class="part">1 of 2</span></h2>
+    <p class="sub">Unadjusted balances plus adjustments (a)–(i). Assets and liabilities first</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Quillstone Learning — Adjusted Trial Balance, December 31, 2026 (part 1)</caption>
+        <thead><tr><th scope="col">Account</th><th scope="col" class="n">Change</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Cash</td><td class="n"></td><td class="n">18,360</td><td class="n"></td></tr>
+          <tr><td>Accounts Receivable</td><td class="n frag" data-step="1">(g) +1,400</td><td class="n">3,800</td><td class="n"></td></tr>
+          <tr><td>Prepaid Rent</td><td class="n frag" data-step="1">(a) −1,700</td><td class="n">3,400</td><td class="n"></td></tr>
+          <tr><td>Prepaid Insurance</td><td class="n frag" data-step="1">(b) −275</td><td class="n">1,375</td><td class="n"></td></tr>
+          <tr><td>Supplies</td><td class="n frag" data-step="1">(d) −500</td><td class="n">800</td><td class="n"></td></tr>
+          <tr><td>Furniture</td><td class="n"></td><td class="n">27,000</td><td class="n"></td></tr>
+          <tr><td>Accumulated Depreciation—Furniture</td><td class="n frag" data-step="1">(e) +450</td><td class="n"></td><td class="n">450</td></tr>
+          <tr><td>Building</td><td class="n"></td><td class="n">84,000</td><td class="n"></td></tr>
+          <tr><td>Accumulated Depreciation—Building</td><td class="n frag" data-step="1">(f) +350</td><td class="n"></td><td class="n">350</td></tr>
+          <tr><td>Accounts Payable</td><td class="n"></td><td class="n"></td><td class="n">23,300</td></tr>
+          <tr><td>Salaries Payable</td><td class="n frag" data-step="1">(h) +2,200</td><td class="n"></td><td class="n">2,200</td></tr>
+          <tr><td>Interest Payable</td><td class="n frag" data-step="1">(i) +210</td><td class="n"></td><td class="n">210</td></tr>
+          <tr><td>Unearned Revenue</td><td class="n frag" data-step="1">(c) −125</td><td class="n"></td><td class="n">625</td></tr>
+          <tr><td>Notes Payable</td><td class="n"></td><td class="n"></td><td class="n">84,000</td></tr>
+          <tr class="sub frag" data-step="2"><td>Subtotal, part 1</td><td class="n"></td><td class="n">138,735</td><td class="n">111,135</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box key"><span class="lbl">Reading "Change"</span>The letter is the adjustment; + means the balance grew on its normal side, − means it shrank. A blank means no adjustment touched the account.</div>
+        <div class="box emph"><span class="lbl">Unchanged by these nine adjustments</span>Cash, Furniture, Building, Accounts Payable and Notes Payable: none of Quillstone's adjustments (a)–(i) touched them this time. Cash stays the same because adjusting entries never use Cash. Furniture and Building stay the same because depreciation goes to Accumulated Depreciation.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 51: build - the changes, then the totals as two equal blocks -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Adjusted trial balance</p>
+    <h2>Back to Quillstone — the adjusted trial balance <span class="part">2 of 2</span></h2>
+    <p class="sub">Stockholders' equity, revenue and expense accounts; the totals include part 1</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Quillstone Learning — Adjusted Trial Balance, December 31, 2026 (part 2)</caption>
+        <thead><tr><th scope="col">Account</th><th scope="col" class="n">Change</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Common Stock</td><td class="n"></td><td class="n"></td><td class="n">24,000</td></tr>
+          <tr><td>Dividends</td><td class="n"></td><td class="n">6,000</td><td class="n"></td></tr>
+          <tr><td>Service Revenue</td><td class="n frag" data-step="1">(c) +125, (g) +1,400</td><td class="n"></td><td class="n">17,725</td></tr>
+          <tr><td>Salaries Expense</td><td class="n frag" data-step="1">(h) +2,200</td><td class="n">4,400</td><td class="n"></td></tr>
+          <tr><td>Rent Expense</td><td class="n frag" data-step="1">(a) +1,700</td><td class="n">1,700</td><td class="n"></td></tr>
+          <tr><td>Supplies Expense</td><td class="n frag" data-step="1">(d) +500</td><td class="n">500</td><td class="n"></td></tr>
+          <tr><td>Depreciation Expense—Furniture</td><td class="n frag" data-step="1">(e) +450</td><td class="n">450</td><td class="n"></td></tr>
+          <tr><td>Depreciation Expense—Building</td><td class="n frag" data-step="1">(f) +350</td><td class="n">350</td><td class="n"></td></tr>
+          <tr><td>Insurance Expense</td><td class="n frag" data-step="1">(b) +275</td><td class="n">275</td><td class="n"></td></tr>
+          <tr><td>Utilities Expense</td><td class="n"></td><td class="n">240</td><td class="n"></td></tr>
+          <tr><td>Interest Expense</td><td class="n frag" data-step="1">(i) +210</td><td class="n">210</td><td class="n"></td></tr>
+          <tr class="sub"><td>Subtotal, part 2</td><td class="n"></td><td class="n">14,125</td><td class="n">41,725</td></tr>
+          <tr><td>Subtotal, part 1</td><td class="n"></td><td class="n">138,735</td><td class="n">111,135</td></tr>
+          <tr class="strong frag" data-step="2"><td>Total</td><td class="n"></td><td class="n sum dbl">152,860</td><td class="n sum dbl">152,860</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="eqn sm frag" data-step="2">
+          <div class="eb"><span class="eh">Total debits</span><span class="ev">152,860</span></div>
+          <span class="eop">=</span>
+          <div class="eb l"><span class="eh">Total credits</span><span class="ev">152,860</span></div>
+        </div>
+        <p class="result frag" data-step="3">The totals grew from 148,250 by 4,610 = 450 (e) + 350 (f) + 1,400 (g) + 2,200 (h) + 210 (i). Each of these raised one debit balance and one credit balance. (a), (b), (c) and (d) moved an amount between two accounts on the same side, so they left the totals unchanged.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 52 -->
+  <section class="slide">
+    <p class="kicker">Part 5 · The worksheet</p>
+    <h2>The accounting worksheet</h2>
+    <p class="sub">An internal document that accountants often use to organize the adjusting process</p>
+    <ol class="flow">
+      <li><b>1. Account names</b></li>
+      <li><b>2. Unadjusted trial balance</b>Dr. and Cr. columns</li>
+      <li><b>3. Adjustments</b>Dr. and Cr. columns</li>
+      <li class="navy"><b>4. Adjusted trial balance</b>Dr. and Cr. columns</li>
+    </ol>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>Tracing Prepaid Rent across the worksheet</caption>
+          <thead><tr><th scope="col">Worksheet section</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Unadjusted trial balance</td><td class="n">5,100</td><td class="n"></td></tr>
+            <tr><td>Adjustments, (a)</td><td class="n"></td><td class="n">1,700</td></tr>
+            <tr class="strong"><td>Adjusted trial balance</td><td class="n sum dbl">3,400</td><td class="n"></td></tr>
+          </tbody>
+        </table>
+        <p>Take the unadjusted balance, apply the adjustment in the appropriate column, and compute the adjusted balance: the same mechanic as calculating an ending balance in a T-account.</p>
+      </div>
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Prepaid Rent</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span>
+                <div class="te"><span class="tl">Unadj.</span><span>5,100</span></div>
+              </div>
+              <div class="ts"><span class="tsl">Credit</span>
+                <div class="te"><span class="tl">(a)</span><span>1,700</span></div>
+              </div>
+              <div class="tbal dr"><span class="tl">Adj. bal.</span><span>3,400<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="box key"><span class="lbl">Next</span>Once the adjusted trial balance columns are complete, revenue and expense accounts are extended to <b>Income Statement</b> columns, and asset, liability and equity accounts to <b>Balance Sheet</b> columns.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 53: build - correct adjustment, then the omitted one, then the takeaway -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Impact on the statements</p>
+    <h2>Omitting an adjustment — a $70 deferred expense</h2>
+    <p class="sub">Before adjustment: assets $720, liabilities $280, SE $440; revenue $640, expenses $260. The correct entry: debit Expense $70, credit Asset $70</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Before adjustment, correctly adjusted, and erroneously omitted</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Before</th><th scope="col" class="n">Correct</th><th scope="col" class="n">If omitted (error)</th></tr></thead>
+        <tbody>
+          <tr><td>Assets</td><td class="n">$720</td><td class="n frag" data-step="1">$650</td><td class="n frag" data-step="2">$720 — overstated by $70</td></tr>
+          <tr><td>Liabilities</td><td class="n">$280</td><td class="n frag" data-step="1">$280</td><td class="n frag" data-step="2">$280</td></tr>
+          <tr><td>SE</td><td class="n">$440</td><td class="n frag" data-step="1">$370</td><td class="n frag" data-step="2">$440 — overstated by $70</td></tr>
+          <tr><td>Revenue</td><td class="n">$640</td><td class="n frag" data-step="1">$640</td><td class="n frag" data-step="2">$640</td></tr>
+          <tr><td>Expenses</td><td class="n">$260</td><td class="n frag" data-step="1">$330</td><td class="n frag" data-step="2">$260 — understated by $70</td></tr>
+          <tr class="strong"><td>Net income</td><td class="n">$380</td><td class="n frag" data-step="1">$310</td><td class="n frag" data-step="2">$380 — overstated by $70</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <p class="note frag" data-step="1">Correct: assets 720 − 70 = 650; expenses 260 + 70 = 330; net income 640 − 330 = 310; SE 440 − 70 = 370 (the expense lowers net income, so retained earnings). Check: 650 = 280 + 370.</p>
+        <p class="note frag" data-step="2">Omitted: assets and SE stay $70 too high (overstated), expenses $70 too low (understated), and net income 640 − 260 = 380 is overstated by $70.</p>
+      </div>
+    </div>
+    <p class="result frag" data-step="3">Omitting any adjusting entry distorts <b>both</b> the balance sheet and the income statement. Here assets and SE are overstated, expenses are understated, and net income is inflated.</p>
+  </section>
+
+  <!-- 54 -->
+  <section class="slide">
+    <h2>Practice — a missing accrual</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 15</span>At year-end, a company forgets to record $900 of salaries that its employees have earned but have not yet been paid. What is the effect on that year's financial statements?</p>
+      <ul class="choices">
+        <li class="correct"><b>A.</b> Expenses understated, net income overstated, liabilities understated, stockholders' equity overstated</li>
+        <li><b>B.</b> Expenses understated, net income overstated, assets overstated, stockholders' equity overstated</li>
+        <li><b>C.</b> Expenses overstated, net income understated, liabilities overstated, stockholders' equity understated</li>
+        <li><b>D.</b> No effect, because the salaries will be paid next year</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>A.</b> The missing entry is debit Salaries Expense 900, credit Salaries Payable 900. Without it, expenses are $900 too low, so net income and stockholders' equity (through retained earnings) are $900 too high, and Salaries Payable is $900 too low. Assets are not affected: B describes a missed deferred expense, like the $70 example.</p>
+        <p class="look">In the textbook: Chapter 3 · Section 11 — The Impact of Adjusting Entries on Financial Statements.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 55 -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Appendix</p>
+    <h2>Back to Quillstone — two ways to record prepaid rent</h2>
+    <p class="sub">Quillstone's prepaid rent both ways: $5,100 paid on December 1 for three months; one month used by December 31</p>
+    <div class="cols">
+      <table class="je compact">
+        <caption>Standard method: the payment is an asset first</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Dec 1</td><td>Prepaid Rent</td><td class="n">5,100</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">5,100</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>Dec 31</td><td>Rent Expense</td><td class="n">1,700</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Prepaid Rent</td><td class="n"></td><td class="n">1,700</td></tr>
+          <tr class="ex"><td></td><td>Result: Rent Expense $1,700; Prepaid Rent $3,400.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <table class="je compact">
+        <caption>Alternative method: the payment is an expense first</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Dec 1</td><td>Rent Expense</td><td class="n">5,100</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">5,100</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>Dec 31</td><td>Prepaid Rent</td><td class="n">3,400</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Rent Expense</td><td class="n"></td><td class="n">3,400</td></tr>
+          <tr class="ex"><td></td><td>Result: Rent Expense $1,700 (5,100 − 3,400); Prepaid Rent $3,400.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The alternative method records the entire payment as an expense, then moves the unused portion back to an asset at period-end. The same logic applies to deferred revenues: the alternative method records the full receipt as revenue, then adjusts the unearned portion into a liability.</p>
+    <div class="box key"><span class="lbl">Key point</span>The ending balances are <b>identical</b> regardless of which method is used.</div>
+  </section>
+
+  <!-- 56 -->
+  <section class="slide">
+    <h2>Review — what adjustments do to the totals</h2>
+    <p class="sub">Mixed review: answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 16</span>A company's unadjusted trial balance totals $60,000 on each side. Its only adjustments are depreciation $500, accrued salaries $800, and prepaid rent used $1,000. What are the adjusted trial balance totals?</p>
+      <ul class="choices">
+        <li><b>A.</b> $60,000</li>
+        <li class="correct"><b>B.</b> $61,300</li>
+        <li><b>C.</b> $62,300</li>
+        <li><b>D.</b> $58,700</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Depreciation raises Depreciation Expense (a debit balance) and Accumulated Depreciation (a credit balance): +500 on each side. Accrued salaries: +800 on each side. Prepaid rent used moves 1,000 from Prepaid Rent to Rent Expense, two debit balances: no change. 60,000 + 500 + 800 = 61,300.</p>
+        <p class="look">In the textbook: Chapter 3 · Section 10 — The Adjusted Trial Balance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 57 -->
+  <section class="slide">
+    <h2>Wrap-up</h2>
+    <p class="sub">Five things to take away from Chapter 3</p>
+    <ol class="steps">
+      <li><b>Accrual basis</b>, required by GAAP, recognizes revenue when a performance obligation is satisfied and expenses when incurred, whatever the cash does. The <b>time period concept</b> is why the timing matters; the <b>matching principle</b> puts each expense in the period it helps earn revenue.</li>
+      <li><b>Adjusting entries</b> are made at the end of each period, with one income statement account and one balance sheet account, and never Cash.</li>
+      <li><b>Deferrals</b>: cash first, recognize later (unearned revenue becomes revenue; prepaid expenses, supplies and depreciation become expenses). <b>Accruals</b>: recognize first, cash later (Dr A/R, Cr Revenue; Dr Expense, Cr Payable).</li>
+      <li><b>Depreciation</b> is credited to Accumulated Depreciation, a contra-asset; book value = cost − accumulated depreciation. <b>Interest</b> = principal × rate × time, with an annual rate.</li>
+      <li>The <b>adjusted trial balance</b> confirms debits = credits after all adjustments and is the basis for the statements. Omitting an adjustment misstates both the income statement and the balance sheet.</li>
+    </ol>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 3 · Chapter Summary and Key Terms</div>
+  </section>
+
+</div>
+<script src="_assets/deck.js"></script>
+</body>
+</html>

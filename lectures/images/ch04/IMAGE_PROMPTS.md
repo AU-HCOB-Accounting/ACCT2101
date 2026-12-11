@@ -1,0 +1,18 @@
+# ACCT 2101 Chapter 4 — image prompts (deck `ch04-completing-the-accounting-cycle.html`)
+
+Three pictures. Each slide holds a `div.img-ph` with the `data-src` below until the picture exists; then the
+placeholder becomes `<img src="images/ch04/<file>.webp" alt="<alt text>">` inside the same `figure.illus`.
+Generate as PNG, convert to WebP (landscape 3:2).
+
+Common style line (already included at the end of every full prompt below):
+> Flat vector illustration, clean and friendly, muted palette of navy (#1f3a5f), teal (#0b6e66), warm sand (#e8d9b5) and light grey, white background, no text, no letters, no numbers, no logos, simple shapes, generous white space, textbook quality.
+
+Rules: no words or digits anywhere in the image (no images of text); people diverse and drawn simply; no photorealism;
+no real company, product or bank brand. The airplane on slide 13 illustrates the textbook's Boeing example but must
+carry **no Boeing logo, livery or name**: a generic, unpainted passenger jet.
+
+| File | Used on slide | Alt text | Full prompt |
+|---|---|---|---|
+| `fig-4-1-airplane-assembly.webp` | 13 "Why the operating cycle matters — Boeing" (`figure.illus`, right column) | An unfinished passenger airplane inside a large factory hangar, with workers on scaffolding around the fuselage. | Inside a large, bright factory hangar, an unfinished passenger jet stands on supports: the fuselage is complete but bare and unpainted, one wing is attached and the other is being fitted, and there are no engines yet. Two or three small workers in hard hats stand on simple scaffolding beside the fuselage, and a crane hook hangs from the ceiling. The airplane carries no markings, no logo and no livery. Wide view from the side, calm and uncluttered, landscape 3:2. Flat vector illustration, clean and friendly, muted palette of navy (#1f3a5f), teal (#0b6e66), warm sand (#e8d9b5) and light grey, white background, no text, no letters, no numbers, no logos, simple shapes, generous white space, textbook quality. |
+| `fig-4-2-jars-emptied.webp` | 26 "Closing entries and the Income Summary account" (`figure.illus.sm`, right column) | Several small jars of coins being poured into one large jar, leaving the small jars empty. | On a plain table, three small glass jars filled with coins are tipped toward one large glass jar in the middle; coins stream from each small jar into the large jar. One small jar on the side is already empty and standing upright, ready to be used again. The large jar is about half full. Simple, centered, generous white space, landscape 3:2. Flat vector illustration, clean and friendly, muted palette of navy (#1f3a5f), teal (#0b6e66), warm sand (#e8d9b5) and light grey, white background, no text, no letters, no numbers, no logos, simple shapes, generous white space, textbook quality. |
+| `fig-4-3-bills-and-cash.webp` | 47 "The current ratio" (`figure.illus.sm`, right column) | A shop owner at a desk comparing a small stack of bills due soon with a slightly larger pile of cash and customer invoices. | A small-business owner sits at a simple desk, looking thoughtfully from left to right. On the left side of the desk is a small stack of paper bills with a calendar page beside it, suggesting payments due soon. On the right side is a slightly larger pile of paper money, a few coins and a short stack of customer invoices. All papers show only grey bars and lines, no writing, no digits. Seen from the front, calm and balanced, landscape 3:2. Flat vector illustration, clean and friendly, muted palette of navy (#1f3a5f), teal (#0b6e66), warm sand (#e8d9b5) and light grey, white background, no text, no letters, no numbers, no logos, simple shapes, generous white space, textbook quality. |

@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCT 2101 Chapter 12 — Long-Term Liabilities</title>
+<meta name="description" content="Bonds payable, long-term notes and their amortization schedule, mortgages payable, the PMT function, and the debt to equity ratio.">
+<link rel="stylesheet" href="_assets/deck.css">
+</head>
+<body data-tag="ACCT 2101 · Chapter 12">
+<!-- ACCT 2101 Chapter 12 lecture deck (video/acct2101/textbook_v2/LECTURES_BRIEF.md). Source: ACCT2101_v2/ch12.html.
+     Page examples (numbers and dates exactly as the v2 page has them):
+       Bond: par $8,000,000, coupon 5%, interest paid annually: 8,000,000 x 5% = 400,000; at maturity 8,000,000 + 400,000 = 8,400,000.
+       Quillstone Learning note: Dec 31, 2027, $24,000, four annual installments of $6,000 + 8% on the unpaid balance each Dec 31.
+         2028: 24,000 x 8% = 1,920, cash 7,920, end 18,000; 2029: 1,440, 7,440, 12,000; 2030: 960, 6,960, 6,000; 2031: 480, 6,480, 0.
+         Total interest 4,800; total cash 28,800 = 24,000 + 4,800 (added).
+       Quillstone Learning mortgage: Dec 31, 2027 building $160,000 = $40,000 cash + $120,000 mortgage, 7.5%, 360 monthly payments of
+         $839.06 (last $835.48) from Jan 31, 2028. Jan: 750.00 / 89.06 / 119,910.94; Feb 29: 749.44 / 89.62 / 119,821.32;
+         Mar 31: 748.88 / 90.18 / 119,731.14; payment 180: 567.39 / 271.67; first payment with principal >= interest: 250;
+         payment 360: beginning 830.29, interest 5.19, principal 830.29, payment 835.48 (recomputed to the cent).
+       PMT: $30,000, 4.8%, 48 months -> 688.16; period 1: 120.00 / 568.16 / 29,431.84; period 2: 117.73 / 570.43 / 28,861.41;
+         period 3: 115.45 / 572.71 / 28,288.70; period 48: beginning 685.63, interest 2.74, payment 688.37 (added rows, recomputed).
+       Larkmont Beverage (millions): 2026 70,200 / 15,600 = 4.50; 2025 72,600 / 12,100 = 6.00.
+     Added examples: Kenji's Solar Installers (bond over its life), the $8,000,000 bond at par / 97 / 103 (issue entries only),
+     Nora's Catering (lump-sum note, accrued interest), Quillstone's current portion at Dec 31, 2028, Marco's Print Shop (D/E after
+     borrowing); practice businesses Rina, Ivan, Dana, Sofia, Priya, Tara, Ben. Every added business starts with a stock issuance
+     for cash or is a ratio on stated totals. -->
+<div id="stage">
+
+  <!-- 1 -->
+  <section class="slide cover">
+    <div class="c-text">
+      <p class="kicker">ACCT 2101 · Principles of Accounting I</p>
+      <h1>Long-Term <span class="soft">Liabilities</span></h1>
+      <p class="c-sub">Chapter 12 — bonds, long-term notes and mortgages: how they are recorded and paid down, and how much a company relies on debt</p>
+    </div>
+    <div class="c-who">
+      <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+      <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <h2>Today</h2>
+    <p class="sub">What you will be able to do at the end of this chapter</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li>Describe the nature of <b>long-term liabilities</b> and how they are reported on the balance sheet.</li>
+        <li>Explain <b>bonds payable</b>: issuance, interest payments, and repayment at maturity.</li>
+        <li>Journalize <b>long-term notes payable</b> and prepare an <b>amortization schedule</b>.</li>
+        <li>Journalize <b>mortgages payable</b> and show how fixed payments are split between principal and interest.</li>
+        <li>Use the <b>debt to equity ratio</b> to evaluate business performance and financial leverage.</li>
+      </ol>
+      <div>
+        <div class="box key"><span class="lbl">From Chapter 11</span>Chapter 11 covered <b>current liabilities</b>: obligations due within one year or one operating cycle, whichever is longer. This chapter turns to the debts that run beyond that.</div>
+        <h3>The tools of this chapter</h3>
+        <div class="chips"><span class="chip on">Bonds Payable</span><span class="chip on">Notes Payable</span><span class="chip on">Mortgage Payable</span><span class="chip">Amortization schedule</span><span class="chip">PMT function</span><span class="chip">Debt to equity ratio</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide section">
+    <p class="kicker">Part 1</p>
+    <h2>Long-term liabilities and bonds payable</h2>
+    <p class="sub">What counts as long-term, and how a bond raises cash, pays interest and is repaid.</p>
+    <ul>
+      <li>Long-term liabilities: three common types</li>
+      <li>Bonds: issuance, interest, maturity</li>
+      <li>A bond from start to finish; par, discount or premium</li>
+      <li>Practice 1–5</li>
+    </ul>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Long-term liabilities</p>
+    <h2>What are long-term liabilities?</h2>
+    <p class="sub">Obligations that extend beyond one year (or one operating cycle)</p>
+    <div class="cols w64">
+      <div>
+        <p class="lead">Current liabilities are due within one year or one operating cycle, whichever is longer. <b>Long-term liabilities</b> extend <em>beyond</em> that, and they are reported in the long-term liability section of the balance sheet.</p>
+        <div class="box term"><span class="lbl">Term</span><b>Long-term liabilities</b>: liabilities that do not need to be paid within one year or within the entity's operating cycle, whichever is longer. They appear below current liabilities on the balance sheet.</div>
+        <p>Companies borrow long-term to finance the purchase of property and equipment, to fund expansion projects, or to restructure existing debt.</p>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch12/fig-12-1-borrowing-to-grow.webp"><b>Picture to come</b>A business owner shakes hands with a banker in front of a new building going up.</div>
+        <figcaption>Long-term debt often pays for property, equipment and expansion.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Long-term liabilities</p>
+    <h2>Three common types of long-term liabilities</h2>
+    <p class="sub">Each one is covered in this chapter, in this order</p>
+    <table class="sm">
+      <caption>Three of the most common long-term liabilities</caption>
+      <thead><tr><th scope="col">Type</th><th scope="col">Who lends the money</th><th scope="col">How it is repaid</th></tr></thead>
+      <tbody>
+        <tr><td><b>Bonds Payable</b></td><td>Many investors (bondholders); used to raise a very large amount of capital</td><td>Interest each period; the full par value at the maturity date</td></tr>
+        <tr><td><b>Long-Term Notes Payable</b></td><td>A direct borrowing, usually with a single lender such as a bank</td><td>One lump sum at maturity, or serial installments over the life of the note</td></tr>
+        <tr><td><b>Mortgages Payable</b></td><td>A lender, with the loan secured by a specific asset such as land or a building</td><td>Equal fixed payments (typically monthly) over a long term, often 15–30 years</td></tr>
+      </tbody>
+    </table>
+    <div class="box key"><span class="lbl">Why it matters</span>Understanding how these obligations are recorded, paid and reported is essential to reading any company's financial statements.</div>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 12 · Section 1 — What Are Long-Term Liabilities?</div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Bonds payable</p>
+    <h2>Bonds payable: an overview</h2>
+    <p class="sub">A bond works like a promissory note, sold to many investors at once</p>
+    <div class="cols w64">
+      <div>
+        <p>When a company needs to raise a very large amount of capital, it may issue <span class="term">bonds</span>. The company borrows money from investors (<b>bondholders</b>), promises to repay the principal at a specified <b>maturity date</b>, and makes periodic <b>interest payments</b> along the way.</p>
+        <div class="box term"><span class="lbl">Terms</span>
+          <p><b>Par value (face value)</b>: the amount printed on the face of the bond certificate; the principal the issuer promises to repay at maturity.</p>
+          <p><b>Coupon rate (stated rate)</b>: the interest rate printed on the certificate; it sets the interest paid to bondholders each period.</p>
+          <p><b>Maturity date</b>: the date on which the issuer must repay the full par value.</p>
+        </div>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch12/fig-12-2-many-bondholders.webp"><b>Picture to come</b>Many investors each hand money to one company and receive a certificate in return.</div>
+        <figcaption>One company, many lenders: the bondholders.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Bonds payable</p>
+    <h2>Issuing a bond at par</h2>
+    <p class="sub">A company issues a bond with a par value of $8,000,000 and a coupon rate of 5%, and receives $8,000,000 in cash</p>
+    <div class="cols w64">
+      <table class="je">
+        <caption>Journal entry at the date of issuance</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Issue date</td><td>Cash</td><td class="n">8,000,000</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Bonds Payable</td><td class="n"></td><td class="n">8,000,000</td></tr>
+          <tr class="ex"><td></td><td>To record issuance of 5% bonds at par value.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <div class="box key"><span class="lbl">Analysis</span>Cash, an asset, increases: debit. Bonds Payable, a liability, increases: credit. "At par" means the investors paid exactly the par value.</div>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ed"><span>Cash</span><span>+8,000,000</span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ed"><span>Bonds Payable</span><span>+8,000,000</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ed"><span>No change</span><span>0</span></span></div>
+    </div>
+    <p class="note">The entry is straightforward: the company has the cash, and it owes the same amount to the bondholders.</p>
+  </section>
+
+  <!-- 8: build - the interest calculation, then the entry and its effect on the equation -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Bonds payable</p>
+    <h2>Periodic interest payments</h2>
+    <p class="sub">The same $8,000,000, 5% bond; it pays interest annually</p>
+    <div class="cols">
+      <div>
+        <div class="formula sm">Interest payment = Par value × Coupon rate</div>
+        <table class="sm">
+          <caption>Interest each year</caption>
+          <thead><tr><th scope="col">Computation</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>$8,000,000 × 5%</td><td class="n">400,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <table class="je compact">
+        <caption>Journal entry on each interest payment date</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="2"><td>Each year</td><td>Interest Expense</td><td class="n">400,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">400,000</td></tr>
+          <tr class="ex frag" data-step="3"><td></td><td>To record periodic interest payment to bondholders.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ed frag" data-step="3"><span>Cash</span><span>−400,000</span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ed frag" data-step="3"><span>Bonds Payable</span><span>no change</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ed frag" data-step="2"><span>Interest Expense</span><span>−400,000</span></span></div>
+    </div>
+    <p class="result frag" data-step="4">Interest is the cost of borrowing: an expense that lowers stockholders' equity. Bonds Payable does not change; the $8,000,000 is still owed.</p>
+  </section>
+
+  <!-- 9: build - the maturity entry, debits first, then the credit -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Bonds payable</p>
+    <h2>The bond's life and repayment at maturity</h2>
+    <p class="sub">The issuer receives cash at issuance, pays interest each year, and repays the principal plus the final interest at maturity</p>
+    <ol class="flow">
+      <li><b>Issuance</b>Receive $8,000,000 from investors</li>
+      <li><b>Each year</b>Pay interest of $400,000</li>
+      <li class="navy"><b>Maturity date</b>Pay $8,000,000 par + $400,000 final interest = $8,400,000</li>
+    </ol>
+    <table class="je compact">
+      <caption>Journal entry at the maturity date</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+      <tbody>
+        <tr class="frag" data-step="1"><td>Maturity</td><td>Interest Expense</td><td class="n">400,000</td><td class="n"></td></tr>
+        <tr class="frag" data-step="2"><td></td><td>Bonds Payable</td><td class="n">8,000,000</td><td class="n"></td></tr>
+        <tr class="frag" data-step="3"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">8,400,000</td></tr>
+        <tr class="ex frag" data-step="3"><td></td><td>To record final interest payment and bond principal repaid at maturity.</td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ed frag" data-step="3"><span>Cash</span><span>−8,400,000</span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ed frag" data-step="2"><span>Bonds Payable</span><span>−8,000,000</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ed frag" data-step="1"><span>Interest Expense</span><span>−400,000</span></span></div>
+    </div>
+    <p class="result frag" data-step="4">Two debits, one credit: 400,000 + 8,000,000 = 8,400,000. The bond is gone from the books.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <h2>Practice — the annual interest payment</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 1</span>Rina's Freight Lines began by issuing common stock for $500,000 cash. Later it issued $2,000,000 of 2-year, 6% bonds at par. The bonds pay interest annually. How much interest does Rina's pay each year?</p>
+      <ul class="choices">
+        <li><b>A.</b> $12,000</li>
+        <li class="correct"><b>B.</b> $120,000</li>
+        <li><b>C.</b> $60,000</li>
+        <li><b>D.</b> $2,120,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Par value × coupon rate = $2,000,000 × 6% = $120,000 a year. $60,000 would be a half-year payment, and $2,120,000 is the last payment at maturity (par plus the final interest).</p>
+        <p class="look">In the textbook: Chapter 12 · Section 2 — Bonds Payable: An Overview.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide">
+    <h2>Practice — the maturity entry</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 2</span>Rina's Freight Lines began by issuing common stock for $500,000 cash, then issued $2,000,000 of 2-year, 6% bonds at par (interest paid annually). The bonds reach their maturity date. Which entry records the final interest payment and the repayment of the bonds?</p>
+      <ul class="choices">
+        <li><b>A.</b> <span class="dc dr">Dr</span> Bonds Payable 2,000,000 · <span class="dc cr">Cr</span> Cash 2,000,000</li>
+        <li class="correct"><b>B.</b> <span class="dc dr">Dr</span> Interest Expense 120,000 · <span class="dc dr">Dr</span> Bonds Payable 2,000,000 · <span class="dc cr">Cr</span> Cash 2,120,000</li>
+        <li><b>C.</b> <span class="dc dr">Dr</span> Cash 2,120,000 · <span class="dc cr">Cr</span> Bonds Payable 2,000,000 · <span class="dc cr">Cr</span> Interest Expense 120,000</li>
+        <li><b>D.</b> <span class="dc dr">Dr</span> Bonds Payable 2,120,000 · <span class="dc cr">Cr</span> Cash 2,120,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Two debits: the final year's interest is an expense (120,000), and the liability is paid off (2,000,000). One credit: Cash goes down by the total, 2,120,000. C is the issuance turned around; D puts the interest into the liability.</p>
+        <p class="look">In the textbook: Chapter 12 · Section 2 — Bonds Payable: An Overview (Repayment at Maturity).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12: build - every entry of a three-year bond, then what it cost -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Bonds payable · added example</p>
+    <h2>A bond from start to finish</h2>
+    <p class="sub">Kenji's Solar Installers, January 1, 2026: issued common stock for $300,000 cash, then $500,000 of 3-year, 6% bonds at par; interest paid each December 31</p>
+    <div class="cols w64">
+      <table class="je compact">
+        <caption>Kenji's Solar Installers — every bond entry, 2026–2028</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Jan 1, 2026</td><td>Cash</td><td class="n">500,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="1"><td></td><td class="ind">Bonds Payable</td><td class="n"></td><td class="n">500,000</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="2"><td>Dec 31, 2026</td><td>Interest Expense</td><td class="n">30,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">30,000</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="3"><td>Dec 31, 2027</td><td>Interest Expense</td><td class="n">30,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">30,000</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="4"><td>Dec 31, 2028</td><td>Interest Expense</td><td class="n">30,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="4"><td></td><td>Bonds Payable</td><td class="n">500,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="4"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">530,000</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>Cash paid to the bondholders</caption>
+        <thead><tr><th scope="col">Payment</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="2"><td>Interest 2026: 500,000 × 6%</td><td class="n">30,000</td></tr>
+          <tr class="frag" data-step="3"><td>Interest 2027</td><td class="n">30,000</td></tr>
+          <tr class="frag" data-step="4"><td>Interest 2028</td><td class="n">30,000</td></tr>
+          <tr class="frag" data-step="4"><td>Par value at maturity</td><td class="n">500,000</td></tr>
+          <tr class="strong frag" data-step="5"><td>Total paid</td><td class="n sum dbl">590,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="result frag" data-step="5">Borrowed 500,000, paid back 590,000. The extra 90,000 (3 × 30,000) is the cost of borrowing, recorded as Interest Expense over the three years.</p>
+  </section>
+
+  <!-- 13 -->
+  <section class="slide">
+    <h2>Practice — the cost of a bond</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 3</span>Ivan's Cold Storage began by issuing common stock for $250,000 cash. On January 1, 2026, it issued $600,000 of 4-year, 7% bonds at par, with interest paid each December 31. Over the bonds' life, how much interest does Ivan's pay, and how much cash does it pay the bondholders in all? What is the last payment on December 31, 2029?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>Interest $168,000; total cash $768,000; last payment $642,000.</b> Each year: 600,000 × 7% = 42,000, so 4 × 42,000 = 168,000. Total cash = 600,000 par + 168,000 interest = 768,000. The last payment is the 2029 interest plus par: 42,000 + 600,000 = 642,000 (Dr Interest Expense 42,000, Dr Bonds Payable 600,000, Cr Cash 642,000).</p>
+        <p class="look">Same pattern as Kenji's Solar Installers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Bonds payable · preview</p>
+    <h2>Back to the $8,000,000 bond — par, discount or premium?</h2>
+    <p class="sub">Par $8,000,000, coupon 5%, interest paid annually. The cash investors pay depends on the market interest rate</p>
+    <div class="cols w64">
+      <table class="je compact">
+        <caption>The same bond issued three ways (issue entries only)</caption>
+        <thead><tr><th scope="col">Issued at</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Par (100)</td><td>Cash</td><td class="n">8,000,000</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Bonds Payable</td><td class="n"></td><td class="n">8,000,000</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>97</td><td>Cash</td><td class="n">7,760,000</td><td class="n"></td></tr>
+          <tr><td></td><td>Discount on Bonds Payable</td><td class="n">240,000</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Bonds Payable</td><td class="n"></td><td class="n">8,000,000</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>103</td><td>Cash</td><td class="n">8,240,000</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Bonds Payable</td><td class="n"></td><td class="n">8,000,000</td></tr>
+          <tr><td></td><td class="ind">Premium on Bonds Payable</td><td class="n"></td><td class="n">240,000</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box emph"><span class="lbl">Think about it</span>So far the coupon rate equaled the market interest rate, so the bond sold at exactly par. If the market rate is <b>higher</b> than the coupon rate, investors pay less: a <b>discount</b> (below par). If it is <b>lower</b>, they pay more: a <b>premium</b> (above par).</div>
+        <p class="note">97 means 97% of par: 8,000,000 × 97% = 7,760,000. Interest is still 8,000,000 × 5% = 400,000 a year in all three cases. Amortizing a discount or premium is covered in upper-level accounting courses.</p>
+        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 12 · Section 2 — Bonds Payable: An Overview</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 15 -->
+  <section class="slide">
+    <h2>Practice — two quick ones</h2>
+    <p class="sub">True or false; open each answer on its own</p>
+    <div class="cols">
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 4</span>A bond issued at a discount brings in less cash than its par value.</p>
+        <ul class="choices two"><li class="correct"><b>A.</b> True</li><li><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>True.</b> A discount means a price below par: at 97, a $8,000,000 bond brings in $7,760,000.</p></div>
+      </div>
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 5</span>A $1,000,000, 6% bond issued at a premium pays more than $60,000 of interest a year.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> Interest paid = par × coupon rate = $60,000, whatever price the investors paid.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 16 -->
+  <section class="slide section">
+    <p class="kicker">Part 2</p>
+    <h2>Long-term notes payable</h2>
+    <p class="sub">Borrowing from one lender, and the amortization schedule that splits each payment into interest and principal.</p>
+    <ul>
+      <li>Lump-sum notes and accrued interest</li>
+      <li>Quillstone Learning's installment note and its schedule</li>
+      <li>Journal entries and the current portion</li>
+      <li>Practice 6–9</li>
+    </ul>
+  </section>
+
+  <!-- 17 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Long-term notes payable</p>
+    <h2>Long-term notes payable</h2>
+    <p class="sub">Like a bond, the company borrows money and pays interest; the difference is size and structure</p>
+    <div class="cols">
+      <div>
+        <p>Bonds are typically issued in large denominations to many investors. A <span class="term">long-term note payable</span> is a direct borrowing arrangement, usually with a single lender such as a bank.</p>
+        <div class="box term"><span class="lbl">Term</span><b>Long-term notes payable</b>: a borrowing arrangement where the company signs a promissory note to repay the principal (in installments or at maturity) plus interest over a period exceeding one year.</div>
+      </div>
+      <div>
+        <h3>Two common repayment structures</h3>
+        <ul>
+          <li><b>Lump-sum payment at maturity</b>: the entire principal is repaid on the maturity date (similar to a bond).</li>
+          <li><b>Serial installment payments</b>: the principal is paid down gradually through a series of periodic payments over the life of the note.</li>
+        </ul>
+        <div class="box key"><span class="lbl">Key point</span>Regardless of the repayment structure, the company must always <b>accrue interest expense</b> over time, because interest accrues on the outstanding balance.</div>
+      </div>
+    </div>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 12 · Section 3 — Long-Term Notes Payable</div>
+  </section>
+
+  <!-- 18: build - a lump-sum note: the interest of each period, the year-end accrual, the payment -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Long-term notes payable · added example</p>
+    <h2>A lump-sum note: interest accrues before it is paid</h2>
+    <p class="sub">Interest belongs to the period in which it builds up, even when the payment date is later</p>
+    <div class="cols">
+      <div>
+        <dl class="kv">
+          <dt>Company</dt><dd>Nora's Catering; issued common stock for $40,000 cash on January 2, 2026</dd>
+          <dt>Note</dt><dd>borrowed $60,000 from a bank on October 1, 2026; 3 years, 8%</dd>
+          <dt>Repayment</dt><dd>principal in one lump sum on September 30, 2029; interest paid each September 30</dd>
+        </dl>
+        <table class="sm compact">
+          <caption>Interest = balance × rate × time</caption>
+          <thead><tr><th scope="col">Period</th><th scope="col" class="n">Interest</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="2"><td>Oct–Dec 2026: 60,000 × 8% × 3/12</td><td class="n">1,200</td></tr>
+            <tr class="frag" data-step="4"><td>Jan–Sep 2027: 60,000 × 8% × 9/12</td><td class="n">3,600</td></tr>
+            <tr class="strong frag" data-step="4"><td>Paid Sep 30, 2027: 60,000 × 8%</td><td class="n sum dbl">4,800</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <table class="je compact">
+        <caption>Nora's Catering — journal entries</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Oct 1, 2026</td><td>Cash</td><td class="n">60,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="1"><td></td><td class="ind">Notes Payable</td><td class="n"></td><td class="n">60,000</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="3"><td>Dec 31, 2026</td><td>Interest Expense</td><td class="n">1,200</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td></td><td class="ind">Interest Payable</td><td class="n"></td><td class="n">1,200</td></tr>
+          <tr class="ex frag" data-step="3"><td></td><td>Accrue three months of interest at year-end.</td><td></td><td></td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="5"><td>Sep 30, 2027</td><td>Interest Payable</td><td class="n">1,200</td><td class="n"></td></tr>
+          <tr class="frag" data-step="5"><td></td><td>Interest Expense</td><td class="n">3,600</td><td class="n"></td></tr>
+          <tr class="frag" data-step="5"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">4,800</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="result frag" data-step="6">2026 gets 1,200 of interest expense and 2027 gets 3,600, though one check of 4,800 pays both. Notes Payable stays at 60,000 until September 30, 2029.</p>
+  </section>
+
+  <!-- 19 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning's note</p>
+    <h2>Quillstone Learning's installment note — the facts</h2>
+    <p class="sub">Quillstone Learning, the e-learning company from earlier chapters, borrows from a bank; this example runs through Part 2</p>
+    <div class="cols w46">
+      <dl class="kv">
+        <dt>Signed</dt><dd>December 31, 2027</dd>
+        <dt>Amount</dt><dd>$24,000 note payable</dd>
+        <dt>Principal</dt><dd>four annual installments of $6,000</dd>
+        <dt>Interest</dt><dd>8% on the unpaid balance</dd>
+        <dt>Paid</dt><dd>each December 31 (2028–2031), principal and interest together</dd>
+      </dl>
+      <div>
+        <table class="je">
+          <caption>Journal entry at the date of issuance</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Dec 31, 2027</td><td>Cash</td><td class="n">24,000</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Notes Payable</td><td class="n"></td><td class="n">24,000</td></tr>
+            <tr class="ex"><td></td><td>To record issuance of a 4-year, 8% note payable.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+        <div class="eqn sm">
+          <div class="eb"><span class="eh">Assets</span><span class="ed"><span>Cash</span><span>+24,000</span></span></div>
+          <span class="eop">=</span>
+          <div class="eb l"><span class="eh">Liabilities</span><span class="ed"><span>Notes Payable</span><span>+24,000</span></span></div>
+          <span class="eop">+</span>
+          <div class="eb e"><span class="eh">Equity</span><span class="ed"><span>No change</span><span>0</span></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="box key"><span class="lbl">Key point</span>At the date of issuance the entry is identical to that of a bond: the borrower receives cash and records the liability.</div>
+  </section>
+
+  <!-- 20: build - year 1 of the schedule, one computation at a time -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning's note</p>
+    <h2>The amortization schedule, year 1 step by step</h2>
+    <p class="sub">Quillstone's $24,000 note: $6,000 of principal each December 31, plus 8% interest on the beginning balance</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Year 1: January 1 – December 31, 2028</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col">Computation</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>1. Beginning balance, Jan 1, 2028</td><td>the loan outstanding</td><td class="n">24,000</td></tr>
+          <tr class="frag" data-step="2"><td>2. Interest expense</td><td>24,000 × 8% × 1 year</td><td class="n">1,920</td></tr>
+          <tr class="frag" data-step="3"><td>3. Principal payment</td><td>agreed: $6,000 each year</td><td class="n">6,000</td></tr>
+          <tr class="frag" data-step="4"><td>4. Total cash payment, Dec 31, 2028</td><td>6,000 + 1,920</td><td class="n">7,920</td></tr>
+          <tr class="strong frag" data-step="5"><td>5. Ending balance, Dec 31, 2028</td><td>24,000 − 6,000</td><td class="n sum dbl">18,000</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box term"><span class="lbl">Term</span><b>Amortization schedule</b>: a table that shows how each loan payment is split between <b>principal</b> (paying down the debt) and <b>interest</b> (the cost of borrowing), with the beginning and ending balance of each period.</div>
+        <div class="formula sm">Interest expense = Beginning balance × Interest rate × Time</div>
+        <p class="note">Interest is always computed on the beginning balance of the period. For an annual note with annual payments, Time = 1 year.</p>
+      </div>
+    </div>
+    <p class="result frag" data-step="6">Only the principal payment reduces the balance; interest does not. Year 2 starts at 18,000: 18,000 × 8% = 1,440 of interest, and 6,000 + 1,440 = 7,440 of cash.</p>
+  </section>
+
+  <!-- 21 -->
+  <section class="slide">
+    <h2>Practice — interest in year 3</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 6</span>Quillstone's $24,000, 8% note is repaid in four annual installments of $6,000 principal plus interest on the unpaid balance, each December 31 from 2028. How much interest expense does Quillstone record on December 31, 2030?</p>
+      <ul class="choices">
+        <li><b>A.</b> $1,920</li>
+        <li><b>B.</b> $1,440</li>
+        <li class="correct"><b>C.</b> $960</li>
+        <li><b>D.</b> $480</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Two installments have been paid by then, so the balance on January 1, 2030 is 24,000 − 6,000 − 6,000 = 12,000, and 12,000 × 8% = 960. The cash paid that day is 6,000 + 960 = 6,960.</p>
+        <p class="look">In the textbook: Chapter 12 · Section 3 — Long-Term Notes Payable (How to Read the Amortization Schedule).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 22: build - the schedule fills in year by year -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning's note</p>
+    <h2>Back to Quillstone's note — the whole schedule</h2>
+    <p class="sub">$24,000 signed December 31, 2027; $6,000 principal plus 8% interest on the unpaid balance each December 31</p>
+    <table class="sm">
+      <caption>Quillstone Learning — amortization schedule, $24,000 note at 8%</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col" class="n">Beginning balance</th><th scope="col" class="n">Interest expense (8%)</th><th scope="col" class="n">Principal payment</th><th scope="col" class="n">Total cash payment</th><th scope="col" class="n">Ending balance</th></tr></thead>
+      <tbody>
+        <tr><td>Dec&nbsp;31, 2027</td><td colspan="4">Note issued</td><td class="n">24,000</td></tr>
+        <tr class="frag" data-step="1"><td>Dec&nbsp;31, 2028</td><td class="n">24,000</td><td class="n">1,920</td><td class="n">6,000</td><td class="n">7,920</td><td class="n">18,000</td></tr>
+        <tr class="frag" data-step="2"><td>Dec&nbsp;31, 2029</td><td class="n">18,000</td><td class="n">1,440</td><td class="n">6,000</td><td class="n">7,440</td><td class="n">12,000</td></tr>
+        <tr class="frag" data-step="3"><td>Dec&nbsp;31, 2030</td><td class="n">12,000</td><td class="n">960</td><td class="n">6,000</td><td class="n">6,960</td><td class="n">6,000</td></tr>
+        <tr class="frag" data-step="4"><td>Dec&nbsp;31, 2031</td><td class="n">6,000</td><td class="n">480</td><td class="n">6,000</td><td class="n">6,480</td><td class="n">0</td></tr>
+      </tbody>
+    </table>
+    <p class="result frag" data-step="5">Each row: interest = beginning balance × 8%; cash = 6,000 + interest; ending balance = beginning − 6,000. Each ending balance is the next year's beginning balance, and the last one is 0.</p>
+  </section>
+
+  <!-- 23 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning's note</p>
+    <h2>Each payment, split: principal stays, interest shrinks</h2>
+    <p class="sub">Every December 31 payment of Quillstone's note = interest + $6,000 of principal</p>
+    <div class="cols">
+      <div>
+        <div class="eqn sm">
+          <div class="eb"><span class="eh">Payment 2028</span><span class="ev">7,920</span></div><span class="eop">=</span>
+          <div class="eb l"><span class="eh">Interest</span><span class="ev">1,920</span></div><span class="eop">+</span>
+          <div class="eb e"><span class="eh">Principal</span><span class="ev">6,000</span></div>
+        </div>
+        <div class="eqn sm">
+          <div class="eb"><span class="eh">Payment 2029</span><span class="ev">7,440</span></div><span class="eop">=</span>
+          <div class="eb l"><span class="eh">Interest</span><span class="ev">1,440</span></div><span class="eop">+</span>
+          <div class="eb e"><span class="eh">Principal</span><span class="ev">6,000</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="eqn sm">
+          <div class="eb"><span class="eh">Payment 2030</span><span class="ev">6,960</span></div><span class="eop">=</span>
+          <div class="eb l"><span class="eh">Interest</span><span class="ev">960</span></div><span class="eop">+</span>
+          <div class="eb e"><span class="eh">Principal</span><span class="ev">6,000</span></div>
+        </div>
+        <div class="eqn sm">
+          <div class="eb"><span class="eh">Payment 2031</span><span class="ev">6,480</span></div><span class="eop">=</span>
+          <div class="eb l"><span class="eh">Interest</span><span class="ev">480</span></div><span class="eop">+</span>
+          <div class="eb e"><span class="eh">Principal</span><span class="ev">6,000</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="box emph"><span class="lbl">Think about it</span>The <b>total cash payment decreases</b> each year even though the principal payment stays at $6,000. Why? Interest is computed on the beginning balance, which gets smaller each year. As you pay down the principal, you owe less interest.</div>
+    <div class="box warn"><span class="lbl">Watch the dates</span>The ending balance on December 31, 2028 is <b>exactly</b> the beginning balance on January 1, 2029: two names for the same number at the same point in time.</div>
+    <div class="box term"><span class="lbl">Term</span><b>Installment payment</b>: a periodic payment that includes both principal and interest, gradually reducing the outstanding balance of a loan over time.</div>
+  </section>
+
+  <!-- 24: build - the first installment entry, the posting and the equation -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning's note</p>
+    <h2>Journalizing the first installment</h2>
+    <p class="sub">December 31, 2028: Quillstone pays $6,000 of principal + $1,920 of interest = $7,920</p>
+    <div class="cols w64">
+      <table class="je">
+        <caption>Dec 31, 2028 — first installment payment</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Dec 31, 2028</td><td>Interest Expense</td><td class="n">1,920</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td></td><td>Notes Payable</td><td class="n">6,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">7,920</td></tr>
+          <tr class="ex frag" data-step="3"><td></td><td>First annual installment: $6,000 principal + $1,920 interest.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Notes Payable</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span>
+              <div class="te frag" data-step="2"><span class="tl">12/31/28</span><span>6,000</span></div>
+            </div>
+            <div class="ts"><span class="tsl">Credit</span>
+              <div class="te"><span class="tl">12/31/27</span><span>24,000</span></div>
+            </div>
+            <div class="tbal cr frag" data-step="4"><span class="tl">Bal.</span><span>18,000<span class="sr-only"> credit balance</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ed frag" data-step="3"><span>Cash</span><span>−7,920</span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ed frag" data-step="2"><span>Notes Payable</span><span>−6,000</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ed frag" data-step="1"><span>Interest Expense</span><span>−1,920</span></span></div>
+    </div>
+    <p class="result frag" data-step="4">The entry records three things: the interest for the year, the cut in principal, and the total cash paid. Notes Payable falls from 24,000 to 18,000.</p>
+  </section>
+
+  <!-- 25 -->
+  <section class="slide">
+    <h2>Practice — the second installment</h2>
+    <p class="sub">Write the entry first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 7</span>Quillstone's $24,000, 8% note: $6,000 of principal plus interest on the unpaid balance each December 31; the first installment was paid on December 31, 2028. Write the journal entry for the second installment on December 31, 2029.</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <table class="je compact">
+          <caption>Dec 31, 2029 — second installment payment</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Dec 31, 2029</td><td>Interest Expense</td><td class="n">1,440</td><td class="n"></td></tr>
+            <tr><td></td><td>Notes Payable</td><td class="n">6,000</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">7,440</td></tr>
+          </tbody>
+        </table>
+        <p>The balance after the first installment is 18,000, so interest is 18,000 × 8% = 1,440 and cash is 6,000 + 1,440 = 7,440. Notes Payable falls to 12,000.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 26: build - the T-account receives each installment; the interest adds up -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning's note · added</p>
+    <h2>Back to Quillstone's note — the whole life of the note</h2>
+    <p class="sub">$24,000 signed December 31, 2027; each December 31 the same entry, with a smaller interest amount</p>
+    <div class="cols w46">
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Notes Payable</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span>
+              <div class="te frag" data-step="1"><span class="tl">12/31/28</span><span>6,000</span></div>
+              <div class="te frag" data-step="2"><span class="tl">12/31/29</span><span>6,000</span></div>
+              <div class="te frag" data-step="3"><span class="tl">12/31/30</span><span>6,000</span></div>
+              <div class="te frag" data-step="4"><span class="tl">12/31/31</span><span>6,000</span></div>
+            </div>
+            <div class="ts"><span class="tsl">Credit</span>
+              <div class="te"><span class="tl">12/31/27</span><span>24,000</span></div>
+            </div>
+            <div class="tsum dr frag" data-step="5"><span class="tl"><span class="sr-only">Debit </span>Total</span><span>24,000</span></div>
+            <div class="tsum cr frag" data-step="5"><span class="tl"><span class="sr-only">Credit </span>Total</span><span>24,000</span></div>
+            <div class="tbal cr frag" data-step="5"><span class="tl">Bal.</span><span>0<span class="sr-only"> balance, the note is paid off</span></span></div>
+          </div>
+        </div>
+      </div>
+      <table class="sm compact">
+        <caption>Each December 31 payment</caption>
+        <thead><tr><th scope="col">Year</th><th scope="col" class="n">Interest Expense</th><th scope="col" class="n">Notes Payable</th><th scope="col" class="n">Cash paid</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>2028</td><td class="n">1,920</td><td class="n">6,000</td><td class="n">7,920</td></tr>
+          <tr class="frag" data-step="2"><td>2029</td><td class="n">1,440</td><td class="n">6,000</td><td class="n">7,440</td></tr>
+          <tr class="frag" data-step="3"><td>2030</td><td class="n">960</td><td class="n">6,000</td><td class="n">6,960</td></tr>
+          <tr class="frag" data-step="4"><td>2031</td><td class="n">480</td><td class="n">6,000</td><td class="n">6,480</td></tr>
+          <tr class="strong frag" data-step="5"><td>Total</td><td class="n sum dbl">4,800</td><td class="n sum dbl">24,000</td><td class="n sum dbl">28,800</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="result frag" data-step="6">Over four years Quillstone pays 28,800 = 24,000 of principal + 4,800 of interest (1,920 + 1,440 + 960 + 480). The note's balance ends at 0.</p>
+  </section>
+
+  <!-- 27 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Quillstone Learning's note · added</p>
+    <h2>Quillstone's note on the balance sheet — the current portion</h2>
+    <p class="sub">December 31, 2028, right after the first installment: Notes Payable is 18,000, and the next $6,000 is due December 31, 2029</p>
+    <div class="cols w64">
+      <div>
+        <table class="sm">
+          <caption>Quillstone Learning — Balance Sheet (excerpt: the note only), December 31, 2028</caption>
+          <thead><tr><th scope="col">Liabilities</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="hd"><td colspan="2">Current liabilities</td></tr>
+            <tr><td class="ind">Current portion of long-term debt (due Dec 31, 2029)</td><td class="n">6,000</td></tr>
+            <tr class="hd"><td colspan="2">Long-term liabilities</td></tr>
+            <tr><td class="ind">Notes payable, less current portion (due 2030–2031)</td><td class="n">12,000</td></tr>
+            <tr class="strong"><td>Total owed on the note: 6,000 + 12,000</td><td class="n sum dbl">18,000</td></tr>
+          </tbody>
+        </table>
+        <p class="note">The 1,440 of interest paid with the 2029 installment is not a liability yet: it builds up during 2029.</p>
+      </div>
+      <div>
+        <div class="box term"><span class="lbl">Term</span><b>Current portion of long-term debt</b>: the amount of a long-term liability that is due within the next year. It is reported as a current liability.</div>
+        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 11 · Section 2.6 — Current Portion of Long-Term Notes Payable</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 28 -->
+  <section class="slide">
+    <h2>Practice — another installment note</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 8</span>Dana's Landscaping began by issuing common stock for $15,000 cash. On January 1, 2026, it borrowed $30,000 on a note repaid in three annual installments of $10,000 plus 6% interest on the unpaid balance, each December 31. What is the total cash payment on December 31, 2027 (the second installment)?</p>
+      <ul class="choices">
+        <li><b>A.</b> $11,800</li>
+        <li class="correct"><b>B.</b> $11,200</li>
+        <li><b>C.</b> $10,600</li>
+        <li><b>D.</b> $10,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> After the first installment the balance is 30,000 − 10,000 = 20,000. Interest for 2027: 20,000 × 6% = 1,200. Cash: 10,000 + 1,200 = 11,200. A is the first payment (10,000 + 1,800), C the third (10,000 + 600), and D leaves out the interest.</p>
+        <p class="look">In the textbook: Chapter 12 · Section 3 — Long-Term Notes Payable.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 29 -->
+  <section class="slide">
+    <h2>Practice — current or long-term?</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 9</span>On December 31, 2029, right after its second installment, Quillstone's note has a balance of $12,000. Installments of $6,000 principal are due on December 31, 2030 and December 31, 2031. How is the note reported on the December 31, 2029 balance sheet?</p>
+      <ul class="choices">
+        <li><b>A.</b> $12,000 as a long-term liability</li>
+        <li class="correct"><b>B.</b> $6,000 as a current liability and $6,000 as a long-term liability</li>
+        <li><b>C.</b> $12,000 as a current liability</li>
+        <li><b>D.</b> $6,960 as a current liability and $5,040 as a long-term liability</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> The principal due within the next year (the December 31, 2030 installment, 6,000) is the current portion; the 2031 installment stays long-term. The 960 of 2030 interest is not owed yet on December 31, 2029.</p>
+        <p class="look">In the textbook: Chapter 11 · Section 2.6 — Current Portion of Long-Term Notes Payable.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 30 -->
+  <section class="slide section">
+    <p class="kicker">Part 3</p>
+    <h2>Mortgages payable and the PMT function</h2>
+    <p class="sub">A fixed payment every month: less of it goes to interest, and more to principal, as the balance falls.</p>
+    <ul>
+      <li>Mortgages compared with notes</li>
+      <li>Quillstone Learning's building and its mortgage</li>
+      <li>The mortgage schedule and the payment entry</li>
+      <li>Computing the payment with PMT</li>
+      <li>Practice 10–12</li>
+    </ul>
+  </section>
+
+  <!-- 31 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Mortgages payable</p>
+    <h2>Mortgages payable</h2>
+    <p class="sub">Long-term debt secured by a specific asset, typically land or a building</p>
+    <div class="cols w64">
+      <div>
+        <p>Mortgages are fundamentally similar to notes payable, but they differ in two important ways: the security, and the fixed payment.</p>
+        <table class="sm">
+          <caption>Long-term notes payable vs. mortgages payable</caption>
+          <thead><tr><th scope="col">Feature</th><th scope="col">Long-term notes payable</th><th scope="col">Mortgages payable</th></tr></thead>
+          <tbody>
+            <tr><td>Security</td><td>Generally <b>unsecured</b> (not backed by a specific asset)</td><td><b>Secured</b> by a specific asset (building, land, etc.)</td></tr>
+            <tr><td>Payments</td><td>Amounts may <b>vary</b> from period to period</td><td><b>Fixed payment amount</b> each period</td></tr>
+            <tr><td>Term</td><td>Typically shorter (2–10 years)</td><td>Longer (15–30 years typical)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch12/fig-12-3-mortgaged-building.webp"><b>Picture to come</b>A small office building with a padlock on its door; a banker holds the key.</div>
+        <figcaption>The building itself backs the loan.</figcaption>
+      </figure>
+    </div>
+    <div class="box term"><span class="lbl">Term</span><b>Mortgage payable</b>: a long-term debt secured by a <em>security interest</em> in specific property. The borrower makes equal periodic payments (typically monthly) over an extended term. If the borrower defaults, the lender can seize the pledged property.</div>
+  </section>
+
+  <!-- 32: build - the facts, then the purchase entry and its effect on the equation -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning's mortgage</p>
+    <h2>Quillstone Learning buys a building with a mortgage</h2>
+    <p class="sub">The facts of this example run through Part 3</p>
+    <div class="cols w46">
+      <dl class="kv">
+        <dt>Date</dt><dd>December 31, 2027</dd>
+        <dt>Building</dt><dd>$160,000</dd>
+        <dt>Cash paid</dt><dd>$40,000 down payment</dd>
+        <dt>Mortgage</dt><dd>$120,000, 30 years, 7.5% annual interest</dd>
+        <dt>Payments</dt><dd>360 monthly payments (30 × 12) of $839.06, beginning January 31, 2028; the last one is $835.48, to absorb rounding</dd>
+      </dl>
+      <table class="je">
+        <caption>Recording the mortgage at inception</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Dec 31, 2027</td><td>Building</td><td class="n">160,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">40,000</td></tr>
+          <tr class="frag" data-step="3"><td></td><td class="ind">Mortgage Payable</td><td class="n"></td><td class="n">120,000</td></tr>
+          <tr class="ex frag" data-step="3"><td></td><td>Purchase of building: $40,000 down payment + $120,000 mortgage.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span>
+        <span class="ed frag" data-step="1"><span>Building</span><span>+160,000</span></span>
+        <span class="ed frag" data-step="2"><span>Cash</span><span>−40,000</span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ed frag" data-step="3"><span>Mortgage Payable</span><span>+120,000</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ed frag" data-step="3"><span>No change</span><span>0</span></span></div>
+    </div>
+    <p class="result frag" data-step="4">The entry records the full cost of the building and shows how it was financed. Assets rise by 160,000 − 40,000 = 120,000, the amount of the new liability.</p>
+  </section>
+
+  <!-- 33 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning's mortgage</p>
+    <h2>The mortgage amortization schedule</h2>
+    <p class="sub">It works exactly like the notes payable schedule, except that the total payment is fixed each period</p>
+    <div class="cols">
+      <div>
+        <p>Because the total payment stays constant while the balance decreases, the split between interest and principal shifts over time:</p>
+        <ul>
+          <li>The <b>interest portion decreases</b> as the outstanding balance gets smaller.</li>
+          <li>The <b>principal portion increases</b>, because more of each fixed payment goes toward reducing the debt.</li>
+        </ul>
+        <div class="formula sm">Monthly interest = Beginning balance × <span class="frac"><span>Annual rate</span><span class="sr-only"> divided by </span><span>12</span></span></div>
+      </div>
+      <div>
+        <table class="sm">
+          <caption>First payment, January 31, 2028</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col">Computation</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Interest</td><td>120,000.00 × 7.5% ÷ 12</td><td class="n">750.00</td></tr>
+            <tr><td>Principal</td><td>839.06 − 750.00</td><td class="n">89.06</td></tr>
+            <tr class="strong"><td>New balance</td><td>120,000.00 − 89.06</td><td class="n sum dbl">119,910.94</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Interest is rounded to the cent each month; the principal is whatever is left of the fixed payment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 34: build - the schedule fills in payment by payment -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning's mortgage</p>
+    <h2>The first payments, and the last</h2>
+    <p class="sub">Quillstone's $120,000 mortgage at 7.5%: $839.06 a month from January 31, 2028</p>
+    <table class="sm">
+      <caption>Quillstone Learning — mortgage amortization schedule (first three and last payments)</caption>
+      <thead><tr><th scope="col">Payment date</th><th scope="col" class="n">Beginning balance</th><th scope="col" class="n">Fixed monthly payment</th><th scope="col" class="n">Interest expense</th><th scope="col" class="n">Principal reduction</th><th scope="col" class="n">Ending balance</th></tr></thead>
+      <tbody>
+        <tr class="frag" data-step="1"><td>Jan 31, 2028</td><td class="n">120,000.00</td><td class="n">839.06</td><td class="n">750.00</td><td class="n">89.06</td><td class="n">119,910.94</td></tr>
+        <tr class="frag" data-step="2"><td>Feb 29, 2028</td><td class="n">119,910.94</td><td class="n">839.06</td><td class="n">749.44</td><td class="n">89.62</td><td class="n">119,821.32</td></tr>
+        <tr class="frag" data-step="3"><td>Mar 31, 2028</td><td class="n">119,821.32</td><td class="n">839.06</td><td class="n">748.88</td><td class="n">90.18</td><td class="n">119,731.14</td></tr>
+        <tr class="frag" data-step="4"><td>…</td><td class="n">…</td><td class="n">839.06</td><td class="n">falls</td><td class="n">rises</td><td class="n">…</td></tr>
+        <tr class="frag" data-step="5"><td>Payment 360</td><td class="n">≈ 830</td><td class="n">835.48</td><td class="n">≈ 5</td><td class="n">≈ 830</td><td class="n">0.00</td></tr>
+      </tbody>
+    </table>
+    <p class="result frag" data-step="6">Interest falls a little every month (750.00 → 749.44 → 748.88) and principal rises by the same amount. The last payment is 835.48: the remaining balance of 830.29 plus 5.19 of interest.</p>
+  </section>
+
+  <!-- 35: build - three payments split into interest and principal, one at a time -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning's mortgage</p>
+    <h2>The payment shift over 30 years</h2>
+    <p class="sub">Each fixed payment of Quillstone's mortgage = interest + principal; the split changes dramatically over the life of the loan</p>
+    <div class="eqn sm frag" data-step="1">
+      <div class="eb"><span class="eh">Payment 1 (Jan. 2028)</span><span class="ev">839.06</span></div><span class="eop">=</span>
+      <div class="eb l"><span class="eh">Interest</span><span class="ev">750.00</span><span class="ed"><span>share</span><span>89%</span></span></div><span class="eop">+</span>
+      <div class="eb e"><span class="eh">Principal</span><span class="ev">89.06</span><span class="ed"><span>share</span><span>11%</span></span></div>
+    </div>
+    <div class="eqn sm frag" data-step="2">
+      <div class="eb"><span class="eh">Payment 180 (midpoint, about 15 years)</span><span class="ev">839.06</span></div><span class="eop">=</span>
+      <div class="eb l"><span class="eh">Interest</span><span class="ev">≈ 567</span><span class="ed"><span>share</span><span>68%</span></span></div><span class="eop">+</span>
+      <div class="eb e"><span class="eh">Principal</span><span class="ev">≈ 272</span><span class="ed"><span>share</span><span>32%</span></span></div>
+    </div>
+    <div class="eqn sm frag" data-step="3">
+      <div class="eb"><span class="eh">Payment 360 (final)</span><span class="ev">835.48</span></div><span class="eop">=</span>
+      <div class="eb l"><span class="eh">Interest</span><span class="ev">≈ 5</span><span class="ed"><span>share</span><span>under 1%</span></span></div><span class="eop">+</span>
+      <div class="eb e"><span class="eh">Principal</span><span class="ev">≈ 830</span><span class="ed"><span>share</span><span>99%+</span></span></div>
+    </div>
+    <div class="box emph"><span class="lbl">Think about it</span>In the early years, the vast majority of each payment goes to interest: only $89.06 of the first $839.06 reduces the debt, less than 11%. That is why it takes so long to build equity in a home early in a mortgage. Interest and principal are about equal around payment 250 (about 20.8 years in).</div>
+  </section>
+
+  <!-- 36 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Quillstone Learning's mortgage</p>
+    <h2>Journalizing a mortgage payment</h2>
+    <p class="sub">January 31, 2028: the first payment of $839.06 = $750.00 interest + $89.06 principal</p>
+    <div class="cols w64">
+      <table class="je">
+        <caption>Jan 31, 2028 — first mortgage payment</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Jan 31, 2028</td><td>Interest Expense</td><td class="n">750.00</td><td class="n"></td></tr>
+          <tr><td></td><td>Mortgage Payable</td><td class="n">89.06</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">839.06</td></tr>
+          <tr class="ex"><td></td><td>To record the first monthly mortgage payment.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <div class="box key"><span class="lbl">Key point</span>The <b>exact same structure</b> as a notes payable installment: debit Interest Expense and the liability, credit Cash. Only the amounts come from the mortgage schedule.</div>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ed"><span>Cash</span><span>−839.06</span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ed"><span>Mortgage Payable</span><span>−89.06</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ed"><span>Interest Expense</span><span>−750.00</span></span></div>
+    </div>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 12 · Section 4 — Mortgages Payable</div>
+  </section>
+
+  <!-- 37 -->
+  <section class="slide">
+    <h2>Practice — a later mortgage payment</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 10</span>Quillstone's $120,000, 7.5% mortgage is paid at $839.06 a month. After the March 31, 2028 payment, the balance is $119,731.14. Which entry records the fourth payment, on April 30, 2028?</p>
+      <ul class="choices">
+        <li><b>A.</b> <span class="dc dr">Dr</span> Interest Expense 748.88 · <span class="dc dr">Dr</span> Mortgage Payable 90.18 · <span class="dc cr">Cr</span> Cash 839.06</li>
+        <li class="correct"><b>B.</b> <span class="dc dr">Dr</span> Interest Expense 748.32 · <span class="dc dr">Dr</span> Mortgage Payable 90.74 · <span class="dc cr">Cr</span> Cash 839.06</li>
+        <li><b>C.</b> <span class="dc dr">Dr</span> Mortgage Payable 839.06 · <span class="dc cr">Cr</span> Cash 839.06</li>
+        <li><b>D.</b> <span class="dc dr">Dr</span> Interest Expense 839.06 · <span class="dc cr">Cr</span> Cash 839.06</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Interest: 119,731.14 × 7.5% ÷ 12 = 748.32. Principal: 839.06 − 748.32 = 90.74; the balance falls to 119,640.40. A repeats March's split; C and D put the whole payment on one account.</p>
+        <p class="look">In the textbook: Chapter 12 · Section 4 — Mortgages Payable.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 38 -->
+  <section class="slide">
+    <h2>Practice — split the first payment</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 11</span>Sofia's Dental Clinic began by issuing common stock for $100,000 cash. It then bought a building for $250,000, paying $50,000 in cash and signing a 30-year, 6% mortgage for $200,000, with monthly payments of $1,199.10. How much of the first payment is interest, how much is principal, and what is the mortgage balance after it?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>Interest $1,000.00; principal $199.10; balance $199,800.90.</b> Interest: 200,000 × 6% ÷ 12 = 1,000.00. Principal: 1,199.10 − 1,000.00 = 199.10. Balance: 200,000.00 − 199.10 = 199,800.90.</p>
+        <p>Entry: <span class="dc dr">Dr</span> Interest Expense 1,000.00 · <span class="dc dr">Dr</span> Mortgage Payable 199.10 · <span class="dc cr">Cr</span> Cash 1,199.10.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 39 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Calculating mortgage payments</p>
+    <h2>The PMT function</h2>
+    <p class="sub">Excel and Google Sheets compute the fixed payment that fully pays off a loan</p>
+    <div class="cols">
+      <div>
+        <div class="formula sm"><code>=PMT(rate, nper, pv, [fv], [type])</code></div>
+        <dl class="kv">
+          <dt>rate</dt><dd>interest rate <em>per period</em> (annual rate ÷ 12 for monthly)</dd>
+          <dt>nper</dt><dd>total number of payment periods</dd>
+          <dt>pv</dt><dd>present value: the loan amount, entered as negative for a cash outflow</dd>
+          <dt>fv</dt><dd>future value, usually 0 for a fully amortizing loan</dd>
+          <dt>type</dt><dd>when payments are due: 0 = end of period, 1 = beginning</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Example</h3>
+        <p>A <b>$30,000</b> mortgage at <b>4.8%</b> annual interest, paid monthly over <b>4 years</b> (48 payments):</p>
+        <div class="formula sm"><code>=PMT(4.8%/12, 48, -30000, 0)</code> = $688.16</div>
+        <p>A fixed monthly payment of $688.16 pays off the $30,000 loan in 48 months, including all interest.</p>
+        <p class="note">You may not need to compute a mortgage payment by hand, but knowing how it is computed is highly practical for real-world financial decisions.</p>
+        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 12 · Section 5 — Practical Application: Calculating Mortgage Payments</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 40: build - the schedule for the $30,000 loan fills in period by period -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Calculating mortgage payments</p>
+    <h2>Building an amortization table for the $30,000 loan</h2>
+    <p class="sub">$30,000 at 4.8% (0.4% a month), 48 payments of $688.16; the same steps as the mortgage example</p>
+    <div class="cols w73">
+      <table class="sm compact">
+        <caption>$30,000 loan — amortization table (first three and last periods)</caption>
+        <thead><tr><th scope="col">Period</th><th scope="col" class="n">Beginning balance</th><th scope="col" class="n">Interest (÷ 12)</th><th scope="col" class="n">Principal</th><th scope="col" class="n">Ending balance</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>1</td><td class="n">30,000.00</td><td class="n">120.00</td><td class="n">568.16</td><td class="n">29,431.84</td></tr>
+          <tr class="frag" data-step="2"><td>2</td><td class="n">29,431.84</td><td class="n">117.73</td><td class="n">570.43</td><td class="n">28,861.41</td></tr>
+          <tr class="frag" data-step="3"><td>3</td><td class="n">28,861.41</td><td class="n">115.45</td><td class="n">572.71</td><td class="n">28,288.70</td></tr>
+          <tr class="frag" data-step="4"><td>…</td><td class="n">…</td><td class="n">…</td><td class="n">…</td><td class="n">…</td></tr>
+          <tr class="frag" data-step="4"><td>48</td><td class="n">685.63</td><td class="n">2.74</td><td class="n">685.63</td><td class="n">0.00</td></tr>
+        </tbody>
+      </table>
+      <ol class="steps">
+        <li>Start with the loan balance.</li>
+        <li>Interest = beginning balance × (annual rate ÷ 12).</li>
+        <li>Principal = fixed payment − interest.</li>
+        <li>New balance = beginning − principal. Repeat.</li>
+      </ol>
+    </div>
+    <p class="result frag" data-step="5">Period 1: 30,000 × 4.8% ÷ 12 = 120.00; 688.16 − 120.00 = 568.16; 30,000 − 568.16 = 29,431.84. The balance reaches 0 at the end: the last payment is 685.63 + 2.74 = 688.37, absorbing a small rounding difference.</p>
+    <div class="box emph"><span class="lbl">Goal Seek</span>Without PMT: build the table with a placeholder payment, then use Data → What-If Analysis → Goal Seek to set the final balance cell to 0 by changing the payment cell. Excel finds $688.16.</div>
+  </section>
+
+  <!-- 41 -->
+  <section class="slide">
+    <h2>Practice — setting up PMT</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 12</span>Which formula gives the fixed monthly payment on a $50,000 loan at 6% annual interest, repaid in monthly payments over 5 years?</p>
+      <ul class="choices">
+        <li><b>A.</b> <code>=PMT(6%, 5, -50000, 0)</code></li>
+        <li class="correct"><b>B.</b> <code>=PMT(6%/12, 60, -50000, 0)</code></li>
+        <li><b>C.</b> <code>=PMT(6%/12, 5, -50000, 0)</code></li>
+        <li><b>D.</b> <code>=PMT(6%, 60, -50000, 0)</code></li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> The rate and the number of periods must both be monthly: 6% ÷ 12 = 0.5% a month, and 5 × 12 = 60 payments. The result is $966.64. A gives an annual payment; C and D mix monthly and annual units.</p>
+        <p class="look">In the textbook: Chapter 12 · Section 5 — Practical Application: Calculating Mortgage Payments.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 42 -->
+  <section class="slide section">
+    <p class="kicker">Part 4</p>
+    <h2>The debt to equity ratio</h2>
+    <p class="sub">How much of a company's assets is financed by debt versus equity.</p>
+    <ul>
+      <li>The formula and what it measures</li>
+      <li>Larkmont Beverage, 2025 and 2026</li>
+      <li>Reading the ratio in context; what borrowing does to it</li>
+      <li>Practice 13–14, then a short review</li>
+    </ul>
+  </section>
+
+  <!-- 43 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Debt to equity ratio</p>
+    <h2>The debt to equity ratio</h2>
+    <p class="sub">When companies take on long-term debt, investors and creditors want to know how much of the assets is financed by debt versus equity</p>
+    <div class="formula">Debt to equity ratio = <span class="frac"><span>Total liabilities</span><span class="sr-only"> divided by </span><span>Total equity</span></span></div>
+    <p>This ratio measures <span class="term">financial leverage</span>: the extent to which a company relies on borrowed funds to finance its operations.</p>
+    <table class="sm">
+      <caption>Reading the ratio</caption>
+      <thead><tr><th scope="col">Ratio</th><th scope="col">Meaning</th></tr></thead>
+      <tbody>
+        <tr><td><b>Greater than 1</b></td><td>The company finances more of its assets with debt than with equity (higher leverage, higher risk).</td></tr>
+        <tr><td><b>Less than 1</b></td><td>The company relies more on equity than on debt (lower leverage, lower risk).</td></tr>
+      </tbody>
+    </table>
+    <div class="box term"><span class="lbl">Term</span><b>Financial leverage</b>: the use of borrowed funds to finance assets. Higher leverage can amplify returns but also increases financial risk.</div>
+  </section>
+
+  <!-- 44: build - each year's ratio, then the comparison -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Debt to equity ratio</p>
+    <h2>Larkmont Beverage's debt to equity ratio</h2>
+    <p class="sub">Reported on its Fiscal 2026 Annual Report (in millions of dollars)</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Larkmont Beverage (in millions)</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Dec 31, 2026</th><th scope="col" class="n">Dec 31, 2025</th></tr></thead>
+        <tbody>
+          <tr><td>Total liabilities</td><td class="n">$70,200</td><td class="n">$72,600</td></tr>
+          <tr><td>Total equity</td><td class="n">$15,600</td><td class="n">$12,100</td></tr>
+          <tr class="strong"><td>Debt to equity ratio</td><td class="n sum dbl frag" data-step="1">4.50</td><td class="n sum dbl frag" data-step="2">6.00</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="formula sm frag" data-step="1">2026: <span class="frac"><span>70,200</span><span class="sr-only"> divided by </span><span>15,600</span></span> = 4.50</div>
+        <div class="formula sm frag" data-step="2">2025: <span class="frac"><span>72,600</span><span class="sr-only"> divided by </span><span>12,100</span></span> = 6.00</div>
+      </div>
+    </div>
+    <p class="result frag" data-step="3">Both years are well above 1: Larkmont relies heavily on debt financing. But the ratio improved from 6.00 in 2025 to 4.50 in 2026: Larkmont reduced its reliance on debt relative to equity.</p>
+  </section>
+
+  <!-- 45 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Debt to equity ratio</p>
+    <h2>Reading the ratio in context</h2>
+    <p class="sub">A high debt to equity ratio is not necessarily "bad"</p>
+    <div class="cols w64">
+      <div>
+        <ul>
+          <li>Many successful companies intentionally use significant debt financing: the cost of debt (interest) is often lower than the cost of equity, and interest expense is generally <b>tax-deductible</b>.</li>
+          <li>However, higher leverage means higher risk: if the company cannot generate enough cash flow to service its debt, it could face financial distress.</li>
+          <li>Analysts always evaluate this ratio <b>in the context of the industry</b>: capital-intensive industries (utilities, real estate) naturally carry higher ratios than technology companies.</li>
+        </ul>
+        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 12 · Section 6 — Evaluating Performance: The Debt to Equity Ratio</div>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch12/fig-12-4-lever.webp"><b>Picture to come</b>A long lever on a small fulcrum lets one person lift a heavy crate.</div>
+        <figcaption>Leverage: borrowed money lifts more than the owners could alone.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 46: build - borrowing changes the blocks, then the ratio -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Debt to equity ratio · added example</p>
+    <h2>What borrowing does to the ratio</h2>
+    <p class="sub">Marco's Print Shop, December 31, 2026: assets $120,000, liabilities $40,000, equity $80,000. On January 2, 2027 it borrows $60,000 on a 5-year note and buys a $60,000 press</p>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ev">120,000</span>
+        <span class="ed frag" data-step="1"><span>Cash (note)</span><span>+60,000</span></span>
+        <span class="ed frag" data-step="2"><span>Equipment (press)</span><span>+60,000</span></span>
+        <span class="ed frag" data-step="2"><span>Cash (press)</span><span>−60,000</span></span>
+        <span class="et frag" data-step="3">180,000</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ev">40,000</span>
+        <span class="ed frag" data-step="1"><span>Notes Payable</span><span>+60,000</span></span>
+        <span class="et frag" data-step="3">100,000</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ev">80,000</span>
+        <span class="et frag" data-step="3">80,000</span></div>
+    </div>
+    <div class="cols">
+      <div class="formula sm">Before: <span class="frac"><span>40,000</span><span class="sr-only"> divided by </span><span>80,000</span></span> = 0.50</div>
+      <div class="formula sm frag" data-step="4">After: <span class="frac"><span>100,000</span><span class="sr-only"> divided by </span><span>80,000</span></span> = 1.25</div>
+    </div>
+    <p class="result frag" data-step="5">Borrowing raises liabilities and leaves equity unchanged, so the ratio rises from 0.50 to 1.25: Marco's now finances more of its assets with debt than with equity.</p>
+  </section>
+
+  <!-- 47 -->
+  <section class="slide">
+    <h2>Practice — compute the ratio</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 13</span>On December 31, 2026, Priya's Event Rentals reports total assets of $450,000 and total liabilities of $270,000. What is its debt to equity ratio, and what does it tell you?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>1.50.</b> First find equity from the accounting equation: 450,000 − 270,000 = 180,000. Then 270,000 ÷ 180,000 = 1.50. The ratio is above 1: Priya's finances more of its assets with debt than with equity (higher leverage, higher risk).</p>
+        <p class="look">In the textbook: Chapter 12 · Section 6 — Evaluating Performance: The Debt to Equity Ratio.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 48 -->
+  <section class="slide">
+    <h2>Practice — paying down debt</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 14</span>Tara's Coffee Roasters has total liabilities of $50,000 and stockholders' equity of $100,000; $35,000 of its assets is cash. It uses $20,000 of that cash to pay down the principal of a long-term note. What is its debt to equity ratio after the payment?</p>
+      <ul class="choices">
+        <li><b>A.</b> 0.50</li>
+        <li class="correct"><b>B.</b> 0.30</li>
+        <li><b>C.</b> 0.20</li>
+        <li><b>D.</b> 0.70</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Before: 50,000 ÷ 100,000 = 0.50. Paying principal lowers liabilities to 30,000 and cash by 20,000; it is not an expense, so equity stays at 100,000. After: 30,000 ÷ 100,000 = 0.30, the opposite of Marco's borrowing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 49 -->
+  <section class="slide">
+    <h2>Review — what one payment does</h2>
+    <p class="sub">Mixed review: answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 15</span>Ben's Auto Body began by issuing common stock for $40,000 cash, then borrowed $50,000 on a long-term note at 6% interest. Its first annual payment is $12,000, and interest is computed on the $50,000 balance. What happens to Notes Payable?</p>
+      <ul class="choices">
+        <li><b>A.</b> It falls by $12,000, to $38,000</li>
+        <li class="correct"><b>B.</b> It falls by $9,000, to $41,000</li>
+        <li><b>C.</b> It falls by $3,000, to $47,000</li>
+        <li><b>D.</b> It stays at $50,000 until the note matures</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Interest: 50,000 × 6% = 3,000, an expense. Principal: 12,000 − 3,000 = 9,000, which is the only part that reduces the liability: 50,000 − 9,000 = 41,000. Entry: Dr Interest Expense 3,000, Dr Notes Payable 9,000, Cr Cash 12,000.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 50 -->
+  <section class="slide">
+    <h2>Review — bonds, notes and mortgages</h2>
+    <p class="sub">Mixed review: answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 16</span>Which statement is true?</p>
+      <ul class="choices">
+        <li><b>A.</b> A mortgage payable is generally unsecured.</li>
+        <li class="correct"><b>B.</b> Bonds are typically issued to many investors; a note payable is usually a borrowing from a single lender such as a bank.</li>
+        <li><b>C.</b> On a mortgage, the principal portion of each fixed payment shrinks over time.</li>
+        <li><b>D.</b> A debt to equity ratio below 1 means the company relies more on debt than on equity.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> A is backwards: a mortgage is secured by a specific asset. C is backwards: the interest portion shrinks and the principal portion grows. D is backwards: below 1 means more equity than debt.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 51 -->
+  <section class="slide">
+    <h2>Wrap-up</h2>
+    <p class="sub">Six things to take away from Chapter 12</p>
+    <ol class="steps">
+      <li><b>Long-term liabilities</b> are due beyond one year or one operating cycle, whichever is longer; they are reported below current liabilities. The part due within the next year is the current portion.</li>
+      <li><b>Bonds payable</b>: issued at par, Dr Cash, Cr Bonds Payable; each period, interest = par value × coupon rate; at maturity, repay the par value plus the final interest.</li>
+      <li><b>Long-term notes</b>: the amortization schedule splits each payment. Interest = beginning balance × rate × time; only the principal reduces the balance.</li>
+      <li><b>Mortgages payable</b> are secured by a specific asset and have equal fixed payments; as the balance falls, the interest portion falls and the principal portion rises.</li>
+      <li><b>PMT</b> gives the fixed payment that fully pays off a loan: <code>=PMT(rate per period, number of periods, −loan, 0)</code>.</li>
+      <li><b>Debt to equity ratio</b> = total liabilities ÷ total equity. When it is above 1, the company finances more of its assets with debt than with equity; read it in the context of the industry.</li>
+    </ol>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 12 · Chapter Summary and Key Terms</div>
+  </section>
+
+</div>
+<script src="_assets/deck.js"></script>
+</body>
+</html>

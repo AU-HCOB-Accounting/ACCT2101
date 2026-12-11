@@ -1,0 +1,1640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCT 2101 Chapter 8 — Receivables</title>
+<meta name="description" content="Credit sales, the direct write-off and allowance methods, three ways to estimate credit loss expense, notes receivable and interest, and receivable ratios.">
+<link rel="stylesheet" href="_assets/deck.css">
+</head>
+<body data-tag="ACCT 2101 · Chapter 8">
+<!-- ACCT 2101 Chapter 8 lecture deck (video/acct2101/textbook_v2/LECTURES_BRIEF.md). Source: ACCT2101_v2/ch08.html.
+     Account titles as the page has them: Allowance for Credit Losses, Credit Loss Expense (title still open with the
+     professor), Sales Revenue in the page's patterns. The ASC 326 sentence of Section 7 is carried as the page has it.
+     The $1,500 example (page Sections 3-6, unnamed): 2026 credit sales 1,500, none collected; Customer #1 owes 180;
+       12% expected uncollectible -> Dec 31, 2026 estimate 180; Mar 3, 2027 write-off of Customer #1 180;
+       Jun 9, 2027 recovery 180. Direct: A/R 1,500 - 180 = 1,320, CLE 180 then 0 after the recovery.
+       Allowance: A/R 1,320 after write-off and after recovery; Allowance 180 -> 0 -> 180; NRV 1,320 -> 1,320.
+       Variant (page): write-off 250 > 180 -> Allowance 70 debit; adjust 70 if the target is zero.
+     Page Section 7: Quillstone 50,000 x 0.8% = 400; 9,500 x 3% = 285, 285 - 65 = 220; 65 Dr -> 215 Cr: 280;
+       aging 80 + 140 + 105 + 85 + 120 = 530 on 7,200 (added: unadjusted 130 Cr -> 400; NRV 6,670).
+     Added examples: Iris's Catering subsidiary ledger (1,200 + 800 - 700 = 1,300 = 500 + 800);
+       Sofia's Plumbing two years (2026: A/R 80,000 - 68,000 = 12,000, 5% -> 600, NRV 11,400;
+       2027: A/R 12,000 + 90,000 + 150 - 85,000 - 900 - 150 = 16,100; Allowance 600 + 150 - 900 = 150 Dr;
+       aging target 1,000 -> CLE 1,150; NRV 15,100);
+       Grace's Event Planning note 6,000, 8%, 6 months, Nov 1, 2026 -> May 1, 2027: 80 + 160 = 240, maturity 6,240;
+       Nora's Office Supply ratios: (20,000 + 10,000 + 30,000) / 50,000 = 1.20; 365,000 / 25,000 = 14.6; 365 / 14.6 = 25.
+     Page Section 9: Wendmere Holdings 0.15, 52.40, 365 / 52.40 = 6.97 (about 7 days). -->
+<div id="stage">
+
+  <!-- 1 -->
+  <section class="slide cover">
+    <div class="c-text">
+      <p class="kicker">ACCT 2101 · Principles of Accounting I</p>
+      <h1>Receivables</h1>
+      <p class="c-sub">Chapter 8 — selling on credit, planning for the accounts that will not be collected, notes receivable and three receivable ratios</p>
+    </div>
+    <div class="c-who">
+      <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+      <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <h2>Today</h2>
+    <p class="sub">What you will be able to do at the end of this chapter</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li>Define common types of <b>receivables</b> and journalize <b>sales on credit</b>.</li>
+        <li>Apply the <b>direct write-off method</b> for uncollectibles.</li>
+        <li>Apply the <b>allowance method</b> and estimate credit loss expense with the percent-of-sales, percent-of-receivables and aging-of-receivables methods.</li>
+        <li>Account for <b>notes receivable</b>: compute interest and record honored and dishonored notes.</li>
+        <li>Use the <b>acid-test ratio</b>, <b>accounts receivable turnover</b> and <b>days' sales in receivables</b> to evaluate business performance.</li>
+      </ol>
+      <div>
+        <div class="box key"><span class="lbl">The big question</span>When a company extends credit to many customers, some will never pay. How much of the receivables will really become cash, and in which period does the loss belong?</div>
+        <h3>The tools of this chapter</h3>
+        <div class="chips"><span class="chip on">Accounts Receivable</span><span class="chip on">Allowance for Credit Losses</span><span class="chip on">Credit Loss Expense</span><span class="chip">Net realizable value</span><span class="chip">Notes Receivable</span><span class="chip">Interest</span><span class="chip">Three ratios</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide section">
+    <p class="kicker">Part 1</p>
+    <h2>Receivables and credit sales</h2>
+    <p class="sub">A sale on account creates a right to collect cash later, from one specific customer.</p>
+    <ul>
+      <li>Accounts, notes and other receivables</li>
+      <li>Recording credit sales and collections; the subsidiary ledger</li>
+      <li>Internal control, card sales, factoring and pledging</li>
+      <li>Practice 1–4</li>
+    </ul>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Receivables</p>
+    <h2>What is a receivable?</h2>
+    <p class="sub">A monetary claim: a right to receive cash in the future from a current transaction</p>
+    <div class="cols w64">
+      <div>
+        <p class="lead">A <span class="term">receivable</span> occurs when a business sells goods or services to another party <b>on account</b> (on credit). It is a right to receive cash in the future from a current transaction.</p>
+        <ul>
+          <li>The <b>creditor</b> is the party who receives the receivable: the seller.</li>
+          <li>The <b>debtor</b> is the party obligated to pay later: the customer.</li>
+        </ul>
+        <ol class="flow">
+          <li><b>Sell on account</b>Goods or services delivered now</li>
+          <li><b>Receivable</b>The seller holds a claim on the customer</li>
+          <li><b>Collect cash</b>Later; most accounts within 30–60 days</li>
+        </ol>
+      </div>
+      <figure class="illus">
+        <div class="img-ph" data-src="images/ch08/fig-8-1-sale-on-account.webp"><b>Picture to come</b>A shopkeeper hands a package across the counter to a customer who will pay later.</div>
+        <figcaption>Delivered today, paid later: the seller now holds a receivable.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Receivables</p>
+    <h2>Three types of receivables</h2>
+    <p class="sub">Accounts receivable, notes receivable and other receivables</p>
+    <table class="sm">
+      <caption>Three types of receivables</caption>
+      <thead><tr><th scope="col">Type</th><th scope="col">What it is</th><th scope="col">Key features</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Accounts Receivable (A/R)</th><td>Also called <em>trade receivables</em>. The right to receive cash from customers for goods or services performed.</td><td>Generally collected within 30–60 days. Reported as a <b>current asset</b>. Typically does <b>not</b> bear interest; companies may offer early-payment discount terms instead.</td></tr>
+        <tr><th scope="row">Notes Receivable (N/R)</th><td>Also called <em>promissory notes</em>. A written promise to pay a fixed amount of <b>principal plus interest</b> by a certain <b>maturity date</b>.</td><td>Usually longer terms than accounts receivable. Evidenced by a legally binding written document.</td></tr>
+        <tr><th scope="row">Other receivables</th><td>Any receivable that is not a trade receivable or a note receivable: dividends receivable, interest receivable, taxes receivable.</td><td>Classified as current or long-term, depending on when they are due.</td></tr>
+      </tbody>
+    </table>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Section 1 — Common Types of Receivables</div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Credit sales</p>
+    <h2>Recording sales on credit, and collecting</h2>
+    <p class="sub">Every entry names the customer: one account for each customer, and one total</p>
+    <div class="cols">
+      <table class="je compact">
+        <caption>The pattern</caption>
+        <thead><tr><th scope="col">When</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Sale</td><td>Accounts Receivable—Customer</td><td class="n">XXX</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Sales Revenue</td><td class="n"></td><td class="n">XXX</td></tr>
+          <tr class="ex"><td></td><td>To record a credit sale.</td><td></td><td></td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>Collect</td><td>Cash</td><td class="n">XXX</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Accounts Receivable—Customer</td><td class="n"></td><td class="n">XXX</td></tr>
+          <tr class="ex"><td></td><td>To record cash collected from that customer.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <div>
+        <p>The journal entry must specify the <b>individual customer</b>. Each customer's balance is tracked in a <span class="term">subsidiary ledger</span>, while the combined total is recorded in the <span class="term">Accounts Receivable control account</span>.</p>
+        <p>When cash is collected, the entry reverses the receivable: debit Cash and credit Accounts Receivable for the specific customer.</p>
+        <div class="box key"><span class="lbl">Key point</span>Collecting is not revenue. The revenue was recorded at the sale; the collection turns one asset (the receivable) into another (cash).</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7: build - each entry posts to the control account and to the customer's own account -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Credit sales</p>
+    <h2>A subsidiary ledger at work — Iris's Catering</h2>
+    <p class="sub">March 2026: Mar 5 catered for Ben's Gym on account, $1,200 · Mar 12 for Kim's Dental on account, $800 · Mar 25 Ben's Gym paid $700</p>
+    <div class="cols">
+      <div>
+        <table class="je compact">
+          <caption>Iris's Catering — journal, March 2026</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Mar 5</td><td>Accounts Receivable—Ben's Gym</td><td class="n">1,200</td><td class="n"></td></tr>
+            <tr class="frag" data-step="1"><td></td><td class="ind">Service Revenue</td><td class="n"></td><td class="n">1,200</td></tr>
+            <tr class="gap"><td colspan="4"></td></tr>
+            <tr class="frag" data-step="2"><td>Mar 12</td><td>Accounts Receivable—Kim's Dental</td><td class="n">800</td><td class="n"></td></tr>
+            <tr class="frag" data-step="2"><td></td><td class="ind">Service Revenue</td><td class="n"></td><td class="n">800</td></tr>
+            <tr class="gap"><td colspan="4"></td></tr>
+            <tr class="frag" data-step="3"><td>Mar 25</td><td>Cash</td><td class="n">700</td><td class="n"></td></tr>
+            <tr class="frag" data-step="3"><td></td><td class="ind">Accounts Receivable—Ben's Gym</td><td class="n"></td><td class="n">700</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Iris sells a service, so the credit is Service Revenue. Collecting $700 is not more than the $1,200 Ben's Gym owed.</p>
+      </div>
+      <div>
+        <div class="taccts sm">
+          <div class="tacct">
+            <p class="tt">Accounts Receivable (control)</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span>
+                <div class="te frag" data-step="1"><span class="tl">Mar 5</span><span>1,200</span></div>
+                <div class="te frag" data-step="2"><span class="tl">Mar 12</span><span>800</span></div>
+              </div>
+              <div class="ts"><span class="tsl">Credit</span>
+                <div class="te frag" data-step="3"><span class="tl">Mar 25</span><span>700</span></div>
+              </div>
+              <div class="tbal dr frag" data-step="4"><span class="tl">Bal.</span><span>1,300<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <p class="note">Subsidiary ledger: one account for each customer</p>
+        <div class="taccts sm">
+          <div class="tacct">
+            <p class="tt">Ben's Gym</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="1"><span class="tl">Mar 5</span><span>1,200</span></div></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="3"><span class="tl">Mar 25</span><span>700</span></div></div>
+              <div class="tbal dr frag" data-step="4"><span class="tl">Bal.</span><span>500<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+          <div class="tacct">
+            <p class="tt">Kim's Dental</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="2"><span class="tl">Mar 12</span><span>800</span></div></div>
+              <div class="ts"><span class="tsl">Credit</span></div>
+              <div class="tbal dr frag" data-step="4"><span class="tl">Bal.</span><span>800<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="eqn sm frag" data-step="4">
+          <div class="eb"><span class="eh">Customer accounts</span><span class="ev">1,300</span><span class="ed"><span>500 + 800</span><span></span></span></div>
+          <span class="eop">=</span>
+          <div class="eb l"><span class="eh">Control account</span><span class="ev">1,300</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Control and risk</p>
+    <h2>Protecting receivables, and getting paid sooner</h2>
+    <p class="sub">Separate the duties; let others carry the wait and the risk</p>
+    <div class="cols w64">
+      <div>
+        <h3>Internal control over receivables</h3>
+        <p>A critical element is the <b>separation of cash-handling and cash-accounting duties</b>. The credit department should have no access to cash. If one person can both approve write-offs and handle cash, a corrupt employee could claim a customer's account was written off, even though the customer paid, and pocket the cash.</p>
+        <h3>Decreasing collection time and credit risk</h3>
+        <ul class="tight">
+          <li><b>Credit/debit card sales</b>: the card company assumes the collection risk and pays the seller quickly, minus a processing fee.</li>
+          <li><b>Factoring</b>: selling receivables outright to a third party (a <em>factor</em>) for a fee.</li>
+          <li><b>Pledging</b>: borrowing money using receivables as collateral.</li>
+        </ul>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch08/fig-8-2-separation-of-duties.webp"><b>Picture to come</b>Two employees at separate desks: one counts cash at a register, the other keeps the records at a computer.</div>
+        <figcaption>One person handles the cash; another keeps the records.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide">
+    <h2>Practice — types of receivables</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 1</span>Gia's Bakery is owed three amounts: (i) $900 from a café for bread sold on account, (ii) $5,000 from a customer who signed a 6-month, 7% promissory note, and (iii) $60 of interest earned on that note but not yet received. How is each classified?</p>
+      <ul class="choices">
+        <li class="correct"><b>A.</b> (i) accounts receivable · (ii) notes receivable · (iii) other receivables</li>
+        <li><b>B.</b> (i) notes receivable · (ii) accounts receivable · (iii) other receivables</li>
+        <li><b>C.</b> All three are accounts receivable</li>
+        <li><b>D.</b> (i) accounts receivable · (ii) notes receivable · (iii) accounts receivable</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>A.</b> A sale on account is a trade receivable; a written promise of principal plus interest is a note; interest receivable is one of the "other receivables".</p>
+        <p class="look">In the textbook: Chapter 8 · Section 1 — Common Types of Receivables.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <h2>Practice — a collection on account</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 2</span>On May 4, 2026, Dev's Sign Shop sold a $2,000 sign to Pat's Diner on account. On May 30, Pat's Diner paid $1,200. Which entry records May 30?</p>
+      <ul class="choices">
+        <li><b>A.</b> <span class="dc dr">Dr</span> Cash 1,200 · <span class="dc cr">Cr</span> Sales Revenue 1,200</li>
+        <li class="correct"><b>B.</b> <span class="dc dr">Dr</span> Cash 1,200 · <span class="dc cr">Cr</span> Accounts Receivable—Pat's Diner 1,200</li>
+        <li><b>C.</b> <span class="dc dr">Dr</span> Accounts Receivable—Pat's Diner 1,200 · <span class="dc cr">Cr</span> Cash 1,200</li>
+        <li><b>D.</b> <span class="dc dr">Dr</span> Cash 2,000 · <span class="dc cr">Cr</span> Accounts Receivable—Pat's Diner 2,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> The revenue was recorded on May 4. On May 30 cash comes in and Pat's Diner's receivable goes down by what it paid; it still owes $2,000 − $1,200 = $800.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide">
+    <h2>Practice — two quick ones</h2>
+    <p class="sub">True or false; open each answer on its own</p>
+    <div class="cols">
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 3</span>At Ivy's Furniture, the employee who opens customer payments also approves write-offs of customer accounts. This is good internal control.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> She could say an account was written off, keep the customer's payment, and no record would show it. Separate the duties.</p></div>
+      </div>
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 4</span>When a customer pays by credit card, the card company takes on the risk of collecting from that customer.</p>
+        <ul class="choices two"><li class="correct"><b>A.</b> True</li><li><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>True.</b> The card company pays the seller quickly, minus a processing fee, and carries the collection risk.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12 -->
+  <section class="slide section">
+    <p class="kicker">Part 2</p>
+    <h2>Uncollectible accounts: two methods</h2>
+    <p class="sub">Record the loss when an account goes bad, or estimate it in the period of the sale.</p>
+    <ul>
+      <li>Why estimate, and what GAAP requires</li>
+      <li>The direct write-off method, and why it violates matching</li>
+      <li>The allowance method: estimate, write-off, recovery, net realizable value</li>
+      <li>Practice 5–8</li>
+    </ul>
+  </section>
+
+  <!-- 13 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Uncollectible accounts</p>
+    <h2>Why estimate uncollectible accounts?</h2>
+    <p class="sub">With many customers, it is virtually impossible to collect every single dollar</p>
+    <div class="cols">
+      <div>
+        <p>Some customers will default and not pay what they owe. So companies use their best judgment and historical data to estimate how much of their accounts receivable will go uncollected.</p>
+        <div class="box emph"><span class="lbl">Why estimate?</span>If a company has $1,500 in receivables but expects $180 will never be collected, reporting the full $1,500 would <b>overstate assets</b>. US GAAP (ASC 326) requires that a company not overstate its receivables and timely recognize expected credit losses.</div>
+        <div class="box term"><span class="lbl">Term</span><b>Credit Loss Expense</b>: the cost to a business of extending credit to customers who do not pay.</div>
+      </div>
+      <div>
+        <h3>Two methods</h3>
+        <table class="sm">
+          <caption>Two methods for uncollectible accounts</caption>
+          <thead><tr><th scope="col">Method</th><th scope="col">When the expense is recorded</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Direct write-off</th><td>Only when a specific account is written off</td></tr>
+            <tr><th scope="row">Allowance</th><td>Estimated at the end of each period, by an adjusting entry</td></tr>
+          </tbody>
+        </table>
+        <div class="box key"><span class="lbl">GAAP</span>Only the allowance method is permitted under GAAP when uncollectible amounts are material.</div>
+        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Section 3 — Estimating Uncollectible Accounts</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The $1,500 example</p>
+    <h2>The $1,500 example — the facts</h2>
+    <p class="sub">One company, one year of credit sales, and one customer who does not pay. All other accounts are left out</p>
+    <table class="sm">
+      <caption>What happens</caption>
+      <thead><tr><th scope="col">When</th><th scope="col">What happens</th></tr></thead>
+      <tbody>
+        <tr><td class="nw">2026 (Period 1)</td><td>The company sells $1,500 of goods on account to several customers. <b>Customer #1</b> owes $180 of it. Nothing is collected by the end of the year.</td></tr>
+        <tr><td class="nw">Dec 31, 2026</td><td>Historical records indicate that <b>12%</b> of credit sales will be uncollectible: 12% × $1,500 = $180.</td></tr>
+        <tr><td class="nw">Mar 3, 2027 (Period 2)</td><td>Customer #1's $180 account is found to be uncollectible and is <b>written off</b>.</td></tr>
+        <tr><td class="nw">Jun 9, 2027</td><td>Customer #1 unexpectedly <b>pays</b> the $180 in full.</td></tr>
+      </tbody>
+    </table>
+    <div class="box key"><span class="lbl">Two ways to record the same story</span>First under the <b>direct write-off method</b>, then under the <b>allowance method</b>. Watch which year gets the $180 expense.</div>
+  </section>
+
+  <!-- 15: build - the write-off posts to Credit Loss Expense and Accounts Receivable -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Direct write-off method</p>
+    <h2>The direct write-off method — writing off Customer #1</h2>
+    <p class="sub">Mar 3, 2027: the company is sure Customer #1 will never pay its $180. Nothing was recorded for credit losses at the end of 2026</p>
+    <div class="cols">
+      <div>
+        <p>Credit Loss Expense is recognized <b>only</b> when a specific customer's account is definitively determined to be uncollectible: when the company is 100% sure it will never collect. At that point the account is <b>written off</b> and the company stops pursuing collection.</p>
+        <table class="je compact">
+          <caption>Write-off (direct method), Mar 3, 2027</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Mar 3</td><td>Credit Loss Expense</td><td class="n">180</td><td class="n"></td></tr>
+            <tr class="frag" data-step="2"><td></td><td class="ind">Accounts Receivable—Customer #1</td><td class="n"></td><td class="n">180</td></tr>
+            <tr class="ex frag" data-step="2"><td></td><td>Wrote off uncollectible account.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Accounts Receivable</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Sales</span><span>1,500</span></div></div>
+            <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="2"><span class="tl">Mar 3</span><span>180</span></div></div>
+            <div class="tbal dr frag" data-step="3"><span class="tl">Bal.</span><span>1,320<span class="sr-only"> debit balance</span></span></div>
+          </div>
+        </div>
+        <div class="tacct">
+          <p class="tt">Credit Loss Expense</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="1"><span class="tl">Mar 3</span><span>180</span></div></div>
+            <div class="ts"><span class="tsl">Credit</span></div>
+            <div class="tbal dr frag" data-step="3"><span class="tl">Bal.</span><span>180<span class="sr-only"> debit balance</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="result frag" data-step="3">The $180 expense lands in 2027, the year after the $1,500 of sales it came from. Accounts Receivable is now $1,320.</p>
+  </section>
+
+  <!-- 16 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Direct write-off method</p>
+    <h2>Why the direct write-off method violates GAAP</h2>
+    <p class="sub">The matching principle: expenses go in the same period as the revenues they helped generate</p>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>The $1,500 example, through the Mar 3, 2027 write-off</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col" class="n">Direct write-off</th><th scope="col" class="n">Allowance (next)</th></tr></thead>
+          <tbody>
+            <tr><td>2026 revenue from these sales</td><td class="n">1,500</td><td class="n">1,500</td></tr>
+            <tr><td>2026 Credit Loss Expense</td><td class="n">0</td><td class="n">180</td></tr>
+            <tr><td>Receivables reported, Dec 31, 2026</td><td class="n">1,500</td><td class="n">1,320</td></tr>
+            <tr><td>2027 Credit Loss Expense from these sales</td><td class="n">180</td><td class="n">0</td></tr>
+          </tbody>
+        </table>
+        <p>Under the direct method, a credit sale is recorded in Period 1 but the credit loss expense in Period 2, when the write-off occurs. This disconnects the expense from the revenue it relates to.</p>
+      </div>
+      <div>
+        <div class="box warn"><span class="lbl">Result</span>Net income is <b>overstated in Period 1</b> and <b>understated in Period 2</b>. Accounts receivable is also overstated in Period 1.</div>
+        <div class="box key"><span class="lbl">When it is allowed</span>The direct write-off method is only acceptable for companies with very few uncollectible receivables, so that the amounts are immaterial.</div>
+        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Section 4 — The Direct Write-off Method</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 17 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Direct write-off method</p>
+    <h2>Direct write-off method — the customer pays after all</h2>
+    <p class="sub">Jun 9, 2027: Customer #1, written off on Mar 3, unexpectedly pays the $180 in full</p>
+    <div class="cols">
+      <div>
+        <ol class="steps">
+          <li><b>Reverse the write-off</b> to reinstate the customer's account.</li>
+          <li><b>Record the cash collection</b> as usual.</li>
+        </ol>
+        <table class="je compact">
+          <caption>Recovery (direct method), Jun 9, 2027</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Jun 9</td><td>Accounts Receivable—Customer #1</td><td class="n">180</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Credit Loss Expense</td><td class="n"></td><td class="n">180</td></tr>
+            <tr class="ex"><td></td><td>Step 1: reinstate the account.</td><td></td><td></td></tr>
+            <tr class="gap"><td colspan="4"></td></tr>
+            <tr><td>Jun 9</td><td>Cash</td><td class="n">180</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Accounts Receivable—Customer #1</td><td class="n"></td><td class="n">180</td></tr>
+            <tr class="ex"><td></td><td>Step 2: collect cash.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="taccts sm">
+          <div class="tacct">
+            <p class="tt">Accounts Receivable</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Sales</span><span>1,500</span></div><div class="te"><span class="tl">Jun 9</span><span>180</span></div></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Mar 3</span><span>180</span></div><div class="te"><span class="tl">Jun 9</span><span>180</span></div></div>
+              <div class="tbal dr"><span class="tl">Bal.</span><span>1,320<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+          <div class="tacct">
+            <p class="tt">Credit Loss Expense</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Mar 3</span><span>180</span></div></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Jun 9</span><span>180</span></div></div>
+              <div class="tbal dr"><span class="tl">Bal.</span><span>0<span class="sr-only"> balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="box key"><span class="lbl">Income statement effect</span>Reversing the Credit Loss Expense in Step 1 decreases total expenses and increases net income for the period by $180.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 18 -->
+  <section class="slide">
+    <h2>Practice — the direct write-off method</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 5</span>Eli's Auto Repair uses the direct write-off method because its uncollectible amounts are immaterial. On August 20, 2026, it decides that a customer's $400 account will never be collected. Which entry records this?</p>
+      <ul class="choices">
+        <li class="correct"><b>A.</b> <span class="dc dr">Dr</span> Credit Loss Expense 400 · <span class="dc cr">Cr</span> Accounts Receivable—customer 400</li>
+        <li><b>B.</b> <span class="dc dr">Dr</span> Allowance for Credit Losses 400 · <span class="dc cr">Cr</span> Accounts Receivable—customer 400</li>
+        <li><b>C.</b> <span class="dc dr">Dr</span> Accounts Receivable—customer 400 · <span class="dc cr">Cr</span> Credit Loss Expense 400</li>
+        <li><b>D.</b> <span class="dc dr">Dr</span> Credit Loss Expense 400 · <span class="dc cr">Cr</span> Allowance for Credit Losses 400</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>A.</b> The direct method records the expense when the account is written off. B is the allowance method's write-off, C is Step 1 of a recovery, and D is the allowance method's year-end estimate.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 19: build - the estimate fills in and posts to the expense and the allowance -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Allowance method</p>
+    <h2>Back to the $1,500 example — the allowance method's estimate</h2>
+    <p class="sub">$1,500 of credit sales in 2026, none collected; Customer #1 owes $180; records say 12% will be uncollectible</p>
+    <div class="cols">
+      <div>
+        <p>Instead of waiting for an actual write-off, the company <b>estimates</b> Credit Loss Expense at the end of each accounting period through an <b>adjusting entry</b>. This matches the anticipated loss with the period's sales revenue, satisfying the matching principle.</p>
+        <div class="formula sm frag" data-step="1">$1,500 × 12% = $180</div>
+        <table class="je compact">
+          <caption>End-of-period adjusting entry, Dec 31, 2026</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="2"><td>Dec 31</td><td>Credit Loss Expense</td><td class="n">180</td><td class="n"></td></tr>
+            <tr class="frag" data-step="3"><td></td><td class="ind">Allowance for Credit Losses</td><td class="n"></td><td class="n">180</td></tr>
+            <tr class="ex frag" data-step="3"><td></td><td>Estimated 12% of credit sales uncollectible.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Accounts Receivable</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Sales</span><span>1,500</span></div></div>
+            <div class="ts"><span class="tsl">Credit</span></div>
+            <div class="tbal dr"><span class="tl">Bal.</span><span>1,500<span class="sr-only"> debit balance</span></span></div>
+          </div>
+        </div>
+        <div class="tacct">
+          <p class="tt">Credit Loss Expense</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="2"><span class="tl">Dec 31</span><span>180</span></div></div>
+            <div class="ts"><span class="tsl">Credit</span></div>
+          </div>
+        </div>
+        <div class="tacct">
+          <p class="tt">Allowance for Credit Losses</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span></div>
+            <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="3"><span class="tl">Dec 31</span><span>180</span></div></div>
+            <div class="tbal cr frag" data-step="4"><span class="tl">Bal.</span><span>180<span class="sr-only"> credit balance</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="result frag" data-step="4">The $180 expense sits in 2026, next to the $1,500 of sales. Accounts Receivable still shows $1,500: nobody knows yet which customer will not pay.</p>
+  </section>
+
+  <!-- 20 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Allowance method</p>
+    <h2>A contra-asset account, and net realizable value</h2>
+    <p class="sub">The allowance reduces Accounts Receivable to the cash the company realistically expects to collect</p>
+    <div class="cols">
+      <div>
+        <div class="box term"><span class="lbl">Term</span><b>Allowance for Credit Losses</b> (also called <em>Allowance for Doubtful Accounts</em>): a <b>contra-asset account</b>. Because it is a contra-asset, its normal balance is a <b>credit</b>, the opposite of an asset. It reduces Accounts Receivable to its net realizable value on the balance sheet.</div>
+        <p><b>Why not credit Accounts Receivable directly?</b> The A/R control account is made up of specific subsidiary customer accounts, and at the time of the estimate the company does not yet know which specific customer will default. The Allowance account is a holding place for this aggregate estimated reduction.</p>
+      </div>
+      <div>
+        <p><span class="term">Net realizable value</span> (NRV) is the amount of cash the company realistically expects to collect.</p>
+        <div class="formula sm">NRV = Accounts Receivable − Allowance for Credit Losses</div>
+        <table class="sm">
+          <caption>Balance sheet presentation, Dec 31, 2026</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Accounts Receivable</td><td class="n">$1,500</td></tr>
+            <tr><td>Less: Allowance for Credit Losses</td><td class="n">(180)</td></tr>
+            <tr class="strong"><td>Net realizable value</td><td class="n sum dbl">$1,320</td></tr>
+          </tbody>
+        </table>
+        <p class="note">The balance sheet reports the gross Accounts Receivable, then subtracts the allowance to show the NRV.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 21 -->
+  <section class="slide">
+    <h2>Practice — the year-end estimate</h2>
+    <p class="sub">Write the entry first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 6</span>In its first year, 2026, Hugo's Computer Repair performed $50,000 of services on account and collected $30,000. On December 31, 2026, it expects $1,200 of its receivables will not be collected. Write the adjusting entry, and give the net realizable value of its receivables.</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <table class="je compact">
+          <caption>Adjusting entry, Dec 31, 2026</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Dec 31</td><td>Credit Loss Expense</td><td class="n">1,200</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Allowance for Credit Losses</td><td class="n"></td><td class="n">1,200</td></tr>
+          </tbody>
+        </table>
+        <p>Accounts Receivable = $50,000 − $30,000 = $20,000. <b>NRV = $20,000 − $1,200 = $18,800.</b> A first year has no earlier allowance, so the whole $1,200 is this year's expense.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 22: build - the write-off posts to both balance sheet accounts; NRV before and after -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Write-offs</p>
+    <h2>Back to the $1,500 example — the allowance write-off</h2>
+    <p class="sub">After the Dec 31, 2026 estimate: A/R $1,500, Allowance $180. Mar 3, 2027: Customer #1's $180 account is written off</p>
+    <div class="cols">
+      <div>
+        <p>The Credit Loss Expense was <b>already</b> recognized by the adjusting entry. So the write-off records no further expense: it simply reduces both the Allowance and Accounts Receivable.</p>
+        <table class="je compact">
+          <caption>Write-off (allowance method), Mar 3, 2027</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Mar 3</td><td>Allowance for Credit Losses</td><td class="n">180</td><td class="n"></td></tr>
+            <tr class="frag" data-step="2"><td></td><td class="ind">Accounts Receivable—Customer #1</td><td class="n"></td><td class="n">180</td></tr>
+            <tr class="ex frag" data-step="2"><td></td><td>Wrote off Customer #1's uncollectible account.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+        <table class="sm compact frag" data-step="4">
+          <caption>Net realizable value</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col" class="n">Before write-off</th><th scope="col" class="n">After write-off of $180</th></tr></thead>
+          <tbody>
+            <tr><td>A/R (gross)</td><td class="n">$1,500</td><td class="n">$1,320</td></tr>
+            <tr><td>Less: Allowance</td><td class="n">(180)</td><td class="n">0</td></tr>
+            <tr class="strong"><td>NRV</td><td class="n sum dbl">$1,320</td><td class="n sum dbl">$1,320</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Accounts Receivable</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Sales</span><span>1,500</span></div></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="2"><span class="tl">Mar 3</span><span>180</span></div></div>
+              <div class="tbal dr frag" data-step="3"><span class="tl">Bal.</span><span>1,320<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+          <div class="tacct">
+            <p class="tt">Allowance for Credit Losses</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="1"><span class="tl">Mar 3</span><span>180</span></div></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Dec 31</span><span>180</span></div></div>
+              <div class="tbal cr frag" data-step="3"><span class="tl">Bal.</span><span>0<span class="sr-only"> balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="box emph"><span class="lbl">Critical insight</span>Both accounts in the write-off are <b>balance sheet accounts</b>. There is <b>no income statement effect</b> at the time of an actual write-off under the allowance method.</div>
+      </div>
+    </div>
+    <p class="result frag" data-step="4">NRV is $1,320 before and after: the actual write-off does not change the net realizable value.</p>
+  </section>
+
+  <!-- 23: build - the larger write-off leaves a temporary debit balance; the adjusting entry clears it -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Write-offs</p>
+    <h2>What if the write-off is larger than the allowance?</h2>
+    <p class="sub">Same start (A/R $1,500, Allowance $180), but suppose accounts totaling $250 are written off on Mar 3, 2027</p>
+    <div class="cols">
+      <div>
+        <p>The entry is the same: debit Allowance, credit A/R. It leaves a <b>temporary debit balance</b> of $70 in the Allowance, meaning the original estimate was too low. The next period-end adjusting entry corrects it.</p>
+        <table class="je compact">
+          <caption>Write-off, then the Dec 31, 2027 adjustment</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Mar 3</td><td>Allowance for Credit Losses</td><td class="n">250</td><td class="n"></td></tr>
+            <tr class="frag" data-step="1"><td></td><td class="ind">Accounts Receivable</td><td class="n"></td><td class="n">250</td></tr>
+            <tr class="gap"><td colspan="4"></td></tr>
+            <tr class="frag" data-step="3"><td>Dec 31</td><td>Credit Loss Expense</td><td class="n">70</td><td class="n"></td></tr>
+            <tr class="frag" data-step="3"><td></td><td class="ind">Allowance for Credit Losses</td><td class="n"></td><td class="n">70</td></tr>
+          </tbody>
+        </table>
+        <div class="box warn"><span class="lbl">Watch out</span>The write-off entry <b>never</b> directly touches Credit Loss Expense under the allowance method.</div>
+      </div>
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Allowance for Credit Losses</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="1"><span class="tl">Mar 3</span><span>250</span></div></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Dec 31</span><span>180</span></div><div class="te frag" data-step="3"><span class="tl">Adj.</span><span>70</span></div></div>
+              <div class="tsum dr frag" data-step="4"><span class="tl"><span class="sr-only">Debit </span>Total</span><span>250</span></div>
+              <div class="tsum cr frag" data-step="4"><span class="tl"><span class="sr-only">Credit </span>Total</span><span>250</span></div>
+            </div>
+          </div>
+          <div class="tacct">
+            <p class="tt">Accounts Receivable</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Sales</span><span>1,500</span></div></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="1"><span class="tl">Mar 3</span><span>250</span></div></div>
+              <div class="tbal dr frag" data-step="4"><span class="tl">Bal.</span><span>1,250<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <table class="sm compact">
+          <caption>Allowance balance</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="2"><td>Credit 180 − debit 250: unadjusted <b>debit</b> balance</td><td class="n">70</td></tr>
+            <tr class="frag" data-step="3"><td>Adjusting entry, a credit (target ending balance zero)</td><td class="n">70</td></tr>
+            <tr class="strong frag" data-step="4"><td>Ending balance</td><td class="n sum dbl">0</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="result frag" data-step="4">If the target ending balance is zero, the adjusting entry is debit Credit Loss Expense $70, credit Allowance $70. Part 3 shows how a company sets the target.</p>
+  </section>
+
+  <!-- 24: build - the two recovery entries post to A/R, the allowance and cash -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Recoveries</p>
+    <h2>Allowance method — the customer pays after all</h2>
+    <p class="sub">After the write-off: A/R $1,320, Allowance $0. Jun 9, 2027: Customer #1 unexpectedly pays the $180 in full</p>
+    <div class="cols">
+      <div>
+        <p>Two steps, similar to the direct method, but using the <b>Allowance</b> account instead of Credit Loss Expense.</p>
+        <table class="je compact">
+          <caption>Recovery (allowance method), Jun 9, 2027</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Jun 9</td><td>Accounts Receivable—Customer #1</td><td class="n">180</td><td class="n"></td></tr>
+            <tr class="frag" data-step="2"><td></td><td class="ind">Allowance for Credit Losses</td><td class="n"></td><td class="n">180</td></tr>
+            <tr class="ex frag" data-step="2"><td></td><td>Step 1: reverse the write-off.</td><td></td><td></td></tr>
+            <tr class="gap"><td colspan="4"></td></tr>
+            <tr class="frag" data-step="3"><td>Jun 9</td><td>Cash</td><td class="n">180</td><td class="n"></td></tr>
+            <tr class="frag" data-step="4"><td></td><td class="ind">Accounts Receivable—Customer #1</td><td class="n"></td><td class="n">180</td></tr>
+            <tr class="ex frag" data-step="4"><td></td><td>Step 2: collect cash.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="taccts sm">
+        <div class="tacct">
+          <p class="tt">Accounts Receivable</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Sales</span><span>1,500</span></div><div class="te frag" data-step="1"><span class="tl">Jun 9</span><span>180</span></div></div>
+            <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Mar 3</span><span>180</span></div><div class="te frag" data-step="4"><span class="tl">Jun 9</span><span>180</span></div></div>
+            <div class="tbal dr frag" data-step="5"><span class="tl">Bal.</span><span>1,320<span class="sr-only"> debit balance</span></span></div>
+          </div>
+        </div>
+        <div class="tacct">
+          <p class="tt">Allowance for Credit Losses</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Mar 3</span><span>180</span></div></div>
+            <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Dec 31</span><span>180</span></div><div class="te frag" data-step="2"><span class="tl">Jun 9</span><span>180</span></div></div>
+            <div class="tbal cr frag" data-step="5"><span class="tl">Bal.</span><span>180<span class="sr-only"> credit balance</span></span></div>
+          </div>
+        </div>
+        <div class="tacct">
+          <p class="tt">Cash</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="3"><span class="tl">Jun 9</span><span>180</span></div></div>
+            <div class="ts"><span class="tsl">Credit</span></div>
+            <div class="tbal dr frag" data-step="5"><span class="tl">Bal.</span><span>180<span class="sr-only"> debit balance</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="result frag" data-step="5">A/R, Allowance and Cash are all balance sheet accounts, so this recovery has no net effect on the income statement.</p>
+  </section>
+
+  <!-- 25 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The two methods side by side</p>
+    <h2>Direct write-off vs. allowance: the whole story</h2>
+    <p class="sub">The $1,500 example: Customer #1 owes $180, is written off, then pays</p>
+    <table class="sm">
+      <caption>Entries under each method</caption>
+      <thead><tr><th scope="col">Event</th><th scope="col">Direct write-off method</th><th scope="col">Allowance method</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Dec 31, 2026: end of Period 1</th><td>No entry</td><td><span class="dc dr">Dr</span> Credit Loss Expense 180<br><span class="dc cr">Cr</span> Allowance for Credit Losses 180</td></tr>
+        <tr><th scope="row">Mar 3, 2027: write-off</th><td><span class="dc dr">Dr</span> Credit Loss Expense 180<br><span class="dc cr">Cr</span> Accounts Receivable—Customer #1 180</td><td><span class="dc dr">Dr</span> Allowance for Credit Losses 180<br><span class="dc cr">Cr</span> Accounts Receivable—Customer #1 180</td></tr>
+        <tr><th scope="row">Jun 9, 2027: recovery, Step 1</th><td><span class="dc dr">Dr</span> Accounts Receivable—Customer #1 180<br><span class="dc cr">Cr</span> Credit Loss Expense 180</td><td><span class="dc dr">Dr</span> Accounts Receivable—Customer #1 180<br><span class="dc cr">Cr</span> Allowance for Credit Losses 180</td></tr>
+        <tr><th scope="row">Jun 9, 2027: recovery, Step 2</th><td><span class="dc dr">Dr</span> Cash 180<br><span class="dc cr">Cr</span> Accounts Receivable—Customer #1 180</td><td><span class="dc dr">Dr</span> Cash 180<br><span class="dc cr">Cr</span> Accounts Receivable—Customer #1 180</td></tr>
+        <tr><th scope="row">When the expense is recorded</th><td>At the write-off (Period 2)</td><td>At the end of Period 1, with the sales</td></tr>
+        <tr><th scope="row">Under GAAP</th><td>Acceptable only when uncollectibles are immaterial</td><td>Required when they are material</td></tr>
+      </tbody>
+    </table>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Section 6 — Write-offs &amp; Recoveries under the Allowance Method</div>
+  </section>
+
+  <!-- 26 -->
+  <section class="slide">
+    <h2>Practice — what a write-off changes</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 7</span>Mia's Cleaning Service uses the allowance method. On February 5, 2027, before any write-off, Accounts Receivable is $10,000 and the Allowance for Credit Losses has a $600 credit balance. Mia then writes off a $200 account. Which is true right after the write-off?</p>
+      <ul class="choices">
+        <li><b>A.</b> NRV falls by $200, and net income falls by $200</li>
+        <li class="correct"><b>B.</b> NRV is still $9,400, and net income does not change</li>
+        <li><b>C.</b> NRV is still $9,400, and net income falls by $200</li>
+        <li><b>D.</b> NRV falls to $9,200, and net income does not change</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Before: $10,000 − $600 = $9,400. After: $9,800 − $400 = $9,400. The write-off debits the Allowance and credits A/R, both balance sheet accounts, so there is no income statement effect.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 27 -->
+  <section class="slide">
+    <h2>Practice — a recovery</h2>
+    <p class="sub">Write the entries first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 8</span>Raj's Pest Control uses the allowance method. On March 10, 2027, it wrote off the $350 account of Ann's Bakery. On July 15, 2027, Ann's Bakery unexpectedly pays the $350 in full. Write the July 15 entries.</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <table class="je compact">
+          <caption>Recovery, Jul 15, 2027</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Jul 15</td><td>Accounts Receivable—Ann's Bakery</td><td class="n">350</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Allowance for Credit Losses</td><td class="n"></td><td class="n">350</td></tr>
+            <tr class="gap"><td colspan="4"></td></tr>
+            <tr><td>Jul 15</td><td>Cash</td><td class="n">350</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Accounts Receivable—Ann's Bakery</td><td class="n"></td><td class="n">350</td></tr>
+          </tbody>
+        </table>
+        <p>First reverse the write-off, then record the collection. No income statement account is touched.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 28 -->
+  <section class="slide section">
+    <p class="kicker">Part 3</p>
+    <h2>Estimating credit loss expense</h2>
+    <p class="sub">One income statement approach, two balance sheet approaches, and the plug that reaches the target.</p>
+    <ul>
+      <li>Percent-of-sales</li>
+      <li>Percent-of-receivables, with a credit or a debit unadjusted balance</li>
+      <li>Aging-of-receivables; the three methods compared</li>
+      <li>Two years of an allowance, start to finish</li>
+      <li>Practice 9–12</li>
+    </ul>
+  </section>
+
+  <!-- 29 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Three methods</p>
+    <h2>How much should Credit Loss Expense be?</h2>
+    <p class="sub">Companies estimate it from past experience, industry data and economic conditions: three methods, two approaches</p>
+    <h3>Income statement approach — Method 1, percent-of-sales</h3>
+    <ol class="flow">
+      <li><b>Net credit sales</b>An income statement item (revenue)</li>
+      <li><b>× estimated %</b>From past experience</li>
+      <li class="navy"><b>= Credit Loss Expense</b>Computed directly: the amount of the entry</li>
+    </ol>
+    <h3>Balance sheet approach — Method 2, percent-of-receivables, and Method 3, aging-of-receivables</h3>
+    <ol class="flow">
+      <li><b>Ending A/R</b>× one % (Method 2) or × a % for each age group (Method 3)</li>
+      <li><b>= Target ending balance</b>What the Allowance should hold</li>
+      <li><b>Compare</b>with the Allowance's unadjusted balance</li>
+      <li class="navy"><b>= Credit Loss Expense</b>The plug figure that reaches the target</li>
+    </ol>
+    <p class="note">The balance sheet methods use a balance sheet item (A/R) to find the proper balance of another balance sheet item (the Allowance).</p>
+  </section>
+
+  <!-- 30 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Method 1</p>
+    <h2>Percent-of-sales — Quillstone Learning</h2>
+    <p class="sub">Quillstone Learning has net credit sales of $50,000. Past experience suggests 0.8% will be uncollectible</p>
+    <div class="cols">
+      <div>
+        <p>The percent-of-sales method computes Credit Loss Expense <b>directly</b> as a percentage of <b>net credit sales</b> for the period. It is the <em>income statement approach</em>: one income statement item (revenue) gives another (expense).</p>
+        <div class="formula sm">Credit Loss Expense = Net Credit Sales × Estimated %<br>$50,000 × 0.008 = $400</div>
+        <table class="je compact">
+          <caption>Quillstone Learning — adjusting entry, Dec 31, 2026</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Dec 31</td><td>Credit Loss Expense</td><td class="n">400</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Allowance for Credit Losses</td><td class="n"></td><td class="n">400</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="box emph"><span class="lbl">Important</span>Under the percent-of-sales method, any existing unadjusted balance in the Allowance account does <b>not</b> affect the calculation of the current period's Credit Loss Expense. The $400 is recorded regardless of the allowance balance.</div>
+        <div class="box key"><span class="lbl">ASC 326</span>Under ASC 326, though, this is a preliminary estimate: at the reporting date the allowance is adjusted to the credit losses expected on the receivables still held.</div>
+        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Section 7 — Estimating Credit Loss Expense: Three Methods</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 31 -->
+  <section class="slide">
+    <h2>Practice — percent-of-sales</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 9</span>Tara's Print Shop has net credit sales of $80,000 for 2026, and past experience suggests 1% will be uncollectible. Before adjustment, its Allowance for Credit Losses has a $300 credit balance. Using the percent-of-sales method, what Credit Loss Expense does the December 31 adjusting entry record?</p>
+      <ul class="choices">
+        <li><b>A.</b> $500</li>
+        <li class="correct"><b>B.</b> $800</li>
+        <li><b>C.</b> $1,100</li>
+        <li><b>D.</b> $300</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> $80,000 × 1% = $800, recorded regardless of the $300 already in the allowance. After the entry the Allowance holds $300 + $800 = $1,100 (that is C, the balance, not the expense).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 32: build - target first, then the gap (the plug), then the entry -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Method 2</p>
+    <h2>Percent-of-receivables — a credit unadjusted balance</h2>
+    <p class="sub">Ending A/R = $9,500. Estimated uncollectible = 3%. Unadjusted Allowance balance = $65 credit</p>
+    <div class="cols w64">
+      <div>
+        <p>First calculate the <b>target ending balance</b> of the Allowance. Then the Credit Loss Expense is the <b>plug</b> figure needed to reach that target: the difference between the target and the unadjusted balance.</p>
+        <table class="sm compact">
+          <caption>Allowance for Credit Losses, Dec 31, 2026</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Unadjusted balance (credit)</td><td class="n">$65</td></tr>
+            <tr class="frag" data-step="2"><td>+ Credit Loss Expense (plug): $285 − $65</td><td class="n">$220</td></tr>
+            <tr class="strong frag" data-step="1"><td>= Target ending balance: $9,500 × 0.03</td><td class="n sum dbl">$285</td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Adjusting entry, Dec 31, 2026</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="3"><td>Dec 31</td><td>Credit Loss Expense</td><td class="n">220</td><td class="n"></td></tr>
+            <tr class="frag" data-step="3"><td></td><td class="ind">Allowance for Credit Losses</td><td class="n"></td><td class="n">220</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Allowance for Credit Losses</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Unadj.</span><span>65</span></div><div class="te frag" data-step="2"><span class="tl">Adj.</span><span>220</span></div></div>
+              <div class="tbal cr frag" data-step="1"><span class="tl">Target</span><span>285<span class="sr-only"> credit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <p class="note">Put the target where it belongs (credit side) and the unadjusted balance where it sits. The gap between them is the expense.</p>
+      </div>
+    </div>
+    <p class="result frag" data-step="4">Credit Loss Expense is $220, not $285: the allowance already held $65.</p>
+  </section>
+
+  <!-- 33: build - same steps with a debit unadjusted balance -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Method 2</p>
+    <h2>Percent-of-receivables — a debit unadjusted balance</h2>
+    <p class="sub">A separate example: write-offs exceeded the beginning allowance, leaving a $65 debit. The target is a $215 credit</p>
+    <div class="cols w64">
+      <div>
+        <table class="sm compact">
+          <caption>Allowance for Credit Losses, Dec 31, 2026</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Unadjusted balance (debit)</td><td class="n">($65)</td></tr>
+            <tr class="frag" data-step="2"><td>+ Credit Loss Expense (plug): $65 + $215</td><td class="n">$280</td></tr>
+            <tr class="strong frag" data-step="1"><td>= Target ending balance (credit)</td><td class="n sum dbl">$215</td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Adjusting entry, Dec 31, 2026</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="3"><td>Dec 31</td><td>Credit Loss Expense</td><td class="n">280</td><td class="n"></td></tr>
+            <tr class="frag" data-step="3"><td></td><td class="ind">Allowance for Credit Losses</td><td class="n"></td><td class="n">280</td></tr>
+          </tbody>
+        </table>
+        <div class="box emph"><span class="lbl">T-account tip</span>Rather than memorizing formulas, <b>draw the T-account</b> for the Allowance. Place the target ending balance on the credit side and the unadjusted balance where it currently sits. The gap between them is the Credit Loss Expense, whether the unadjusted balance is a debit or a credit.</div>
+      </div>
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Allowance for Credit Losses</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Unadj.</span><span>65</span></div></div>
+            <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="2"><span class="tl">Adj.</span><span>280</span></div></div>
+            <div class="tbal cr frag" data-step="1"><span class="tl">Target</span><span>215<span class="sr-only"> credit balance</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="result frag" data-step="4">To move from a $65 debit to a $215 credit takes a total credit adjustment of $280. This $280 is the Credit Loss Expense for the period.</p>
+  </section>
+
+  <!-- 34 -->
+  <section class="slide">
+    <h2>Practice — the plug, two ways</h2>
+    <p class="sub">Owen's Landscaping, Dec 31, 2026: Accounts Receivable $20,000; 4% is expected to be uncollectible (percent-of-receivables)</p>
+    <div class="cols">
+      <div class="qbox" data-min="1.5">
+        <p><span class="qn">Practice 10</span>Owen's Allowance has a <b>$150 credit</b> balance before adjustment. What is Credit Loss Expense for 2026?</p>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>$650.</b> Target $20,000 × 4% = $800 credit; the allowance already has $150, so $800 − $150 = $650.</p></div>
+      </div>
+      <div class="qbox" data-min="1.5">
+        <p><span class="qn">Practice 11</span>Same facts, but Owen's Allowance has a <b>$150 debit</b> balance before adjustment. What is Credit Loss Expense for 2026?</p>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>$950.</b> From a $150 debit to an $800 credit: $150 + $800 = $950.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 35: build - the aging schedule fills in row by row, then the total -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Method 3</p>
+    <h2>Aging-of-receivables — a different % for each age group</h2>
+    <p class="sub">The longer an account is past due, the higher the estimated uncollectible rate</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Aging-of-receivables schedule, Dec 31, 2026</caption>
+        <thead><tr><th scope="col">Age category</th><th scope="col" class="n">Receivable amount × estimated %</th><th scope="col" class="n">Estimated uncollectible</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Not yet due</td><td class="n">$4,000 × 2%</td><td class="n">$80</td></tr>
+          <tr class="frag" data-step="2"><td>1–30 days past due</td><td class="n">$2,000 × 7%</td><td class="n">$140</td></tr>
+          <tr class="frag" data-step="3"><td>31–60 days past due</td><td class="n">$700 × 15%</td><td class="n">$105</td></tr>
+          <tr class="frag" data-step="4"><td>61–90 days past due</td><td class="n">$340 × 25%</td><td class="n">$85</td></tr>
+          <tr class="frag" data-step="5"><td>Over 90 days past due</td><td class="n">$160 × 75%</td><td class="n">$120</td></tr>
+          <tr class="strong frag" data-step="6"><td>Total</td><td class="n sum dbl">$7,200</td><td class="n sum dbl">$530</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <p>Like percent-of-receivables, a balance sheet approach. Instead of one percentage for all receivables, individual accounts are <b>grouped by how long they have been outstanding</b>, and each age group gets its own percentage.</p>
+        <table class="sm compact frag" data-step="7">
+          <caption>From target to entry</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Target ending balance</td><td class="n">$530</td></tr>
+            <tr><td>Unadjusted balance, if a $130 credit</td><td class="n">(130)</td></tr>
+            <tr class="strong"><td>Credit Loss Expense (plug)</td><td class="n sum dbl">$400</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="result frag" data-step="6">The $530 total becomes the target ending balance of the Allowance. From there the process is the same as percent-of-receivables: compare, and plug.</p>
+    <p class="note frag" data-step="7">Suppose the unadjusted balance is a $130 credit: the entry debits Credit Loss Expense and credits the Allowance $400. NRV = $7,200 − $530 = $6,670.</p>
+  </section>
+
+  <!-- 36 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Three methods</p>
+    <h2>Comparing the three methods</h2>
+    <p class="sub">What each one computes directly, and what it does with the unadjusted balance</p>
+    <table class="sm">
+      <caption>The three estimation methods</caption>
+      <thead><tr><th scope="col">Feature</th><th scope="col">Percent-of-sales</th><th scope="col">Percent-of-receiv&shy;ables</th><th scope="col">Aging-of-receiv&shy;ables</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Approach</th><td>Income statement</td><td>Balance sheet</td><td>Balance sheet</td></tr>
+        <tr><th scope="row">Calculates directly</th><td>Credit Loss Expense</td><td>Target Allowance balance</td><td>Target Allowance balance</td></tr>
+        <tr><th scope="row">Base for calcu&shy;lation</th><td>Net credit sales</td><td>Ending A/R (single %)</td><td>Ending A/R (by age group)</td></tr>
+        <tr><th scope="row">Unad&shy;justed Allowance balance</th><td>Ignored in the estimate; then the allowance is adjusted to expected credit losses</td><td>Used to find the plug</td><td>Used to find the plug</td></tr>
+        <tr><th scope="row">Precision</th><td>Moderate</td><td>Good</td><td>Best (most detailed)</td></tr>
+      </tbody>
+    </table>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Section 7 — Estimating Credit Loss Expense: Three Methods</div>
+  </section>
+
+  <!-- 37 -->
+  <section class="slide">
+    <h2>Practice — an aging schedule</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 12</span>Zoe's Dental Lab ages its receivables on December 31, 2026. Before adjustment, its Allowance for Credit Losses has a $120 credit balance. Find the target ending balance, the Credit Loss Expense, and the net realizable value.</p>
+      <table class="sm compact">
+        <caption>Zoe's Dental Lab — receivables by age, Dec 31, 2026</caption>
+        <thead><tr><th scope="col">Age category</th><th scope="col" class="n">Receivable amount</th><th scope="col" class="n">Estimated %</th></tr></thead>
+        <tbody>
+          <tr><td>Not yet due</td><td class="n">$10,000</td><td class="n">1%</td></tr>
+          <tr><td>1–30 days past due</td><td class="n">$3,000</td><td class="n">5%</td></tr>
+          <tr><td>Over 30 days past due</td><td class="n">$1,000</td><td class="n">20%</td></tr>
+        </tbody>
+      </table>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>Target $450:</b> $100 + $150 + $200 ($10,000 × 1%, $3,000 × 5%, $1,000 × 20%). <b>Credit Loss Expense $330:</b> $450 − $120. <b>NRV $13,550:</b> A/R $10,000 + $3,000 + $1,000 = $14,000, less $450.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 38 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Two years, start to finish</p>
+    <h2>Two years of an allowance — Sofia's Plumbing</h2>
+    <p class="sub">Opened in January 2026 and bills its customers on account. These are all the events that touch Accounts Receivable and its allowance</p>
+    <div class="cols">
+      <table class="sm">
+        <caption>2026, the first year</caption>
+        <thead><tr><th scope="col">Event</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Services on account</td><td class="n">$80,000</td></tr>
+          <tr><td>Collected from customers</td><td class="n">$68,000</td></tr>
+          <tr><td>Accounts written off</td><td class="n">none</td></tr>
+          <tr><td>Dec 31: expected uncollectible (percent-of-receivables)</td><td class="n nw">5% of A/R</td></tr>
+        </tbody>
+      </table>
+      <table class="sm">
+        <caption>2027, the second year</caption>
+        <thead><tr><th scope="col">Event</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Services on account</td><td class="n">$90,000</td></tr>
+          <tr><td>Collected from customers</td><td class="n">$85,000</td></tr>
+          <tr><td>Accounts written off</td><td class="n">$900</td></tr>
+          <tr><td>One of those customers later pays its account in full</td><td class="n">$150</td></tr>
+          <tr><td>Dec 31: expected uncollectible, from the aging schedule</td><td class="n">$1,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Each year's services and collections are summarized as one posting. The revenue account is Service Revenue.</p>
+  </section>
+
+  <!-- 39 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Two years, start to finish</p>
+    <h2>Sofia's Plumbing — the first year-end, Dec 31, 2026</h2>
+    <p class="sub">2026: services on account $80,000; collected $68,000; no write-offs; 5% of ending A/R expected to be uncollectible</p>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>Credit Loss Expense, 2026</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Ending A/R: $80,000 − $68,000</td><td class="n">$12,000</td></tr>
+            <tr><td>Target ending balance: $12,000 × 5%</td><td class="n">$600</td></tr>
+            <tr><td>Unadjusted balance (a first year has none)</td><td class="n">0</td></tr>
+            <tr class="strong"><td>Credit Loss Expense (plug): $600 − 0</td><td class="n sum dbl">$600</td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Adjusting entry, Dec 31, 2026</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Dec 31</td><td>Credit Loss Expense</td><td class="n">600</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Allowance for Credit Losses</td><td class="n"></td><td class="n">600</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Accounts Receivable</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Serv.</span><span>80,000</span></div></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Coll.</span><span>68,000</span></div></div>
+              <div class="tbal dr"><span class="tl">Bal.</span><span>12,000<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+          <div class="tacct">
+            <p class="tt">Allowance for Credit Losses</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Adj.</span><span>600</span></div></div>
+              <div class="tbal cr"><span class="tl">Bal.</span><span>600<span class="sr-only"> credit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <table class="sm compact">
+          <caption>Balance sheet presentation, Dec 31, 2026</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Accounts Receivable</td><td class="n">$12,000</td></tr>
+            <tr><td>Less: Allowance for Credit Losses</td><td class="n">(600)</td></tr>
+            <tr class="strong"><td>Net realizable value</td><td class="n sum dbl">$11,400</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 40: build - the 2027 write-offs and the recovery post; the allowance ends the year with a debit -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Two years, start to finish</p>
+    <h2>Sofia's Plumbing — 2027: write-offs and a recovery</h2>
+    <p class="sub">Jan 1, 2027: A/R $12,000, Allowance $600 credit. 2027: services $90,000; collected $85,000; written off $900; a $150 recovery</p>
+    <div class="cols">
+      <table class="je compact">
+        <caption>Sofia's Plumbing — the allowance entries of 2027</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>2027</td><td>Allowance for Credit Losses</td><td class="n">900</td><td class="n"></td></tr>
+          <tr class="frag" data-step="1"><td></td><td class="ind">Accounts Receivable</td><td class="n"></td><td class="n">900</td></tr>
+          <tr class="ex frag" data-step="1"><td></td><td>Wrote off accounts totaling $900.</td><td></td><td></td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="2"><td>2027</td><td>Accounts Receivable</td><td class="n">150</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td></td><td class="ind">Allowance for Credit Losses</td><td class="n"></td><td class="n">150</td></tr>
+          <tr class="ex frag" data-step="2"><td></td><td>Reversed the write-off of one $150 account.</td><td></td><td></td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="3"><td>2027</td><td>Cash</td><td class="n">150</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td></td><td class="ind">Accounts Receivable</td><td class="n"></td><td class="n">150</td></tr>
+          <tr class="ex frag" data-step="3"><td></td><td>Collected that account.</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Accounts Receivable</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span>
+                <div class="te"><span class="tl">Beg.</span><span>12,000</span></div>
+                <div class="te"><span class="tl">Serv.</span><span>90,000</span></div>
+                <div class="te frag" data-step="2"><span class="tl">Rev.</span><span>150</span></div>
+              </div>
+              <div class="ts"><span class="tsl">Credit</span>
+                <div class="te"><span class="tl">Coll.</span><span>85,000</span></div>
+                <div class="te frag" data-step="1"><span class="tl">W/o</span><span>900</span></div>
+                <div class="te frag" data-step="3"><span class="tl">Coll.</span><span>150</span></div>
+              </div>
+              <div class="tbal dr frag" data-step="4"><span class="tl">Bal.</span><span>16,100<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+          <div class="tacct">
+            <p class="tt">Allowance for Credit Losses</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span>
+                <div class="te frag" data-step="1"><span class="tl">W/o</span><span>900</span></div>
+              </div>
+              <div class="ts"><span class="tsl">Credit</span>
+                <div class="te"><span class="tl">Beg.</span><span>600</span></div>
+                <div class="te frag" data-step="2"><span class="tl">Rev.</span><span>150</span></div>
+              </div>
+              <div class="tbal dr frag" data-step="4"><span class="tl">Unadj.</span><span>150<span class="sr-only"> debit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <p class="note">Beg. = carried from 2026 · Serv. = services on account · Coll. = collections · W/o = write-offs · Rev. = reversed write-off</p>
+      </div>
+    </div>
+    <p class="result frag" data-step="4">A/R: $12,000 + $90,000 + $150 − $85,000 − $900 − $150 = $16,100. Allowance: $600 + $150 − $900 = a $150 <b>debit</b> before adjustment.</p>
+  </section>
+
+  <!-- 41: build - target, then the plug, then the entry and the two balance sheets -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Two years, start to finish</p>
+    <h2>Sofia's Plumbing — the year-end adjustment, Dec 31, 2027</h2>
+    <p class="sub">A/R $16,100; Allowance $150 debit before adjustment; the aging schedule says $1,000 will not be collected</p>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>Allowance for Credit Losses, Dec 31, 2027</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Unadjusted balance (debit)</td><td class="n">($150)</td></tr>
+            <tr class="frag" data-step="2"><td>+ Credit Loss Expense (plug): $150 + $1,000</td><td class="n">$1,150</td></tr>
+            <tr class="strong frag" data-step="1"><td>= Target ending balance (aging)</td><td class="n sum dbl">$1,000</td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Adjusting entry, Dec 31, 2027</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="3"><td>Dec 31</td><td>Credit Loss Expense</td><td class="n">1,150</td><td class="n"></td></tr>
+            <tr class="frag" data-step="3"><td></td><td class="ind">Allowance for Credit Losses</td><td class="n"></td><td class="n">1,150</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Allowance for Credit Losses</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Unadj.</span><span>150</span></div></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="2"><span class="tl">Adj.</span><span>1,150</span></div></div>
+              <div class="tbal cr frag" data-step="1"><span class="tl">Target</span><span>1,000<span class="sr-only"> credit balance</span></span></div>
+            </div>
+          </div>
+        </div>
+        <table class="sm compact frag" data-step="4">
+          <caption>Balance sheet presentation, two year-ends</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col" class="n">Dec 31, 2026</th><th scope="col" class="n">Dec 31, 2027</th></tr></thead>
+          <tbody>
+            <tr><td>Accounts Receivable</td><td class="n">$12,000</td><td class="n">$16,100</td></tr>
+            <tr><td>Less: Allowance</td><td class="n">(600)</td><td class="n">(1,000)</td></tr>
+            <tr class="strong"><td>Net realizable value</td><td class="n sum dbl">$11,400</td><td class="n sum dbl">$15,100</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="result frag" data-step="4">Credit Loss Expense: $600 for 2026 and $1,150 for 2027. The 2027 entry first makes up the $150 debit, then builds the $1,000 target.</p>
+  </section>
+
+  <!-- 42 -->
+  <section class="slide section">
+    <p class="kicker">Part 4</p>
+    <h2>Notes receivable</h2>
+    <p class="sub">A written promise to pay principal plus interest by a maturity date.</p>
+    <ul>
+      <li>Notes versus accounts receivable</li>
+      <li>Two scenarios: an account converted to a note, a note received at the sale</li>
+      <li>Computing interest; accruing it at year-end; the maturity value</li>
+      <li>Honored and dishonored notes</li>
+      <li>Practice 13</li>
+    </ul>
+  </section>
+
+  <!-- 43 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Notes receivable</p>
+    <h2>Notes receivable versus accounts receivable</h2>
+    <p class="sub">A note is evidenced by a formal written document, and it bears interest</p>
+    <div class="cols w64">
+      <div>
+        <table class="sm compact">
+          <caption>Two kinds of receivables from customers</caption>
+          <thead><tr><th scope="col">Feature</th><th scope="col">Accounts receivable</th><th scope="col">Notes receivable</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Evidence</th><td>The customer's account</td><td>A formal written document: a promissory note</td></tr>
+            <tr><th scope="row">Interest</th><td>Typically none; early-payment discounts instead</td><td>Bears interest</td></tr>
+            <tr><th scope="row">Term</th><td>Generally 30–60 days</td><td>Usually longer</td></tr>
+          </tbody>
+        </table>
+        <dl class="kv">
+          <dt>Principal</dt><dd>The amount the note promises to repay</dd>
+          <dt>Maturity date</dt><dd>The due date of the note</dd>
+          <dt>Maturity value</dt><dd>The total amount due at the maturity date: principal plus interest</dd>
+          <dt>Maker</dt><dd>The party who promises to pay</dd>
+        </dl>
+        <p class="note">Because a note bears interest, the company holding it recognizes <b>interest revenue</b> as it accrues over time.</p>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch08/fig-8-3-signing-a-note.webp"><b>Picture to come</b>A customer signs a one-page document at a desk while the business owner waits across from her.</div>
+        <figcaption>A promissory note: a signed promise to pay principal plus interest.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 44 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Notes receivable</p>
+    <h2>Two scenarios for a note receivable</h2>
+    <p class="sub">Company A sells to Company B. The note replaces an overdue account, or it comes straight from the sale</p>
+    <div class="cols">
+      <div>
+        <h3>Scenario 1: A/R converted to N/R</h3>
+        <p>Company B is short on cash and cannot pay by the due date. To buy more time, it issues a promissory note to Company A, promising the original amount <b>plus interest</b> at a future date.</p>
+        <table class="je compact">
+          <caption>Company A's entry: convert A/R to N/R</caption>
+          <thead><tr><th scope="col">When</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Note</td><td>Notes Receivable—Company B</td><td class="n">XXX</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Accounts Receivable—Company B</td><td class="n"></td><td class="n">XXX</td></tr>
+            <tr class="ex"><td></td><td>Accepted promissory note from Company B for overdue account.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h3>Scenario 2: N/R received directly from a sale</h3>
+        <table class="je compact">
+          <caption>Company A's entries: sale, interest, maturity</caption>
+          <thead><tr><th scope="col">When</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Sale</td><td>Notes Receivable—Company B</td><td class="n">XXX</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Sales Revenue</td><td class="n"></td><td class="n">XXX</td></tr>
+            <tr class="gap"><td colspan="4"></td></tr>
+            <tr><td>Accrual</td><td>Interest Receivable</td><td class="n">XXX</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Interest Revenue</td><td class="n"></td><td class="n">XXX</td></tr>
+            <tr class="gap"><td colspan="4"></td></tr>
+            <tr><td>Maturity</td><td>Cash</td><td class="n">XXX</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Notes Receivable</td><td class="n"></td><td class="n">XXX</td></tr>
+            <tr><td></td><td class="ind">Interest Receivable</td><td class="n"></td><td class="n">XXX</td></tr>
+          </tbody>
+        </table>
+        <p class="note">At maturity the company collects the maturity value: principal plus interest.</p>
+      </div>
+    </div>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Section 2 — Converting Accounts Receivable to Notes Receivable</div>
+  </section>
+
+  <!-- 45: build - the interest for each period fills in row by row -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Interest</p>
+    <h2>Computing interest on a note</h2>
+    <p class="sub">Nov 1, 2026: Grace's Event Planning accepted a $6,000, 6-month, 8% note from Hal's Hardware for event services. It is due May 1, 2027</p>
+    <div class="cols w46">
+      <div>
+        <div class="formula sm">Interest = Principal × Rate × Time</div>
+        <p>The rate on a note is a <b>yearly</b> rate, so time is the fraction of a year: months ÷ 12.</p>
+        <div class="box term"><span class="lbl">Term</span><b>Maturity value</b>: the total amount due at a note's maturity date, principal plus interest.</div>
+        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Section 8 — Notes Receivable — Brief Overview</div>
+      </div>
+      <div>
+        <table class="sm compact">
+          <caption>Interest on Grace's note</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col">Calculation</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Interest for the full 6 months</td><td>$6,000 × 8% × <span class="frac"><span>6</span><span class="sr-only"> divided by </span><span>12</span></span></td><td class="n">$240</td></tr>
+            <tr class="frag" data-step="2"><td>Maturity value, May 1, 2027</td><td>$6,000 + $240</td><td class="n">$6,240</td></tr>
+            <tr class="frag" data-step="3"><td>Earned in 2026: Nov 1–Dec 31, 2 months</td><td>$6,000 × 8% × <span class="frac"><span>2</span><span class="sr-only"> divided by </span><span>12</span></span></td><td class="n">$80</td></tr>
+            <tr class="frag" data-step="4"><td>Earned in 2027: Jan 1–May 1, 4 months</td><td>$6,000 × 8% × <span class="frac"><span>4</span><span class="sr-only"> divided by </span><span>12</span></span></td><td class="n">$160</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="result frag" data-step="5">$80 + $160 = $240. The note is held across Dec 31, 2026, so each year reports the interest it earned: an adjusting entry records the first $80.</p>
+  </section>
+
+  <!-- 46: build - each entry fills in; Interest Receivable fills up and empties -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Interest</p>
+    <h2>Grace's note — sale, year-end accrual, collection</h2>
+    <p class="sub">$6,000, 6-month, 8% note from Hal's Hardware, Nov 1, 2026 to May 1, 2027. Hal pays in full: the note is honored</p>
+    <div class="cols w64">
+      <table class="je compact">
+        <caption>Grace's Event Planning — journal (Nov 1 and Dec 31 are in 2026; May 1 is in 2027)</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Nov 1</td><td>Notes Receivable—Hal's Hardware</td><td class="n">6,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="1"><td></td><td class="ind">Service Revenue</td><td class="n"></td><td class="n">6,000</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="2"><td>Dec 31</td><td>Interest Receivable</td><td class="n">80</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td></td><td class="ind">Interest Revenue</td><td class="n"></td><td class="n">80</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="3"><td>May 1</td><td>Interest Receivable</td><td class="n">160</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td></td><td class="ind">Interest Revenue</td><td class="n"></td><td class="n">160</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="4"><td>May 1</td><td>Cash</td><td class="n">6,240</td><td class="n"></td></tr>
+          <tr class="frag" data-step="4"><td></td><td class="ind">Notes Receivable—Hal's Hardware</td><td class="n"></td><td class="n">6,000</td></tr>
+          <tr class="frag" data-step="4"><td></td><td class="ind">Interest Receivable</td><td class="n"></td><td class="n">240</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="taccts sm">
+          <div class="tacct">
+            <p class="tt">Notes Receivable</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="1"><span class="tl">Nov 1</span><span>6,000</span></div></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="4"><span class="tl">May 1</span><span>6,000</span></div></div>
+            </div>
+          </div>
+          <div class="tacct">
+            <p class="tt">Interest Receivable</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="2"><span class="tl">Dec 31</span><span>80</span></div><div class="te frag" data-step="3"><span class="tl">May 1</span><span>160</span></div></div>
+              <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="4"><span class="tl">May 1</span><span>240</span></div></div>
+            </div>
+          </div>
+        </div>
+        <p class="note">On May 1, the last four months of interest are recorded first, so the collection clears Interest Receivable in full. Recording that $160 inside the collection entry, as a credit to Interest Revenue, gives the same totals.</p>
+      </div>
+    </div>
+    <p class="result frag" data-step="5">Interest Revenue: $80 in 2026 and $160 in 2027. Hal pays the $6,240 maturity value, and Notes Receivable and Interest Receivable are back to zero.</p>
+  </section>
+
+  <!-- 47 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Honored and dishonored notes</p>
+    <h2>If the maker does not pay — a dishonored note</h2>
+    <p class="sub">Same note, but suppose Hal's Hardware does not pay on May 1, 2027. The interest for January–April is still recorded first</p>
+    <div class="cols">
+      <div>
+        <p>A note is <b>honored</b> when the maker pays the maturity value at the maturity date, and <b>dishonored</b> when the maker does not pay.</p>
+        <p>The note has expired, but Hal still owes the principal and the interest. Grace moves the whole maturity value back into Accounts Receivable and keeps trying to collect.</p>
+        <table class="je compact">
+          <caption>Dishonored note, May 1, 2027</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>May 1</td><td>Accounts Receivable—Hal's Hardware</td><td class="n">6,240</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Notes Receivable—Hal's Hardware</td><td class="n"></td><td class="n">6,000</td></tr>
+            <tr><td></td><td class="ind">Interest Receivable</td><td class="n"></td><td class="n">240</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <table class="sm">
+          <caption>Honored or dishonored: the May 1 collection entry</caption>
+          <thead><tr><th scope="col">Side</th><th scope="col" class="n">Amount</th><th scope="col">Honored</th><th scope="col">Dishonored</th></tr></thead>
+          <tbody>
+            <tr><td><span class="dc dr">Dr</span></td><td class="n">6,240</td><td>Cash</td><td>Accounts Receivable—Hal's Hardware</td></tr>
+            <tr><td><span class="dc cr">Cr</span></td><td class="n">6,000</td><td>Notes Receivable</td><td>Notes Receivable</td></tr>
+            <tr><td><span class="dc cr">Cr</span></td><td class="n">240</td><td>Interest Receivable</td><td>Interest Receivable</td></tr>
+          </tbody>
+        </table>
+        <div class="box key"><span class="lbl">Key point</span>Only the debit changes. If Hal never pays, the $6,240 account is later handled like any other uncollectible account.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 48 -->
+  <section class="slide">
+    <h2>Practice — interest on a note</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 13</span>A customer owed Luis's Moving Company $9,000 on account and could not pay by the due date. On October 1, 2026, Luis's accepted the customer's 6-month, 8% note for the $9,000. (a) What entry does Luis's make on October 1? (b) How much interest does it accrue on December 31, 2026? (c) What is the maturity value on April 1, 2027?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>(a)</b> <span class="dc dr">Dr</span> Notes Receivable—customer 9,000 · <span class="dc cr">Cr</span> Accounts Receivable—customer 9,000 (an account converted to a note; no revenue).</p>
+        <p><b>(b) $180:</b> $9,000 × 8% × <span class="frac"><span>3</span><span class="sr-only"> divided by </span><span>12</span></span> (October, November, December). Debit Interest Receivable, credit Interest Revenue.</p>
+        <p><b>(c) $9,360:</b> $9,000 + $9,000 × 8% × <span class="frac"><span>6</span><span class="sr-only"> divided by </span><span>12</span></span> = $9,000 + $360.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 49 -->
+  <section class="slide section">
+    <p class="kicker">Part 5</p>
+    <h2>Ratios for evaluating receivables</h2>
+    <p class="sub">Can the company pay its current liabilities, and how fast does it collect?</p>
+    <ul>
+      <li>Acid-test (quick) ratio</li>
+      <li>Accounts receivable turnover and days' sales in receivables</li>
+      <li>Two companies compared</li>
+      <li>Practice 14, then a short review (Practice 15–16)</li>
+    </ul>
+  </section>
+
+  <!-- 50 -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Ratios</p>
+    <h2>Three ratios for evaluating receivables</h2>
+    <p class="sub">Balance sheet data show how well a company collects its receivables and manages liquidity</p>
+    <div class="cols w46">
+      <div>
+        <h3>Acid-test (quick) ratio</h3>
+        <div class="formula sm">Acid-test ratio = <span class="frac"><span>Quick assets</span><span class="sr-only"> divided by </span><span>Current liabilities</span></span></div>
+        <p>Quick assets = Cash + Short-term investments + Net current receivables.</p>
+        <ul class="tight">
+          <li>The ability to pay current liabilities with only the most liquid assets (<b>quick assets</b>).</li>
+          <li>More stringent than the current ratio: it excludes inventory and prepaid expenses.</li>
+          <li>A ratio of <b>1.00 or higher</b> is generally considered safe.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Accounts receivable turnover</h3>
+        <div class="formula sm">A/R turnover = <span class="frac"><span>Net credit sales</span><span class="sr-only"> divided by </span><span>Average net A/R</span></span></div>
+        <p>Average net A/R = (Beginning A/R + Ending A/R) ÷ 2. The turnover is how many times a year the company collects its average receivables; <b>higher</b> means faster cash collections.</p>
+        <h3>Days' sales in receivables</h3>
+        <div class="formula sm">Days' sales = <span class="frac"><span>365</span><span class="sr-only"> divided by </span><span>A/R turnover</span></span></div>
+        <p>The average number of days to collect a receivable, also called the <b>collection period</b>. <b>Shorter</b> is better: the company can use its cash sooner.</p>
+      </div>
+    </div>
+    <p class="note">Net sales is often used instead of net credit sales, because most companies do not report the detail needed to find net credit sales separately.</p>
+  </section>
+
+  <!-- 51: build - each ratio is worked out in turn, then the comparison -->
+  <section class="slide">
+    <p class="kicker">Part 5 · Ratios</p>
+    <h2>Working the ratios — Nora's Office Supply</h2>
+    <p class="sub">Nora's Office Supply, Dec 31, 2026 (all amounts from its balance sheet and income statement)</p>
+    <div class="cols w46">
+      <table class="sm compact">
+        <caption>Nora's Office Supply — the facts</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Cash</td><td class="n">$20,000</td></tr>
+          <tr><td>Short-term investments</td><td class="n">$10,000</td></tr>
+          <tr><td>Net A/R, Dec 31, 2026</td><td class="n">$30,000</td></tr>
+          <tr><td>Net A/R, Jan 1, 2026</td><td class="n">$20,000</td></tr>
+          <tr><td>Inventory</td><td class="n">$40,000</td></tr>
+          <tr><td>Prepaid expenses</td><td class="n">$5,000</td></tr>
+          <tr><td>Current liabilities</td><td class="n">$50,000</td></tr>
+          <tr><td>Net credit sales, 2026</td><td class="n">$365,000</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>The three ratios</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Result</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Quick assets: $20,000 + $10,000 + $30,000 (inventory and prepaids left out)</td><td class="n">$60,000</td></tr>
+          <tr class="frag" data-step="2"><td>Acid-test ratio: $60,000 ÷ $50,000</td><td class="n">1.20</td></tr>
+          <tr class="frag" data-step="3"><td>Average net A/R: ($20,000 + $30,000) ÷ 2</td><td class="n">$25,000</td></tr>
+          <tr class="frag" data-step="4"><td>A/R turnover: $365,000 ÷ $25,000</td><td class="n">14.6 times</td></tr>
+          <tr class="frag" data-step="5"><td>Days' sales in receivables: 365 ÷ 14.6</td><td class="n">25 days</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <table class="sm compact frag" data-step="6">
+      <caption>Two companies compared (Wendmere Holdings: the textbook's example, amounts in millions)</caption>
+      <thead><tr><th scope="col">Ratio</th><th scope="col" class="n">Nora's Office Supply</th><th scope="col" class="n">Wendmere Holdings</th></tr></thead>
+      <tbody>
+        <tr><td>Acid-test ratio</td><td class="n">1.20</td><td class="n">0.15 (well below the safe benchmark)</td></tr>
+        <tr><td>A/R turnover</td><td class="n">14.6 times</td><td class="n">52.40 times per year</td></tr>
+        <tr><td>Days' sales in receivables</td><td class="n">25 days</td><td class="n">365 ÷ 52.40 ≈ 7 days</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 52 -->
+  <section class="slide">
+    <h2>Practice — turnover and days' sales</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 14</span>Pia's Florist had net credit sales of $120,000 in 2026. Its net accounts receivable were $10,000 on January 1, 2026, and $14,000 on December 31, 2026. Compute the accounts receivable turnover and the days' sales in receivables.</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p>Average net A/R = ($10,000 + $14,000) ÷ 2 = $12,000. <b>A/R turnover = $120,000 ÷ $12,000 = 10 times.</b> <b>Days' sales in receivables = 365 ÷ 10 = 36.5 days.</b></p>
+        <p>Pia collects more slowly than Nora's Office Supply (25 days).</p>
+        <p class="look">In the textbook: Chapter 8 · Section 9 — Financial Ratios for Evaluating Receivables.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 53 -->
+  <section class="slide">
+    <h2>Review — what changes net income?</h2>
+    <p class="sub">Mixed review: answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 15</span>A company uses the allowance method. Which of these events <b>reduces net income</b>?</p>
+      <ul class="choices">
+        <li><b>A.</b> Writing off a customer's uncollectible account</li>
+        <li class="correct"><b>B.</b> Recording the year-end estimate of credit losses</li>
+        <li><b>C.</b> Collecting an account that was written off earlier</li>
+        <li><b>D.</b> Converting an overdue account receivable into a note receivable</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> The estimate debits Credit Loss Expense. A (Allowance and A/R), C (A/R, Allowance and Cash) and D (Notes Receivable and A/R) touch only balance sheet accounts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 54 -->
+  <section class="slide">
+    <h2>Review — from last year's allowance to this year's expense</h2>
+    <p class="sub">Mixed review: answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 16</span>Ken's Electrical Service uses the allowance method. After its December 31, 2026 adjustment, the Allowance for Credit Losses had a $1,000 credit balance. During 2027, Ken wrote off $1,400 of accounts, and later recovered $100 of one of them. On December 31, 2027, the aging schedule says the allowance should be $1,500. What is Credit Loss Expense for 2027?</p>
+      <ul class="choices">
+        <li><b>A.</b> $1,200</li>
+        <li><b>B.</b> $1,500</li>
+        <li class="correct"><b>C.</b> $1,800</li>
+        <li><b>D.</b> $1,900</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Unadjusted balance: $1,000 + $100 − $1,400 = a $300 <b>debit</b>. To reach a $1,500 credit: $300 + $1,500 = $1,800. A treats the $300 as a credit; D forgets the recovery.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 55 -->
+  <section class="slide">
+    <h2>Wrap-up</h2>
+    <p class="sub">Six things to take away from Chapter 8</p>
+    <ol class="steps">
+      <li>A <b>receivable</b> is a right to collect cash later. A credit sale debits Accounts Receivable for the named customer (subsidiary ledger) and credits Sales Revenue; the control account holds the total.</li>
+      <li>The <b>direct write-off method</b> records Credit Loss Expense only when an account is written off. It violates matching and is acceptable under GAAP only when uncollectibles are immaterial.</li>
+      <li>The <b>allowance method</b> estimates the expense at period end: debit Credit Loss Expense, credit Allowance for Credit Losses (a contra-asset). <b>NRV</b> = Accounts Receivable − Allowance.</li>
+      <li>Under the allowance method, a <b>write-off</b> (debit Allowance, credit A/R) changes neither NRV nor net income; a <b>recovery</b> reverses the write-off, then records the cash, with no income statement effect.</li>
+      <li><b>Percent-of-sales</b>: expense = net credit sales × %. <b>Percent-of-receivables</b> and <b>aging</b>: find the target allowance; the expense is the plug from the unadjusted balance. Draw the T-account.</li>
+      <li><b>Notes</b>: interest = principal × rate × time; accrue it at year-end; collect the maturity value. <b>Ratios</b>: acid-test, A/R turnover, days' sales in receivables.</li>
+    </ol>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Chapter Summary and Key Terms</div>
+  </section>
+
+</div>
+<script src="_assets/deck.js"></script>
+</body>
+</html>
