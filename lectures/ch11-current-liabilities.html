@@ -127,7 +127,7 @@
       <tbody>
         <tr><td class="nw"><b>Known amount</b></td><td>The liability and its dollar amount</td><td>Accounts Payable, Sales Tax Payable, Unearned Revenue, Short-Term Notes Payable, Income Tax Payable, Current Portion of Long-Term Debt</td></tr>
         <tr><td class="nw"><b>Estimated amount</b></td><td>The liability, but not its exact amount</td><td>Bonus plans, vacation pay, health and pension benefits, warranties</td></tr>
-        <tr><td class="nw"><b>Contingent</b></td><td>Neither: it depends on a future event</td><td>Lawsuits, product recalls, environmental obligations</td></tr>
+        <tr><td class="nw"><b>Contingent</b></td><td>Whether the obligation becomes actual depends on a future event; the amount may be known or estimated</td><td>Lawsuits, product recalls, environmental obligations</td></tr>
       </tbody>
     </table>
     <h3>Three questions guide the accounting for every one of them</h3>
@@ -906,7 +906,7 @@
     <p class="sub">Quillstone Learning will pay a 4% bonus on annual net income after deducting the bonus. Net income before the bonus: $338,000</p>
     <p>Companies often promise employees a bonus based on the year's net income. When the bonus is a percentage of net income <em>after</em> deducting the bonus itself, a special formula is required.</p>
     <div class="box key"><span class="lbl">Key phrase</span>"4% of net income <b>after</b> the bonus": the base for the 4% is the net income before the bonus <b>minus the bonus itself</b>.</div>
-    <div class="formula">Bonus = (Net income before bonus × Bonus %) ÷ (1 + Bonus %)</div>
+    <div class="formula">Bonus = <span class="frac"><span>Net income before bonus × Bonus %</span><span class="sr-only"> divided by </span><span>1 + Bonus %</span></span></div>
     <table class="sm compact">
       <caption>Where the formula comes from (Quillstone's numbers)</caption>
       <thead><tr><th scope="col">Step</th><th scope="col">Equation</th></tr></thead>
@@ -1019,11 +1019,28 @@
     </table>
   </section>
 
-  <!-- 40: build - the sale, its cost, then the warranty estimate -->
+  <!-- 40: facts slide for the warranty example (used on slides 41-42) -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Warranties</p>
+    <h2>Facts: Quillstone's warranty example, June 2027</h2>
+    <p class="sub">One sale and one round of claims. The next two slides record them</p>
+    <table class="sm compact">
+      <caption>Quillstone Learning — warranty facts, June 2027</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Fact</th></tr></thead>
+      <tbody>
+        <tr><td class="nw">Before Jun 10</td><td>Warranty Liability has no balance.</td></tr>
+        <tr><td class="nw">Jun 10, 2027</td><td>Quillstone sells goods for <b>$40,000</b> on account. The goods cost <b>$26,000</b> (from its merchandise inventory).</td></tr>
+        <tr><td class="nw">Jun 10, 2027</td><td>Based on past data, Quillstone estimates warranty costs at <b>4%</b> of sales.</td></tr>
+        <tr><td class="nw">Jun 27, 2027</td><td>Customers make warranty claims totaling <b>$850</b>. Quillstone replaces the defective goods from its merchandise inventory.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 41: build - the sale, its cost, then the warranty estimate -->
   <section class="slide">
     <p class="kicker">Part 4 · Warranties</p>
     <h2>Warranties — recording the estimate at the sale</h2>
-    <p class="sub">Jun 10, 2027: Quillstone sells $40,000 on account (cost $26,000) and, based on past data, estimates warranty costs at 4% of sales</p>
+    <p class="sub">The facts on slide 40. Jun 10, 2027: Quillstone sells $40,000 on account (cost $26,000) and, based on past data, estimates warranty costs at 4% of sales</p>
     <div class="cols w64">
       <div>
       <table class="je compact">
@@ -1054,7 +1071,7 @@
   <section class="slide">
     <p class="kicker">Part 4 · Warranties</p>
     <h2>Warranties — honoring a claim</h2>
-    <p class="sub">Jun 27, 2027: customers make claims totaling $850, and Quillstone replaces the defective goods. On June 10 it recorded a $1,600 liability</p>
+    <p class="sub">The facts on slide 40. Jun 27, 2027: customers make claims totaling $850, and Quillstone replaces the defective goods. On June 10 it recorded a $1,600 liability</p>
     <div class="cols">
       <div>
         <table class="je compact">
@@ -1094,7 +1111,7 @@
     <h2>Practice — warranty expense and liability</h2>
     <p class="sub">Work it out first, then open the answer</p>
     <div class="qbox" data-min="2">
-      <p><span class="qn">Practice 11</span>Max's Appliance Store began 2026 by issuing common stock for $40,000 cash. During 2026 it sold appliances for $60,000 and estimates warranty costs at 3% of sales. Warranty repairs in 2026 cost $1,100, paid in cash. What is 2026 Warranty Expense, and what is Warranty Liability on December 31, 2026?</p>
+      <p><span class="qn">Practice 11</span>Max's Appliance Store began 2026 by issuing common stock for $40,000 cash. During 2026 it bought appliances for $35,000 cash and sold them all for $60,000 cash. It estimates warranty costs at 3% of sales. Warranty repairs in 2026 cost $1,100, paid in cash. What is 2026 Warranty Expense, and what is Warranty Liability on December 31, 2026?</p>
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
@@ -1210,7 +1227,7 @@
     <p class="kicker">Part 5 · Times-interest-earned ratio</p>
     <h2>The times-interest-earned ratio</h2>
     <p class="sub">Also called the interest-coverage ratio: can operating income pay the interest expense?</p>
-    <div class="formula">Times-interest-earned = (Net income + Income tax expense + Interest expense) ÷ Interest expense</div>
+    <div class="formula">Times-interest-earned = <span class="frac"><span>Net income + Income tax expense + Interest expense</span><span class="sr-only"> divided by </span><span>Interest expense</span></span></div>
     <div class="cols">
       <div>
         <p>It measures a company's ability to pay its interest expense from operating income. Investors and creditors use it to assess the risk of lending to a company.</p>
@@ -1318,7 +1335,7 @@
     <ol class="steps">
       <li><b>Current liabilities</b> are due within one year or the operating cycle, whichever is longer. Known amounts: accounts payable, sales tax payable (a liability, not an expense), income tax payable (arising from income tax expense), unearned revenue (settled by providing services), payroll withholdings.</li>
       <li><b>Interest = principal × annual rate × time</b> (months ÷ 12, days ÷ 365). A note across a year end needs an adjusting entry to Interest Payable; Notes Payable stays at face value. The part of long-term debt due next year is current.</li>
-      <li><b>Estimated liabilities</b> are certain but their amounts are not: bonus = (net income before bonus × %) ÷ (1 + %); vacation pay is accrued as earned; warranty expense is estimated at the sale, and claims reduce the liability.</li>
+      <li><b>Estimated liabilities</b> are certain but their amounts are not: when a bonus is a percentage of net income <em>after</em> the bonus, bonus = (net income before bonus × %) ÷ (1 + %); vacation pay is accrued as earned; warranty expense is estimated at the sale, and claims reduce the liability.</li>
       <li><b>Contingent liabilities</b> are accrued only when the loss is both probable and reasonably estimable; otherwise they are disclosed in the notes or, if remote, not reported.</li>
       <li><b>Times-interest-earned</b> = EBIT ÷ interest expense. A higher ratio indicates greater financial safety.</li>
     </ol>
