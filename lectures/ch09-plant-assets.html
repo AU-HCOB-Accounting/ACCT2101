@@ -201,19 +201,28 @@
     <h2>Quillstone's land — building up the cost</h2>
     <p class="sub">Aug 1, 2027: price $55,000 by a note payable; back taxes, transfer taxes, demolition and survey paid in cash</p>
     <div class="cols w46">
-      <div class="taccts">
-        <div class="tacct">
-          <p class="tt">Land</p>
-          <div class="tb">
-            <div class="ts"><span class="tsl">Debit</span>
-              <div class="te frag" data-step="1"><span class="tl">Price</span><span>55,000</span></div>
-              <div class="te frag" data-step="2"><span class="tl">Back taxes</span><span>3,500</span></div>
-              <div class="te frag" data-step="3"><span class="tl">Transfer</span><span>1,600</span></div>
-              <div class="te frag" data-step="4"><span class="tl">Removal</span><span>6,200</span></div>
-              <div class="te frag" data-step="5"><span class="tl">Survey</span><span>1,200</span></div>
+      <div>
+        <table class="sm compact">
+          <caption>Cost of the land</caption>
+          <thead><tr><th scope="col">Cost</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Purchase price (note payable)</td><td class="n">55,000</td></tr>
+            <tr class="frag" data-step="2"><td>Delinquent property taxes</td><td class="n">3,500</td></tr>
+            <tr class="frag" data-step="3"><td>Transfer taxes</td><td class="n">1,600</td></tr>
+            <tr class="frag" data-step="4"><td>Removal of old building</td><td class="n">6,200</td></tr>
+            <tr class="frag" data-step="5"><td>Survey fee</td><td class="n">1,200</td></tr>
+            <tr class="strong frag" data-step="6"><td>Cost of the land</td><td class="n sum dbl">67,500</td></tr>
+          </tbody>
+        </table>
+        <div class="taccts sm">
+          <div class="tacct">
+            <p class="tt">Land</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit</span>
+                <div class="te frag" data-step="7"><span class="tl">Aug 1</span><span>67,500</span></div>
+              </div>
+              <div class="ts"><span class="tsl">Credit</span></div>
             </div>
-            <div class="ts"><span class="tsl">Credit</span></div>
-            <div class="tbal dr frag" data-step="6"><span class="tl">Bal.</span><span>67,500<span class="sr-only"> debit balance</span></span></div>
           </div>
         </div>
       </div>
@@ -582,7 +591,7 @@
     <h2>The Quillstone truck — every fact we will use</h2>
     <p class="sub">Quillstone Learning buys a delivery truck on January 1, 2027. Its year ends on December 31</p>
     <div class="cols">
-      <table class="sm">
+      <table class="sm compact">
         <caption>The truck</caption>
         <thead><tr><th scope="col">Fact</th><th scope="col" class="n">Amount</th></tr></thead>
         <tbody>
@@ -593,7 +602,7 @@
           <tr><td>Estimated total miles over the life</td><td class="n">140,000</td></tr>
         </tbody>
       </table>
-      <table class="sm">
+      <table class="sm compact">
         <caption>Miles the truck is driven</caption>
         <thead><tr><th scope="col">Year</th><th scope="col" class="n">Miles</th></tr></thead>
         <tbody>
@@ -606,7 +615,8 @@
         </tbody>
       </table>
     </div>
-    <p class="note">The same truck is used for all three methods, for a partial year (placed in service on July 1, 2027 instead), for a new estimate at the start of 2029, and for its sale after four years.</p>
+    <p class="note">The same truck is used for all three methods.</p>
+    <div class="box key"><span class="lbl">Three separate what-ifs</span>Each starts again from the facts above; none carries into another.<br><b>Partial year:</b> placed in service on July 1, 2027 instead of January 1.<br><b>New estimate:</b> straight-line for 2027 and 2028; at the start of 2029, four more years (6 in total), residual still $1,500.<br><b>Sale:</b> the original plan (5 years, straight-line $8,400 a year, no new estimate); sold after four years for $12,400 cash, or in a second version for $7,800.</div>
   </section>
 
   <!-- 25 -->
@@ -760,7 +770,7 @@
     <h2>Practice — units-of-production</h2>
     <p class="sub">Work it out first, then open the answer</p>
     <div class="qbox" data-min="2">
-      <p><span class="qn">Practice 7</span>Mia's Landscaping began by issuing common stock for $60,000 cash and bought a commercial mower for $14,000 cash. Its residual value is $2,000, and it is expected to run 4,000 hours in total. In 2026 it ran 900 hours. What is the units-of-production depreciation for 2026, and the mower's book value at the end of 2026?</p>
+      <p><span class="qn">Practice 7</span>On January 1, 2026, Mia's Landscaping began by issuing common stock for $60,000 cash; the same day it bought a commercial mower for $14,000 cash and put it to use. Its residual value is $2,000, and it is expected to run 4,000 hours in total. In 2026, its first year, it ran 900 hours. What is the units-of-production depreciation for 2026, and the mower's book value at the end of 2026?</p>
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
@@ -961,7 +971,7 @@
   <section class="slide">
     <p class="kicker">Part 3 · Partial years</p>
     <h2>Partial-year depreciation — back to the truck</h2>
-    <p class="sub">Truck: cost $43,500, residual $1,500, 5 years, straight-line. Suppose it was placed in service on July 1, 2027, not January 1</p>
+    <p class="sub">The partial-year what-if (slide 24). Truck: cost $43,500, residual $1,500, 5 years, straight-line. Suppose it was placed in service on July 1, 2027, not January 1</p>
     <div class="cols w46">
       <div>
         <p>Companies buy assets at any point in the year. Depreciation is then prorated for the part of the year the asset was actually in service.</p>
@@ -1021,7 +1031,7 @@
   <section class="slide">
     <p class="kicker">Part 3 · Changing estimates</p>
     <h2>Back to the truck — changing an estimate</h2>
-    <p class="sub">Truck: cost $43,500, residual $1,500, straight-line $8,400 a year for two full years. At the start of 2029, Quillstone expects four more years (6 in total); residual still $1,500</p>
+    <p class="sub">The new-estimate what-if (slide 24). Truck: cost $43,500, residual $1,500, straight-line $8,400 a year for two full years. At the start of 2029, Quillstone expects four more years (6 in total); residual still $1,500</p>
     <p>Useful life and residual value are estimates. When they are revised, the company does <b>not</b> go back and restate prior years. It recalculates depreciation for the <b>current and future years</b>.</p>
     <div class="formula sm">Revised depreciation = <span class="frac"><span>Remaining book value − New residual value</span><span class="sr-only"> divided by </span><span>New remaining useful life</span></span></div>
     <table class="sm compact">
@@ -1186,7 +1196,7 @@
   <section class="slide">
     <p class="kicker">Part 4 · Disposal</p>
     <h2>Back to the truck — sold at a gain</h2>
-    <p class="sub">Quillstone sells the truck after 4 years for $12,400 cash. Accumulated depreciation: 4 × $8,400 = $33,600 (straight-line)</p>
+    <p class="sub">The sale what-if (slide 24): the original 5-year plan, no new estimate. Sold after 4 years for $12,400 cash. Accumulated depreciation: 4 × $8,400 = $33,600 (straight-line)</p>
     <div class="cols w46">
       <table class="sm compact">
         <caption>Gain on disposal</caption>
@@ -1221,7 +1231,7 @@
   <section class="slide">
     <p class="kicker">Part 4 · Disposal</p>
     <h2>The same truck sold at a loss</h2>
-    <p class="sub">Suppose instead the truck was sold after 4 years for only $7,800 cash. Accumulated depreciation is still $33,600</p>
+    <p class="sub">The second version of the sale (slide 24): the same original plan, but sold after 4 years for only $7,800 cash. Accumulated depreciation is still $33,600</p>
     <div class="cols w46">
       <table class="sm compact">
         <caption>Loss on disposal</caption>
@@ -1336,7 +1346,7 @@
     <h2>Review — one truck, three book values</h2>
     <p class="sub">Mixed review: answer first, then open the answer</p>
     <div class="qbox" data-min="3">
-      <p><span class="qn">Practice 15</span>Back to the Quillstone truck: cost $43,500, residual value $1,500, 5-year life, 140,000 miles in total; driven 28,000 miles in 2027 and 45,000 miles in 2028. Which method leaves the <b>lowest</b> book value on December 31, 2028, and what is it?</p>
+      <p><span class="qn">Practice 15</span>Back to the Quillstone truck, purchased and placed in service on January 1, 2027: cost $43,500, residual value $1,500, 5-year life, 140,000 miles in total; driven 28,000 miles in 2027 and 45,000 miles in 2028. Which method leaves the <b>lowest</b> book value on December 31, 2028, and what is it?</p>
       <ul class="choices">
         <li><b>A.</b> Straight-line, $26,700</li>
         <li><b>B.</b> Units-of-production, $21,600</li>
