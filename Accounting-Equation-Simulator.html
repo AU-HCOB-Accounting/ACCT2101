@@ -352,7 +352,8 @@ window.SIM = {
         {
           name: "Journalizing & Posting — April Transactions",
           company: "Smart Touch Learning", linked: true,
-          linkNote: "Eleven April transactions recorded as journal entries (debits = credits), posted to the ledger, and summarized in a trial balance. Watch each entry flow through the equation, the journal, and the T-accounts.",
+          linkNote: "Eleven April transactions recorded as journal entries (debits = credits), posted to the ledger, and summarized in a trial balance. Opening balances on April 1: Accounts Receivable $3,000, Accounts Payable $1,000, Common Stock $2,000. Watch each entry flow through the equation, the journal, and the T-accounts.",
+          openingBalances: { "Accounts Receivable": 3000, "Accounts Payable": 1000, "Common Stock": 2000 },
           transactions: [
             { date:"Apr 2", title:"Borrow Cash (Note Payable)", category:"Financing",
               description:"Borrowed $45,000 from the bank and signed a note payable.",
@@ -490,6 +491,7 @@ window.SIM = {
           name: "Deferred Expense — Prepaid Rent",
           company: "Smart Touch Learning", linked: true,
           linkNote: "The Dec 1 prepayment is recorded as an asset; the Dec 31 adjustment expenses one month of that prepaid rent.",
+          openingBalances: { "Cash": 10000, "Retained Earnings": 10000 },
           transactions: [
             { date:"Dec 1", title:"Prepay 3 Months of Office Rent", category:"Operating",
               description:"On Dec 1, 2026, prepaid three months of office rent for $3,000.",
@@ -507,6 +509,7 @@ window.SIM = {
           name: "Deferred Expense — Prepaid Insurance",
           company: "Smart Touch Learning", linked: true,
           linkNote: "The Oct 1 purchase is recorded as an asset; the Dec 31 adjustment expenses the 3 months of coverage used.",
+          openingBalances: { "Cash": 10000, "Retained Earnings": 10000 },
           transactions: [
             { date:"Oct 1", title:"Purchase 1-Year Insurance Policy", category:"Operating",
               description:"On Oct 1, purchased a one-year insurance policy for $1,200.",
@@ -577,6 +580,7 @@ window.SIM = {
           name: "Accrued Expense — Accrued Salaries",
           company: "Smart Touch Learning", linked: true,
           linkNote: "The Dec 15 payment covers the first half; the Dec 31 adjustment accrues the unpaid second half; the Jan 1 payment settles that liability.",
+          openingBalances: { "Cash": 10000, "Retained Earnings": 10000 },
           transactions: [
             { date:"Dec 15", title:"Regular Salary Payment", category:"Operating",
               description:"Paid employee $1,200 (half of the $2,400 monthly salary).",
@@ -598,10 +602,10 @@ window.SIM = {
         {
           name: "Accrued Expense — Accrued Interest",
           company: "Smart Touch Learning", linked: true,
-          linkNote: "The Dec 1 building purchase on a one-year loan creates the note; the Dec 31 adjustment accrues one month of interest on that loan.",
+          linkNote: "The Dec 1 building purchase on a five-year loan creates the note; the Dec 31 adjustment accrues one month of interest on that loan.",
           transactions: [
-            { date:"Dec 1", title:"Purchase Building with 1-Year Loan", category:"Investing",
-              description:"On Dec 1, purchased a $60,000 building with a one-year, 2% loan.",
+            { date:"Dec 1", title:"Purchase Building with 5-Year Loan", category:"Investing",
+              description:"On Dec 1, purchased a $60,000 building with a five-year, 2% loan (interest paid once a year).",
               journalEntries:[ {account:"Building",debit:60000,credit:0}, {account:"Notes Payable",debit:0,credit:60000} ],
               explanation:"Building (asset) increases $60,000; Notes Payable (liability) increases $60,000.",
               continuesFrom:null },
@@ -1120,14 +1124,14 @@ window.SIM = {
           ]
         },
         {
-          name: "Lower-of-Cost-or-Market Write-Down",
+          name: "Lower-of-Cost-or-Net Realizable Value Write-Down",
           company: "Smart Touch Learning", linked: false,
           openingBalances: { "Merchandise Inventory": 3000, "Retained Earnings": 3000 },
           transactions: [
-            { date:"Dec 31", title:"Write Down Inventory to Market", category:"Adjusting",
-              description:"Inventory cost $3,000 but market (replacement) cost is $2,200; write down by $800.",
+            { date:"Dec 31", title:"Write Down Inventory to Net Realizable Value", category:"Adjusting",
+              description:"Inventory cost $3,000 but net realizable value is $2,200; write down by $800.",
               journalEntries:[ {account:"Cost of Goods Sold",debit:800,credit:0}, {account:"Merchandise Inventory",debit:0,credit:800} ],
-              explanation:"Merchandise Inventory (asset) decreases $800; COGS (expense) reduces SE $800 to report inventory at the lower market value ($2,200), per conservatism.",
+              explanation:"Merchandise Inventory (asset) decreases $800; COGS (expense) reduces SE $800 to report inventory at the lower net realizable value ($2,200), per conservatism.",
               continuesFrom:null }
           ]
         }
@@ -1196,7 +1200,7 @@ window.SIM = {
           name: "Allowance Method (Estimate, Write-Off, Recovery)",
           company: "Generic Company", linked: true,
           linkNote: "Estimate bad debts (20% of $1,000 sales) via an adjusting entry, write off a $200 account against the allowance, then recover it.",
-          openingBalances: { "Accounts Receivable": 200, "Retained Earnings": 200 },
+          openingBalances: { "Accounts Receivable": 1000, "Retained Earnings": 1000 },
           transactions: [
             { date:"Period end", title:"Record Bad Debts Expense (Adjusting)", category:"Adjusting",
               description:"Estimated 20% of $1,000 credit sales ($200) will be uncollectible.",
@@ -1250,7 +1254,7 @@ window.SIM = {
           openingBalances: { "Accounts Receivable": 6375, "Allowance for Bad Debts": -55, "Retained Earnings": 6430 },
           transactions: [
             { date:"Dec 31", title:"Bad Debts Expense (% of Receivables)", category:"Adjusting",
-              description:"Target ending balance is $185 credit, but the allowance is $55 debit; moving from $55 debit to $185 credit needs a $240 plug.",
+              description:"Assume the target ending balance is $185 credit, but the allowance is $55 debit; moving from $55 debit to $185 credit needs a $240 plug.",
               journalEntries:[ {account:"Bad Debts Expense",debit:240,credit:0}, {account:"Allowance for Bad Debts",debit:0,credit:240} ],
               explanation:"Bad Debts Expense increases (SE decreases) $240; the Allowance is credited $240 to reach its $185 credit target.",
               continuesFrom:null }
@@ -1703,8 +1707,8 @@ window.SIM = {
               explanation:"Building (asset) increases by full cost; Cash (asset) decreases by the down payment and Mortgage Payable (liability) increases for the financed portion.",
               continuesFrom:null },
             { date:"Jan 31, 2027", title:"First Monthly Mortgage Payment", category:"Operating",
-              description:"Paid the $599.98 fixed monthly payment: $500.38 interest + $99.60 principal.",
-              journalEntries:[ {account:"Interest Expense",debit:500.38,credit:0}, {account:"Mortgage Payable",debit:99.60,credit:0}, {account:"Cash",debit:0,credit:599.98} ],
+              description:"Paid the $600.00 fixed monthly payment: $500.38 interest + $99.62 principal.",
+              journalEntries:[ {account:"Interest Expense",debit:500.38,credit:0}, {account:"Mortgage Payable",debit:99.62,credit:0}, {account:"Cash",debit:0,credit:600.00} ],
               explanation:"Mortgage Payable (liability) decreases by the small principal portion and Cash (asset) decreases by the fixed payment; Interest Expense reduces SE.",
               continuesFrom:0 }
           ]
@@ -1779,7 +1783,7 @@ window.SIM = {
           name: "Issue Preferred Stock",
           company: "Smart Touch Learning", linked: false,
           transactions: [
-            { date:"Jan 3, 2026", title:"Issue Preferred Stock Above Par", category:"Financing",
+            { date:"Feb 3, 2026", title:"Issue Preferred Stock Above Par", category:"Financing",
               description:"Issued 1,000 shares of $50 par, 6% preferred stock at $55 per share, receiving $55,000.",
               journalEntries:[ {account:"Cash",debit:55000,credit:0}, {account:"Preferred Stock",debit:0,credit:50000}, {account:"Paid-In Capital in Excess of Par—Preferred",debit:0,credit:5000} ],
               explanation:"Cash (asset) increases; equity increases via Preferred Stock at par ($50,000) plus the $5,000 premium in Paid-In Capital in Excess of Par—Preferred.",

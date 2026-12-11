@@ -384,7 +384,7 @@ window.TRANSACTIONS = [
             { account: "Prepaid Rent", debit: 24000, credit: 0 },
             { account: "Cash",         debit: 0,     credit: 24000 }
         ],
-        explanation: "Prepaid Rent (asset) increases and Cash (asset) decreases. Rent is not yet an expense — it will be expensed monthly as an adjusting entry."
+        explanation: "Prepaid Rent (asset) increases and Cash (asset) decreases. Rent is not yet an expense — it will be expensed through a year-end adjusting entry on Dec 31."
     },
     {
         id: 11,
@@ -429,7 +429,7 @@ window.TRANSACTIONS = [
             { account: "Prepaid Insurance", debit: 6000, credit: 0 },
             { account: "Cash",              debit: 0,    credit: 6000 }
         ],
-        explanation: "Prepaid Insurance (asset) increases and Cash (asset) decreases. Insurance will be expensed monthly as an adjusting entry."
+        explanation: "Prepaid Insurance (asset) increases and Cash (asset) decreases. Insurance will be expensed through a year-end adjusting entry on Dec 31."
     },
     {
         id: 14,
@@ -574,7 +574,7 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Mar 20",
         title: "Pay Accounts Payable (Remaining)",
-        description: "Paid $2,200 on accounts payable to settle outstanding balances with suppliers.",
+        description: "Paid $2,200 on accounts payable to settle the remaining balance owed for office supplies.",
         journalEntries: [
             { account: "Accounts Payable", debit: 2200, credit: 0 },
             { account: "Cash",             debit: 0,    credit: 2200 }
@@ -1013,10 +1013,10 @@ window.TRANSACTIONS = [
         category: "Operating",
         date: "Feb 25",
         title: "Recognize Unearned Revenue (Partial)",
-        description: "Completed $1,800 of services that were paid for in advance (1 of 3 months fulfilled).",
+        description: "Completed $1,200 of services that were paid for in advance (1 of 3 months fulfilled).",
         journalEntries: [
-            { account: "Unearned Revenue", debit: 1800, credit: 0 },
-            { account: "Service Revenue",  debit: 0,    credit: 1800 }
+            { account: "Unearned Revenue", debit: 1200, credit: 0 },
+            { account: "Service Revenue",  debit: 0,    credit: 1200 }
         ],
         explanation: "Unearned Revenue (liability) decreases and Service Revenue (revenue) increases. The obligation is partially fulfilled."
     },
@@ -1385,7 +1385,7 @@ window.TRANSACTIONS = [
         order: 134,
         companyType: "merchandiser",
         category: "Operating",
-        date: "Feb 25",
+        date: "Feb 22",
         title: "Grant Sales Discount to Customer",
         description: "A customer paid $19,600 within the discount period on a $20,000 invoice (2/10, n/30 terms). Sales discount = $400.",
         journalEntries: [
@@ -1670,10 +1670,10 @@ window.TRANSACTIONS = [
         category: "Adjusting",
         date: "Dec 31",
         title: "Recognize Remaining Unearned Revenue",
-        description: "The remaining $1,800 of services for the advance payment customer have been completed.",
+        description: "The remaining $2,400 of services for the advance payment customer have been completed.",
         journalEntries: [
-            { account: "Unearned Revenue", debit: 1800, credit: 0 },
-            { account: "Service Revenue",  debit: 0,    credit: 1800 }
+            { account: "Unearned Revenue", debit: 2400, credit: 0 },
+            { account: "Service Revenue",  debit: 0,    credit: 2400 }
         ],
         explanation: "Unearned Revenue (liability) decreases and Service Revenue (revenue) increases. The performance obligation is fully satisfied."
     },
@@ -1685,10 +1685,10 @@ window.TRANSACTIONS = [
         category: "Adjusting",
         date: "Dec 31",
         title: "Recognize Remaining Unearned Revenue",
-        description: "The remaining $1,800 of goods/services for the advance payment customer have been delivered.",
+        description: "The full $3,600 of goods/services for the advance payment customer have been delivered.",
         journalEntries: [
-            { account: "Unearned Revenue", debit: 1800, credit: 0 },
-            { account: "Sales Revenue",    debit: 0,    credit: 1800 }
+            { account: "Unearned Revenue", debit: 3600, credit: 0 },
+            { account: "Sales Revenue",    debit: 0,    credit: 3600 }
         ],
         explanation: "Unearned Revenue (liability) decreases and Sales Revenue (revenue) increases."
     },
@@ -1811,10 +1811,10 @@ window.TRANSACTIONS = [
         category: "Closing",
         date: "Dec 31",
         title: "Close Revenue to Income Summary",
-        description: "Close Sales Revenue ($328,800) to Income Summary. This transfers total revenue earned during the year into a temporary holding account.",
+        description: "Close Sales Revenue ($330,600) to Income Summary. This transfers total revenue earned during the year into a temporary holding account.",
         journalEntries: [
-            { account: "Sales Revenue",    debit: 328800, credit: 0 },
-            { account: "Income Summary",   debit: 0,      credit: 328800 }
+            { account: "Sales Revenue",    debit: 330600, credit: 0 },
+            { account: "Income Summary",   debit: 0,      credit: 330600 }
         ],
         explanation: "Sales Revenue (revenue) is debited to bring its balance to zero. Income Summary (equity) is credited. After this entry, Sales Revenue = $0."
     },
@@ -1862,7 +1862,7 @@ window.TRANSACTIONS = [
             { account: "Freight-Out",                        debit: 0,      credit: 800 },
             { account: "Miscellaneous Expense",              debit: 0,      credit: 600 }
         ],
-        explanation: "All expense accounts are credited to zero. Income Summary is debited for total expenses. Income Summary now has a credit balance of $30,900 ($328,800 − $4,400 − $293,500), representing Net Income."
+        explanation: "All expense accounts are credited to zero. Income Summary is debited for total expenses. Income Summary now has a credit balance of $32,700 ($330,600 − $4,400 − $293,500), representing Net Income."
     },
     {
         id: 213,
@@ -1872,10 +1872,10 @@ window.TRANSACTIONS = [
         category: "Closing",
         date: "Dec 31",
         title: "Close Income Summary to Retained Earnings",
-        description: "Close Income Summary (Net Income of $30,900) to Retained Earnings. Since revenue exceeded expenses, this increases Retained Earnings.",
+        description: "Close Income Summary (Net Income of $32,700) to Retained Earnings. Since revenue exceeded expenses, this increases Retained Earnings.",
         journalEntries: [
-            { account: "Income Summary",    debit: 30900, credit: 0 },
-            { account: "Retained Earnings", debit: 0,     credit: 30900 }
+            { account: "Income Summary",    debit: 32700, credit: 0 },
+            { account: "Retained Earnings", debit: 0,     credit: 32700 }
         ],
         explanation: "Income Summary (equity) is debited to bring its balance to zero. Retained Earnings is credited, increasing stockholders' equity by the net income amount. Income Summary = $0 after this entry."
     },

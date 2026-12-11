@@ -733,7 +733,8 @@
       On <strong>December 31, 2026</strong>, Smart Touch Learning purchases a building for
       <strong>$150,000</strong>. They pay <strong>$49,925 in cash</strong> and sign a <strong>30-year
       mortgage</strong> for the remaining <strong>$100,075</strong> at <strong>6% annual interest</strong>,
-      payable in <strong>360 monthly payments</strong> (30 &times; 12) of <strong>$599.98</strong> each,
+      payable in <strong>360 monthly payments</strong> (30 &times; 12) of <strong>$600.00</strong> each
+      (the last one is $600.22, to absorb rounding),
       beginning January 31, 2027.
     </p>
   </div>
@@ -804,31 +805,31 @@
       <tr class="row-highlight">
         <td>Jan. 31, 2027</td>
         <td>$100,075.00</td>
-        <td>$599.98</td>
+        <td>$600.00</td>
         <td>$500.38</td>
-        <td>$99.60</td>
-        <td>$99,975.40</td>
+        <td>$99.62</td>
+        <td>$99,975.38</td>
       </tr>
       <tr>
         <td>Feb. 28, 2027</td>
-        <td>$99,975.40</td>
-        <td>$599.98</td>
+        <td>$99,975.38</td>
+        <td>$600.00</td>
         <td>$499.88</td>
-        <td>$100.10</td>
-        <td>$99,875.30</td>
+        <td>$100.12</td>
+        <td>$99,875.26</td>
       </tr>
       <tr>
         <td>Mar. 31, 2027</td>
-        <td>$99,875.30</td>
-        <td>$599.98</td>
+        <td>$99,875.26</td>
+        <td>$600.00</td>
         <td>$499.38</td>
-        <td>$100.60</td>
-        <td>$99,774.70</td>
+        <td>$100.62</td>
+        <td>$99,774.64</td>
       </tr>
       <tr>
         <td>&hellip;</td>
         <td>&hellip;</td>
-        <td>$599.98</td>
+        <td>$600.00</td>
         <td>&darr;</td>
         <td>&uarr;</td>
         <td>&hellip;</td>
@@ -836,7 +837,7 @@
       <tr>
         <td>Payment 360</td>
         <td>&asymp; $597</td>
-        <td>$599.98</td>
+        <td>$600.22</td>
         <td>&asymp; $3</td>
         <td>&asymp; $597</td>
         <td>$0.00</td>
@@ -852,19 +853,19 @@
   </p>
 
   <div class="payment-bar-container">
-    <div class="payment-bar-label">Payment 1 (Jan. 2027) &mdash; $599.98 total</div>
+    <div class="payment-bar-label">Payment 1 (Jan. 2027) &mdash; $600.00 total</div>
     <div class="payment-bar">
       <div class="bar-interest" style="width:83.4%;">Interest $500.38 (83%)</div>
-      <div class="bar-principal" style="width:16.6%;">Principal $99.60 (17%)</div>
+      <div class="bar-principal" style="width:16.6%;">Principal $99.62 (17%)</div>
     </div>
 
-    <div class="payment-bar-label">Payment 180 (Midpoint, ~15 years) &mdash; $599.98 total</div>
+    <div class="payment-bar-label">Payment 180 (Midpoint, ~15 years) &mdash; $600.00 total</div>
     <div class="payment-bar">
-      <div class="bar-interest" style="width:50%;">Interest ≈ $300</div>
-      <div class="bar-principal" style="width:50%;">Principal ≈ $300</div>
+      <div class="bar-interest" style="width:59.5%;">Interest ≈ $357 (59%)</div>
+      <div class="bar-principal" style="width:40.5%;">Principal ≈ $243 (41%)</div>
     </div>
 
-    <div class="payment-bar-label">Payment 360 (Final) &mdash; $599.98 total</div>
+    <div class="payment-bar-label">Payment 360 (Final) &mdash; $600.22 total</div>
     <div class="payment-bar">
       <div class="bar-interest" style="width:0.5%;">≈$3</div>
       <div class="bar-principal" style="width:99.5%;">Principal ≈ $597 (99%+)</div>
@@ -875,12 +876,13 @@
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
       In the early years of a mortgage, the <strong>vast majority</strong> of each payment goes toward
-      interest, not principal. In our example, only $99.60 out of the $599.98 first payment actually
+      interest, not principal. In our example, only $99.62 out of the $600.00 first payment actually
       reduces the debt&mdash;that&rsquo;s less than 17%! This is why it takes so long to build equity
       in a home during the early years of a mortgage.
     </p>
     <p style="margin-top:0.5rem;">
-      As the loan matures, this relationship gradually reverses: by the final payment, almost the
+      As the loan matures, this relationship gradually reverses: interest and principal are about equal around payment 222
+      (about 18.5 years in), and by the final payment, almost the
       entire amount goes to principal.
     </p>
   </div>
@@ -901,13 +903,13 @@
     </div>
     <div class="je-line">
       <span class="je-acct">Mortgage Payable</span>
-      <span class="je-dr">99.60</span>
+      <span class="je-dr">99.62</span>
       <span class="je-cr"></span>
     </div>
     <div class="je-line credit">
       <span class="je-acct">Cash</span>
       <span class="je-dr"></span>
-      <span class="je-cr">599.98</span>
+      <span class="je-cr">600.00</span>
     </div>
     <div class="je-narration">To record first monthly mortgage payment.</div>
   </div>
@@ -980,7 +982,7 @@
       <br>Period 1: \( \$359.37 - \$50.00 = \$309.37 \)</li>
     <li>Compute new balance: Beginning Balance &minus; Principal Reduction.
       <br>Period 1: \( \$20{,}000 - \$309.37 = \$19{,}690.63 \)</li>
-    <li>Repeat for all 60 periods. The balance reaches exactly $0 at the end.</li>
+    <li>Repeat for all 60 periods. The balance reaches $0 at the end (the last payment absorbs a small rounding difference).</li>
   </ol>
 
   <div class="callout think">
