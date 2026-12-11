@@ -1668,7 +1668,7 @@ window.SIM = {
               explanation:"Cash (asset) increases and Bonds Payable (liability) increases by the full face value (coupon rate = market rate).",
               continuesFrom:null },
             { date:"Interest date", title:"Pay Periodic Bond Interest", category:"Operating",
-              description:"Paid periodic interest of $400,000 ($8,000,000 × 5%).",
+              description:"Paid periodic interest of $400,000 ($8,000,000 × 5%; the bond pays interest annually).",
               journalEntries:[ {account:"Interest Expense",debit:400000,credit:0}, {account:"Cash",debit:0,credit:400000} ],
               explanation:"Interest Expense (expense) reduces SE and Cash (asset) decreases; the bond liability stays at par.",
               continuesFrom:0 },
@@ -1775,9 +1775,9 @@ window.SIM = {
           company: "Quillstone Learning", linked: false,
           transactions: [
             { date:"2027", title:"Issue Stock for Furniture", category:"Financing",
-              description:"Issued 6,000 shares of $1 par common stock for furniture worth $22,000.",
+              description:"Issued 6,000 shares of $1 par common stock, with a fair value of $22,000, for furniture.",
               journalEntries:[ {account:"Furniture",debit:22000,credit:0}, {account:"Common Stock",debit:0,credit:6000}, {account:"Paid-In Capital in Excess of Par—Common",debit:0,credit:16000} ],
-              explanation:"Furniture (asset) increases at market value; equity increases via Common Stock at par ($6,000) plus $16,000 of Paid-In Capital in Excess of Par—Common.",
+              explanation:"Furniture (asset) increases at the stock's fair value; equity increases via Common Stock at par ($6,000) plus $16,000 of Paid-In Capital in Excess of Par—Common.",
               continuesFrom:null }
           ]
         },
