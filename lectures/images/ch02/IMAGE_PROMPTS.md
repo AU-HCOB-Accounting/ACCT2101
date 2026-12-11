@@ -1,0 +1,17 @@
+# ACCT 2101 Chapter 2 — image prompts (deck `ch02-recording-business-transactions.html`)
+
+Three pictures. Each slide holds a `div.img-ph` with the `data-src` below until the picture exists; then the
+placeholder becomes `<img src="images/ch02/<file>.webp" alt="<alt text>">` inside the same `figure.illus`.
+Generate as PNG, convert to WebP (landscape 3:2).
+
+Common style line (already included at the end of every full prompt below):
+> Flat vector illustration, clean and friendly, muted palette of navy (#1f3a5f), teal (#0b6e66), warm sand (#e8d9b5) and light grey, white background, no text, no letters, no numbers, no logos, simple shapes, generous white space, textbook quality.
+
+Rules: no words or digits anywhere in the image (no images of text); people diverse and drawn simply; no photorealism;
+no real company, product or bank brand.
+
+| File | Used on slide | Alt text | Full prompt |
+|---|---|---|---|
+| `fig-2-1-balance-scale.webp` | 9 "The double-entry system" (`figure.illus`, right column) | A two-pan balance scale standing perfectly level, with equal stacks of blocks on the left pan and the right pan. | A classic two-pan balance scale standing perfectly level on a simple base. On the left pan sits a neat stack of navy blocks; on the right pan sits a stack of teal blocks of exactly the same height and number. The beam is straight and level, suggesting that both sides are equal. Centered, calm, uncluttered composition, landscape 3:2. Flat vector illustration, clean and friendly, muted palette of navy (#1f3a5f), teal (#0b6e66), warm sand (#e8d9b5) and light grey, white background, no text, no letters, no numbers, no logos, simple shapes, generous white space, textbook quality. |
+| `fig-2-2-source-documents.webp` | 17 "The accounting cycle so far" (`figure.illus.sm`, right column) | An invoice, a check, a store receipt and a bill fanned out on a desk next to an open bound journal and a pen. | On a light wooden desk, four business papers are fanned out side by side: a full-page invoice, a long narrow bank check, a short curled store receipt, and a folded utility bill with a tear-off strip. All papers show only grey bars and lines, no writing, no digits. Beside them lies an open bound journal with ruled columns (empty grey lines) and a pen resting on it. Seen from slightly above, landscape 3:2. Flat vector illustration, clean and friendly, muted palette of navy (#1f3a5f), teal (#0b6e66), warm sand (#e8d9b5) and light grey, white background, no text, no letters, no numbers, no logos, simple shapes, generous white space, textbook quality. |
+| `fig-2-3-lenders-and-owners.webp` | 50 "The debt ratio" (`figure.illus.sm`, right column) | A small-shop owner in the middle receives money from a banker on one side and from a group of investors on the other. | A small-business owner stands in front of a simple shopfront in the middle of the picture. On the left, a banker in a suit hands the owner a large stack of plain green bills (no printing). On the right, a small group of three everyday investors hands over a smaller stack of plain green bills. The left stack is clearly larger than the right one, suggesting that most of the money comes from the lender. Friendly, balanced composition, four people, landscape 3:2. Flat vector illustration, clean and friendly, muted palette of navy (#1f3a5f), teal (#0b6e66), warm sand (#e8d9b5) and light grey, white background, no text, no letters, no numbers, no logos, simple shapes, generous white space, textbook quality. |

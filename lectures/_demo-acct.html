@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCT 2101 — Accounting Components Demo</title>
+<meta name="description" content="The accounting components of the ACCT 2101 lecture decks: journal entries, T-accounts, equation blocks, statement rules and debit/credit tags.">
+<link rel="stylesheet" href="_assets/deck.css">
+</head>
+<body data-tag="ACCT 2101 · Component demo">
+<!-- Component demo for the ACCT 2101 deck writers (video/acct2101/textbook_v2/LECTURES_BRIEF.md). One slide per
+     accounting component in _assets/deck.css (section "ACCT 2101 accounting components"). Copy the markup from here.
+     The numbers belong to one made-up business, Rosa's Bike Repair (May 2026), and tie from slide to slide:
+       May 1  issued common stock for $15,000 cash            Cash 15,000 / Common Stock 15,000
+       May 3  bought tools $4,000: $1,500 cash + $2,500 note   Equipment 4,000 / Cash 1,500, Notes Payable 2,500
+       May 10 repaired bikes for $2,200 cash                   Cash 2,200 / Service Revenue 2,200
+       May 20 bought parts on account, $600                    Supplies 600 / Accounts Payable 600
+       May 25 paid $400 on account                             Accounts Payable 400 / Cash 400
+       May 31 paid rent, $900                                  Rent Expense 900 / Cash 900
+     Cash 17,200 - 2,800 = 14,400 Dr; A/P 600 - 400 = 200 Cr; trial balance 19,900 = 19,900; net income 2,200 - 900 = 1,300;
+     assets 19,000 = liabilities 2,700 + equity 16,300; debt ratio 2,700 / 19,000 = 0.14. Never linked from the course home. -->
+<div id="stage">
+
+  <!-- 1. Cover (DESIGN.md §3; no cover-net) -->
+  <section class="slide cover">
+    <div class="c-text">
+      <p class="kicker">ACCT 2101 · Principles of Accounting I</p>
+      <h1>Accounting Components <span class="soft">for the Lecture Decks</span></h1>
+      <p class="c-sub">Component demo — journal entries, T-accounts, equation blocks, statements and debit/credit tags</p>
+    </div>
+    <div class="c-who">
+      <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+      <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+    </div>
+  </section>
+
+  <!-- 2. table.je: separate entries with a spacer row, a compound entry, explanation lines; rows build one by one,
+       debits first, then credits from the top (memory feedback_je_debits_first) -->
+  <section class="slide">
+    <p class="kicker">Component 1 · table.je</p>
+    <h2>Journal entry, built row by row</h2>
+    <p class="sub">Debits first, credit titles indented (td.ind), an explanation line (tr.ex), a spacer row (tr.gap) between entries</p>
+    <div class="cols w64">
+      <table class="je">
+        <caption>Rosa's Bike Repair — journal, May 2026</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag"><td>May 1</td><td>Cash</td><td class="n">15,000</td><td class="n"></td></tr>
+          <tr class="frag"><td></td><td class="ind">Common Stock</td><td class="n"></td><td class="n">15,000</td></tr>
+          <tr class="ex frag"><td></td><td>Issued common stock for cash.</td><td></td><td></td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag"><td>May 3</td><td>Equipment</td><td class="n">4,000</td><td class="n"></td></tr>
+          <tr class="frag"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">1,500</td></tr>
+          <tr class="frag"><td></td><td class="ind">Notes Payable</td><td class="n"></td><td class="n">2,500</td></tr>
+          <tr class="ex frag"><td></td><td>Bought tools; paid part in cash, signed a note for the rest.</td><td></td><td></td></tr>
+          <tr class="tot frag"><td></td><td>Total</td><td class="n">4,000</td><td class="n">4,000</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box key"><span class="lbl">Markup</span><code>tr.frag</code> on each row builds it; the explanation and the total are rows too. Leave an amount cell empty rather than writing a dash.</div>
+        <p class="result frag">May 3 is a compound entry: one debit, two credits; debits 4,000 = credits 4,000.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Optional Post Ref. column (th.pr / td.pr), shown at once -->
+  <section class="slide">
+    <p class="kicker">Component 1 · table.je with Post Ref.</p>
+    <h2>Journal entry with a posting reference column</h2>
+    <p class="sub">After posting, the account number goes in Post Ref.; the ledger shows the journal page (J1)</p>
+    <table class="je">
+      <caption>Rosa's Bike Repair — journal page 1 (J1)</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="pr">Post Ref.</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+      <tbody>
+        <tr><td>May 10</td><td>Cash</td><td class="pr">101</td><td class="n">2,200</td><td class="n"></td></tr>
+        <tr><td></td><td class="ind">Service Revenue</td><td class="pr">401</td><td class="n"></td><td class="n">2,200</td></tr>
+        <tr class="ex"><td></td><td>Repaired bikes for cash.</td><td></td><td></td><td></td></tr>
+        <tr class="gap"><td colspan="5"></td></tr>
+        <tr><td>May 20</td><td>Supplies</td><td class="pr">121</td><td class="n">600</td><td class="n"></td></tr>
+        <tr><td></td><td class="ind">Accounts Payable</td><td class="pr">201</td><td class="n"></td><td class="n">600</td></tr>
+        <tr class="ex"><td></td><td>Bought bike parts on account.</td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <p class="note">The gap row's colspan matches the number of columns (4 without Post Ref., 5 with it).</p>
+  </section>
+
+  <!-- 4. T-accounts receiving postings in step with the entry (data-step shared by the row and the posting) -->
+  <section class="slide">
+    <p class="kicker">Component 2 · .taccts / .tacct</p>
+    <h2>Posting appears in the T-account with its row</h2>
+    <p class="sub">The entry row and its posting share a data-step; the earlier posting is already there</p>
+    <div class="cols">
+      <table class="je">
+        <caption>May 25 — paid $400 on account</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>May 25</td><td>Accounts Payable</td><td class="n">400</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">400</td></tr>
+        </tbody>
+      </table>
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Accounts Payable</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span>
+              <div class="te frag" data-step="1"><span class="tl">May 25</span><span>400</span></div>
+            </div>
+            <div class="ts"><span class="tsl">Credit</span>
+              <div class="te"><span class="tl">May 20</span><span>600</span></div>
+            </div>
+            <div class="tbal cr frag" data-step="3"><span class="tl">Bal.</span><span>200<span class="sr-only"> credit balance</span></span></div>
+          </div>
+        </div>
+        <div class="tacct">
+          <p class="tt">Cash</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span>
+              <div class="te"><span class="tl">May 1</span><span>15,000</span></div>
+              <div class="te"><span class="tl">May 10</span><span>2,200</span></div>
+            </div>
+            <div class="ts"><span class="tsl">Credit</span>
+              <div class="te"><span class="tl">May 3</span><span>1,500</span></div>
+              <div class="te frag" data-step="2"><span class="tl">May 25</span><span>400</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="note frag" data-step="3">Accounts Payable: credit 600 − debit 400 = 200, on the credit side (its normal side). The payment is not more than the purchase.</p>
+  </section>
+
+  <!-- 5. Side totals and the ruled balance on the normal side -->
+  <section class="slide">
+    <p class="kicker">Component 2 · .tsum and .tbal</p>
+    <h2>Ending balance: total each side, then subtract</h2>
+    <p class="sub">div.tsum.dr / div.tsum.cr hold the side totals; div.tbal sits under the normal side with a rule</p>
+    <div class="cols w46">
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Cash</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span>
+              <div class="te"><span class="tl">May 1</span><span>15,000</span></div>
+              <div class="te"><span class="tl">May 10</span><span>2,200</span></div>
+            </div>
+            <div class="ts"><span class="tsl">Credit</span>
+              <div class="te"><span class="tl">May 3</span><span>1,500</span></div>
+              <div class="te"><span class="tl">May 25</span><span>400</span></div>
+              <div class="te"><span class="tl">May 31</span><span>900</span></div>
+            </div>
+            <div class="tsum dr frag"><span class="tl"><span class="sr-only">Debit </span>Total</span><span>17,200</span></div>
+            <div class="tsum cr frag"><span class="tl"><span class="sr-only">Credit </span>Total</span><span>2,800</span></div>
+            <div class="tbal dr frag"><span class="tl">Bal.</span><span>14,400<span class="sr-only"> debit balance</span></span></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <table class="sm">
+          <caption>Cash balance, May 31</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Debits: 15,000 + 2,200</td><td class="n">17,200</td></tr>
+            <tr class="frag" data-step="2"><td>Credits: 1,500 + 400 + 900</td><td class="n">(2,800)</td></tr>
+            <tr class="strong frag" data-step="3"><td>Balance, on the larger (debit) side</td><td class="n sum dbl">14,400</td></tr>
+          </tbody>
+        </table>
+        <div class="box key"><span class="lbl">Screen readers</span>Each side starts with its word (Debit, Credit); the balance carries a hidden "debit balance" or "credit balance".</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. A small ledger: .taccts.sm, side labels hidden on screen but read aloud (.nolbl), shown at once -->
+  <section class="slide">
+    <p class="kicker">Component 2 · .taccts.sm.nolbl</p>
+    <h2>A whole ledger on one slide</h2>
+    <p class="sub">Smaller T-accounts; the Debit/Credit words stay for screen readers; one .taccts per row of up to four</p>
+    <div class="taccts sm nolbl">
+      <div class="tacct"><p class="tt">Supplies</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">May 20</span><span>600</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span></div>
+        <div class="tbal dr"><span class="tl">Bal.</span><span>600<span class="sr-only"> debit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Equipment</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">May 3</span><span>4,000</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span></div>
+        <div class="tbal dr"><span class="tl">Bal.</span><span>4,000<span class="sr-only"> debit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Notes Payable</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">May 3</span><span>2,500</span></div></div>
+        <div class="tbal cr"><span class="tl">Bal.</span><span>2,500<span class="sr-only"> credit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Common Stock</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">May 1</span><span>15,000</span></div></div>
+        <div class="tbal cr"><span class="tl">Bal.</span><span>15,000<span class="sr-only"> credit balance</span></span></div></div></div>
+    </div>
+    <div class="taccts sm nolbl">
+      <div class="tacct"><p class="tt">Service Revenue</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">May 10</span><span>2,200</span></div></div>
+        <div class="tbal cr"><span class="tl">Bal.</span><span>2,200<span class="sr-only"> credit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Rent Expense</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">May 31</span><span>900</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span></div>
+        <div class="tbal dr"><span class="tl">Bal.</span><span>900<span class="sr-only"> debit balance</span></span></div></div></div>
+    </div>
+    <p class="note">Cash (14,400 debit) and Accounts Payable (200 credit) are on the two slides before.</p>
+  </section>
+
+  <!-- 7. Equation blocks that change: a starting amount, change lines that build, a ruled new total -->
+  <section class="slide">
+    <p class="kicker">Component 3 · .eqn</p>
+    <h2>The equation, before and after one entry</h2>
+    <p class="sub">May 3: tools $4,000, paid $1,500 cash and signed a $2,500 note; the change lines build, then the new totals</p>
+    <div class="eqn">
+      <div class="eb">
+        <span class="eh">Assets</span>
+        <span class="ev">15,000</span>
+        <span class="ed frag" data-step="1"><span>Equipment</span><span>+4,000</span></span>
+        <span class="ed frag" data-step="2"><span>Cash</span><span>−1,500</span></span>
+        <span class="et frag" data-step="4">17,500</span>
+      </div>
+      <span class="eop">=</span>
+      <div class="eb l">
+        <span class="eh">Liabilities</span>
+        <span class="ev">0</span>
+        <span class="ed frag" data-step="3"><span>Notes Payable</span><span>+2,500</span></span>
+        <span class="et frag" data-step="4">2,500</span>
+      </div>
+      <span class="eop">+</span>
+      <div class="eb e">
+        <span class="eh">Stockholders' equity</span>
+        <span class="ev">15,000</span>
+        <span class="et frag" data-step="4">15,000</span>
+      </div>
+    </div>
+    <p class="result frag" data-step="4">17,500 = 2,500 + 15,000: the equation still balances.</p>
+    <p class="note">Blocks, never two columns of one table (memory feedback_equality_as_blocks_not_table). .eqn.sm is a smaller size.</p>
+  </section>
+
+  <!-- 8. Parts inside a block (.ep, .ep.in) with Dr/Cr tags: the normal-balance map, shown at once -->
+  <section class="slide">
+    <p class="kicker">Component 3 · .eqn with .ep parts</p>
+    <h2>Blocks with parts: where each account sits</h2>
+    <p class="sub">An .ep is a part inside a block; .ep.in indents it one level</p>
+    <div class="eqn">
+      <div class="eb">
+        <span class="eh">Assets <span class="dc dr">Debit</span></span>
+        <span class="ep">Cash</span>
+        <span class="ep">Supplies</span>
+        <span class="ep">Equipment</span>
+      </div>
+      <span class="eop">=</span>
+      <div class="eb l">
+        <span class="eh">Liabilities <span class="dc cr">Credit</span></span>
+        <span class="ep">Accounts Payable</span>
+        <span class="ep">Notes Payable</span>
+      </div>
+      <span class="eop">+</span>
+      <div class="eb e">
+        <span class="eh">Stockholders' equity <span class="dc cr">Credit</span></span>
+        <span class="ep">Common Stock <span class="dc cr">Cr</span></span>
+        <span class="ep">Retained Earnings <span class="dc cr">Cr</span></span>
+        <span class="ep in">Revenues <span class="dc cr">Cr</span></span>
+        <span class="ep in">Expenses <span class="dc dr">Dr</span></span>
+        <span class="ep in">Dividends <span class="dc dr">Dr</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Statement format: td.ind detail lines, td.sum single rule above a subtotal, td.dbl double rule under the final total -->
+  <section class="slide">
+    <p class="kicker">Component 4 · statement rules</p>
+    <h2>Income statement format</h2>
+    <p class="sub">A single rule above a subtotal (td.sum), a double rule under the final total (td.dbl), tr.strong for the result</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Rosa's Bike Repair — Income Statement, Month Ended May 31, 2026</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Amount</th><th scope="col" class="n">Total</th></tr></thead>
+        <tbody>
+          <tr class="frag"><td>Service Revenue</td><td class="n"></td><td class="n">2,200</td></tr>
+          <tr class="frag" data-step="2"><td>Expenses:</td><td class="n"></td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td class="ind">Rent Expense</td><td class="n">900</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td class="ind">Total expenses</td><td class="n"></td><td class="n">(900)</td></tr>
+          <tr class="strong frag" data-step="4"><td>Net income</td><td class="n"></td><td class="n sum dbl">1,300</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box key"><span class="lbl">Markup</span>Rules go on the amount cell, not the whole row. A cell can carry both: <code>td.n.sum.dbl</code>.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Trial balance: table.compact, totals with td.sum.dbl; the equality of the totals as blocks (.eqn.sm) -->
+  <section class="slide">
+    <p class="kicker">Component 4 · table.compact</p>
+    <h2>Trial balance format</h2>
+    <p class="sub">Compact rows for a long list; the two totals are also drawn as blocks</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>Rosa's Bike Repair — Trial Balance, May 31, 2026</caption>
+        <thead><tr><th scope="col">Account</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Cash</td><td class="n">14,400</td><td class="n"></td></tr>
+          <tr><td>Supplies</td><td class="n">600</td><td class="n"></td></tr>
+          <tr><td>Equipment</td><td class="n">4,000</td><td class="n"></td></tr>
+          <tr><td>Accounts Payable</td><td class="n"></td><td class="n">200</td></tr>
+          <tr><td>Notes Payable</td><td class="n"></td><td class="n">2,500</td></tr>
+          <tr><td>Common Stock</td><td class="n"></td><td class="n">15,000</td></tr>
+          <tr><td>Service Revenue</td><td class="n"></td><td class="n">2,200</td></tr>
+          <tr><td>Rent Expense</td><td class="n">900</td><td class="n"></td></tr>
+          <tr class="strong"><td>Total</td><td class="n sum dbl">19,900</td><td class="n sum dbl">19,900</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="eqn sm">
+          <div class="eb"><span class="eh">Total debits</span><span class="ev">19,900</span></div>
+          <span class="eop">=</span>
+          <div class="eb l"><span class="eh">Total credits</span><span class="ev">19,900</span></div>
+        </div>
+        <p class="note">Debits: 14,400 + 600 + 4,000 + 900. Credits: 200 + 2,500 + 15,000 + 2,200.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Debit / Credit tags and a fraction -->
+  <section class="slide">
+    <p class="kicker">Component 5 · .dc and .frac</p>
+    <h2>Debit and credit tags, and a ratio</h2>
+    <p class="sub">The tag always says the word; a fraction sets a ratio as numerator over denominator</p>
+    <div class="cols">
+      <table class="sm">
+        <caption>Normal balances (tags in cells)</caption>
+        <thead><tr><th scope="col">Account type</th><th scope="col">Increase</th><th scope="col">Decrease</th></tr></thead>
+        <tbody>
+          <tr><td>Assets</td><td><span class="dc dr">Debit</span></td><td><span class="dc cr">Credit</span></td></tr>
+          <tr><td>Liabilities</td><td><span class="dc cr">Credit</span></td><td><span class="dc dr">Debit</span></td></tr>
+          <tr><td>Revenues</td><td><span class="dc cr">Cr</span></td><td><span class="dc dr">Dr</span></td></tr>
+          <tr><td>Expenses</td><td><span class="dc dr">Dr</span></td><td><span class="dc cr">Cr</span></td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="formula sm">Debt ratio = <span class="frac"><span>Total liabilities</span><span class="sr-only"> divided by </span><span>Total assets</span></span> = <span class="frac"><span>2,700</span><span class="sr-only"> divided by </span><span>19,000</span></span> = 0.14</div>
+        <p class="note">Liabilities 200 + 2,500 = 2,700; assets 14,400 + 600 + 4,000 = 19,000.</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+<script src="_assets/deck.js"></script>
+</body>
+</html>

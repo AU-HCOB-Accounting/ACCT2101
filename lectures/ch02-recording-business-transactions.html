@@ -1,0 +1,1494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCT 2101 Chapter 2 — Recording Business Transactions</title>
+<meta name="description" content="Accounts, debits and credits, journal entries, posting to the ledger, the trial balance, statements from it, finding errors and the debt ratio.">
+<link rel="stylesheet" href="_assets/deck.css">
+</head>
+<body data-tag="ACCT 2101 · Chapter 2">
+<!-- ACCT 2101 Chapter 2 lecture deck (pilot; video/acct2101/textbook_v2/LECTURES_BRIEF.md). Source: ACCT2101_v2/ch02.html.
+     The April company (ch02 Section 4, unnamed on the page; no year on the page, so none here). Starts from zero:
+       Apr 1  issued common stock for $12,000 cash          Apr 18 paid $900 on account
+       Apr 2  borrowed $50,000, signed a note payable       Apr 21 paid salaries $3,200, rent $1,300, interest $240
+       Apr 4  paid $46,000 cash for land                    Apr 25 received $2,700 from a customer on account
+       Apr 9  services for $6,000 cash                      Apr 27 received a $450 utility bill, to pay next month
+       Apr 13 office supplies on account, $1,600            Apr 29 received $2,400 for services to be done next month
+       Apr 15 services on account, $3,800                   Apr 30 paid $2,100 cash dividends
+     Equation after each entry (A = L + SE): 12,000=0+12,000; 62,000=50,000+12,000; 62,000; 68,000=50,000+18,000;
+     69,600=51,600+18,000; 73,400=51,600+21,800; 72,500=50,700+21,800; 67,760=50,700+17,060; 67,760;
+     67,760=51,150+16,610; 70,160=53,550+16,610; 68,060=53,550+14,510.
+     Cash 73,100 - 53,740 = 19,360 Dr; A/R 1,100 Dr; A/P 700 Cr; trial balance 75,350 = 75,350.
+     Added (not on the page): income statement (NI 9,800 - 5,190 = 4,610), retained earnings (0 + 4,610 - 2,100 = 2,510),
+     balance sheet (68,060 = 53,550 + 14,510), debt ratio 53,550 / 68,060 = 0.79, two error cases on the April trial balance. -->
+<div id="stage">
+
+  <!-- 1 -->
+  <section class="slide cover">
+    <div class="c-text">
+      <p class="kicker">ACCT 2101 · Principles of Accounting I</p>
+      <h1>Recording <span class="soft">Business Transactions</span></h1>
+      <p class="c-sub">Chapter 2 — the double-entry system: debits and credits, the journal, the ledger and the trial balance</p>
+    </div>
+    <div class="c-who">
+      <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+      <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <h2>Today</h2>
+    <p class="sub">What you will be able to do at the end of this chapter</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li>Explain <b>accounts</b> as they relate to the accounting equation, and describe common accounts.</li>
+        <li>Define <b>debits</b>, <b>credits</b> and <b>normal balances</b> using double-entry accounting and T-accounts.</li>
+        <li><b>Record</b> transactions in a journal and <b>post</b> journal entries to the ledger.</li>
+        <li>Prepare the <b>trial balance</b> and use it to prepare the financial statements.</li>
+        <li>Use the <b>debt ratio</b> to evaluate business performance.</li>
+      </ol>
+      <div>
+        <div class="box key"><span class="lbl">From Chapter 1</span>Chapter 1 recorded transactions in a table. That works for a handful of transactions, not for hundreds a day. Accountants need a more organized, scalable system: the <b>double-entry accounting method</b>.</div>
+        <h3>The tools of this chapter</h3>
+        <div class="chips"><span class="chip on">Accounts</span><span class="chip on">T-accounts</span><span class="chip on">Debits and credits</span><span class="chip">Journal entries</span><span class="chip">The ledger</span><span class="chip">The trial balance</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide section">
+    <p class="kicker">Part 1</p>
+    <h2>Accounts, debits and credits</h2>
+    <p class="sub">Every item in the equation becomes an account, and every account has a debit side and a credit side.</p>
+    <ul>
+      <li>Common asset, liability and equity accounts</li>
+      <li>The T-account and normal balances</li>
+      <li>Why expenses and dividends are debits</li>
+      <li>Practice 1–4</li>
+    </ul>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Accounts</p>
+    <h2>Accounts and the accounting equation</h2>
+    <p class="sub">Each category in Assets = Liabilities + Stockholders' Equity is broken down into individual accounts</p>
+    <div class="eqn sm">
+      <div class="eb">
+        <span class="eh">Assets</span>
+        <span class="ep">Cash</span><span class="ep">Accounts Receivable</span><span class="ep">Office Supplies</span>
+        <span class="ep">Prepaid Expenses</span><span class="ep">Land</span><span class="ep">Building</span><span class="ep">Equipment / Furniture</span>
+      </div>
+      <span class="eop">=</span>
+      <div class="eb l">
+        <span class="eh">Liabilities</span>
+        <span class="ep">Accounts Payable</span><span class="ep">Notes Payable</span><span class="ep">Utilities Payable</span><span class="ep">Unearned Revenue</span>
+      </div>
+      <span class="eop">+</span>
+      <div class="eb e">
+        <span class="eh">Stockholders' equity</span>
+        <span class="ep">Common Stock</span><span class="ep">Retained Earnings</span>
+        <span class="ep in">Revenues</span><span class="ep in">Expenses</span><span class="ep in">Dividends</span>
+      </div>
+    </div>
+    <div class="cols">
+      <div class="box term"><span class="lbl">Term</span><b>Account</b>: a detailed record of all increases and decreases in a specific asset, liability or equity item during a given period. "Cash" tracks every dollar received and paid out.</div>
+      <div class="box term"><span class="lbl">Term</span><b>Chart of accounts</b>: a categorized list of all account names a company uses. It is a reference directory; the <b>ledger</b> holds the actual T-accounts with their balances.</div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Accounts</p>
+    <h2>Common asset accounts</h2>
+    <p class="sub">Economic resources owned by the company</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Asset accounts</caption>
+        <thead><tr><th scope="col">Account</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+          <tr><td>Cash</td><td>Money held in bank accounts or on hand</td></tr>
+          <tr><td>Accounts Receivable</td><td>Amounts customers owe the company for services or goods provided on account</td></tr>
+          <tr><td>Office Supplies</td><td>Supplies bought for use in operations; an asset until consumed</td></tr>
+          <tr><td>Prepaid Expenses</td><td>Payments made in advance for future services (prepaid rent, prepaid insurance)</td></tr>
+          <tr><td>Land</td><td>Real property owned by the company</td></tr>
+          <tr><td>Building</td><td>Structures owned and used in operations</td></tr>
+          <tr><td>Equipment / Furniture</td><td>Tangible assets used in the business over multiple periods</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box emph"><span class="lbl">Think about it</span>"Prepaid" means asset. You have paid cash for something but have not used it yet, so you have the right to use it in the future. It becomes an expense only later, when it is actually consumed.</div>
+        <p class="note">Office supplies work the same way, but they are reported in their own account, not under Prepaid Expenses.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Accounts</p>
+    <h2>Common liability accounts</h2>
+    <p class="sub">Amounts the company owes, in money or in work</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Liability accounts</caption>
+        <thead><tr><th scope="col">Account</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+          <tr><td>Accounts Payable</td><td>Amounts the company owes suppliers for goods or services bought on account</td></tr>
+          <tr><td>Notes Payable</td><td>Formal written promises to pay a specified amount, often with interest, at a future date</td></tr>
+          <tr><td>Utilities Payable</td><td>Amounts owed for utility services (electricity, water) already consumed</td></tr>
+          <tr><td>Unearned Revenue</td><td>Cash received from customers for services not yet performed; an obligation to deliver in the future</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box emph"><span class="lbl">Think about it</span><b>Unearned Revenue</b> is one of the most misunderstood accounts. Cash came in for a service not yet provided, so the company cannot record revenue. It has an obligation to provide the service: a liability. When the service is provided, the liability decreases and revenue is recognized.</div>
+        <p class="note">It is the mirror image of a prepaid expense, seen from the opposite side.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Accounts</p>
+    <h2>Stockholders' equity accounts</h2>
+    <p class="sub">The owners' residual claim on the company's assets, in two main categories</p>
+    <table class="sm">
+      <caption>Stockholders' equity accounts</caption>
+      <thead><tr><th scope="col">Category</th><th scope="col">Account</th><th scope="col">Description</th></tr></thead>
+      <tbody>
+        <tr><td>Contributed capital</td><td>Common Stock</td><td>Ownership shares issued to investors in exchange for their investment</td></tr>
+        <tr><td>Earned capital</td><td>Retained Earnings</td><td>Cumulative net income minus dividends; carried forward from prior periods</td></tr>
+        <tr><td>Earned capital</td><td>Revenues</td><td>Amounts earned from providing goods or services (Service Revenue)</td></tr>
+        <tr><td>Earned capital</td><td>Expenses</td><td>Costs incurred in generating revenue (Rent Expense, Salaries Expense)</td></tr>
+        <tr><td>Earned capital</td><td>Dividends</td><td>Distributions of earnings to stockholders; reduces Retained Earnings</td></tr>
+      </tbody>
+    </table>
+    <div class="box warn"><span class="lbl">Important</span>Dividends reduce <b>Retained Earnings</b> (earned capital), <b>not</b> contributed capital. Contributed capital is what investors originally paid in for their shares; it does not change when dividends are declared. Dividends come out of accumulated earnings.</div>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide">
+    <h2>Practice — classifying accounts</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 1</span>Which of these accounts is a <b>liability</b>?</p>
+      <ul class="choices">
+        <li><b>A.</b> Prepaid Rent</li>
+        <li class="correct"><b>B.</b> Unearned Revenue</li>
+        <li><b>C.</b> Accounts Receivable</li>
+        <li><b>D.</b> Office Supplies</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Unearned Revenue is cash received for services not yet performed: the company owes the work. Prepaid Rent and Office Supplies are assets (paid for, not yet used), and Accounts Receivable is an asset (customers owe the company).</p>
+        <p class="look">In the textbook: Chapter 2 · Section 1 — Accounts and the Accounting Equation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Debits and credits</p>
+    <h2>The double-entry system</h2>
+    <p class="sub">Every transaction affects at least two accounts</p>
+    <div class="cols w64">
+      <div>
+        <p class="lead">For every transaction, at least one account is <b>debited</b> and at least one account is <b>credited</b>. The total amount debited must always equal the total amount credited.</p>
+        <ul>
+          <li>This dual effect keeps the accounting equation in balance after every transaction.</li>
+          <li>One transaction can touch more than two accounts; the totals must still match.</li>
+        </ul>
+        <div class="box term"><span class="lbl">Term</span><b>Double-entry system</b>: an accounting method in which every transaction is recorded with at least one debit and one credit, and total debits always equal total credits.</div>
+      </div>
+      <figure class="illus">
+        <div class="img-ph" data-src="images/ch02/fig-2-1-balance-scale.webp"><b>Picture to come</b>A two-pan balance scale standing level, with equal stacks of blocks on both pans.</div>
+        <figcaption>Debits on one side, credits on the other: the totals always match.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Debits and credits</p>
+    <h2>The T-account</h2>
+    <p class="sub">A simplified picture of a ledger account, shaped like the letter T</p>
+    <div class="cols w46">
+      <div>
+        <div class="taccts">
+          <div class="tacct">
+            <p class="tt">Account Name</p>
+            <div class="tb">
+              <div class="ts"><span class="tsl">Debit (Dr.)</span><div class="te"><span>Left side</span></div></div>
+              <div class="ts"><span class="tsl">Credit (Cr.)</span><div class="te"><span>Right side</span></div></div>
+            </div>
+          </div>
+        </div>
+        <ul>
+          <li>The <b>left</b> side is the <b>debit</b> side (Dr.).</li>
+          <li>The <b>right</b> side is the <b>credit</b> side (Cr.).</li>
+        </ul>
+      </div>
+      <div>
+        <div class="box emph"><span class="lbl">Think about it</span>Do not overcomplicate debit and credit. Left simply means debit, and right simply means credit. Do not link "credit" to your bank account or a credit card: here these are directional labels, nothing more.</div>
+        <div class="box warn"><span class="lbl">Important</span>Never use + or − signs inside a T-account. Writing "+6,000" on the debit side is redundant and error-prone: the position (left or right) already says debit or credit.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Normal balances</p>
+    <h2>Normal balances come from the equation</h2>
+    <p class="sub">The normal balance is the side on which an account's balance increases</p>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ep">Left side of the equation <span class="dc dr">Debit</span></span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ep">Right side <span class="dc cr">Credit</span></span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ep">Right side <span class="dc cr">Credit</span></span></div>
+    </div>
+    <div class="cols">
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Any asset</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span><div class="te"><span>Increase</span></div></div>
+            <div class="ts"><span class="tsl">Credit</span><div class="te"><span>Decrease</span></div></div>
+            <div class="tbal dr"><span>Normal balance</span></div>
+          </div>
+        </div>
+        <div class="tacct">
+          <p class="tt">Any liability or equity</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span><div class="te"><span>Decrease</span></div></div>
+            <div class="ts"><span class="tsl">Credit</span><div class="te"><span>Increase</span></div></div>
+            <div class="tbal cr"><span>Normal balance</span></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p>Where an account sits in the equation decides its normal balance. <b>Assets</b> are on the left side, so their normal balance is a debit (the left side of the T-account). <b>Liabilities</b> and <b>stockholders' equity</b> are on the right side, so their normal balance is a credit.</p>
+        <p class="note">A decrease is recorded on the side opposite the normal balance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12: build - the equity block grows its parts -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Normal balances</p>
+    <h2>Why expenses and dividends have debit normal balances</h2>
+    <p class="sub">Revenue raises Retained Earnings; expenses and dividends lower it</p>
+    <div class="eqn">
+      <div class="eb"><span class="eh">Assets <span class="dc dr">Debit</span></span><span class="ep">Cash, Land, Office Supplies …</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities <span class="dc cr">Credit</span></span><span class="ep">Accounts Payable, Notes Payable …</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity <span class="dc cr">Credit</span></span>
+        <span class="ep">Common Stock <span class="dc cr">Cr</span></span>
+        <span class="ep">Retained Earnings <span class="dc cr">Cr</span></span>
+        <span class="ep in frag" data-step="1"><span>Revenues: raise RE</span><span class="dc cr">Cr</span></span>
+        <span class="ep in frag" data-step="2"><span>Expenses: lower RE</span><span class="dc dr">Dr</span></span>
+        <span class="ep in frag" data-step="3"><span>Dividends: lower RE</span><span class="dc dr">Dr</span></span>
+      </div>
+    </div>
+    <p>Stockholders' equity has a credit normal balance. Revenue <em>increases</em> Retained Earnings, which increases SE, so revenue shares that credit normal balance. Expenses and dividends <em>decrease</em> Retained Earnings. A decrease to a credit-balance account is recorded on the opposite side, so their normal balance must be a <b>debit</b>.</p>
+    <p class="result frag" data-step="4">When an expense is recorded, it is debited. That debit ultimately makes Retained Earnings, and so SE, go down, and the equation stays in balance.</p>
+  </section>
+
+  <!-- 13 -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Normal balances</p>
+    <h2>Normal balances at a glance</h2>
+    <p class="sub">Seven account types: the normal balance, and the side that increases or decreases each</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Normal balance summary</caption>
+        <thead><tr><th scope="col">Account type</th><th scope="col">Normal balance</th><th scope="col">Increase</th><th scope="col">Decrease</th></tr></thead>
+        <tbody>
+          <tr><td>Assets</td><td><span class="dc dr">Debit</span></td><td><span class="dc dr">Debit</span></td><td><span class="dc cr">Credit</span></td></tr>
+          <tr><td>Liabilities</td><td><span class="dc cr">Credit</span></td><td><span class="dc cr">Credit</span></td><td><span class="dc dr">Debit</span></td></tr>
+          <tr><td>Common Stock</td><td><span class="dc cr">Credit</span></td><td><span class="dc cr">Credit</span></td><td><span class="dc dr">Debit</span></td></tr>
+          <tr><td>Retained Earnings</td><td><span class="dc cr">Credit</span></td><td><span class="dc cr">Credit</span></td><td><span class="dc dr">Debit</span></td></tr>
+          <tr><td>Revenue</td><td><span class="dc cr">Credit</span></td><td><span class="dc cr">Credit</span></td><td><span class="dc dr">Debit</span></td></tr>
+          <tr><td>Expenses</td><td><span class="dc dr">Debit</span></td><td><span class="dc dr">Debit</span></td><td><span class="dc cr">Credit</span></td></tr>
+          <tr><td>Dividends</td><td><span class="dc dr">Debit</span></td><td><span class="dc dr">Debit</span></td><td><span class="dc cr">Credit</span></td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box key"><span class="lbl">Key point</span><b>Debit</b> normal balance: assets, expenses, dividends.<br><b>Credit</b> normal balance: liabilities, Common Stock, Retained Earnings, revenues.</div>
+        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 2 · Section 2 — Double-Entry Accounting: Debits and Credits</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14 -->
+  <section class="slide">
+    <h2>Practice — normal balances</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 2</span>Which group lists <b>only</b> accounts with a <b>debit</b> normal balance?</p>
+      <ul class="choices">
+        <li class="correct"><b>A.</b> Cash, Rent Expense, Dividends</li>
+        <li><b>B.</b> Cash, Service Revenue, Dividends</li>
+        <li><b>C.</b> Accounts Payable, Salaries Expense, Land</li>
+        <li><b>D.</b> Office Supplies, Common Stock, Interest Expense</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>A.</b> An asset, an expense and dividends: all debit normal balances. Service Revenue, Accounts Payable and Common Stock have credit normal balances.</p>
+        <p class="look">In the textbook: Chapter 2 · Section 2 — Double-Entry Accounting: Debits and Credits.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 15 -->
+  <section class="slide">
+    <h2>Practice — two quick ones</h2>
+    <p class="sub">True or false; open each answer on its own</p>
+    <div class="cols">
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 3</span>Paying a cash dividend reduces Common Stock.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> Dividends reduce Retained Earnings (earned capital), not Common Stock (contributed capital).</p></div>
+      </div>
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 4</span>To record a decrease in Accounts Payable, you debit it.</p>
+        <ul class="choices two"><li class="correct"><b>A.</b> True</li><li><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>True.</b> A liability's normal balance is a credit; a decrease goes on the opposite side, the debit.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 16 -->
+  <section class="slide section">
+    <p class="kicker">Part 2</p>
+    <h2>Recording transactions in the journal</h2>
+    <p class="sub">Analyze each transaction, then record it: debits first, credits indented, debits equal credits.</p>
+    <ul>
+      <li>The accounting cycle so far</li>
+      <li>Formatting rules and the five-step process</li>
+      <li>Twelve April transactions, entry by entry</li>
+      <li>Practice 5–9</li>
+    </ul>
+  </section>
+
+  <!-- 17 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The journal</p>
+    <h2>The accounting cycle so far</h2>
+    <p class="sub">Where journal entries fit, from a transaction to the financial statements</p>
+    <ol class="flow">
+      <li><b>Transaction</b>A source document is generated</li>
+      <li><b>Analyze</b>Which accounts? Increase or decrease?</li>
+      <li class="navy"><b>Journalize</b>Record debits and credits in date order</li>
+      <li><b>Post to ledger</b>Transfer to each account</li>
+      <li><b>Trial balance</b>Verify total Dr = total Cr</li>
+      <li><b>Statements</b>Income statement → retained earnings → balance sheet</li>
+    </ol>
+    <div class="cols w64">
+      <div>
+        <p>Whenever a transaction occurs, it generates a <span class="term">source document</span>: a purchase invoice, bank check, sales receipt or billing statement. The company analyzes this document to find the financial impact of the transaction (<em>transaction analysis</em>). Then it records the transaction in the journal.</p>
+        <div class="box term"><span class="lbl">Term</span><b>Journal</b>: a chronological record of all the company's transactions, listing the accounts affected with their debit and credit amounts.</div>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch02/fig-2-2-source-documents.webp"><b>Picture to come</b>An invoice, a check, a receipt and a bill fanned out on a desk beside a journal.</div>
+        <figcaption>Each journal entry starts from a source document.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 18: build - the entry fills in row by row while the rule it follows lights up -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The journal</p>
+    <h2>How to write a journal entry</h2>
+    <p class="sub">Five formatting rules, shown on the April 2 entry: borrowed $50,000 from the bank and signed a note payable</p>
+    <div class="cols">
+      <ol class="steps">
+        <li class="glow" data-on="1">Always write the <b>date</b> of the transaction.</li>
+        <li class="glow" data-on="1">Record the <b>debited account first</b>.</li>
+        <li class="glow" data-on="2">Write the <b>credited account underneath</b>, indented to the right.</li>
+        <li class="glow" data-on="3">Include a brief <b>explanation</b> (optional in practice).</li>
+        <li class="glow" data-on="4">The golden rule: <b>total debits = total credits</b> for every entry.</li>
+      </ol>
+      <div>
+        <table class="je">
+          <caption>General journal</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles and explanation</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Apr 2</td><td>Cash</td><td class="n">50,000</td><td class="n"></td></tr>
+            <tr class="frag" data-step="2"><td></td><td class="ind">Notes Payable</td><td class="n"></td><td class="n">50,000</td></tr>
+            <tr class="ex frag" data-step="3"><td></td><td>Borrowed from the bank; signed a note.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+        <p class="result frag" data-step="4">Debits 50,000 = credits 50,000.</p>
+        <div class="box term"><span class="lbl">Term</span><b>Journal entry</b>: the record of one transaction in the journal, with the date, the accounts and the amounts debited and credited.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 19 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The journal</p>
+    <h2>Five steps for every transaction</h2>
+    <p class="sub">A systematic approach, used on every April example that follows</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li><b>Identify</b> the accounts involved and their types (asset, liability or equity).</li>
+        <li><b>Determine</b> whether each account increases or decreases, then apply the debit/credit rules.</li>
+        <li><b>Record</b> the transaction in the journal.</li>
+        <li><b>Post</b> the journal entry to the ledger.</li>
+        <li><b>Verify</b> that the accounting equation remains in balance.</li>
+      </ol>
+      <div>
+        <div class="box term"><span class="lbl">Term</span><b>Compound journal entry</b>: an entry with more than one debit and/or more than one credit. However many accounts are involved, total debits must equal total credits.</div>
+        <div class="box key"><span class="lbl">On each April slide</span>The analysis table is steps 1–2, the journal entry is step 3, and the equation blocks are step 5. Posting (step 4) is Part 3.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 20: the facts slide for the April example (used through Part 4) -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The April company</p>
+    <h2>The April company — every transaction</h2>
+    <p class="sub">A company begins operations on April 1, 2026. All other accounts start at zero, and nothing else happens in April</p>
+    <div class="cols">
+      <table class="sm">
+        <caption>April 1–15</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Transaction</th></tr></thead>
+        <tbody>
+          <tr><td class="nw">Apr 1</td><td>Issued common stock to its stockholders for $12,000 cash</td></tr>
+          <tr><td class="nw">Apr 2</td><td>Borrowed $50,000 from the bank and signed a note payable</td></tr>
+          <tr><td class="nw">Apr 4</td><td>Paid $46,000 cash to acquire land</td></tr>
+          <tr><td class="nw">Apr 9</td><td>Performed services for a customer and received $6,000 cash</td></tr>
+          <tr><td class="nw">Apr 13</td><td>Purchased office supplies on account, $1,600</td></tr>
+          <tr><td class="nw">Apr 15</td><td>Performed services for a customer on account, $3,800</td></tr>
+        </tbody>
+      </table>
+      <table class="sm">
+        <caption>April 18–30</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Transaction</th></tr></thead>
+        <tbody>
+          <tr><td class="nw">Apr 18</td><td>Paid $900 on account</td></tr>
+          <tr><td class="nw">Apr 21</td><td>Paid cash expenses: salaries $3,200, rent $1,300, interest $240</td></tr>
+          <tr><td class="nw">Apr 25</td><td>Received $2,700 from a customer on account</td></tr>
+          <tr><td class="nw">Apr 27</td><td>Received a $450 utility bill, to be paid next month</td></tr>
+          <tr><td class="nw">Apr 29</td><td>Received $2,400 for services to be performed next month</td></tr>
+          <tr><td class="nw">Apr 30</td><td>Paid $2,100 in cash dividends to stockholders</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">We call it "the April company". The same twelve transactions become the ledger, the trial balance, the statements and the debt ratio later in this chapter.</p>
+  </section>
+
+  <!-- 21: build - analysis, entry row by row, equation blocks change -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The April company</p>
+    <h2>April 1 and 2 — stock, then a bank loan</h2>
+    <p class="sub">Apr 1: issued common stock for $12,000 cash. Apr 2: borrowed $50,000 from the bank and signed a note payable</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>Analysis (steps 1–2)</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account</th><th scope="col">Type</th><th scope="col">Change</th><th scope="col">Record</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Apr 1</td><td>Cash</td><td>Asset</td><td>Increase</td><td><span class="dc dr">Debit</span></td></tr>
+          <tr class="frag" data-step="1"><td>Apr 1</td><td>Common Stock</td><td>Equity</td><td>Increase</td><td><span class="dc cr">Credit</span></td></tr>
+          <tr class="frag" data-step="4"><td>Apr 2</td><td>Cash</td><td>Asset</td><td>Increase</td><td><span class="dc dr">Debit</span></td></tr>
+          <tr class="frag" data-step="4"><td>Apr 2</td><td>Notes Payable</td><td>Liability</td><td>Increase</td><td><span class="dc cr">Credit</span></td></tr>
+        </tbody>
+      </table>
+      <table class="je compact">
+        <caption>Journal entries (step 3)</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="2"><td>Apr 1</td><td>Cash</td><td class="n">12,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td></td><td class="ind">Common Stock</td><td class="n"></td><td class="n">12,000</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr class="frag" data-step="5"><td>Apr 2</td><td>Cash</td><td class="n">50,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="6"><td></td><td class="ind">Notes Payable</td><td class="n"></td><td class="n">50,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ev">0</span>
+        <span class="ed frag" data-step="2"><span>Cash, Apr 1</span><span>+12,000</span></span>
+        <span class="ed frag" data-step="5"><span>Cash, Apr 2</span><span>+50,000</span></span>
+        <span class="et frag" data-step="7">62,000</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ev">0</span>
+        <span class="ed frag" data-step="6"><span>Notes Payable, Apr 2</span><span>+50,000</span></span>
+        <span class="et frag" data-step="7">50,000</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ev">0</span>
+        <span class="ed frag" data-step="3"><span>Common Stock, Apr 1</span><span>+12,000</span></span>
+        <span class="et frag" data-step="7">12,000</span></div>
+    </div>
+    <p class="result frag" data-step="7">After April 2: 62,000 = 50,000 + 12,000. Each entry's debits equal its credits, so the equation stays in balance.</p>
+  </section>
+
+  <!-- 22 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The April company</p>
+    <h2>April 4 — one asset for another</h2>
+    <p class="sub">Apr 4: the company paid $46,000 cash to acquire land</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>Analysis</caption>
+        <thead><tr><th scope="col">Account</th><th scope="col">Type</th><th scope="col">Change</th><th scope="col">Record</th></tr></thead>
+        <tbody>
+          <tr><td>Land</td><td>Asset</td><td>Increase</td><td><span class="dc dr">Debit</span></td></tr>
+          <tr><td>Cash</td><td>Asset</td><td>Decrease</td><td><span class="dc cr">Credit</span></td></tr>
+        </tbody>
+      </table>
+      <table class="je compact">
+        <caption>Journal entry</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Apr 4</td><td>Land</td><td class="n">46,000</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">46,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="box key"><span class="lbl">Key point</span>Both sides involve assets: one goes up, one goes down. Total assets do not change, and the equation stays in balance.</div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ev">62,000</span>
+        <span class="ed"><span>Land</span><span>+46,000</span></span>
+        <span class="ed"><span>Cash</span><span>−46,000</span></span>
+        <span class="et">62,000</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ev">50,000</span><span class="et">50,000</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ev">12,000</span><span class="et">12,000</span></div>
+    </div>
+  </section>
+
+  <!-- 23: build - elimination walk-through (glow / strike), then the entry and the equation -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The April company</p>
+    <h2>April 9 — finding the credit by elimination</h2>
+    <p class="sub">Apr 9: the company performed services for a customer and received $6,000 in cash</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>A useful way to think through an unfamiliar transaction</caption>
+        <thead><tr><th scope="col">Question</th><th scope="col">Answer</th></tr></thead>
+        <tbody>
+          <tr class="glow" data-on="1"><td>What happened to Cash?</td><td class="frag" data-step="1">It increased: debit Cash</td></tr>
+          <tr class="strike" data-on="2"><td>Did any other asset decrease?</td><td class="frag" data-step="2">No</td></tr>
+          <tr class="strike" data-on="3"><td>Did a liability increase?</td><td class="frag" data-step="3">No</td></tr>
+          <tr class="glow" data-on="4"><td>What is left?</td><td class="frag" data-step="4">Stockholders' equity increased. It was earned by providing services: Service Revenue, a credit</td></tr>
+        </tbody>
+      </table>
+      <table class="je compact">
+        <caption>Journal entry</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="5"><td>Apr 9</td><td>Cash</td><td class="n">6,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="6"><td></td><td class="ind">Service Revenue</td><td class="n"></td><td class="n">6,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ev">62,000</span>
+        <span class="ed frag" data-step="5"><span>Cash</span><span>+6,000</span></span>
+        <span class="et frag" data-step="7">68,000</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ev">50,000</span><span class="et frag" data-step="7">50,000</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ev">12,000</span>
+        <span class="ed frag" data-step="6"><span>Service Revenue</span><span>+6,000</span></span>
+        <span class="et frag" data-step="7">18,000</span></div>
+    </div>
+    <p class="result frag" data-step="7">68,000 = 50,000 + 18,000. Revenue increases SE, and SE has a credit normal balance, so revenue is a credit.</p>
+  </section>
+
+  <!-- 24 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The April company</p>
+    <h2>April 13 and 15 — "on account" works both ways</h2>
+    <p class="sub">Apr 13: purchased office supplies on account, $1,600. Apr 15: performed services for a customer on account, $3,800</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>Analysis</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account</th><th scope="col">Type</th><th scope="col">Change</th><th scope="col">Record</th></tr></thead>
+        <tbody>
+          <tr><td>Apr 13</td><td>Office Supplies</td><td>Asset</td><td>Increase</td><td><span class="dc dr">Debit</span></td></tr>
+          <tr><td>Apr 13</td><td>Accounts Payable</td><td>Liability</td><td>Increase</td><td><span class="dc cr">Credit</span></td></tr>
+          <tr><td>Apr 15</td><td>Accounts Receivable</td><td>Asset</td><td>Increase</td><td><span class="dc dr">Debit</span></td></tr>
+          <tr><td>Apr 15</td><td>Service Revenue</td><td>Equity</td><td>Increase</td><td><span class="dc cr">Credit</span></td></tr>
+        </tbody>
+      </table>
+      <table class="je compact">
+        <caption>Journal entries</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Apr 13</td><td>Office Supplies</td><td class="n">1,600</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Accounts Payable</td><td class="n"></td><td class="n">1,600</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>Apr 15</td><td>Accounts Receivable</td><td class="n">3,800</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Service Revenue</td><td class="n"></td><td class="n">3,800</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="box emph"><span class="lbl">Think about it</span>"On account": is the company <b>owed</b> money, or does it <b>owe</b> money? Performed services, paid later → Accounts Receivable (asset). Purchased, will pay later → Accounts Payable (liability). Revenue is earned on April 15 even though no cash came in.</div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ev">68,000</span>
+        <span class="ed"><span>Office Supplies, Apr 13</span><span>+1,600</span></span>
+        <span class="ed"><span>Accounts Receivable, Apr 15</span><span>+3,800</span></span>
+        <span class="et">73,400</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ev">50,000</span>
+        <span class="ed"><span>Accounts Payable, Apr 13</span><span>+1,600</span></span>
+        <span class="et">51,600</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ev">18,000</span>
+        <span class="ed"><span>Service Revenue, Apr 15</span><span>+3,800</span></span>
+        <span class="et">21,800</span></div>
+    </div>
+  </section>
+
+  <!-- 25 -->
+  <section class="slide">
+    <h2>Practice — a purchase on account</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 5</span>Theo's Lawn Care bought fertilizer and other supplies for $700 on account. Which journal entry records the purchase?</p>
+      <ul class="choices">
+        <li><b>A.</b> <span class="dc dr">Dr</span> Supplies 700 · <span class="dc cr">Cr</span> Cash 700</li>
+        <li class="correct"><b>B.</b> <span class="dc dr">Dr</span> Supplies 700 · <span class="dc cr">Cr</span> Accounts Payable 700</li>
+        <li><b>C.</b> <span class="dc dr">Dr</span> Accounts Payable 700 · <span class="dc cr">Cr</span> Supplies 700</li>
+        <li><b>D.</b> <span class="dc dr">Dr</span> Supplies 700 · <span class="dc cr">Cr</span> Accounts Receivable 700</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Supplies (an asset) increases: debit. "On account" means Theo owes the money, so Accounts Payable (a liability) increases: credit. No cash was paid (A), and Accounts Receivable is money owed <em>to</em> the business (D).</p>
+        <p class="look">Same pattern as the April 13 entry.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 26 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The April company</p>
+    <h2>Back to the April company — April 18: paying on account</h2>
+    <p class="sub">Apr 18: the company paid $900 on account. It has owed $1,600 since the April 13 supplies purchase</p>
+    <div class="cols">
+      <div>
+        <table class="sm compact">
+          <caption>Analysis</caption>
+          <thead><tr><th scope="col">Account</th><th scope="col">Type</th><th scope="col">Change</th><th scope="col">Record</th></tr></thead>
+          <tbody>
+            <tr><td>Accounts Payable</td><td>Liability</td><td>Decrease</td><td><span class="dc dr">Debit</span></td></tr>
+            <tr><td>Cash</td><td>Asset</td><td>Decrease</td><td><span class="dc cr">Credit</span></td></tr>
+          </tbody>
+        </table>
+        <table class="je compact">
+          <caption>Journal entry</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Apr 18</td><td>Accounts Payable</td><td class="n">900</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">900</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="box key"><span class="lbl">Key point</span>Paying "on account" settles a liability that already exists. Accounts Payable decreases: a <b>debit</b>, the opposite of its credit normal balance. Cash decreases: a credit.</div>
+        <p class="note">After the payment the company still owes $1,600 − $900 = $700. A payment on account never exceeds what is owed.</p>
+      </div>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ev">73,400</span><span class="ed"><span>Cash</span><span>−900</span></span><span class="et">72,500</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ev">51,600</span><span class="ed"><span>Accounts Payable</span><span>−900</span></span><span class="et">50,700</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ev">21,800</span><span class="et">21,800</span></div>
+    </div>
+  </section>
+
+  <!-- 27: build - compound entry, debits first, then the credit, then the total -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The April company</p>
+    <h2>April 21 — a compound journal entry</h2>
+    <p class="sub">Apr 21: the company paid several cash expenses: salaries $3,200, rent $1,300 and interest $240</p>
+    <div class="cols w64">
+      <table class="je compact">
+        <caption>Journal entry — three debits, one credit</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Apr 21</td><td>Salaries Expense</td><td class="n">3,200</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td></td><td>Rent Expense</td><td class="n">1,300</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td></td><td>Interest Expense</td><td class="n">240</td><td class="n"></td></tr>
+          <tr class="frag" data-step="4"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">4,740</td></tr>
+          <tr class="tot frag" data-step="5"><td></td><td>Total</td><td class="n">4,740</td><td class="n">4,740</td></tr>
+        </tbody>
+      </table>
+      <div class="box key"><span class="lbl">Analysis</span>All three are expense accounts. The normal balance for expenses is a debit, so each expense increases with a debit. Cash decreases by the total, 3,200 + 1,300 + 240 = 4,740: a credit.</div>
+    </div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ev">72,500</span>
+        <span class="ed frag" data-step="4"><span>Cash</span><span>−4,740</span></span>
+        <span class="et frag" data-step="5">67,760</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ev">50,700</span><span class="et frag" data-step="5">50,700</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ev">21,800</span>
+        <span class="ed frag" data-step="1"><span>Salaries Expense</span><span>−3,200</span></span>
+        <span class="ed frag" data-step="2"><span>Rent Expense</span><span>−1,300</span></span>
+        <span class="ed frag" data-step="3"><span>Interest Expense</span><span>−240</span></span>
+        <span class="et frag" data-step="5">17,060</span></div>
+    </div>
+    <p class="result frag" data-step="5">Debits 4,740 = credits 4,740, and 67,760 = 50,700 + 17,060: expenses lower stockholders' equity.</p>
+  </section>
+
+  <!-- 28 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The April company</p>
+    <h2>April 25 and 27 — what is not recorded</h2>
+    <p class="sub">Apr 25: received $2,700 from a customer on account (billed $3,800 on April 15). Apr 27: received a $450 utility bill, to be paid next month</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>Analysis</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account</th><th scope="col">Type</th><th scope="col">Change</th><th scope="col">Record</th></tr></thead>
+        <tbody>
+          <tr><td>Apr 25</td><td>Cash</td><td>Asset</td><td>Increase</td><td><span class="dc dr">Debit</span></td></tr>
+          <tr><td>Apr 25</td><td>Accounts Receivable</td><td>Asset</td><td>Decrease</td><td><span class="dc cr">Credit</span></td></tr>
+          <tr><td>Apr 27</td><td>Utilities Expense</td><td>Expense</td><td>Increase</td><td><span class="dc dr">Debit</span></td></tr>
+          <tr><td>Apr 27</td><td>Utilities Payable</td><td>Liability</td><td>Increase</td><td><span class="dc cr">Credit</span></td></tr>
+        </tbody>
+      </table>
+      <table class="je compact">
+        <caption>Journal entries</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Apr 25</td><td>Cash</td><td class="n">2,700</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Accounts Receivable</td><td class="n"></td><td class="n">2,700</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>Apr 27</td><td>Utilities Expense</td><td class="n">450</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Utilities Payable</td><td class="n"></td><td class="n">450</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="box key"><span class="lbl">Key point</span>April 25: <b>no revenue</b>; it was earned when the service was performed on April 15. April 27: <b>no cash</b>; the bill is unpaid, so the liability Utilities Payable increases.</div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ev">67,760</span>
+        <span class="ed"><span>Cash, Apr 25</span><span>+2,700</span></span>
+        <span class="ed"><span>Accounts Receivable, Apr 25</span><span>−2,700</span></span>
+        <span class="et">67,760</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ev">50,700</span>
+        <span class="ed"><span>Utilities Payable, Apr 27</span><span>+450</span></span>
+        <span class="et">51,150</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ev">17,060</span>
+        <span class="ed"><span>Utilities Expense, Apr 27</span><span>−450</span></span>
+        <span class="et">16,610</span></div>
+    </div>
+  </section>
+
+  <!-- 29 -->
+  <section class="slide">
+    <p class="kicker">Part 2 · The April company</p>
+    <h2>April 29 and 30 — cash in without revenue, cash out without an expense</h2>
+    <p class="sub">Apr 29: received $2,400 for services to be performed next month. Apr 30: paid $2,100 in cash dividends to stockholders</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>Analysis</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account</th><th scope="col">Type</th><th scope="col">Change</th><th scope="col">Record</th></tr></thead>
+        <tbody>
+          <tr><td>Apr 29</td><td>Cash</td><td>Asset</td><td>Increase</td><td><span class="dc dr">Debit</span></td></tr>
+          <tr><td>Apr 29</td><td>Unearned Service Revenue</td><td>Liability</td><td>Increase</td><td><span class="dc cr">Credit</span></td></tr>
+          <tr><td>Apr 30</td><td>Dividends</td><td>Equity (−)</td><td>Increase</td><td><span class="dc dr">Debit</span></td></tr>
+          <tr><td>Apr 30</td><td>Cash</td><td>Asset</td><td>Decrease</td><td><span class="dc cr">Credit</span></td></tr>
+        </tbody>
+      </table>
+      <table class="je compact">
+        <caption>Journal entries</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Apr 29</td><td>Cash</td><td class="n">2,400</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Unearned Service Revenue</td><td class="n"></td><td class="n">2,400</td></tr>
+          <tr class="gap"><td colspan="4"></td></tr>
+          <tr><td>Apr 30</td><td>Dividends</td><td class="n">2,100</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">2,100</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="box key"><span class="lbl">Key point</span>April 29: the services have not been provided, so <b>no revenue</b> yet; the obligation to perform them is a liability. April 30: dividends reduce SE, so Dividends is <b>debited</b>, but a dividend is <b>not an expense</b>.</div>
+    <div class="eqn sm">
+      <div class="eb"><span class="eh">Assets</span><span class="ev">67,760</span>
+        <span class="ed"><span>Cash, Apr 29</span><span>+2,400</span></span>
+        <span class="ed"><span>Cash, Apr 30</span><span>−2,100</span></span>
+        <span class="et">68,060</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ev">51,150</span>
+        <span class="ed"><span>Unearned Service Revenue, Apr 29</span><span>+2,400</span></span>
+        <span class="et">53,550</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ev">16,610</span>
+        <span class="ed"><span>Dividends, Apr 30</span><span>−2,100</span></span>
+        <span class="et">14,510</span></div>
+    </div>
+  </section>
+
+  <!-- 30 -->
+  <section class="slide">
+    <h2>Practice — cash received in advance</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 6</span>Maya's Yoga Studio received $900 cash for a class pass that starts next month. No classes have been taught yet. Which entry records the receipt?</p>
+      <ul class="choices">
+        <li><b>A.</b> <span class="dc dr">Dr</span> Cash 900 · <span class="dc cr">Cr</span> Service Revenue 900</li>
+        <li class="correct"><b>B.</b> <span class="dc dr">Dr</span> Cash 900 · <span class="dc cr">Cr</span> Unearned Service Revenue 900</li>
+        <li><b>C.</b> <span class="dc dr">Dr</span> Unearned Service Revenue 900 · <span class="dc cr">Cr</span> Cash 900</li>
+        <li><b>D.</b> <span class="dc dr">Dr</span> Accounts Receivable 900 · <span class="dc cr">Cr</span> Service Revenue 900</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Cash increases: debit. No class has been taught, so there is no revenue yet; the studio owes the classes, so Unearned Service Revenue (a liability) increases: credit.</p>
+        <p class="look">Same pattern as the April 29 entry.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 31 -->
+  <section class="slide">
+    <h2>Practice — write a compound entry</h2>
+    <p class="sub">Write the entry first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 7</span>On June 1, 2026, Nina's Dog Grooming began by issuing common stock for $20,000 cash. On June 3, it bought grooming equipment for $8,000, paying $3,000 in cash and signing a note payable for the rest. Write the June 3 journal entry.</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <table class="je compact">
+          <caption>June 3 — equipment purchase</caption>
+          <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+          <tbody>
+            <tr><td>Jun 3</td><td>Equipment</td><td class="n">8,000</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">3,000</td></tr>
+            <tr><td></td><td class="ind">Notes Payable</td><td class="n"></td><td class="n">5,000</td></tr>
+          </tbody>
+        </table>
+        <p>One debit, two credits: the note is $8,000 − $3,000 = $5,000, and debits 8,000 = credits 3,000 + 5,000. The $20,000 stock issuance is why Nina has the cash.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 32 -->
+  <section class="slide">
+    <h2>Practice — two quick ones</h2>
+    <p class="sub">True or false; open each answer on its own</p>
+    <div class="cols">
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 8</span>Kai's Piano Lessons billed $800 on account last week; today the client paid $500. Today's entry increases Service Revenue.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> Revenue was recorded last week. Today: debit Cash 500, credit Accounts Receivable 500.</p></div>
+      </div>
+      <div class="qbox" data-min="1">
+        <p><span class="qn">Practice 9</span>Jae's Barbershop got a $300 electric bill to pay next month. The entry for the bill involves no cash.</p>
+        <ul class="choices two"><li class="correct"><b>A.</b> True</li><li><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>True.</b> Debit Utilities Expense 300, credit Utilities Payable 300.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 33 -->
+  <section class="slide section">
+    <p class="kicker">Part 3</p>
+    <h2>Posting and the trial balance</h2>
+    <p class="sub">Move each amount from the journal to its T-account, find each balance, and list the balances.</p>
+    <ul>
+      <li>Posting and posting references</li>
+      <li>Ending balances and the April ledger</li>
+      <li>The trial balance</li>
+      <li>Practice 10–11</li>
+    </ul>
+  </section>
+
+  <!-- 34: build - each amount appears in its T-account, then its posting reference in the journal -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Posting</p>
+    <h2>Back to the April company — posting the April 2 entry</h2>
+    <p class="sub">Apr 2: borrowed $50,000 from the bank and signed a note payable. Cash is account 101; Notes Payable is 201</p>
+    <div class="cols">
+      <table class="je compact">
+        <caption>Journal, page 1 (J1)</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="pr">Post Ref.</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr><td>Apr 2</td><td>Cash</td><td class="pr frag" data-step="2">101</td><td class="n glow" data-on="1">50,000</td><td class="n"></td></tr>
+          <tr><td></td><td class="ind">Notes Payable</td><td class="pr frag" data-step="4">201</td><td class="n"></td><td class="n glow" data-on="3">50,000</td></tr>
+        </tbody>
+      </table>
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Cash (Acct. 101)</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span>
+              <div class="te"><span class="tl">Apr 1 J1</span><span>12,000</span></div>
+              <div class="te frag" data-step="1"><span class="tl">Apr 2 J1</span><span>50,000</span></div>
+            </div>
+            <div class="ts"><span class="tsl">Credit</span></div>
+          </div>
+        </div>
+        <div class="tacct">
+          <p class="tt">Notes Payable (Acct. 201)</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span></div>
+            <div class="ts"><span class="tsl">Credit</span>
+              <div class="te frag" data-step="3"><span class="tl">Apr 2 J1</span><span>50,000</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="cols">
+      <div>
+        <p><span class="term">Posting</span> transfers the amounts from the journal to the T-accounts in the <b>ledger</b>. A debit in the entry goes to the debit side (left) of that account's T-account; a credit goes to the credit side (right).</p>
+      </div>
+      <div class="box key"><span class="lbl">Posting references</span>The journal's Post Ref. column records the account number posted to (101 for Cash). In the ledger, "J1" says the amount came from journal page 1. Any transaction can be traced in either direction.</div>
+    </div>
+    <div class="box term"><span class="lbl">Term</span><b>Ledger</b>: a record holding all the accounts of a business, the changes in them and their balances: a collection of all the T-accounts.</div>
+  </section>
+
+  <!-- 35: build - total each side, then the balance -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Ending balances</p>
+    <h2>Calculating an ending balance — Cash</h2>
+    <p class="sub">All nine April cash entries posted. Total each side; the larger total decides the side; subtract the smaller</p>
+    <div class="cols w46">
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Cash</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span>
+              <div class="te"><span class="tl">Apr 1</span><span>12,000</span></div>
+              <div class="te"><span class="tl">Apr 2</span><span>50,000</span></div>
+              <div class="te"><span class="tl">Apr 9</span><span>6,000</span></div>
+              <div class="te"><span class="tl">Apr 25</span><span>2,700</span></div>
+              <div class="te"><span class="tl">Apr 29</span><span>2,400</span></div>
+            </div>
+            <div class="ts"><span class="tsl">Credit</span>
+              <div class="te"><span class="tl">Apr 4</span><span>46,000</span></div>
+              <div class="te"><span class="tl">Apr 18</span><span>900</span></div>
+              <div class="te"><span class="tl">Apr 21</span><span>4,740</span></div>
+              <div class="te"><span class="tl">Apr 30</span><span>2,100</span></div>
+            </div>
+            <div class="tsum dr frag" data-step="1"><span class="tl"><span class="sr-only">Debit </span>Total</span><span>73,100</span></div>
+            <div class="tsum cr frag" data-step="2"><span class="tl"><span class="sr-only">Credit </span>Total</span><span>53,740</span></div>
+            <div class="tbal dr frag" data-step="3"><span class="tl">Bal.</span><span>19,360<span class="sr-only"> debit balance</span></span></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <table class="sm">
+          <caption>Cash, April 30</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag" data-step="1"><td>Debits: 12,000 + 50,000 + 6,000 + 2,700 + 2,400</td><td class="n">73,100</td></tr>
+            <tr class="frag" data-step="2"><td>Credits: 46,000 + 900 + 4,740 + 2,100</td><td class="n">(53,740)</td></tr>
+            <tr class="strong frag" data-step="3"><td>Ending balance, debit side</td><td class="n sum dbl">19,360</td></tr>
+          </tbody>
+        </table>
+        <div class="box key"><span class="lbl">Key point</span>The ending balance goes on the side with the larger total, which is normally the account's <b>normal balance</b> side. Cash is an asset: here it ends with a debit balance of 19,360.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 36 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · The April ledger</p>
+    <h2>The April ledger — assets and liabilities <span class="part">1 of 2</span></h2>
+    <p class="sub">Every April posting, by account. Cash (19,360 debit) is on the slide before</p>
+    <h3>Assets</h3>
+    <div class="taccts sm nolbl">
+      <div class="tacct"><p class="tt">Accounts Receivable</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Apr 15</span><span>3,800</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Apr 25</span><span>2,700</span></div></div>
+        <div class="tbal dr"><span class="tl">Bal.</span><span>1,100<span class="sr-only"> debit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Office Supplies</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Apr 13</span><span>1,600</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span></div>
+        <div class="tbal dr"><span class="tl">Bal.</span><span>1,600<span class="sr-only"> debit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Land</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Apr 4</span><span>46,000</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span></div>
+        <div class="tbal dr"><span class="tl">Bal.</span><span>46,000<span class="sr-only"> debit balance</span></span></div></div></div>
+    </div>
+    <h3>Liabilities</h3>
+    <div class="taccts sm nolbl">
+      <div class="tacct"><p class="tt">Accounts Payable</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Apr 18</span><span>900</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Apr 13</span><span>1,600</span></div></div>
+        <div class="tbal cr"><span class="tl">Bal.</span><span>700<span class="sr-only"> credit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Notes Payable</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Apr 2</span><span>50,000</span></div></div>
+        <div class="tbal cr"><span class="tl">Bal.</span><span>50,000<span class="sr-only"> credit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Utilities Payable</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Apr 27</span><span>450</span></div></div>
+        <div class="tbal cr"><span class="tl">Bal.</span><span>450<span class="sr-only"> credit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Unearned Service Revenue</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Apr 29</span><span>2,400</span></div></div>
+        <div class="tbal cr"><span class="tl">Bal.</span><span>2,400<span class="sr-only"> credit balance</span></span></div></div></div>
+    </div>
+    <p class="note">Accounts Receivable 3,800 − 2,700 = 1,100 debit; Accounts Payable 1,600 − 900 = 700 credit. Every balance is on its normal side.</p>
+  </section>
+
+  <!-- 37 -->
+  <section class="slide">
+    <p class="kicker">Part 3 · The April ledger</p>
+    <h2>The April ledger — stockholders' equity <span class="part">2 of 2</span></h2>
+    <p class="sub">Common Stock, Dividends, the revenue and the four expenses</p>
+    <h3>Common Stock, Dividends and Revenue</h3>
+    <div class="taccts sm nolbl">
+      <div class="tacct"><p class="tt">Common Stock</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Apr 1</span><span>12,000</span></div></div>
+        <div class="tbal cr"><span class="tl">Bal.</span><span>12,000<span class="sr-only"> credit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Dividends</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Apr 30</span><span>2,100</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span></div>
+        <div class="tbal dr"><span class="tl">Bal.</span><span>2,100<span class="sr-only"> debit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Service Revenue</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Apr 9</span><span>6,000</span></div><div class="te"><span class="tl">Apr 15</span><span>3,800</span></div></div>
+        <div class="tbal cr"><span class="tl">Bal.</span><span>9,800<span class="sr-only"> credit balance</span></span></div></div></div>
+    </div>
+    <h3>Expenses</h3>
+    <div class="taccts sm nolbl">
+      <div class="tacct"><p class="tt">Salaries Expense</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Apr 21</span><span>3,200</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span></div>
+        <div class="tbal dr"><span class="tl">Bal.</span><span>3,200<span class="sr-only"> debit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Rent Expense</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Apr 21</span><span>1,300</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span></div>
+        <div class="tbal dr"><span class="tl">Bal.</span><span>1,300<span class="sr-only"> debit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Interest Expense</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Apr 21</span><span>240</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span></div>
+        <div class="tbal dr"><span class="tl">Bal.</span><span>240<span class="sr-only"> debit balance</span></span></div></div></div>
+      <div class="tacct"><p class="tt">Utilities Expense</p><div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Apr 27</span><span>450</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span></div>
+        <div class="tbal dr"><span class="tl">Bal.</span><span>450<span class="sr-only"> debit balance</span></span></div></div></div>
+    </div>
+    <p class="note">Service Revenue 6,000 + 3,800 = 9,800 credit. Fifteen accounts in all, counting Cash.</p>
+  </section>
+
+  <!-- 38 -->
+  <section class="slide">
+    <h2>Practice — a T-account balance</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 10</span>Lena's Bakery opened this month by issuing common stock for $5,000 cash. It bought flour on account for $1,500 and boxes on account for $400, then paid $1,200 on account. Its Accounts Payable T-account is below. What is the ending balance, and on which side?</p>
+      <div class="taccts">
+        <div class="tacct">
+          <p class="tt">Accounts Payable</p>
+          <div class="tb">
+            <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">payment</span><span>1,200</span></div></div>
+            <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">flour</span><span>1,500</span></div><div class="te"><span class="tl">boxes</span><span>400</span></div></div>
+          </div>
+        </div>
+      </div>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>$700, credit side.</b> Credits 1,500 + 400 = 1,900; debits 1,200; 1,900 − 1,200 = 700 on the larger (credit) side, the normal side of a liability.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 39: build - the trial balance fills in by group, then the totals -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Trial balance</p>
+    <h2>Back to the April company — the trial balance</h2>
+    <p class="sub">The fifteen ledger balances from the last three slides, listed at April 30</p>
+    <div class="cols w64">
+      <table class="sm compact">
+        <caption>The April company — Trial Balance, April 30, 2026</caption>
+        <thead><tr><th scope="col">Account</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Cash</td><td class="n">19,360</td><td class="n"></td></tr>
+          <tr class="frag" data-step="1"><td>Accounts Receivable</td><td class="n">1,100</td><td class="n"></td></tr>
+          <tr class="frag" data-step="1"><td>Office Supplies</td><td class="n">1,600</td><td class="n"></td></tr>
+          <tr class="frag" data-step="1"><td>Land</td><td class="n">46,000</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td>Accounts Payable</td><td class="n"></td><td class="n">700</td></tr>
+          <tr class="frag" data-step="2"><td>Notes Payable</td><td class="n"></td><td class="n">50,000</td></tr>
+          <tr class="frag" data-step="2"><td>Utilities Payable</td><td class="n"></td><td class="n">450</td></tr>
+          <tr class="frag" data-step="2"><td>Unearned Service Revenue</td><td class="n"></td><td class="n">2,400</td></tr>
+          <tr class="frag" data-step="3"><td>Common Stock</td><td class="n"></td><td class="n">12,000</td></tr>
+          <tr class="frag" data-step="3"><td>Dividends</td><td class="n">2,100</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td>Service Revenue</td><td class="n"></td><td class="n">9,800</td></tr>
+          <tr class="frag" data-step="3"><td>Salaries Expense</td><td class="n">3,200</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td>Rent Expense</td><td class="n">1,300</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td>Interest Expense</td><td class="n">240</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td>Utilities Expense</td><td class="n">450</td><td class="n"></td></tr>
+          <tr class="strong frag" data-step="4"><td>Total</td><td class="n sum dbl">75,350</td><td class="n sum dbl">75,350</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box term"><span class="lbl">Term</span><b>Trial balance</b>: a list of all accounts and their balances at a point in time, used to verify that total debits equal total credits. An internal working document, not a financial statement.</div>
+        <div class="box key"><span class="lbl">Order of accounts</span>Assets, then liabilities, then stockholders' equity (Common Stock, Retained Earnings, Dividends, revenues, expenses). This new company has no Retained Earnings yet.</div>
+        <div class="eqn sm frag" data-step="4">
+          <div class="eb"><span class="eh">Total debits</span><span class="ev">75,350</span></div>
+          <span class="eop">=</span>
+          <div class="eb l"><span class="eh">Total credits</span><span class="ev">75,350</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 40 -->
+  <section class="slide">
+    <h2>Practice — what a trial balance is</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 11</span>Which statement about a trial balance is true?</p>
+      <ul class="choices">
+        <li><b>A.</b> It is a financial statement given to investors.</li>
+        <li><b>B.</b> If total debits equal total credits, the records contain no errors.</li>
+        <li class="correct"><b>C.</b> It lists every ledger account and its balance: assets, then liabilities, then stockholders' equity accounts.</li>
+        <li><b>D.</b> It leaves out revenue, expense and dividend accounts.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> It is an internal working document (not A). A balanced trial balance can still hide errors, such as an entry to the wrong account (not B). It includes all accounts, the temporary ones too (not D).</p>
+        <p class="look">In the textbook: Chapter 2 · Section 6 — The Trial Balance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 41 -->
+  <section class="slide section">
+    <p class="kicker">Part 4</p>
+    <h2>Statements, errors and the debt ratio</h2>
+    <p class="sub">Turn the trial balance into the three statements, find errors that unbalance it, and measure how much is financed by debt.</p>
+    <ul>
+      <li>Income statement → retained earnings → balance sheet</li>
+      <li>Three methods to locate errors</li>
+      <li>The debt ratio</li>
+      <li>Practice 12–14, then a mixed review</li>
+    </ul>
+  </section>
+
+  <!-- 42 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Financial statements</p>
+    <h2>Back to the April company — the trial balance is not a balance sheet</h2>
+    <p class="sub">April 30 trial balance: fifteen accounts, debits 75,350 = credits 75,350</p>
+    <div class="cols w64">
+      <ul>
+        <li>The trial balance is an <b>internal working document</b> used to verify mathematical accuracy. It lists <b>all</b> accounts.</li>
+        <li>A balance sheet would not include revenues, expenses or dividends.</li>
+        <li>Revenues, expenses and dividends are <span class="term">temporary accounts</span>: they track activity during the current period only. At the end of the period their balances are transferred ("closed") into Retained Earnings.</li>
+        <li>The only equity accounts on the final balance sheet are <b>Common Stock</b> and the ending balance of <b>Retained Earnings</b>.</li>
+      </ul>
+      <ol class="flow v">
+        <li><b>1. Income statement</b>Revenue and expense accounts from the trial balance → net income (or net loss)</li>
+        <li><b>2. Statement of retained earnings</b>Beginning R/E + net income − dividends → ending R/E</li>
+        <li class="navy"><b>3. Balance sheet</b>Assets = liabilities + stockholders' equity, using ending R/E</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 43: build - the income statement fills in -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Financial statements</p>
+    <h2>1. Income statement</h2>
+    <p class="sub">Revenue and expense balances from the April 30 trial balance</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>The April company — Income Statement, Month Ended April 30, 2026</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Amount</th><th scope="col" class="n">Total</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Service Revenue</td><td class="n"></td><td class="n">9,800</td></tr>
+          <tr class="frag" data-step="2"><td>Expenses:</td><td class="n"></td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td class="ind">Salaries Expense</td><td class="n">3,200</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td class="ind">Rent Expense</td><td class="n">1,300</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td class="ind">Interest Expense</td><td class="n">240</td><td class="n"></td></tr>
+          <tr class="frag" data-step="2"><td class="ind">Utilities Expense</td><td class="n">450</td><td class="n"></td></tr>
+          <tr class="frag" data-step="3"><td class="ind">Total expenses</td><td class="n"></td><td class="n sum">(5,190)</td></tr>
+          <tr class="strong frag" data-step="4"><td>Net income</td><td class="n"></td><td class="n sum dbl">4,610</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box key"><span class="lbl">Key point</span>Only revenues and expenses go on the income statement. <b>Dividends are not an expense</b>: they go on the statement of retained earnings.</div>
+        <p class="note frag" data-step="4">Expenses 3,200 + 1,300 + 240 + 450 = 5,190; net income 9,800 − 5,190 = 4,610.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 44: build - net income flows into retained earnings -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Financial statements</p>
+    <h2>2. Statement of retained earnings</h2>
+    <p class="sub">Beginning retained earnings + net income − dividends = ending retained earnings</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>The April company — Statement of Retained Earnings, Month Ended April 30, 2026</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Retained Earnings, April 1</td><td class="n">0</td></tr>
+          <tr class="frag" data-step="2"><td>Add: Net income (from the income statement)</td><td class="n">4,610</td></tr>
+          <tr class="frag" data-step="3"><td>Less: Dividends</td><td class="n">(2,100)</td></tr>
+          <tr class="strong frag" data-step="4"><td>Retained Earnings, April 30</td><td class="n sum dbl">2,510</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box key"><span class="lbl">Why 0 at the start?</span>The company began on April 1, so it had no earlier earnings. Net income is the income statement's bottom line; Dividends is the trial balance's 2,100.</div>
+        <p class="note frag" data-step="4">0 + 4,610 − 2,100 = 2,510. This ending balance goes to the balance sheet.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 45: build - ending retained earnings lands on the balance sheet; the two totals agree -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Financial statements</p>
+    <h2>3. Balance sheet</h2>
+    <p class="sub">Asset and liability balances from the trial balance; Retained Earnings from the statement of retained earnings</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>The April company — Balance Sheet, April 30, 2026: assets</caption>
+        <thead><tr><th scope="col">Assets</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Cash</td><td class="n">19,360</td></tr>
+          <tr><td>Accounts Receivable</td><td class="n">1,100</td></tr>
+          <tr><td>Office Supplies</td><td class="n">1,600</td></tr>
+          <tr><td>Land</td><td class="n">46,000</td></tr>
+          <tr class="strong glow" data-on="2"><td>Total assets</td><td class="n sum dbl">68,060</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>Liabilities and stockholders' equity</caption>
+        <thead><tr><th scope="col">Liabilities and equity</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Accounts Payable</td><td class="n">700</td></tr>
+          <tr><td>Notes Payable</td><td class="n">50,000</td></tr>
+          <tr><td>Utilities Payable</td><td class="n">450</td></tr>
+          <tr><td>Unearned Service Revenue</td><td class="n">2,400</td></tr>
+          <tr><td class="ind">Total liabilities</td><td class="n sum">53,550</td></tr>
+          <tr><td>Common Stock</td><td class="n">12,000</td></tr>
+          <tr class="glow" data-on="1"><td>Retained Earnings</td><td class="n">2,510</td></tr>
+          <tr><td class="ind">Total stockholders' equity</td><td class="n sum">14,510</td></tr>
+          <tr class="strong glow" data-on="2"><td>Total liabilities and equity</td><td class="n sum dbl">68,060</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="eqn sm frag" data-step="3">
+      <div class="eb"><span class="eh">Assets</span><span class="ev">68,060</span></div>
+      <span class="eop">=</span>
+      <div class="eb l"><span class="eh">Liabilities</span><span class="ev">53,550</span></div>
+      <span class="eop">+</span>
+      <div class="eb e"><span class="eh">Stockholders' equity</span><span class="ev">14,510</span></div>
+    </div>
+    <p class="note frag" data-step="3">The same totals as the equation after the last April entry. Liabilities 700 + 50,000 + 450 + 2,400; equity 12,000 + 2,510.</p>
+  </section>
+
+  <!-- 46 -->
+  <section class="slide">
+    <h2>Practice — net income and retained earnings</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 12</span>Omar's Tutoring began on September 1, 2026, by issuing common stock for $5,000 cash. Its September 30 trial balance shows Service Revenue $4,200, Salaries Expense $1,500, Rent Expense $900, Utilities Expense $300 and Dividends $600. What is September's net income, and what is Retained Earnings on September 30?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>Net income $1,500</b>: revenue 4,200 − expenses (1,500 + 900 + 300 = 2,700).</p>
+        <p><b>Retained Earnings $900</b>: beginning 0 (the business is new) + 1,500 − 600 dividends. Dividends are not an expense, so they do not lower net income.</p>
+        <p class="look">In the textbook: Chapter 2 · Section 7 — From the Trial Balance to Financial Statements.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 47 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Correcting errors</p>
+    <h2>A balanced trial balance is not proof</h2>
+    <p class="sub">Equal totals are necessary, but they do not guarantee error-free records</p>
+    <p>An entry to the wrong account, or a wrong amount on both the debit and the credit, leaves the totals equal. But if total debits do <b>not</b> equal total credits, you know for certain that an error exists.</p>
+    <table class="sm">
+      <caption>Three methods to locate errors</caption>
+      <thead><tr><th scope="col">Method</th><th scope="col">How it works</th><th scope="col">What it finds</th></tr></thead>
+      <tbody>
+        <tr><td>Search for a missing account</td><td>Compare the trial balance to the chart of accounts</td><td>An account that was accidentally left out</td></tr>
+        <tr><td>Divide by 2</td><td>Divide the difference between total debits and total credits by 2</td><td>An amount recorded as a debit when it should have been a credit (or the reverse): the difference is double the amount</td></tr>
+        <tr><td>Divide by 9</td><td>Divide the out-of-balance amount by 9; if it divides evenly, suspect a slide or a transposition</td><td>Slide: $60 instead of $600 (difference 540; 540 ÷ 9 = 60). Transposition: $43 instead of $34 (difference 9; 9 ÷ 9 = 1)</td></tr>
+      </tbody>
+    </table>
+    <div class="box term"><span class="lbl">Terms</span><b>Slide error</b>: a misplaced decimal point ($600 recorded as $60). <b>Transposition error</b>: digits reversed ($34 recorded as $43). Either difference is divisible by 9.</div>
+  </section>
+
+  <!-- 48: build - two calculations, step by step -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Correcting errors</p>
+    <h2>Back to the April trial balance — finding an error</h2>
+    <p class="sub">The correct totals are 75,350 = 75,350. Suppose two different copying mistakes, one at a time</p>
+    <div class="cols">
+      <table class="sm compact">
+        <caption>Case A: debits 75,800, credits 74,900</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Result</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Difference: 75,800 − 74,900</td><td class="n">900</td></tr>
+          <tr class="frag" data-step="2"><td>Divide by 2</td><td class="n">450</td></tr>
+          <tr class="frag" data-step="3"><td>Debits too high: a 450 <b>credit</b> balance listed as a debit? Utilities Payable is 450</td><td class="n">Found</td></tr>
+          <tr class="strong frag" data-step="4"><td>Check: 75,350 + 450 and 75,350 − 450</td><td class="n">Both match</td></tr>
+        </tbody>
+      </table>
+      <table class="sm compact">
+        <caption>Case B: debits 77,150, credits 75,350</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Result</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="5"><td>Difference: 77,150 − 75,350</td><td class="n">1,800</td></tr>
+          <tr class="frag" data-step="6"><td>Divide by 2: no balance of 900 on the trial balance</td><td class="n">900</td></tr>
+          <tr class="frag" data-step="7"><td>Divide by 9: it divides evenly, so suspect a slide or a transposition</td><td class="n">200</td></tr>
+          <tr class="strong frag" data-step="8"><td>Rent Expense 1,300 copied as 3,100 (a transposition)</td><td class="n">+1,800</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note frag" data-step="8">Try divide-by-2 first; if no balance matches, try divide-by-9. Neither method finds an error that leaves the totals equal.</p>
+  </section>
+
+  <!-- 49 -->
+  <section class="slide">
+    <h2>Practice — an unbalanced trial balance</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 13</span>A trial balance shows total debits of $24,870 and total credits of $24,330. No account is missing, and no balance of $270 appears on it. What should the bookkeeper suspect next?</p>
+      <ul class="choices">
+        <li><b>A.</b> A $540 credit was recorded as a debit.</li>
+        <li class="correct"><b>B.</b> A slide or transposition error, because 540 ÷ 9 = 60 evenly.</li>
+        <li><b>C.</b> A missing account with a $540 balance.</li>
+        <li><b>D.</b> Nothing: a difference this small can be ignored.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Difference 24,870 − 24,330 = 540. Divide by 2 gives 270, but no $270 balance appears (and a $540 debit-for-credit mix-up would make a 1,080 difference, so not A). Divide by 9 gives exactly 60: look for a slide, such as $600 written as $60.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 50 -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Debt ratio</p>
+    <h2>The debt ratio</h2>
+    <p class="sub">The proportion of a company's total assets that is financed through debt</p>
+    <div class="formula">Debt ratio = <span class="frac"><span>Total liabilities</span><span class="sr-only"> divided by </span><span>Total assets</span></span></div>
+    <div class="cols w64">
+      <div>
+        <ul>
+          <li>A <b>higher</b> debt ratio: a larger portion of the assets is financed by creditors rather than owners. Generally, greater pressure to make interest payments.</li>
+          <li>A high debt ratio is <b>not automatically negative</b>. With enough cash flow to service the debt, borrowing can help finance growth and improve returns for stockholders.</li>
+        </ul>
+        <div class="box emph"><span class="lbl">Think about it</span>Never judge a company's financial health on a single ratio. A debt ratio of 0.75 might be healthy for a utility company with stable, predictable cash flows, but dangerously high for a startup with volatile revenues.</div>
+      </div>
+      <figure class="illus sm">
+        <div class="img-ph" data-src="images/ch02/fig-2-3-lenders-and-owners.webp"><b>Picture to come</b>A shop owner receiving money from a banker on one side and from investors on the other.</div>
+        <figcaption>Assets are paid for by creditors and by owners.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 51: build - each total shows its parts, then the ratio -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Debt ratio</p>
+    <h2>Back to the April company — its debt ratio</h2>
+    <p class="sub">April 30 balance sheet: total liabilities 53,550; total assets 68,060</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Debt ratio, April 30, 2026</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>Total liabilities: 700 + 50,000 + 450 + 2,400</td><td class="n">53,550</td></tr>
+          <tr class="frag" data-step="2"><td>Total assets: 19,360 + 1,100 + 1,600 + 46,000</td><td class="n">68,060</td></tr>
+          <tr class="strong frag" data-step="3"><td>Debt ratio: 53,550 ÷ 68,060</td><td class="n sum dbl">0.79</td></tr>
+        </tbody>
+      </table>
+      <div class="formula sm frag" data-step="3"><span class="frac"><span>53,550</span><span class="sr-only"> divided by </span><span>68,060</span></span> = 0.79</div>
+    </div>
+    <p class="result frag" data-step="4">About 79% of the April company's assets are financed by creditors, mostly the $50,000 bank note; the owners finance the other 21% (14,510 ÷ 68,060).</p>
+  </section>
+
+  <!-- 52 -->
+  <section class="slide">
+    <h2>Practice — the debt ratio</h2>
+    <p class="sub">Work it out first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 14</span>On December 31, 2026, Jun's Food Truck has total assets of $80,000, total liabilities of $30,000 and stockholders' equity of $50,000. What is its debt ratio, and what does it tell you?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>0.375</b> (37.5%): 30,000 ÷ 80,000. Creditors finance about 38% of the assets, and the owners the other 62% (50,000 ÷ 80,000). That is far less debt than the April company's 0.79.</p>
+        <p class="look">In the textbook: Chapter 2 · Section 9 — Evaluating Performance: The Debt Ratio.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 53 -->
+  <section class="slide">
+    <h2>Review — one month, start to finish</h2>
+    <p class="sub">Mixed review: answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 15</span>Ava's Photo Studio's first month: (1) issued common stock for $10,000 cash; (2) bought a camera for $4,000 cash; (3) photographed a wedding on account, $2,500; (4) paid $1,000 of rent. At month end, what are Cash and total stockholders' equity?</p>
+      <ul class="choices">
+        <li class="correct"><b>A.</b> Cash $5,000; stockholders' equity $11,500</li>
+        <li><b>B.</b> Cash $7,500; stockholders' equity $11,500</li>
+        <li><b>C.</b> Cash $5,000; stockholders' equity $10,000</li>
+        <li><b>D.</b> Cash $6,000; stockholders' equity $12,500</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>A.</b> Cash 10,000 − 4,000 − 1,000 = 5,000 (the wedding is not paid yet). Equity 10,000 stock + 2,500 revenue − 1,000 rent expense = 11,500. Check: assets 5,000 + 4,000 + 2,500 = 11,500 = liabilities 0 + equity 11,500.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 54 -->
+  <section class="slide">
+    <h2>Review — what the trial balance cannot catch</h2>
+    <p class="sub">Mixed review: answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 16</span>Which error would the trial balance <b>not</b> reveal?</p>
+      <ul class="choices">
+        <li><b>A.</b> A $500 debit to Cash posted as a credit</li>
+        <li class="correct"><b>B.</b> A $90 bill debited to Rent Expense instead of Utilities Expense</li>
+        <li><b>C.</b> A $45 debit posted as $54, with its credit posted correctly</li>
+        <li><b>D.</b> An account with a $1,200 balance left off the trial balance</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Debits still equal credits; only the account is wrong. A makes a $1,000 difference (÷ 2 = 500), C a $9 difference (÷ 9 = 1), and D a $1,200 difference (missing account).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 55 -->
+  <section class="slide">
+    <h2>Wrap-up</h2>
+    <p class="sub">Five things to take away from Chapter 2</p>
+    <ol class="steps">
+      <li>An <b>account</b> records the increases and decreases of one item. The chart of accounts lists the names; the <b>ledger</b> holds the T-accounts.</li>
+      <li><b>Debit = left, credit = right.</b> Assets, expenses and dividends increase with debits; liabilities, Common Stock, Retained Earnings and revenues increase with credits.</li>
+      <li>A <b>journal entry</b> shows the date, the debits first, the credits indented, and <b>total debits = total credits</b>.</li>
+      <li><b>Posting</b> moves each amount to its T-account. The balances form the <b>trial balance</b>, which feeds the income statement → statement of retained earnings → balance sheet.</li>
+      <li>A trial balance whose totals agree can still hide errors. When the totals <b>do not</b> agree, divide the difference by 2 or 9 to hunt for the error. <b>Debt ratio</b> = total liabilities ÷ total assets.</li>
+    </ol>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 2 · Chapter Summary and Key Terms</div>
+  </section>
+
+</div>
+<script src="_assets/deck.js"></script>
+</body>
+</html>
