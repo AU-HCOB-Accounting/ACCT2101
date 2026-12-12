@@ -1666,7 +1666,7 @@ window.SIM = {
               explanation:"Cash (asset) increases and Bonds Payable (liability) increases by the full face value (coupon rate = market rate).",
               continuesFrom:null },
             { date:"Interest date", title:"Pay Periodic Bond Interest", category:"Operating",
-              description:"Paid periodic interest of $600,000 ($10,000,000 × 6%).",
+              description:"Paid periodic interest of $600,000 ($10,000,000 × 6%; the bond pays interest annually).",
               journalEntries:[ {account:"Interest Expense",debit:600000,credit:0}, {account:"Cash",debit:0,credit:600000} ],
               explanation:"Interest Expense (expense) reduces SE and Cash (asset) decreases; the bond liability stays at par.",
               continuesFrom:0 },
@@ -2093,7 +2093,9 @@ function fsData(){
     const before = computeState(ex, ST.idx - 1);
     const aT = eqTot(after.bal), bT = eqTot(before.bal);
     const aItems = [], lItems = [], seItems = [];
-    let totRev = 0, totExp = 0, bRev = 0, bExp = 0;
+    // Revenues minus expenses still open in the ledger (zero once closed): shown as one SE segment,
+    // so the balance sheet's SE items add up to SE.
+    let ledNI = 0, bLedNI = 0;
     for (const [n, b] of Object.entries(after.bal)){
         const c = AI(n).category, bv = before.bal[n] || 0, delta = b - bv;
         if (c === 'Asset' && b !== 0) aItems.push({ n, v: b, delta });
@@ -2101,11 +2103,30 @@ function fsData(){
         else if (c === 'Liability' && b !== 0) lItems.push({ n, v: b, delta });
         else if (c === 'Equity') seItems.push({ n, v: b, delta, contrib: true });
         else if (c === 'Contra-Equity' && b !== 0) seItems.push({ n, v: -b, delta: -delta, contra: true });
-        else if (c === 'Revenue'){ totRev += b; bRev += bv; }
+        else if (c === 'Revenue'){ ledNI += b; bLedNI += bv; }
+        else if (c === 'Contra-Revenue' || c === 'Expense'){ ledNI -= b; bLedNI -= bv; }
+    }
+    if (ledNI !== 0 || bLedNI !== 0){
+        // During closing the open amounts are not the period's result, so they get a neutral label.
+        const closing = curList().slice(0, ST.idx + 1).some(t => t.category === 'Closing');
+        const lbl = closing ? 'Revenues − Expenses not yet closed' : (ledNI >= 0 ? 'RE (Net Income)' : 'RE (Net Loss)');
+        seItems.push({ n: lbl, v: ledNI, delta: ledNI - bLedNI, col: ledNI >= 0 ? SEE : '#E57373' });
+    }
+    // The income statement shows the period's revenues and expenses before closing: closing entries move them
+    // to Retained Earnings but do not change the period's result. An opening Income Summary balance is a result
+    // whose revenues and expenses were already closed (the net-loss closing example).
+    const noClose = { openingBalances: ex.openingBalances,
+                      transactions: ex.transactions.map(t => t.category === 'Closing' ? { journalEntries: [] } : t) };
+    const isAfter = computeState(noClose, ST.idx).bal, isBefore = computeState(noClose, ST.idx - 1).bal;
+    let totRev = 0, totExp = 0, bRev = 0, bExp = 0, isSum = 0, bIsSum = 0;
+    for (const [n, b] of Object.entries(isAfter)){
+        const c = AI(n).category, bv = isBefore[n] || 0;
+        if (c === 'Revenue'){ totRev += b; bRev += bv; }
         else if (c === 'Contra-Revenue'){ totRev -= b; bRev -= bv; }
         else if (c === 'Expense'){ totExp += b; bExp += bv; }
+        else if (n === 'Income Summary'){ isSum += b; bIsSum += bv; }
     }
-    const ni = totRev - totExp, bNI = bRev - bExp;
+    const ni = totRev - totExp + isSum, bNI = bRev - bExp + bIsSum;
     return { aT, bT, aItems, lItems, seItems, totRev, totExp, bRev, bExp, ni, bNI,
              totalA: aT.a, totalLE: aT.l + aT.e };
 }
@@ -2147,9 +2168,15 @@ function rFS(){
     </div>`;
 
     const NI_COL = ni >= 0 ? '#1565C0' : '#E65100';
-    const hasIS = totRev > 0 || totExp > 0 || ni !== 0;
+    const hasIS = totRev > 0 || totExp > 0;
     let isH = '';
-    if (hasIS){
+    if (!hasIS && ni !== 0){
+        // Only an Income Summary balance: the revenues and expenses were closed before this example starts.
+        const niAmt = ni >= 0 ? fmt(ni) : '(' + fmt(-ni).replace('−','') + ')';
+        isH = `<div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:.82rem">
+            <div style="font-weight:700;color:${NI_COL}">${ni >= 0 ? 'Net Income' : 'Net Loss'}: ${niAmt}</div>
+            <div style="color:var(--tx2);font-size:.72rem;font-style:italic">Revenues and expenses were already closed to Income Summary.</div></div>`;
+    } else if (hasIS){
         const ISH = 70, maxIS = Math.max(totRev, totExp, Math.abs(ni), 1);
         const niLbl = ni >= 0 ? 'Net Income' : 'Net Loss';
         const niAmt = ni >= 0 ? fmt(ni) : '(' + fmt(-ni).replace('−','') + ')';
@@ -2213,7 +2240,7 @@ function rFSDetail(){
             const it = items[j];
             if (it.v === 0) continue;
             const px = heights[startIdx + j];
-            const col = (catType === 'se') ? (it.contrib ? SEC : SEE) : colors[ci % colors.length];
+            const col = it.col || ((catType === 'se') ? (it.contrib ? SEC : SEE) : colors[ci % colors.length]);
             ci++;
             const changed = it.delta ? ' changed' : '';
             const deltaB = it.delta ? `<span class="sg-delta">${fmtD(it.delta)}</span>` : '';
@@ -2265,6 +2292,13 @@ function rFSDetail(){
             <span style="color:var(--rev)">Revenue</span><span>−</span><span style="color:var(--exp)">Expenses</span><span>=</span><span style="color:${NI_COL_D}">${niLbl}</span></div>`;
         isDetail = `<div style="display:flex;gap:6px;align-items:flex-end;flex:1;min-height:100px">${barRow}</div>${fmlRow}
             <div class="fsd-ni" style="background:${ni>=0?'#E3F2FD':'#FBE9E7'};color:${NI_COL_D}">${niLbl}: ${niAmt}</div>`;
+    } else if (ni !== 0){
+        // Only an Income Summary balance: the revenues and expenses were closed before this example starts.
+        const niLbl = ni >= 0 ? 'Net Income' : 'Net Loss';
+        const niAmt = ni >= 0 ? fmt(ni) : '(' + money(-ni) + ')';
+        isDetail = `<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:200px;gap:8px">
+            <div class="fsd-ni" style="background:${ni>=0?'#E3F2FD':'#FBE9E7'};color:${NI_COL_D}">${niLbl}: ${niAmt}</div>
+            <div style="color:var(--tx2);font-style:italic;font-size:.95rem">Revenues and expenses were already closed to Income Summary.</div></div>`;
     } else {
         isDetail = '<div style="display:flex;align-items:center;justify-content:center;height:200px;color:var(--tx2);font-style:italic;font-size:.95rem">No revenue or expense activity in this example.</div>';
     }

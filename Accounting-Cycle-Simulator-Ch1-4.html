@@ -419,7 +419,7 @@ window.TRANSACTIONS = [
     {
         id: 13,
         phase: "operating",
-        order: 103,
+        order: 104.5,
         companyType: "both",
         category: "Operating",
         date: "Jan 6",
@@ -434,7 +434,7 @@ window.TRANSACTIONS = [
     {
         id: 14,
         phase: "operating",
-        order: 110,
+        order: 113.5,
         companyType: "both",
         category: "Operating",
         date: "Jan 25",
@@ -449,7 +449,7 @@ window.TRANSACTIONS = [
     {
         id: 15,
         phase: "operating",
-        order: 111,
+        order: 114.5,
         companyType: "both",
         category: "Operating",
         date: "Jan 28",
@@ -464,7 +464,7 @@ window.TRANSACTIONS = [
     {
         id: 16,
         phase: "operating",
-        order: 112,
+        order: 116.5,
         companyType: "both",
         category: "Operating",
         date: "Jan 30",
@@ -494,7 +494,7 @@ window.TRANSACTIONS = [
     {
         id: 18,
         phase: "operating",
-        order: 130,
+        order: 125.5,
         companyType: "both",
         category: "Operating",
         date: "Feb 15",
@@ -554,7 +554,7 @@ window.TRANSACTIONS = [
     {
         id: 22,
         phase: "operating",
-        order: 155,
+        order: 151,
         companyType: "both",
         category: "Operating",
         date: "Mar 15",
@@ -674,7 +674,7 @@ window.TRANSACTIONS = [
     {
         id: 30,
         phase: "operating",
-        order: 185,
+        order: 189,
         companyType: "both",
         category: "Operating",
         date: "May 31",
@@ -1367,7 +1367,7 @@ window.TRANSACTIONS = [
     {
         id: 82,
         phase: "operating",
-        order: 129,
+        order: 132,
         companyType: "merchandiser",
         category: "Operating",
         date: "Feb 22",
@@ -2298,6 +2298,11 @@ function fsData(){
     const after=computeState(list,s.idx);
     const before=s.idx>0?computeState(list,s.idx-1):{bal:{}};
     const aT=eqTot(after.bal),bT=eqTot(before.bal);
+    // The income statement shows the period's revenues and expenses before closing:
+    // closing entries move them to Retained Earnings but do not change the period's results.
+    const noClose=list.map(t=>t.category==='Closing'?{journalEntries:[]}:t);
+    const isAfter=computeState(noClose,s.idx).bal;
+    const isBefore=s.idx>0?computeState(noClose,s.idx-1).bal:{};
 
     const aItems=[],lItems=[],seItems=[];
     let totRev=0,totExp=0,bRev=0,bExp=0;
@@ -2308,13 +2313,23 @@ function fsData(){
         else if(c==='Liability'&&b!==0)lItems.push({n,v:b,delta});
         else if(c==='Equity')seItems.push({n,v:b,delta,contrib:true});
         else if(c==='Contra-Equity'&&b!==0)seItems.push({n,v:-b,delta:-delta,contra:true});
-        else if(c==='Revenue'){totRev+=b;bRev+=bv;}
+    }
+    // Revenues minus expenses still open in the ledger (zero once closed): the balance sheet's RE (Net Income) segment.
+    let ledNI=0,bLedNI=0;
+    for(const[n,b]of Object.entries(after.bal)){
+        const c=AI(n).category,bv=before.bal[n]||0;
+        if(c==='Revenue'){ledNI+=b;bLedNI+=bv;}
+        else if(c==='Contra-Revenue'||c==='Expense'){ledNI-=b;bLedNI-=bv;}
+    }
+    for(const[n,b]of Object.entries(isAfter)){
+        const c=AI(n).category,bv=isBefore[n]||0;
+        if(c==='Revenue'){totRev+=b;bRev+=bv;}
         else if(c==='Contra-Revenue'){totRev-=b;bRev-=bv;}
         else if(c==='Expense'){totExp+=b;bExp+=bv;}
     }
     const ni=totRev-totExp,bNI=bRev-bExp;
     const seTot=aT.e,totalA=aT.a,totalLE=aT.l+aT.e;
-    return{aT,bT,aItems,lItems,seItems,totRev,totExp,bRev,bExp,ni,bNI,seTot,totalA,totalLE};
+    return{aT,bT,aItems,lItems,seItems,totRev,totExp,bRev,bExp,ni,bNI,ledNI,bLedNI,seTot,totalA,totalLE};
 }
 
 // ============================================================
@@ -2451,7 +2466,7 @@ const SEC='#2E7D32',SEE='#66BB6A';
 function rFSDetail(){
     const d=fsData();
     if(!d)return;
-    const{aT,bT,aItems,lItems,seItems,totRev,totExp,bRev,bExp,ni,bNI,seTot,totalA,totalLE}=d;
+    const{aT,bT,aItems,lItems,seItems,totRev,totExp,bRev,bExp,ni,bNI,ledNI,bLedNI,seTot,totalA,totalLE}=d;
     const dRev=totRev-bRev,dExp=totExp-bExp,dNI=ni-bNI;
 
     // --- Sort assets in typical B/S order (Cash first → bottom in column-reverse) ---
@@ -2515,9 +2530,11 @@ function rFSDetail(){
 
     let seSegList=[];
     // 1. RE(NI/NL) — bottom
-    if(ni!==0){
-        const niLabel=ni>=0?'Net Income':'Net Loss';
-        seSegList.push({n:'RE ('+niLabel+')',v:ni,delta:ni-bNI,col:ni>=0?SEE:'#E57373',prefix:'SE: '});
+    if(ledNI!==0){
+        // Once closing has started, the amounts still open are not the period's result (as in the Equation Simulator).
+        const closing=oList().slice(0,cs().idx+1).some(t=>t.category==='Closing');
+        const niLabel=closing?'Revenues − Expenses not yet closed':'RE ('+(ledNI>=0?'Net Income':'Net Loss')+')';
+        seSegList.push({n:niLabel,v:ledNI,delta:ledNI-bLedNI,col:ledNI>=0?SEE:'#E57373',prefix:'SE: '});
     }
     // 2. RE(Income Summary)
     if(isItem&&isItem.v!==0){
