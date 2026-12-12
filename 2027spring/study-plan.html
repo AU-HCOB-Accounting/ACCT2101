@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Plan – Spring 2027 – ACCT 2101</title>
+  <link rel="stylesheet" href="../shared.css">
+  <style>
+  :root{--sem-accent:#2b579a;}
+  .semnav{position:sticky;top:0;z-index:50;background:#1a2332;color:#c8d6e5;
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:0.82rem;
+    display:flex;flex-wrap:wrap;align-items:center;gap:0.15rem;
+    padding:0.5rem 1rem;box-shadow:0 2px 8px rgba(0,0,0,.18);}
+  .semnav .semnav-term{font-weight:700;color:#fff;letter-spacing:.5px;margin-right:.6rem;
+    padding-right:.7rem;border-right:1px solid rgba(255,255,255,.15);}
+  .semnav a{color:#b9c7d8;text-decoration:none;padding:0.3rem 0.6rem;border-radius:5px;transition:all .15s;}
+  .semnav a:hover{background:rgba(255,255,255,.08);color:#fff;}
+  .semnav a.home{color:#7fb2ff;}
+  .semnav .spacer{flex:1;}
+
+  .tbd{background:#fff3cd;border-bottom:2px dashed #d4a84b;border-radius:3px;
+    padding:0 .25rem;white-space:nowrap;}
+  .tbd-tag{display:inline-block;font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:.6rem;font-weight:700;letter-spacing:.6px;text-transform:uppercase;
+    color:#8a6d1a;background:#fbe6a2;border-radius:3px;padding:.02rem .3rem;margin-left:.3rem;
+    vertical-align:middle;}
+  .proposed-banner{background:#fff3cd;border:1px solid #e6cf7a;border-left:4px solid #d4a84b;
+    border-radius:var(--radius);padding:.8rem 1.2rem;margin:0 0 1.5rem;font-size:.9rem;color:#6b5417;
+    font-family:'Helvetica Neue',Arial,sans-serif;}
+  .proposed-banner strong{color:#5a4610;}
+
+  /* term-at-a-glance */
+  .glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:0 0 1.8rem;}
+  .glance .g-card{background:var(--bg-light);border:1px solid var(--border-section);
+    border-radius:var(--radius);padding:.9rem 1rem;}
+  .glance .g-label{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.68rem;font-weight:700;
+    letter-spacing:1px;text-transform:uppercase;color:var(--primary-light);margin-bottom:.35rem;}
+  .glance .g-val{font-size:.98rem;font-weight:600;color:var(--text-primary);line-height:1.4;}
+
+  /* hub cards */
+  .hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem;margin:1.2rem 0 2rem;}
+  .hub-card{display:block;text-decoration:none;background:var(--bg-white);border:1px solid var(--border-light);
+    border-left:4px solid var(--primary-light);border-radius:var(--radius);padding:1.1rem 1.2rem;
+    box-shadow:var(--shadow-sm);transition:transform .12s,box-shadow .12s;}
+  .hub-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);}
+  .hub-card .hc-ic{font-size:1.5rem;}
+  .hub-card .hc-t{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--primary);
+    font-size:1.02rem;margin:.35rem 0 .25rem;}
+  .hub-card .hc-d{font-size:.84rem;color:var(--text-secondary);line-height:1.5;}
+  .hub-card.gold{border-left-color:var(--accent-gold);}
+  .hub-card.green{border-left-color:#4caf50;}
+  .hub-section-h{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.82rem;font-weight:700;
+    letter-spacing:1.5px;text-transform:uppercase;color:var(--primary-light);margin:1.6rem 0 .2rem;}
+
+  /* schedule table */
+  .sched-table td.exam-row{background:var(--primary)!important;color:#fff;font-weight:700;
+    font-family:'Helvetica Neue',Arial,sans-serif;}
+  .sched-table td.exam-row .tbd{background:rgba(255,255,255,.16);border-bottom-color:#ffd966;color:#fff;}
+  .sched-table td.exam-row .tbd-tag{background:rgba(0,0,0,.2);color:#ffe9a8;}
+  .sched-date{white-space:normal;font-weight:600;}
+  .sched-note{background:var(--bg-key);border-left:4px solid var(--accent-gold);border-radius:var(--radius);
+    padding:1rem 1.4rem;margin:1.5rem 0;font-size:.9rem;}
+  .sched-note h3{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1rem;color:var(--primary);margin:.4rem 0;}
+
+  /* in-person meeting box */
+  .ip-box{background:#fdf2f2;border:1px solid #e6b8b8;border-left:5px solid var(--accent);
+    border-radius:var(--radius);padding:1.2rem 1.5rem;margin:1.5rem 0;}
+  .ip-title{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--accent);
+    font-size:1.05rem;margin-bottom:.6rem;}
+  .ip-box p{font-size:.9rem;margin-bottom:.7rem;text-align:left;}
+  .ip-table{width:auto;min-width:60%;margin:.6rem 0;box-shadow:none;font-size:.92rem;}
+  .ip-table td{padding:.45rem .9rem;border-bottom:1px solid #edd;}
+  .ip-table td.ip-date{font-weight:700;color:var(--accent);white-space:normal;}
+  .ip-note{font-size:.84rem;color:var(--text-secondary);margin:0;}
+
+  /* session table */
+  .sched-h2{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.3rem;color:var(--primary);
+    margin:2.5rem 0 .6rem;padding-bottom:.35rem;border-bottom:2px solid var(--border-light);}
+  .sess-table{font-size:.88rem;}
+  .sess-table td{padding:.5rem .8rem;border-bottom:1px solid var(--border-light);vertical-align:top;}
+  .sess-table td.sess-date{white-space:normal;font-weight:600;}
+  .sess-table tr.exam-session td{background:#fdecea;font-weight:700;}
+  .sess-table tr.ip-session td{background:#fff6e5;}
+  .sess-table tr.nc-row td{background:#f2f2f2;color:var(--text-light);font-style:italic;}
+  .mode-pill{display:inline-block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.68rem;
+    font-weight:700;letter-spacing:.5px;padding:.15rem .5rem;border-radius:20px;white-space:nowrap;}
+  .w-note{display:inline-block;margin-left:.5rem;font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:.72rem;font-weight:700;color:#8a1c14;background:#fdecea;border:1px solid #f0b6b0;
+    border-radius:4px;padding:.05rem .4rem;}
+  .mode-pill.m-online{background:#e8f0fb;color:#2b579a;}
+  .mode-pill.m-inperson{background:#ffe0b2;color:#8a5000;}
+  .mode-pill.m-exam{background:var(--accent);color:#fff;}
+
+  /* syllabus */
+  .syl h2{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.15rem;color:#fff;background:var(--primary);
+    border-radius:6px;padding:.5rem .9rem;margin:2rem 0 1rem;border-bottom:3px solid var(--accent-gold);}
+  .syl h3{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.02rem;color:var(--primary-light);margin:1.4rem 0 .5rem;}
+  .syl p,.syl li{text-align:left;}
+  .syl ul{padding-left:1.3rem;margin:.5rem 0 1rem;}
+  .syl .grade-table td:last-child{text-align:right;font-weight:700;white-space:nowrap;}
+  .info-line{margin:.2rem 0;}
+
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  .semnav a:focus-visible{outline:2px solid #ffd966;outline-offset:1px;}
+
+  /* hero */
+  .sp-hero{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);color:#fff;
+    border-radius:14px;padding:1.9rem 2rem 1.6rem;margin:0 0 1.4rem;box-shadow:var(--shadow-md);
+    font-family:'Helvetica Neue',Arial,sans-serif;}
+  .sp-hero-label{font-size:.74rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;opacity:.9;}
+  .sp-hero-title{font-size:2.3rem;line-height:1.15;margin:.3rem 0 .25rem;color:#fff;border:none;padding:0;}
+  .sp-hero-sub{margin:0 0 1.15rem;font-size:1rem;opacity:.95;text-align:left;}
+  .sp-actions{display:flex;flex-wrap:wrap;gap:.6rem;}
+  .sp-btn{display:inline-block;background:#fff;color:var(--primary);font-family:'Helvetica Neue',Arial,sans-serif;
+    font-weight:700;font-size:.92rem;text-decoration:none;border-radius:999px;padding:.55rem 1.15rem;
+    box-shadow:0 1px 2px rgba(0,0,0,.15);}
+  .sp-btn:hover{background:#ffe9a8;}
+  .sp-btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5);box-shadow:none;}
+  .sp-btn.ghost:hover{background:rgba(255,255,255,.24);}
+  .sp-btn.solid{background:var(--primary);color:#fff;font-size:1rem;padding:.7rem 1.4rem;}
+  .sp-btn.solid:hover{background:var(--primary-light);}
+  .sp-btn:focus-visible{outline:3px solid #ffd966;outline-offset:2px;}
+  .sp-btn.solid:focus-visible,.sp-tile:focus-visible,.sp-jump a:focus-visible,.tw a:focus-visible,
+  .sp-links a:focus-visible{outline:3px solid var(--primary);outline-offset:2px;}
+
+  /* This Week */
+  .tw{background:var(--bg-white);border:1px solid var(--border-light);border-top:5px solid var(--primary-light);
+    border-radius:12px;padding:1.2rem 1.5rem 1rem;margin:0 0 1.6rem;box-shadow:var(--shadow-md);}
+  .tw.tw-before{border-top-color:var(--accent-gold);}
+  .tw.tw-break{border-top-color:#6a4fb3;}
+  .tw.tw-final{border-top-color:var(--accent);}
+  .tw.tw-after{border-top-color:var(--text-secondary);}
+  .tw-kicker{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.72rem;font-weight:700;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--primary-light);}
+  .tw h2{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.45rem;color:var(--primary);margin:.15rem 0 .7rem;
+    border:none;padding:0;}
+  .tw-range{font-size:.95rem;font-weight:600;color:var(--text-secondary);margin-left:.35rem;white-space:nowrap;}
+  .tw-sub{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.85rem;font-weight:700;color:var(--text-secondary);
+    margin:.9rem 0 .2rem;}
+  .tw-lead,.tw-none{font-size:.95rem;margin:0 0 .6rem;text-align:left;}
+  .tw-exams{margin:.3rem 0 .4rem;padding-left:1.2rem;font-size:.92rem;}
+  .tw-foot{border-top:1px solid var(--border-light);margin-top:.7rem;padding-top:.7rem;font-size:.9rem;
+    color:var(--text-secondary);display:flex;flex-direction:column;gap:.3rem;}
+  .tw-foot a{font-weight:700;color:var(--primary-light);}
+
+  /* dated items: shared by the hub's This Week and the Study Plan */
+  .sp-items{list-style:none;margin:0;padding:0;}
+  .sp-item{display:grid;grid-template-columns:7.4rem 1fr;gap:.15rem 1rem;padding:.6rem .3rem;
+    border-bottom:1px solid var(--border-light);}
+  .sp-item:last-child{border-bottom:none;}
+  .sp-date{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--primary);font-size:.9rem;}
+  .sp-what{font-size:.95rem;}
+  .sp-meta{font-size:.83rem;color:var(--text-secondary);margin-top:.15rem;}
+  .sp-links{margin-top:.25rem;display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.85rem;}
+  .sp-links a{color:var(--primary-light);font-weight:600;}
+  .sp-item.sp-past .sp-date,.sp-item.sp-past .sp-what{color:var(--text-secondary);}
+  .sp-item.sp-today{background:#fff8e1;border-radius:8px;}
+  .sp-today-badge,.sp-now-badge{display:inline-block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.66rem;
+    font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:999px;padding:.1rem .5rem;
+    vertical-align:middle;}
+  .sp-today-badge{background:#7a5600;color:#fff;}
+  .sp-now-badge{background:var(--primary-light);color:#fff;}
+  .mode-pill.m-due{background:#fdf0c4;color:#6b4c00;}
+  .mode-pill.m-off{background:#e9e4f5;color:#4a3590;}
+  .mode-pill.m-info{background:#eceff1;color:#37474f;}
+
+  /* key dates */
+  .sp-dates{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.6rem;}
+  .sp-dates li{background:var(--bg-light);border-radius:10px;padding:.6rem .8rem;}
+  .sp-dates .l{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.68rem;font-weight:700;
+    letter-spacing:1px;text-transform:uppercase;color:var(--primary-light);margin-bottom:.15rem;}
+  .sp-dates .v{display:block;font-weight:700;font-size:.92rem;color:var(--text-primary);}
+
+  .sp-note p{text-align:left;}
+
+  /* link tiles */
+  .sp-sec-h{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--text-secondary);margin:1.8rem 0 .6rem;border:none;padding:0;}
+  .sp-sec-note{font-size:.9rem;color:var(--text-secondary);margin:-.2rem 0 .7rem;text-align:left;}
+  .sp-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:.8rem;}
+  .sp-tile{display:flex;gap:.8rem;align-items:flex-start;text-decoration:none;color:inherit;background:var(--bg-white);
+    border:1px solid var(--border-light);border-radius:12px;padding:.9rem 1rem;box-shadow:var(--shadow-sm);
+    transition:transform .12s,box-shadow .12s;}
+  .sp-tile:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);}
+  .sp-tile .ic{font-size:1.4rem;line-height:1.2;}
+  .sp-tile .t{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--primary);font-size:.98rem;}
+  .sp-tile .d{display:block;font-size:.83rem;color:var(--text-secondary);line-height:1.45;margin-top:.15rem;}
+  .sp-tile.due{border-color:#e6cf7a;background:#fffbea;}
+  .sp-tile.ext .t::after{content:" \2197";font-weight:400;}
+
+  /* Study Plan */
+  .sp-official{background:var(--bg-key);border-left:4px solid var(--accent-gold);border-radius:var(--radius);
+    padding:.9rem 1.2rem;font-size:.93rem;margin:0 0 1rem;text-align:left;}
+  .sp-rules{font-size:.9rem;color:var(--text-secondary);margin:0 0 1rem;text-align:left;}
+  .sp-jump{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 1.5rem;}
+  .sp-jump a{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.78rem;font-weight:600;text-decoration:none;
+    color:var(--primary);background:var(--bg-light);border:1px solid var(--border-section);border-radius:999px;
+    padding:.25rem .65rem;}
+  .sp-week{background:var(--bg-white);border:1px solid var(--border-light);border-radius:12px;
+    padding:.9rem 1.3rem .5rem;margin:0 0 1rem;scroll-margin-top:4rem;}
+  .sp-week h2{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.12rem;color:var(--primary);margin:0 0 .3rem;
+    border:none;padding:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem;}
+  .sp-range{font-size:.85rem;color:var(--text-secondary);font-weight:600;}
+  .sp-week.sp-break{background:#f6f4fb;}
+  .sp-week.sp-final{border-color:#f0b6b0;}
+  .sp-week.sp-now{border:2px solid var(--primary-light);box-shadow:var(--shadow-md);}
+
+  /* pointer pages */
+  .ss-pointer{background:var(--bg-white);border:1px solid var(--border-light);border-radius:12px;
+    padding:1.4rem 1.6rem;box-shadow:var(--shadow-sm);}
+  .ss-pointer p{text-align:left;}
+  .ss-lead{font-size:1.05rem;}
+  .ss-note{font-size:.85rem;color:var(--text-secondary);}
+
+  @media(max-width:600px){
+    .sp-hero{padding:1.4rem 1.2rem 1.2rem;}
+    .sp-hero-title{font-size:1.9rem;}
+    .sp-item{grid-template-columns:1fr;}
+    .tw,.sp-week,.ss-pointer{padding-left:1rem;padding-right:1rem;}
+  }
+  @media(prefers-reduced-motion:reduce){.sp-tile{transition:none;}.sp-tile:hover{transform:none;}}
+</style>
+</head>
+<body>
+<nav class="semnav" aria-label="Course pages"><span class="semnav-term">Spring 2027</span><a href="index.html" class="home">Hub</a><a href="https://augusta.simplesyllabus.com/en-US/doc/1baujc7mz" class="" target="_blank" rel="noopener">Syllabus &amp; Schedule<span aria-hidden="true"> ↗</span><span class="sr-only"> (Simple Syllabus, opens in a new tab)</span></a><a href="study-plan.html" class="active" style="color:#fff;font-weight:700;" aria-current="page">Study Plan</a><a href="instructional-method.html" class="">Instructional Method</a><span class="spacer"></span><a href="../intro.html" class="home">📖 Textbook</a></nav>
+<div class="chapter-container" id="top">
+  <header class="chapter-header">
+    <div class="chapter-label">Study Plan</div>
+    <h1 class="chapter-title">Spring 2027 Study Plan</h1>
+    <p class="chapter-subtitle">ACCT2101CO1 (CRN 24076) · week by week, with links into the textbook</p>
+  </header>
+  
+  
+  <p class="sp-official"><strong>The official course schedule is on Simple Syllabus.</strong>
+  Open the <strong>Syllabus</strong> tab at the top of the D2L course page — it opens the official syllabus and course schedule on Simple Syllabus. This page is a study plan built from it: each week's sessions, what is due,
+  and the textbook chapter to read. If a date here ever differs from
+  <a href="https://augusta.simplesyllabus.com/en-US/doc/1baujc7mz" target="_blank" rel="noopener">Simple Syllabus</a><span class="sr-only"> (opens in a new tab)</span>, Simple Syllabus is correct.</p>
+  <p class="sp-rules">Items marked <span class="mode-pill m-due">DUE 11:59 PM</span> are due at 11:59 PM on that
+  date. <strong>No late submissions are accepted</strong> — for any assignment or quiz. Anything submitted after 11:59 PM on its due date receives a <strong>zero</strong>; there is no partial credit for late work.</p>
+  <nav class="sp-jump" aria-label="Jump to a week"><a href="#w-2027-01-11">Week 1</a><a href="#w-2027-01-18">Week 2</a><a href="#w-2027-01-25">Week 3</a><a href="#w-2027-02-01">Week 4</a><a href="#w-2027-02-08">Week 5</a><a href="#w-2027-02-15">Week 6</a><a href="#w-2027-02-22">Week 7</a><a href="#w-2027-03-01">Week 8</a><a href="#w-2027-03-08">Week 9</a><a href="#w-2027-03-15">Week 10</a><a href="#w-2027-03-22">Week 11</a><a href="#w-2027-03-29">Week 12</a><a href="#w-2027-04-05">Spring Break</a><a href="#w-2027-04-12">Week 13</a><a href="#w-2027-04-19">Week 14</a><a href="#w-2027-04-26">Week 15</a><a href="#w-2027-05-03">Final Exam Week</a></nav>
+  <section class="sp-week sp-term" id="w-2027-01-11" data-start="2027-01-11" data-end="2027-01-17" aria-labelledby="h-2027-01-11"><h2 id="h-2027-01-11">Week 1 <span class="sp-range">Jan 11 – Jan 17</span></h2><ul class="sp-items"><li class="sp-item k-session m-inperson" data-d="2027-01-13"><div class="sp-date">Wed, Jan 13</div><div class="sp-body"><span class="mode-pill m-inperson">IN PERSON</span> <span class="sp-what">Course Orientation &amp; Syllabus; Ch. 1 — Accounting and the Business Environment</span><div class="sp-meta">4:00 – 5:15 p.m. · Allgood Hall, Room N234, Summerville Campus — in person</div><div class="sp-links"><a href="../ch01.html">Textbook Ch. 1</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-01-18" data-start="2027-01-18" data-end="2027-01-24" aria-labelledby="h-2027-01-18"><h2 id="h-2027-01-18">Week 2 <span class="sp-range">Jan 18 – Jan 24</span></h2><ul class="sp-items"><li class="sp-item k-break" data-d="2027-01-18"><div class="sp-date">Mon, Jan 18</div><div class="sp-body"><span class="mode-pill m-off">NO CLASSES</span> <span class="sp-what">Martin Luther King Jr. Day (no classes)</span></div></li><li class="sp-item k-due k-attest" data-d="2027-01-19"><div class="sp-date">Tue, Jan 19</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Course Start Attestation on D2L (Assessments → Exams/Quizzes)</span><div class="sp-meta">20 bonus points · required: if it is not submitted by 11:59 PM you are counted as never having attended and are dropped from the course</div></div></li><li class="sp-item k-session m-online" data-d="2027-01-20"><div class="sp-date">Wed, Jan 20</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 1 — Accounting and the Business Environment</span><div class="sp-links"><a href="../ch01.html">Textbook Ch. 1</a></div></div></li><li class="sp-item k-due" data-d="2027-01-24"><div class="sp-date">Sun, Jan 24</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch. 1 Graded Assignment &amp; Quiz #1</span><div class="sp-meta">Assignment in MyAccountingLab · quiz on D2L</div><div class="sp-links"><a href="../ch01.html">Textbook Ch. 1</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-01-25" data-start="2027-01-25" data-end="2027-01-31" aria-labelledby="h-2027-01-25"><h2 id="h-2027-01-25">Week 3 <span class="sp-range">Jan 25 – Jan 31</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-01-25"><div class="sp-date">Mon, Jan 25</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 1 — Accounting and the Business Environment</span><div class="sp-links"><a href="../ch01.html">Textbook Ch. 1</a></div></div></li><li class="sp-item k-session m-online" data-d="2027-01-27"><div class="sp-date">Wed, Jan 27</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 2 — Recording Business Transactions</span><div class="sp-links"><a href="../ch02.html">Textbook Ch. 2</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-02-01" data-start="2027-02-01" data-end="2027-02-07" aria-labelledby="h-2027-02-01"><h2 id="h-2027-02-01">Week 4 <span class="sp-range">Feb 1 – Feb 7</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-02-01"><div class="sp-date">Mon, Feb 1</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 2 — Recording Business Transactions</span><div class="sp-links"><a href="../ch02.html">Textbook Ch. 2</a></div></div></li><li class="sp-item k-session m-online" data-d="2027-02-03"><div class="sp-date">Wed, Feb 3</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 2 — Recording Business Transactions</span><div class="sp-links"><a href="../ch02.html">Textbook Ch. 2</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-02-08" data-start="2027-02-08" data-end="2027-02-14" aria-labelledby="h-2027-02-08"><h2 id="h-2027-02-08">Week 5 <span class="sp-range">Feb 8 – Feb 14</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-02-08"><div class="sp-date">Mon, Feb 8</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 1 &amp; 2 Review (Ch1-2 Practice and Ch1-2 Test)</span><div class="sp-links"><a href="../ch01.html">Textbook Ch. 1</a><a href="../ch02.html">Textbook Ch. 2</a><a href="exam1-review.html">1st Exam Review</a></div></div></li><li class="sp-item k-due" data-d="2027-02-09"><div class="sp-date">Tue, Feb 9</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch1-2 Practice and Ch1-2 Test — submit each code in its own D2L folder</span><div class="sp-meta">100 + 100 points · one submission each · no late submissions</div><div class="sp-links"><a href="../ch1-2-practice.html">Ch 1–2 Practice</a><a href="../ch1-2-test.html">Ch 1–2 Test</a></div></div></li><li class="sp-item k-due" data-d="2027-02-09"><div class="sp-date">Tue, Feb 9</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch. 2 Graded Assignment &amp; Quiz #2</span><div class="sp-meta">Assignment in MyAccountingLab · quiz on D2L</div><div class="sp-links"><a href="../ch02.html">Textbook Ch. 2</a></div></div></li><li class="sp-item k-session m-exam" data-d="2027-02-10"><div class="sp-date">Wed, Feb 10</div><div class="sp-body"><span class="mode-pill m-exam">IN PERSON — EXAM</span> <span class="sp-what">1st Exam: Ch. 1 &amp; 2</span><div class="sp-meta">4:00 – 5:15 p.m. · Allgood Hall, Room N234, Summerville Campus — in person</div><div class="sp-links"><a href="exam1-review.html">1st Exam Review</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-02-15" data-start="2027-02-15" data-end="2027-02-21" aria-labelledby="h-2027-02-15"><h2 id="h-2027-02-15">Week 6 <span class="sp-range">Feb 15 – Feb 21</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-02-15"><div class="sp-date">Mon, Feb 15</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 3 — The Adjusting Process</span><div class="sp-links"><a href="../ch03.html">Textbook Ch. 3</a></div></div></li><li class="sp-item k-session m-online" data-d="2027-02-17"><div class="sp-date">Wed, Feb 17</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 3 — The Adjusting Process</span><div class="sp-links"><a href="../ch03.html">Textbook Ch. 3</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-02-22" data-start="2027-02-22" data-end="2027-02-28" aria-labelledby="h-2027-02-22"><h2 id="h-2027-02-22">Week 7 <span class="sp-range">Feb 22 – Feb 28</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-02-22"><div class="sp-date">Mon, Feb 22</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 3 — The Adjusting Process</span><div class="sp-links"><a href="../ch03.html">Textbook Ch. 3</a></div></div></li><li class="sp-item k-session m-online" data-d="2027-02-24"><div class="sp-date">Wed, Feb 24</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 4 — Completing the Accounting Cycle</span><div class="sp-links"><a href="../ch04.html">Textbook Ch. 4</a></div></div></li><li class="sp-item k-due" data-d="2027-02-28"><div class="sp-date">Sun, Feb 28</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch. 3 Graded Assignment &amp; Quiz #3</span><div class="sp-meta">Assignment in MyAccountingLab · quiz on D2L</div><div class="sp-links"><a href="../ch03.html">Textbook Ch. 3</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-03-01" data-start="2027-03-01" data-end="2027-03-07" aria-labelledby="h-2027-03-01"><h2 id="h-2027-03-01">Week 8 <span class="sp-range">Mar 1 – Mar 7</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-03-01"><div class="sp-date">Mon, Mar 1</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 4 — Completing the Accounting Cycle</span><div class="sp-links"><a href="../ch04.html">Textbook Ch. 4</a></div></div></li><li class="sp-item k-session m-online" data-d="2027-03-03"><div class="sp-date">Wed, Mar 3</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 4 — Completing the Accounting Cycle</span><div class="sp-links"><a href="../ch04.html">Textbook Ch. 4</a></div></div></li><li class="sp-item k-due" data-d="2027-03-07"><div class="sp-date">Sun, Mar 7</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch. 4 Graded Assignment &amp; Quiz #4</span><div class="sp-meta">Assignment in MyAccountingLab · quiz on D2L</div><div class="sp-links"><a href="../ch04.html">Textbook Ch. 4</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-03-08" data-start="2027-03-08" data-end="2027-03-14" aria-labelledby="h-2027-03-08"><h2 id="h-2027-03-08">Week 9 <span class="sp-range">Mar 8 – Mar 14</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-03-08"><div class="sp-date">Mon, Mar 8</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 3 &amp; 4 Review</span><div class="sp-links"><a href="../ch03.html">Textbook Ch. 3</a><a href="../ch04.html">Textbook Ch. 4</a><a href="exam2-review.html">2nd Exam Review</a></div></div></li><li class="sp-item k-session m-exam" data-d="2027-03-10"><div class="sp-date">Wed, Mar 10</div><div class="sp-body"><span class="mode-pill m-exam">EXAM — IN PERSON OR ONLINE</span> <span class="sp-what">2nd Exam: Ch. 3 &amp; 4</span><div class="sp-meta">4:00 – 5:15 p.m. · Allgood Hall, Room N234, Summerville Campus — in person, or online if announced on D2L</div><div class="sp-links"><a href="exam2-review.html">2nd Exam Review</a></div></div></li><li class="sp-item k-break" data-d="2027-03-11"><div class="sp-date">Thu, Mar 11</div><div class="sp-body"><span class="mode-pill m-off">NO CLASSES</span> <span class="sp-what">Spring Pause (no classes — does not affect M/W)</span><div class="sp-meta">Thursday–Friday, March 11–12</div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-03-15" data-start="2027-03-15" data-end="2027-03-21" aria-labelledby="h-2027-03-15"><h2 id="h-2027-03-15">Week 10 <span class="sp-range">Mar 15 – Mar 21</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-03-15"><div class="sp-date">Mon, Mar 15</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 5 — Merchandising Operations</span><div class="sp-links"><a href="../ch05.html">Textbook Ch. 5</a></div></div></li><li class="sp-item k-session m-online" data-d="2027-03-17"><div class="sp-date">Wed, Mar 17</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 5 — Merchandising Operations</span><div class="sp-links"><a href="../ch05.html">Textbook Ch. 5</a></div></div></li><li class="sp-item k-due" data-d="2027-03-21"><div class="sp-date">Sun, Mar 21</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch. 5 Graded Assignment &amp; Quiz #5</span><div class="sp-meta">Assignment in MyAccountingLab · quiz on D2L</div><div class="sp-links"><a href="../ch05.html">Textbook Ch. 5</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-03-22" data-start="2027-03-22" data-end="2027-03-28" aria-labelledby="h-2027-03-22"><h2 id="h-2027-03-22">Week 11 <span class="sp-range">Mar 22 – Mar 28</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-03-22"><div class="sp-date">Mon, Mar 22</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 6 — Merchandise Inventory</span><div class="sp-links"><a href="../ch06.html">Textbook Ch. 6</a></div></div></li><li class="sp-item k-session m-online" data-d="2027-03-24"><div class="sp-date">Wed, Mar 24</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 6 — Merchandise Inventory</span><div class="sp-links"><a href="../ch06.html">Textbook Ch. 6</a></div></div></li><li class="sp-item k-info" data-d="2027-03-24"><div class="sp-date">Wed, Mar 24</div><div class="sp-body"><span class="mode-pill m-info">DEADLINE</span> <span class="sp-what">Last day to withdraw with a “W”</span></div></li><li class="sp-item k-due" data-d="2027-03-28"><div class="sp-date">Sun, Mar 28</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch. 6 Graded Assignment &amp; Quiz #6</span><div class="sp-meta">Assignment in MyAccountingLab · quiz on D2L</div><div class="sp-links"><a href="../ch06.html">Textbook Ch. 6</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-03-29" data-start="2027-03-29" data-end="2027-04-04" aria-labelledby="h-2027-03-29"><h2 id="h-2027-03-29">Week 12 <span class="sp-range">Mar 29 – Apr 4</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-03-29"><div class="sp-date">Mon, Mar 29</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 7 — Internal Control and Cash</span><div class="sp-links"><a href="../ch07.html">Textbook Ch. 7</a></div></div></li><li class="sp-item k-session m-online" data-d="2027-03-31"><div class="sp-date">Wed, Mar 31</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 8 — Receivables</span><div class="sp-links"><a href="../ch08.html">Textbook Ch. 8</a></div></div></li><li class="sp-item k-due" data-d="2027-04-04"><div class="sp-date">Sun, Apr 4</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch. 7 Graded Assignment &amp; Quiz #7</span><div class="sp-meta">Assignment in MyAccountingLab · quiz on D2L</div><div class="sp-links"><a href="../ch07.html">Textbook Ch. 7</a></div></div></li></ul></section><section class="sp-week sp-break" id="w-2027-04-05" data-start="2027-04-05" data-end="2027-04-11" aria-labelledby="h-2027-04-05"><h2 id="h-2027-04-05">Spring Break <span class="sp-range">Apr 5 – Apr 11</span></h2><ul class="sp-items"><li class="sp-item k-break" data-d="2027-04-05"><div class="sp-date">Mon, Apr 5</div><div class="sp-body"><span class="mode-pill m-off">NO CLASSES</span> <span class="sp-what">Spring Break (no classes)</span><div class="sp-meta">Monday–Friday, April 5–9</div></div></li><li class="sp-item k-due" data-d="2027-04-11"><div class="sp-date">Sun, Apr 11</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch. 8 Graded Assignment &amp; Quiz #8</span><div class="sp-meta">Assignment in MyAccountingLab · quiz on D2L</div><div class="sp-links"><a href="../ch08.html">Textbook Ch. 8</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-04-12" data-start="2027-04-12" data-end="2027-04-18" aria-labelledby="h-2027-04-12"><h2 id="h-2027-04-12">Week 13 <span class="sp-range">Apr 12 – Apr 18</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-04-12"><div class="sp-date">Mon, Apr 12</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 8 — Receivables; Ch. 5–8 Review</span><div class="sp-links"><a href="../ch08.html">Textbook Ch. 8</a><a href="../ch05.html">Textbook Ch. 5</a><a href="../ch06.html">Textbook Ch. 6</a><a href="../ch07.html">Textbook Ch. 7</a><a href="exam3-review.html">3rd Exam Review</a></div></div></li><li class="sp-item k-session m-exam" data-d="2027-04-14"><div class="sp-date">Wed, Apr 14</div><div class="sp-body"><span class="mode-pill m-exam">EXAM — IN PERSON OR ONLINE</span> <span class="sp-what">3rd Exam: Ch. 5, 6, 7 &amp; 8</span><div class="sp-meta">4:00 – 5:15 p.m. · Allgood Hall, Room N234, Summerville Campus — in person, or online if announced on D2L</div><div class="sp-links"><a href="exam3-review.html">3rd Exam Review</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-04-19" data-start="2027-04-19" data-end="2027-04-25" aria-labelledby="h-2027-04-19"><h2 id="h-2027-04-19">Week 14 <span class="sp-range">Apr 19 – Apr 25</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-04-19"><div class="sp-date">Mon, Apr 19</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 9 — Plant Assets, Natural Resources, and Intangibles</span><div class="sp-links"><a href="../ch09.html">Textbook Ch. 9</a></div></div></li><li class="sp-item k-session m-online" data-d="2027-04-21"><div class="sp-date">Wed, Apr 21</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 11 — Current Liabilities</span><div class="sp-links"><a href="../ch11.html">Textbook Ch. 11</a></div></div></li><li class="sp-item k-due" data-d="2027-04-25"><div class="sp-date">Sun, Apr 25</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch. 9 Graded Assignment &amp; Quiz #9</span><div class="sp-meta">Assignment in MyAccountingLab · quiz on D2L</div><div class="sp-links"><a href="../ch09.html">Textbook Ch. 9</a></div></div></li></ul></section><section class="sp-week sp-term" id="w-2027-04-26" data-start="2027-04-26" data-end="2027-05-02" aria-labelledby="h-2027-04-26"><h2 id="h-2027-04-26">Week 15 <span class="sp-range">Apr 26 – May 2</span></h2><ul class="sp-items"><li class="sp-item k-session m-online" data-d="2027-04-26"><div class="sp-date">Mon, Apr 26</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 12 — Long-Term Liabilities</span><div class="sp-links"><a href="../ch12.html">Textbook Ch. 12</a></div></div></li><li class="sp-item k-due" data-d="2027-04-27"><div class="sp-date">Tue, Apr 27</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch. 11 Graded Assignment &amp; Quiz #10</span><div class="sp-meta">Assignment in MyAccountingLab · quiz on D2L</div><div class="sp-links"><a href="../ch11.html">Textbook Ch. 11</a></div></div></li><li class="sp-item k-session m-online" data-d="2027-04-28"><div class="sp-date">Wed, Apr 28</div><div class="sp-body"><span class="mode-pill m-online">Online</span> <span class="sp-what">Ch. 13 — Stockholders' Equity; Comprehensive Course Review</span><div class="sp-links"><a href="../ch13.html">Textbook Ch. 13</a><a href="../ch09.html">Textbook Ch. 9</a><a href="../ch11.html">Textbook Ch. 11</a><a href="../ch12.html">Textbook Ch. 12</a><a href="final-review.html">Comprehensive Final Review</a></div></div></li><li class="sp-item k-due" data-d="2027-05-02"><div class="sp-date">Sun, May 2</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch. 12 Graded Assignment &amp; Quiz #11</span><div class="sp-meta">Assignment in MyAccountingLab · quiz on D2L</div><div class="sp-links"><a href="../ch12.html">Textbook Ch. 12</a></div></div></li><li class="sp-item k-due" data-d="2027-05-02"><div class="sp-date">Sun, May 2</div><div class="sp-body"><span class="mode-pill m-due">DUE 11:59 PM</span> <span class="sp-what">Ch. 13 Graded Assignment &amp; Quiz #12</span><div class="sp-meta">Assignment in MyAccountingLab · quiz on D2L</div><div class="sp-links"><a href="../ch13.html">Textbook Ch. 13</a></div></div></li></ul></section><section class="sp-week sp-final" id="w-2027-05-03" data-start="2027-05-03" data-end="2027-05-07" aria-labelledby="h-2027-05-03"><h2 id="h-2027-05-03">Final Exam Week <span class="sp-range">May 3 – May 7</span></h2><ul class="sp-items"><li class="sp-item k-session m-exam" data-d="2027-05-03"><div class="sp-date">Mon, May 3</div><div class="sp-body"><span class="mode-pill m-exam">EXAM — IN PERSON OR ONLINE</span> <span class="sp-what">Comprehensive Final Exam: Ch. 1–9, 11, 12 &amp; 13 (final-exam week)</span><div class="sp-meta">time to be announced · Allgood Hall, Room N234, Summerville Campus — in person, or online if announced on D2L</div><div class="sp-links"><a href="final-review.html">Comprehensive Final Review</a></div></div></li></ul></section>
+  <script>
+(function () {
+  if (!window.Intl || !Intl.DateTimeFormat.prototype.formatToParts) return;
+
+  function todayNY() {
+    var o = {};
+    new Intl.DateTimeFormat("en-US", {timeZone: "America/New_York", year: "numeric", month: "2-digit",
+      day: "2-digit"}).formatToParts(new Date()).forEach(function (p) { o[p.type] = p.value; });
+    return o.year + "-" + o.month + "-" + o.day;
+  }
+  function dayNum(iso) { var p = iso.split("-"); return Date.UTC(+p[0], +p[1] - 1, +p[2]) / 864e5; }
+  function mark(t, first) {
+    var i, old = document.querySelectorAll(".sp-today-badge, .sp-now-badge");
+    for (i = 0; i < old.length; i++) old[i].parentNode.removeChild(old[i]);
+    var now = null, weeks = document.querySelectorAll(".sp-week");
+    for (i = 0; i < weeks.length; i++) {
+      weeks[i].classList.remove("sp-now");
+      if (weeks[i].getAttribute("data-start") <= t && t <= weeks[i].getAttribute("data-end")) now = weeks[i];
+    }
+    var items = document.querySelectorAll(".sp-item[data-d]");
+    for (i = 0; i < items.length; i++) {
+      var d = items[i].getAttribute("data-d");
+      items[i].classList.toggle("sp-past", d < t);
+      items[i].classList.toggle("sp-today", d === t);
+      if (d === t) {
+        var dd = items[i].querySelector(".sp-date");
+        if (dd) dd.insertAdjacentHTML("beforeend", ' <span class="sp-today-badge">Today</span>');
+      }
+    }
+    if (!now) return;
+    now.classList.add("sp-now");
+    var h = now.querySelector("h2");
+    if (h) h.insertAdjacentHTML("beforeend", '<span class="sp-now-badge">This week</span>');
+    if (first && !location.hash) now.scrollIntoView({block: "start"});
+  }
+  // The date is read again every minute and when the tab comes back into view, so a page
+  // left open overnight moves to the new day by itself.
+  var shown = null;
+  function tick() {
+    var t = todayNY();
+    if (t !== shown) { mark(t, shown === null); shown = t; }
+  }
+  tick();
+  setInterval(tick, 60000);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) tick(); });
+})();
+</script>
+
+  <nav class="chapter-nav">
+    <a href="index.html">&larr; Spring 2027 Hub</a>
+    <a href="#top">Back to top &uarr;</a>
+  </nav>
+</div>
+</body>
+</html>
