@@ -70,7 +70,7 @@ Create a professional educational comparison diagram for a university accounting
 
 **Left Column — "Direct Write-off Method" (with a red X or warning icon):**
 - Header: Red (#c62828) background
-- "NOT allowed under GAAP (public companies)"
+- "NOT allowed under GAAP when bad debts are material"
 - Timeline showing: Period 1: Credit sale recorded (Revenue ✓) → Period 2: Write-off occurs (Expense recorded here ✗)
 - Label: "Violates Matching Principle"
 - Write-off entry: "Dr. Bad Debts Expense / Cr. A/R"
@@ -165,6 +165,7 @@ Show a top-level box "Allowance Method" that branches into three methods:
 - Label: "Balance Sheet Approach"
 - Color: Dark blue (#1a3a5c)
 - Shows: A/R grouped by age × different %s → Target Allowance Balance → Then calculate expense as PLUG
+- Age buckets (as in Section 7): "Not yet due", "1–30 Days", "31–60 Days", "61–90 Days", "Over 90 Days" (days past due)
 - Arrow: "Most precise method"
 
 Style: Clean hierarchical diagram. White background. Rounded boxes. Clear flow arrows. Sans-serif font. 860px wide, ~450px tall.
@@ -173,18 +174,20 @@ Style: Clean hierarchical diagram. White background. Rounded boxes. Clear flow a
 
 ## 7. fig8-7.png (aging-schedule)
 **Used in:** Section 7 — Aging-of-Receivables Method (Figure 8-7)
-**Purpose:** Visual of an aging schedule with customer accounts grouped by days past due
+**Purpose:** Visual of the chapter's aging schedule: receivables grouped by days past due
+**Redrawn 2026-12-11 from code** (an HTML table rendered to PNG) with the chapter's own table, no customer rows: Not yet due $3,000 × 1% = $30; 1–30 days past due $1,200 × 5% = $60; 31–60 $500 × 10% = $50; 61–90 $200 × 20% = $40; Over 90 $50 × 90% = $45; total $4,950; Target Allowance Balance = $225. If it is redrawn again, use these numbers and do not use image generation for a table of numbers.
 
 **Prompt:**
+Note: this figure is drawn from code so every number is exact. Do not use image generation for it; if it must be redrawn, change the drawing script.
+
 Create a professional educational illustration of an "Aging-of-Receivables Schedule" for a university accounting textbook.
 
-Show a stylized table/spreadsheet with:
-- Column headers: "Customer | Total Balance | Not Yet Due | 1-30 Days | 31-60 Days | 61-90 Days | Over 90 Days"
-- 4-5 sample customer rows with amounts distributed across columns
-- A totals row at the bottom
-- Below the table: a row showing "Estimated Uncollectible %" for each age column: 1%, 5%, 10%, 20%, 90%
-- Below that: "Estimated Uncollectible $" for each column
-- Grand total: "Target Allowance Balance = $XXX"
+Show the chapter's aging table as a clean spreadsheet (no customer rows):
+- Column headers: "Age category | Not yet due | 1–30 days past due | 31–60 days past due | 61–90 days past due | Over 90 days past due | Total"
+- Row "Accounts receivable": $3,000 | $1,200 | $500 | $200 | $50 | $4,950
+- Row "× Estimated uncollectible %": 1% | 5% | 10% | 20% | 90% | —
+- Row "= Estimated uncollectible": $30 | $60 | $50 | $40 | $45 | $225
+- Below the table: "Target Allowance Balance = $225"
 - Visual emphasis (gradient or color coding) showing that older accounts have higher percentages (green for "Not Yet Due" graduating to red for "Over 90 Days")
 
 Style: Clean spreadsheet look. Blue header row (#1a3a5c). White background. Color gradient from green to red across age columns. Sans-serif font. 860px wide, ~400px tall.

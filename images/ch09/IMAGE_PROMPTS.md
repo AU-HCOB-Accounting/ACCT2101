@@ -160,9 +160,12 @@ Style: White background, clean layout, blue (#1a3a5c) and green (#2e7d32) color 
 ## 6. fig9-6.png (ddb-plug-number)
 **Used in:** Section 8 — The Final-Year "Plug" Number (Figure 9-6)
 **Purpose:** Visual showing why the DDB method needs a plug number in the final year
+**Redrawn 2026-12-11 from code** (matplotlib) with the bars to scale: the image-generated version's bar heights did not match the amounts, and its Path A warning was wrong. Do not use image generation for a bar chart of amounts.
 
 **Prompt:**
-Create a professional educational diagram for a university accounting textbook showing why the DDB method needs a plug number in the final year.
+Note: this figure is drawn from code so every number is exact. Do not use image generation for it; if it must be redrawn, change the drawing script.
+
+Create a professional educational diagram for a university accounting textbook showing why the DDB method needs a plug number in the final year. Draw the bars to scale.
 
 Show a declining staircase/bar chart of book values over 5 years:
 - Year 0 (start): $41,000 (full bar)
@@ -171,11 +174,11 @@ Show a declining staircase/bar chart of book values over 5 years:
 - End Year 3: $8,856 (after $5,904)
 - End Year 4: $5,314 (after $3,542)
 
-At Year 5, show TWO paths branching from $5,314:
+At the end of Year 5, show a green $1,000 bar (Path B) with a dashed red outline at $3,188.40 (Path A), and explain the two paths in two boxes on the right:
 **Path A (crossed out with red X):**
 - "Formula: $5,314 × 40% = $2,125.60"
 - "Book Value would be $3,188.40"
-- Red warning: "Above residual value — but overshoots in some scenarios"
+- Red warning: "Still above the $1,000 residual value — the asset would not end at residual value"
 
 **Path B (green checkmark):**
 - "Plug: $5,314 − $1,000 = $4,314"

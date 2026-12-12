@@ -69,22 +69,23 @@ Style: Clean chart on white background, sans-serif font, navy blue and coral red
 ## 3. fig12-3.png (mortgage-payment-breakdown)
 **Used in:** Section 4 — Mortgages Payable (Figure 12-3)
 **Purpose:** Area chart or stacked visualization showing how fixed mortgage payments shift from interest-heavy to principal-heavy
+**Redrawn 2026-12-11 from code** (matplotlib, computed from the chapter's $100,075 loan at 6% with 360 payments of $600.00, the last $600.22) so the curve and the labels are exact. The numbers below were corrected to match.
 
 **Prompt:**
 Create a professional educational area chart for a university accounting textbook showing how fixed mortgage payments shift from interest-heavy to principal-heavy over 30 years.
 
-Show a stacked area chart spanning 360 months (x-axis) where the total height remains constant at $599.98 (the fixed monthly payment):
+Show a stacked area chart spanning payments 1–360 (x-axis) where the total height is the fixed monthly payment, $600.00 (only the last payment, number 360, is $600.22):
 - **Bottom area (red/coral #e57373)**: Interest portion — starts very large (~$500) and gradually decreases to near $0
 - **Top area (green #4caf50)**: Principal portion — starts very small (~$100) and gradually increases to ~$600
 
 Key visual features:
-- The crossover point (where interest = principal) should be clearly marked at approximately month 180 with a dashed vertical line and label "Crossover Point"
+- The crossover point (where interest ≈ principal, about $300 each) is at payment 222 (about 18.5 years): mark it with a dashed vertical line. Also mark payment 180 (interest ≈ $357, principal ≈ $243) and payment 1 (interest $500.38, principal $99.62)
 - Left side label: "Early payments: mostly interest"
 - Right side label: "Later payments: mostly principal"
 
-X-axis: Month (0, 60, 120, 180, 240, 300, 360)
-Y-axis: Dollar amount ($0 to $600)
-Fixed line at $599.98 across the top
+X-axis: Payment number (1, 60, 120, 180, 240, 300, 360)
+Y-axis: Dollar amount ($0 to $650)
+Top edge at $600.00 (rising to $600.22 at payment 360)
 
 Legend: Red = Interest, Green = Principal
 

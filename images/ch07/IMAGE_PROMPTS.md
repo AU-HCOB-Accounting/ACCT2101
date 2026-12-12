@@ -73,6 +73,7 @@ Style: Modern flat design, white background, clean sans-serif fonts, professiona
 - **Filename**: `fig7-3.png` (bank-statement-components)
 - **Used in**: Section 4 (The Bank Statement), optional supplementary figure
 - **Description**: An annotated illustration of a sample bank statement showing key components (beginning/ending balance, deposits, checks cleared, debit/credit memos).
+- **Redrawn 2026-12-11 from code** (an HTML table rendered to PNG) so every number is exact. It matches Section 9 (Laird Company: ending bank balance $15,907.45, note collected $1,035.00, NSF check $425.60, service charge $30.00, Check No. 443 cleared at $1,226.00). If it is redrawn again, use the numbers below and do not use image generation for a table of numbers.
 
 ### GPT/Gemini Prompt:
 ```
@@ -83,16 +84,16 @@ Show a stylized bank statement document with the following clearly labeled secti
 HEADER:
 - Bank name: "First National Bank"
 - Account holder: "Laird Company"
-- Statement period: "April 1 – April 30, 2026"
+- Statement period: "April 1 – April 30"
 
 BODY (simplified table format):
-- Beginning Balance: $5,900
-- Deposits and Credits section: show 2-3 line items (deposits, EFT receipt, interest earned) — highlight "CM" (Credit Memorandum) labels
-- Checks and Debits section: show 2-3 line items (cleared checks, service charge, NSF check) — highlight "DM" (Debit Memorandum) labels
-- Ending Balance: $12,720
+- Beginning Balance: $8,000.00
+- Deposits and Credits section: 04/07 Deposit $4,250.00; 04/21 Deposit $6,104.05; 04/24 Note collected for you ($1,000 + $50 interest − $15 fee) $1,035.00, tagged "CM" (Credit Memorandum). Ordinary deposits carry no tag.
+- Checks and Debits section: 04/10 Check #441 ($1,800.00); 04/16 Check #443 ($1,226.00); 04/27 NSF check ($425.60), tagged "DM"; 04/30 Service charge ($30.00), tagged "DM" (Debit Memorandum). Paid checks carry no tag.
+- Ending Balance: $15,907.45
 
 ANNOTATIONS (callout arrows pointing to relevant parts):
-1. Arrow to deposits → "Credit Memorandum (CM): Increases your account"
+1. Arrow to the note collection (the CM row) → "Credit Memorandum (CM): Increases your account"
 2. Arrow to service charge → "Debit Memorandum (DM): Decreases your account"
 3. Arrow to ending balance → "Compare this to your Cash ledger balance"
 

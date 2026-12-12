@@ -18,7 +18,7 @@ For FIFO: Draw an arrow from the BOTTOM (oldest) going out to a box labeled "COG
 
 For LIFO: Draw an arrow from the TOP (newest) going out to "COGS". The remaining bottom layers stay in "Ending Inventory". Note: "New costs → COGS, Old costs → Balance Sheet"
 
-For Weighted-Average: Show all layers blended into one uniform color with label "Blended Average $76.54". An arrow goes to both "COGS" and "Ending Inventory" at the same average cost.
+For Weighted-Average: Show all layers blended into one uniform color with label "Blended Average $75.00" (one unit each at $70, $75 and $80 average $75.00; redrawn 2026-12-11 - $76.54 belongs to the chapter's 650-unit example, not to these layers). An arrow goes to both "COGS" and "Ending Inventory" at the same average cost.
 
 Use a navy blue (#1a3a5c) and white color scheme with subtle accents. Sans-serif font, clean lines, no 3D effects.
 ```

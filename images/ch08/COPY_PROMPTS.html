@@ -89,7 +89,7 @@ Style: Blue color scheme (#1a3a5c primary, #2b579a secondary). White background.
 
 **Left Column — &quot;Direct Write-off Method&quot; (with a red X or warning icon):**
 - Header: Red (#c62828) background
-- &quot;NOT allowed under GAAP (public companies)&quot;
+- &quot;NOT allowed under GAAP when bad debts are material&quot;
 - Timeline showing: Period 1: Credit sale recorded (Revenue ✓) → Period 2: Write-off occurs (Expense recorded here ✗)
 - Label: &quot;Violates Matching Principle&quot;
 - Write-off entry: &quot;Dr. Bad Debts Expense / Cr. A/R&quot;
@@ -181,6 +181,7 @@ Show a top-level box &quot;Allowance Method&quot; that branches into three metho
 - Label: &quot;Balance Sheet Approach&quot;
 - Color: Dark blue (#1a3a5c)
 - Shows: A/R grouped by age × different %s → Target Allowance Balance → Then calculate expense as PLUG
+- Age buckets (as in Section 7): &quot;Not yet due&quot;, &quot;1–30 Days&quot;, &quot;31–60 Days&quot;, &quot;61–90 Days&quot;, &quot;Over 90 Days&quot; (days past due)
 - Arrow: &quot;Most precise method&quot;
 
 Style: Clean hierarchical diagram. White background. Rounded boxes. Clear flow arrows. Sans-serif font. 860px wide, ~450px tall.</div>
@@ -190,16 +191,17 @@ Style: Clean hierarchical diagram. White background. Rounded boxes. Clear flow a
     <h3>fig8-7.png (aging-schedule)</h3>
     <button class="copy-btn" onclick="copyPrompt(this, 'prompt-6')">Copy</button>
   </div>
-  <div class="meta">Used in: Section 7 — Aging-of-Receivables Method (Figure 8-7) | Purpose: Visual of an aging schedule with customer accounts grouped by days past due</div>
-  <div class="prompt-text" id="prompt-6">Create a professional educational illustration of an &quot;Aging-of-Receivables Schedule&quot; for a university accounting textbook.
+  <div class="meta">Used in: Section 7 — Aging-of-Receivables Method (Figure 8-7) | Purpose: Visual of the chapter's aging schedule: receivables grouped by days past due</div>
+  <div class="prompt-text" id="prompt-6">Note: this figure is drawn from code so every number is exact. Do not use image generation for it; if it must be redrawn, change the drawing script.
 
-Show a stylized table/spreadsheet with:
-- Column headers: &quot;Customer | Total Balance | Not Yet Due | 1-30 Days | 31-60 Days | 61-90 Days | Over 90 Days&quot;
-- 4-5 sample customer rows with amounts distributed across columns
-- A totals row at the bottom
-- Below the table: a row showing &quot;Estimated Uncollectible %&quot; for each age column: 1%, 5%, 10%, 20%, 90%
-- Below that: &quot;Estimated Uncollectible $&quot; for each column
-- Grand total: &quot;Target Allowance Balance = $XXX&quot;
+Create a professional educational illustration of an &quot;Aging-of-Receivables Schedule&quot; for a university accounting textbook.
+
+Show the chapter's aging table as a clean spreadsheet (no customer rows):
+- Column headers: &quot;Age category | Not yet due | 1–30 days past due | 31–60 days past due | 61–90 days past due | Over 90 days past due | Total&quot;
+- Row &quot;Accounts receivable&quot;: $3,000 | $1,200 | $500 | $200 | $50 | $4,950
+- Row &quot;× Estimated uncollectible %&quot;: 1% | 5% | 10% | 20% | 90% | —
+- Row &quot;= Estimated uncollectible&quot;: $30 | $60 | $50 | $40 | $45 | $225
+- Below the table: &quot;Target Allowance Balance = $225&quot;
 - Visual emphasis (gradient or color coding) showing that older accounts have higher percentages (green for &quot;Not Yet Due&quot; graduating to red for &quot;Over 90 Days&quot;)
 
 Style: Clean spreadsheet look. Blue header row (#1a3a5c). White background. Color gradient from green to red across age columns. Sans-serif font. 860px wide, ~400px tall.</div>
