@@ -2531,8 +2531,10 @@ function rFSDetail(){
     let seSegList=[];
     // 1. RE(NI/NL) — bottom
     if(ledNI!==0){
-        const niLabel=ledNI>=0?'Net Income':'Net Loss';
-        seSegList.push({n:'RE ('+niLabel+')',v:ledNI,delta:ledNI-bLedNI,col:ledNI>=0?SEE:'#E57373',prefix:'SE: '});
+        // Once closing has started, the amounts still open are not the period's result (as in the Equation Simulator).
+        const closing=oList().slice(0,cs().idx+1).some(t=>t.category==='Closing');
+        const niLabel=closing?'Revenues − Expenses not yet closed':'RE ('+(ledNI>=0?'Net Income':'Net Loss')+')';
+        seSegList.push({n:niLabel,v:ledNI,delta:ledNI-bLedNI,col:ledNI>=0?SEE:'#E57373',prefix:'SE: '});
     }
     // 2. RE(Income Summary)
     if(isItem&&isItem.v!==0){
