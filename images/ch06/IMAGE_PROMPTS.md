@@ -10,15 +10,16 @@
 Create a clean, professional educational diagram comparing three inventory cost flow methods side by side. Use a modern textbook style with a white background.
 
 Show three warehouse columns labeled "FIFO", "LIFO", and "Weighted-Average". Each warehouse is a vertical stack of colored boxes representing inventory layers:
-- Bottom layer (blue): "Oldest Cost — $70"
-- Middle layer (green): "Middle Cost — $75"
-- Top layer (orange): "Newest Cost — $80"
+- Bottom layer (blue): "Oldest Cost — $70", and under it "1 unit"
+- Middle layer (green): "Middle Cost — $75", and under it "1 unit"
+- Top layer (orange): "Newest Cost — $80", and under it "1 unit"
 
 For FIFO: Draw an arrow from the BOTTOM (oldest) going out to a box labeled "COGS" on the right. The remaining top layers stay in a box labeled "Ending Inventory". Add a small note: "Old costs → COGS, New costs → Balance Sheet"
 
 For LIFO: Draw an arrow from the TOP (newest) going out to "COGS". The remaining bottom layers stay in "Ending Inventory". Note: "New costs → COGS, Old costs → Balance Sheet"
 
-For Weighted-Average: Show all layers blended into one uniform color with label "Blended Average $75.00" (one unit each at $70, $75 and $80 average $75.00; redrawn 2026-12-11 - $76.54 belongs to the chapter's 650-unit example, not to these layers). An arrow goes to both "COGS" and "Ending Inventory" at the same average cost.
+For Weighted-Average: Show all layers blended into one uniform color with label "Blended Average $75.00" and under it "average of 3 units" (one unit each at $70, $75 and $80 average $75.00; redrawn 2026-12-11 - $76.54 belongs to the chapter's 650-unit example, not to these layers). An arrow goes to both "COGS" and "Ending Inventory" at the same average cost.
+(2026-12-11: the published figure has the "1 unit" and "average of 3 units" lines written onto the generated image by code, in a matching condensed font, so the words are exact.)
 
 Use a navy blue (#1a3a5c) and white color scheme with subtle accents. Sans-serif font, clean lines, no 3D effects.
 ```
