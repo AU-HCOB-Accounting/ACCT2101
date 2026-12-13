@@ -31,6 +31,9 @@ Layout (left to right or top to bottom):
   - Arrow labeled "Ending R/E" flows to →
 - "Balance Sheet" (dark navy box, largest/most prominent)
   - Content: "Assets = Liabilities + Stockholders' Equity"
+- A second arrow from the Adjusted Trial Balance straight to the Balance Sheet, labeled "Assets, Liabilities &
+  Common Stock" (redrawn 2026-12-13; it said "Asset, Liability & Stockholders' Equity accounts", but ending
+  Retained Earnings comes from the Statement of Retained Earnings)
 
 Visual emphasis:
 - The arrows should be prominent with clear labels showing what number flows between statements
@@ -62,6 +65,8 @@ Layout:
   - Arrow labeled "Step 2" from Expenses → Income Summary
 
 - Bottom: "Retained Earnings" box (green, prominent)
+  - Under the title: "Permanent account" / "Earnings kept in the business" (redrawn 2026-12-13; it said
+    "Reports cumulative earnings of the business", but Dividends also close into it)
   - Arrow labeled "Step 3" from Income Summary → Retained Earnings
   - Arrow labeled "Step 4" from Dividends → Retained Earnings (bypassing Income Summary)
 
@@ -94,6 +99,7 @@ Left side — "Adjusted Trial Balance":
   - Assets (Cash, A/R, Supplies, Equipment, etc.)
   - Contra Assets (Accumulated Depreciation)
   - Liabilities (A/P, Salaries Payable, Unearned Revenue)
+  - Common Stock
   - R/E — circled with label "Beginning Balance"
   - Dividends — highlighted in orange
   - Revenue — highlighted in blue
@@ -104,11 +110,13 @@ Right side — "Post-Closing Trial Balance":
   - Assets (same as left)
   - Contra Assets (same)
   - Liabilities (same)
+  - Common Stock (same)
   - R/E — circled with label "Ending Balance" (updated)
   - Banner: "Permanent Accounts Only"
 
 Center: Large arrow labeled "Closing Entries" connecting the two.
-Red X marks over Dividends, Revenue, Expenses showing they are eliminated.
+Red X marks over Dividends, Revenue, Expenses, under the heading "Temporary Balances Closed to Zero"
+(redrawn 2026-12-13 with Common Stock on both sides; the first heading said "Accounts Eliminated by Closing Entries").
 
 Style: white background, clean borders, navy and red color scheme.
 Size: 900×500px, landscape.
@@ -131,7 +139,7 @@ Steps (clockwise):
 (2) "Analyze & Journalize Transactions" 
 (3) "Post to Ledger"
 (4) "Unadjusted Trial Balance"
-(5) "Adjust Entries"
+(5) "Adjusting Entries"
 (6) "Adjusted Trial Balance"
 (7) "Prepare Financial Statements"
 (8) "Close Temporary Accounts"
