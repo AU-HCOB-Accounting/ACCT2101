@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chapter 12 – Long-Term Liabilities</title>
+  <title>Chapter 12 – Stockholders' Equity</title>
   <link rel="stylesheet" href="shared.css">
   <script>
     window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']] } };
@@ -51,50 +51,184 @@
       margin-top: 0.3rem;
     }
 
-    /* Amortization schedule table */
-    .amort-table {
-      width: 100%;
-      border-collapse: collapse;
+    /* Balance Sheet / Equity section table */
+    .equity-section {
+      background: var(--bg-white);
+      border: 2px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 1.5rem 2rem;
       margin: 1.5rem 0;
+      box-shadow: var(--shadow-md);
       font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 0.85rem;
+      font-size: 0.9rem;
     }
-    .amort-table th {
-      background: var(--primary);
-      color: #fff;
-      padding: 0.6rem 0.8rem;
+    .equity-section .eq-header {
       text-align: center;
-      font-weight: 600;
-      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      line-height: 1.4;
     }
-    .amort-table td {
-      padding: 0.5rem 0.8rem;
-      text-align: center;
-      border-bottom: 1px solid var(--border-light);
+    .equity-section .eq-header div { font-size: 0.85rem; }
+    .equity-section .eq-label {
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 0.6rem;
+      font-size: 0.88rem;
     }
-    .amort-table tr:nth-child(even) { background: var(--bg-light); }
-    .amort-table tr:hover { background: #e3f2fd; }
-    .amort-table .row-highlight {
-      background: #fff3e0 !important;
-      font-weight: 600;
+    .equity-section .eq-line {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.2rem 0;
+      font-size: 0.88rem;
     }
-    .amort-table td:first-child { font-weight: 600; color: var(--primary); }
+    .equity-section .eq-line.indent { padding-left: 1.5rem; }
+    .equity-section .eq-line.indent2 { padding-left: 3rem; }
+    .equity-section .eq-line.total {
+      font-weight: 700;
+      border-top: 1px solid var(--border-light);
+      margin-top: 0.3rem;
+      padding-top: 0.3rem;
+    }
+    .equity-section .eq-line.grand-total {
+      font-weight: 700;
+      border-top: 2px solid var(--primary);
+      margin-top: 0.4rem;
+      padding-top: 0.4rem;
+      font-size: 0.95rem;
+      color: var(--primary);
+    }
 
-    /* Comparison columns */
-    .compare-cols {
+    /* Stock category nested boxes */
+    .stock-categories {
+      display: flex;
+      justify-content: center;
+      margin: 1.5rem 0;
+    }
+    .cat-authorized {
+      border: 3px solid var(--primary);
+      border-radius: 12px;
+      padding: 1.2rem;
+      background: var(--bg-light);
+      text-align: center;
+      max-width: 550px;
+      width: 100%;
+    }
+    .cat-authorized > .cat-label {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+    .cat-issued {
+      border: 2px solid var(--primary-light);
+      border-radius: 10px;
+      padding: 1rem;
+      background: var(--bg-white);
+    }
+    .cat-issued > .cat-label {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-weight: 700;
+      color: var(--primary-light);
+      font-size: 0.85rem;
+      margin-bottom: 0.5rem;
+    }
+    .cat-inner {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+    }
+    .cat-box {
+      flex: 1;
+      border-radius: 8px;
+      padding: 0.8rem;
+      text-align: center;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .cat-outstanding {
+      background: #e8f5e9;
+      border: 2px solid #4caf50;
+      color: #2e7d32;
+    }
+    .cat-treasury {
+      background: #ffebee;
+      border: 2px solid #e53935;
+      color: #c62828;
+    }
+
+    /* Dividend timeline */
+    .div-timeline {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin: 1.5rem 0;
+      position: relative;
+    }
+    .div-timeline::before {
+      content: '';
+      position: absolute;
+      top: 24px;
+      left: 10%;
+      right: 10%;
+      height: 3px;
+      background: var(--primary-light);
+      z-index: 0;
+    }
+    .div-date {
+      flex: 1;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    .div-date .dot {
+      width: 16px;
+      height: 16px;
+      background: var(--primary);
+      border: 3px solid var(--bg-white);
+      border-radius: 50%;
+      margin: 14px auto 8px;
+      box-shadow: 0 0 0 2px var(--primary-light);
+    }
+    .div-date .date-label {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-weight: 700;
+      font-size: 0.8rem;
+      color: var(--primary);
+    }
+    .div-date .date-name {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      margin-top: 0.2rem;
+    }
+    .div-date .date-action {
+      font-size: 0.78rem;
+      color: var(--text-light);
+      margin-top: 0.3rem;
+      line-height: 1.3;
+    }
+
+    /* Advantages/Disadvantages comparison */
+    .adv-disadv {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 1.5rem;
       margin: 1.5rem 0;
     }
-    .compare-col {
+    .adv-col, .disadv-col {
       background: var(--bg-white);
       border-radius: var(--radius);
       padding: 1.2rem;
       border: 1px solid var(--border-light);
       box-shadow: var(--shadow-sm);
     }
-    .compare-col h4 {
+    .adv-col { border-top: 4px solid #4caf50; }
+    .disadv-col { border-top: 4px solid #e53935; }
+    .adv-col h4, .disadv-col h4 {
       font-family: 'Helvetica Neue', Arial, sans-serif;
       font-size: 0.95rem;
       font-weight: 700;
@@ -102,138 +236,18 @@
       padding-bottom: 0.4rem;
       border-bottom: 2px solid var(--border-light);
     }
-
-    /* Ratio card */
-    .ratio-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-top: 4px solid var(--primary);
-      border-radius: var(--radius);
-      padding: 1.5rem;
-      margin: 1.5rem 0;
-      box-shadow: var(--shadow-sm);
-      max-width: 500px;
-    }
-    .ratio-card h4 {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--primary);
-      margin-bottom: 0.6rem;
-    }
-    .ratio-card .ratio-formula {
-      background: var(--bg-light);
-      border-radius: 4px;
-      padding: 0.8rem;
-      font-size: 0.95rem;
-      text-align: center;
-      margin: 0.8rem 0;
-      font-family: 'Courier New', monospace;
-    }
-    .ratio-card p {
-      font-size: 0.88rem;
-      text-align: left;
-      margin-bottom: 0.3rem;
-    }
-
-    /* Mortgage breakdown bar */
-    .payment-bar-container {
-      margin: 1.5rem 0;
-    }
-    .payment-bar-label {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      margin-bottom: 0.3rem;
-    }
-    .payment-bar {
-      display: flex;
-      height: 36px;
-      border-radius: 6px;
-      overflow: hidden;
-      box-shadow: var(--shadow-sm);
-      margin-bottom: 0.5rem;
-    }
-    .payment-bar .bar-interest {
-      background: #e57373;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #fff;
-      font-size: 0.72rem;
-      font-weight: 600;
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-    }
-    .payment-bar .bar-principal {
-      background: #4caf50;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #fff;
-      font-size: 0.72rem;
-      font-weight: 600;
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-    }
-
-    /* Bond timeline visual */
-    .bond-timeline {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 1.5rem 0;
-      position: relative;
-      margin: 1.5rem 0;
-    }
-    .bond-timeline::before {
-      content: '';
-      position: absolute;
-      top: 50%;
-      left: 60px;
-      right: 60px;
-      height: 3px;
-      background: var(--primary);
-      transform: translateY(-50%);
-    }
-    .bt-node {
-      position: relative;
-      z-index: 1;
-      text-align: center;
-      min-width: 80px;
-    }
-    .bt-dot {
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      background: var(--primary);
-      border: 3px solid #fff;
-      box-shadow: 0 0 0 2px var(--primary);
-      margin: 0 auto 0.5rem;
-    }
-    .bt-dot.large {
-      width: 24px;
-      height: 24px;
-      background: var(--accent);
-      box-shadow: 0 0 0 2px var(--accent);
-    }
-    .bt-label {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-    }
-    .bt-amount {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--primary);
-      margin-top: 0.2rem;
+    .adv-col h4 { color: #2e7d32; }
+    .disadv-col h4 { color: #c62828; }
+    .adv-col li, .disadv-col li {
+      font-size: 0.9rem;
+      margin-bottom: 0.4rem;
     }
 
     @media (max-width: 768px) {
-      .compare-cols { grid-template-columns: 1fr; }
-      .bond-timeline { flex-wrap: wrap; gap: 1rem; }
-      .bond-timeline::before { display: none; }
+      .adv-disadv { grid-template-columns: 1fr; }
+      .cat-inner { flex-direction: column; }
+      .div-timeline { flex-direction: column; align-items: center; }
+      .div-timeline::before { display: none; }
     }
   </style>
   <script src="nav.js" defer></script>
@@ -245,45 +259,82 @@
   <!-- ===== CHAPTER HEADER ===== -->
   <header class="chapter-header">
     <div class="chapter-label">Chapter 12</div>
-    <h1 class="chapter-title">Long-Term Liabilities</h1>
-    <p class="chapter-subtitle">Bonds Payable, Long-Term Notes Payable, Mortgages Payable, and Financial Leverage</p>
+    <h1 class="chapter-title">Stockholders&rsquo; Equity</h1>
+    <p class="chapter-subtitle">Corporations, Stock Issuance, Cash Dividends, and Earnings Per Share</p>
   </header>
 
   <!-- ===== LEARNING OBJECTIVES ===== -->
   <div class="learning-objectives">
     <h2>Learning Objectives</h2>
     <ol>
-      <li>Describe the nature of long-term liabilities and how they are reported on the balance sheet.</li>
-      <li>Explain the fundamental concepts of bonds payable, including issuance, interest payments, and repayment at maturity.</li>
-      <li>Journalize transactions for long-term notes payable and prepare an amortization schedule.</li>
-      <li>Journalize transactions for mortgages payable and understand how fixed payments are allocated between principal and interest.</li>
-      <li>Use the debt to equity ratio to evaluate business performance and financial leverage.</li>
+      <li>Identify the characteristics of a corporation.</li>
+      <li>Journalize the issuance of stock (common and preferred, at par, premium, and no-par).</li>
+      <li>Account for cash dividends, including the declaration, record, and payment dates.</li>
+      <li>Compute and interpret earnings per share (EPS).</li>
     </ol>
   </div>
+
+
+  <!-- ===== OPENING SCENARIO ===== -->
+  <p>
+    Throughout this course, we have explored how businesses acquire assets, incur liabilities, and
+    generate revenue. In this final chapter, we turn to the right side of the accounting equation and
+    examine <strong>stockholders&rsquo; equity</strong>&mdash;the owners&rsquo; claim on the assets
+    of a corporation. Understanding equity is essential because it reveals how a company is funded,
+    how profits are shared, and how investors evaluate corporate performance.
+  </p>
+  <p>
+    Recall the accounting equation: <strong>Assets = Liabilities + Stockholders&rsquo; Equity</strong>.
+    Stockholders&rsquo; equity consists of two broad categories:
+  </p>
+  <ul>
+    <li><strong>Contributed Capital (Paid-in Capital)</strong> &mdash; money invested by stockholders
+      in exchange for shares of stock. When the corporation issues stock, it debits Cash and credits
+      Common Stock (and possibly a premium account).</li>
+    <li><strong>Earned Capital (Retained Earnings)</strong> &mdash; profits accumulated over time that
+      have not been distributed as dividends. The retained earnings formula is:
+      <br><em>Ending R/E = Beginning R/E + Net Income &minus; Dividends</em></li>
+  </ul>
+  <p>
+    Let&rsquo;s begin by examining what makes a corporation unique, then explore how stock issuance,
+    dividends, and key financial ratios work in practice.
+  </p>
+
+  <figure class="figure">
+    <img src="images/ch12/fig12-1.png"
+         alt="Overview diagram showing Stockholders' Equity split into Contributed Capital and Earned Capital (Retained Earnings)">
+    <figcaption class="figure-caption">Figure 12-1. The Two Components of Stockholders&rsquo; Equity</figcaption>
+  </figure>
 <!-- video-links:map:begin -->
 <details class="vmap">
-  <summary>&#128249; Video lectures for this chapter (1 video &middot; 18 topics)</summary>
+  <summary>&#128249; Video lectures for this chapter (1 video &middot; 24 topics)</summary>
   <p class="vmap-note">Each link opens the lecture video at that topic. Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.</p>
-  <h4>Lecture 25 &mdash; Long – Term Liabilities</h4>
+  <h4>Lecture 26 &mdash; Stockholder&#x27;s Equity</h4>
   <ul>
-    <li><a href="https://echo360.org/public/media/f4df90c9-77d4-4591-9a84-c988731d1083" target="_blank" rel="noopener"><span class="vmap-t">0:00</span> Introduction and Chapter Overview</a></li>
-    <li><a href="https://echo360.org/public/media/90f67897-f709-4854-a8af-294824a21f76" target="_blank" rel="noopener"><span class="vmap-t">1:10</span> The Concept of Bonds Payable</a></li>
-    <li><a href="https://echo360.org/public/media/94edc51b-3074-4974-bad7-0559f84890f7" target="_blank" rel="noopener"><span class="vmap-t">4:30</span> Journal Entries for Bond Payments and Maturity</a></li>
-    <li><a href="https://echo360.org/public/media/3bbd91d0-0aae-4b78-a52b-7fadd3b62f13" target="_blank" rel="noopener"><span class="vmap-t">8:08</span> Long-Term Notes Payable</a></li>
-    <li><a href="https://echo360.org/public/media/04cecae7-cae8-40d5-b5ba-998087f50e18" target="_blank" rel="noopener"><span class="vmap-t">10:13</span> Mortgages Payable</a></li>
-    <li><a href="https://echo360.org/public/media/a583f5ab-bc42-480e-a387-f37dc3f09bd2" target="_blank" rel="noopener"><span class="vmap-t">12:57</span> PowerPoint Example: Journalizing Long-Term Notes Payable</a></li>
-    <li><a href="https://echo360.org/public/media/d256b196-6863-4832-8fb3-7cbe575dad3a" target="_blank" rel="noopener"><span class="vmap-t">14:57</span> Creating and Reading an Amortization Schedule</a></li>
-    <li><a href="https://echo360.org/public/media/a1b380ae-f978-4185-85dd-9b483c263730" target="_blank" rel="noopener"><span class="vmap-t">18:16</span> Updating the Balances Over Time</a></li>
-    <li><a href="https://echo360.org/public/media/1910aaf4-4aa3-4d83-8052-6bf9f670adec" target="_blank" rel="noopener"><span class="vmap-t">20:35</span> Journal Entry for the First Installment Payment</a></li>
-    <li><a href="https://echo360.org/public/media/0398fed5-19e4-4103-9628-2c3c296e8956" target="_blank" rel="noopener"><span class="vmap-t">20:56</span> Mortgages Payable: Characteristics and Journal Entries</a></li>
-    <li><a href="https://echo360.org/public/media/33967f15-2c67-426d-af85-b3eef9ee05a4" target="_blank" rel="noopener"><span class="vmap-t">21:44</span> Example: Purchasing a Building with a Mortgage</a></li>
-    <li><a href="https://echo360.org/public/media/16600a1b-9781-46ee-aa0a-6e66b912dd37" target="_blank" rel="noopener"><span class="vmap-t">22:39</span> Reading the Mortgage Amortization Schedule</a></li>
-    <li><a href="https://echo360.org/public/media/33bd3408-dcda-47f8-a209-a1ccce3eb196" target="_blank" rel="noopener"><span class="vmap-t">24:43</span> Calculating Interest and Principal Reductions</a></li>
-    <li><a href="https://echo360.org/public/media/19f6a576-7aef-4995-80fb-09a184a3b024" target="_blank" rel="noopener"><span class="vmap-t">28:27</span> Journalizing the First Mortgage Payment</a></li>
-    <li><a href="https://echo360.org/public/media/e2d93446-ece6-4b2c-bc10-448d0dad27ee" target="_blank" rel="noopener"><span class="vmap-t">28:51</span> Evaluating Business Performance: The Debt to Equity Ratio</a></li>
-    <li><a href="https://echo360.org/public/media/96e7b282-0db8-4540-92ca-71d021ac1824" target="_blank" rel="noopener"><span class="vmap-t">30:56</span> Excel Demonstration: Calculating Mortgage Payments (PMT Function)</a></li>
-    <li><a href="https://echo360.org/public/media/ac9504bd-31ee-49ad-b146-becfa6bc2590" target="_blank" rel="noopener"><span class="vmap-t">34:31</span> Excel Demonstration: Constructing the Amortization Schedule</a></li>
-    <li><a href="https://echo360.org/public/media/75b607e0-68ad-4f9a-aaf8-3ede2c63b753" target="_blank" rel="noopener"><span class="vmap-t">37:31</span> Excel Demonstration: Using the Goal Seek Tool</a></li>
+    <li><a href="https://echo360.org/public/media/1d1acaf9-711c-410e-8790-a381d119e1b9" target="_blank" rel="noopener"><span class="vmap-t">0:00</span> Introduction and Review of the Accounting Equation</a></li>
+    <li><a href="https://echo360.org/public/media/704257a4-8ce7-494f-a2af-d8fde7caea53" target="_blank" rel="noopener"><span class="vmap-t">3:08</span> Chapter 12 Learning Objectives</a></li>
+    <li><a href="https://echo360.org/public/media/1d127401-5c17-40a1-83e9-5f79f919740c" target="_blank" rel="noopener"><span class="vmap-t">3:50</span> Characteristics of a Corporation</a></li>
+    <li><a href="https://echo360.org/public/media/1f4e3b56-3bf2-45d9-bcc2-62b6f07ae22a" target="_blank" rel="noopener"><span class="vmap-t">7:37</span> Stockholders&#x27; Equity Basics: Categories of Stock</a></li>
+    <li><a href="https://echo360.org/public/media/1e047599-5686-4576-91db-21c15059e9df" target="_blank" rel="noopener"><span class="vmap-t">11:58</span> Stock Certificates and Stockholders&#x27; Rights</a></li>
+    <li><a href="https://echo360.org/public/media/4bfac794-69dd-4fa5-9496-9c124e1998c1" target="_blank" rel="noopener"><span class="vmap-t">18:19</span> Capital Stock and Classes of Stock</a></li>
+    <li><a href="https://echo360.org/public/media/7c04e2a6-c2f8-4b3b-a20d-31106abf7bae" target="_blank" rel="noopener"><span class="vmap-t">19:38</span> Review: Two Sources of Stockholders&#x27; Equity</a></li>
+    <li><a href="https://echo360.org/public/media/80acdbc6-ec27-4caa-9bdd-d0d93ceb7772" target="_blank" rel="noopener"><span class="vmap-t">20:12</span> How is the Issuance of Stock Accounted For?</a></li>
+    <li><a href="https://echo360.org/public/media/40eb780e-8885-4906-876a-9b76fed1020e" target="_blank" rel="noopener"><span class="vmap-t">21:47</span> Issuing Common Stock at Par Value</a></li>
+    <li><a href="https://echo360.org/public/media/7f23cc80-bec2-4237-bdbb-2a4bcc79882d" target="_blank" rel="noopener"><span class="vmap-t">22:42</span> Issuing Common Stock at a Premium</a></li>
+    <li><a href="https://echo360.org/public/media/9418ed18-0735-4d96-a824-958996268dd0" target="_blank" rel="noopener"><span class="vmap-t">26:01</span> Issuing No-Par Common Stock</a></li>
+    <li><a href="https://echo360.org/public/media/0608677d-5f35-4acd-abb2-121940685c64" target="_blank" rel="noopener"><span class="vmap-t">28:20</span> Issuing Stated Value Common Stock</a></li>
+    <li><a href="https://echo360.org/public/media/6e2d044f-6c9b-4077-bd41-c92b908cc3ad" target="_blank" rel="noopener"><span class="vmap-t">29:40</span> Issuing Common Stock for Assets Other Than Cash</a></li>
+    <li><a href="https://echo360.org/public/media/ae903ff5-c527-4456-9c3c-532c24e37e5b" target="_blank" rel="noopener"><span class="vmap-t">30:46</span> Issuing Preferred Stock</a></li>
+    <li><a href="https://echo360.org/public/media/0d947d2c-da7c-4557-a1fc-4ef4df66e6c4" target="_blank" rel="noopener"><span class="vmap-t">33:00</span> Partial Balance Sheet Review</a></li>
+    <li><a href="https://echo360.org/public/media/540d975a-d43e-42b3-9ded-110cf33a3938" target="_blank" rel="noopener"><span class="vmap-t">33:31</span> Accounting for Cash Dividends</a></li>
+    <li><a href="https://echo360.org/public/media/05795cf2-602b-4d92-929f-3c256810f9c8" target="_blank" rel="noopener"><span class="vmap-t">35:04</span> Three Relevant Dividend Dates</a></li>
+    <li><a href="https://echo360.org/public/media/c9410377-344d-4218-9f94-329ef6f34b2a" target="_blank" rel="noopener"><span class="vmap-t">35:56</span> Declaring a Cash Dividend (May 1 Example)</a></li>
+    <li><a href="https://echo360.org/public/media/cc957d8a-3d9d-4c3f-9530-3fafdbbaa0d1" target="_blank" rel="noopener"><span class="vmap-t">38:21</span> Date of Record and Payment Date (May 15 &amp; May 30)</a></li>
+    <li><a href="https://echo360.org/public/media/d4eae84a-a4a8-4463-b56e-62e2ed91a88c" target="_blank" rel="noopener"><span class="vmap-t">40:01</span> Closing the Dividend Account &amp; Overall Impact</a></li>
+    <li><a href="https://echo360.org/public/media/eaeee06c-a479-41fc-a115-22b363caa096" target="_blank" rel="noopener"><span class="vmap-t">43:27</span> Evaluating Business Performance: Earnings Per Share (EPS)</a></li>
+    <li><a href="https://echo360.org/public/media/fd07d131-b5f1-4005-bc88-37a59e05341c" target="_blank" rel="noopener"><span class="vmap-t">45:57</span> Calculating Average Common Shares Outstanding</a></li>
+    <li><a href="https://echo360.org/public/media/43fc836c-ee6f-4f44-9c12-88e7c0c0ac29" target="_blank" rel="noopener"><span class="vmap-t">47:31</span> EPS Calculation Example (Kohl&#x27;s Corporation)</a></li>
+    <li><a href="https://echo360.org/public/media/5f9e46f2-6034-4b25-9ff9-74a23be2fdf1" target="_blank" rel="noopener"><span class="vmap-t">49:15</span> Course Conclusion</a></li>
   </ul>
 </details>
 <!-- video-links:map:end -->
@@ -295,796 +346,928 @@
 
 
   <!-- ============================================================ -->
-  <!-- SECTION 1: INTRODUCTION TO LONG-TERM LIABILITIES             -->
+  <!-- SECTION 1: CHARACTERISTICS OF A CORPORATION                   -->
   <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-intro">1. What Are Long-Term Liabilities?<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/f4df90c9-77d4-4591-9a84-c988731d1083" target="_blank" rel="noopener" title="Lecture 25 · 0:00 — Introduction and Chapter Overview (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
+  <h2 class="section-title" id="s1">1. What Is a Corporation?</h2>
 
   <p>
-    In <a href="ch11.html">Chapter 11</a>, we examined <strong>current liabilities</strong>&mdash;obligations due
-    within one year or one operating cycle, whichever is longer. Now we turn to the other side of the balance sheet:
-    <strong>long-term liabilities</strong>. These are obligations that extend <em>beyond</em> one year (or one operating
-    cycle) and are reported in the <strong>long-term liability section</strong> of the balance sheet.
+    A <strong>corporation</strong> is a business organized under state law as a <em>separate legal entity</em>,
+    distinct from its owners. Corporations dominate business activity in the United States&mdash;most
+    well-known companies, from Apple to Walmart, are corporations. They tend to be large multinational
+    businesses, though a corporation can also have just a single stockholder.
   </p>
 
   <div class="callout key-term">
     <div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
     <p>
-      <strong>Long-Term Liabilities</strong> &mdash; Liabilities that do <em>not</em> need to be paid within one year
-      or within the entity&rsquo;s operating cycle, whichever is longer. They appear below current liabilities on the
-      balance sheet. Three of the most common types are:
-    </p>
-    <ol style="margin-top:0.5rem; padding-left:1.5rem;">
-      <li><strong>Bonds Payable</strong></li>
-      <li><strong>Long-Term Notes Payable</strong></li>
-      <li><strong>Mortgages Payable</strong></li>
-    </ol>
-  </div>
-
-  <p>
-    Companies borrow long-term for many reasons: to finance the purchase of property and equipment, to fund expansion
-    projects, or to restructure existing debt. Understanding how these obligations are recorded, paid, and reported is
-    essential to reading any company&rsquo;s financial statements.
-  </p>
-
-  <figure class="figure">
-    <img src="images/ch12/fig12-1.png"
-         alt="Diagram showing three types of long-term liabilities: Bonds Payable, Notes Payable, and Mortgages Payable">
-    <figcaption class="figure-caption">Figure 12-1. Three Types of Long-Term Liabilities</figcaption>
-  </figure>
-
-
-  <!-- ============================================================ -->
-  <!-- SECTION 2: BONDS PAYABLE — OVERVIEW                          -->
-  <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-bonds">2. Bonds Payable: An Overview<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/90f67897-f709-4854-a8af-294824a21f76" target="_blank" rel="noopener" title="Lecture 25 · 1:10 — The Concept of Bonds Payable (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
-
-  <p>
-    When a company needs to raise a very large amount of capital, it may issue <strong>bonds</strong>. A bond
-    functions similarly to a promissory note: the issuing company borrows money from investors (bondholders)
-    and promises to repay the principal at a specified <strong>maturity date</strong>, while making periodic
-    <strong>interest payments</strong> along the way.
-  </p>
-
-  <div class="callout key-term">
-    <div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
-    <p>
-      <strong>Par Value (Face Value)</strong> &mdash; The amount printed on the face of the bond certificate.
-      This is the principal amount the issuer promises to repay at maturity.
-    </p>
-    <p style="margin-top:0.5rem;">
-      <strong>Coupon Rate (Stated Rate)</strong> &mdash; The interest rate printed on the bond certificate.
-      It determines the amount of interest the issuer will pay to bondholders each period.
-    </p>
-    <p style="margin-top:0.5rem;">
-      <strong>Maturity Date</strong> &mdash; The date on which the bond issuer must repay the full par value
-      to the bondholders.
+      <strong>Corporation</strong> &mdash; A business organized under state law that is a separate legal
+      entity from its owners (stockholders). It is created by filing a certificate of formation
+      (or articles of incorporation) with a state, which grants a corporate charter.
     </p>
   </div>
 
-  <h3 class="subsection-title">How Bond Issuance Works</h3>
+  <h3 class="subsection-title">Characteristics of Corporations<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/1d127401-5c17-40a1-83e9-5f79f919740c" target="_blank" rel="noopener" title="Lecture 26 · 3:50 — Characteristics of a Corporation (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
-  <p>
-    Consider a company that issues a bond with a <strong>par value of $8,000,000</strong> and a
-    <strong>coupon rate of 5%</strong>. At the time of issuance, the company receives $8,000,000 in cash
-    from investors. The journal entry is straightforward:
-  </p>
+  <p>A corporation has several unique characteristics that distinguish it from sole proprietorships and partnerships:</p>
 
-  <div class="journal-entry">
-    <div class="je-date">At the Date of Issuance</div>
-    <div class="je-line">
-      <span class="je-acct">Cash</span>
-      <span class="je-dr">8,000,000</span>
-      <span class="je-cr"></span>
-    </div>
-    <div class="je-line credit">
-      <span class="je-acct">Bonds Payable</span>
-      <span class="je-dr"></span>
-      <span class="je-cr">8,000,000</span>
-    </div>
-    <div class="je-narration">To record issuance of 5% bonds at par value.</div>
-  </div>
-
-  <h3 class="subsection-title">Periodic Interest Payments</h3>
-
-  <p>
-    After issuance, the company must make periodic interest payments to bondholders. The interest amount is
-    computed as:
-  </p>
-
-  \[
-    \text{Annual Interest} = \text{Par Value} \times \text{Coupon Rate}
-  \]
-
-  <p>
-    In our example: \( \$8{,}000{,}000 \times 5\% = \$400{,}000 \) per year (the bond pays interest annually). Each time the company makes
-    an interest payment, it records:
-  </p>
-
-  <div class="journal-entry">
-    <div class="je-date">Each Interest Payment Date</div>
-    <div class="je-line">
-      <span class="je-acct">Interest Expense</span>
-      <span class="je-dr">400,000</span>
-      <span class="je-cr"></span>
-    </div>
-    <div class="je-line credit">
-      <span class="je-acct">Cash</span>
-      <span class="je-dr"></span>
-      <span class="je-cr">400,000</span>
-    </div>
-    <div class="je-narration">To record periodic interest payment to bondholders.</div>
-  </div>
-
-  <h3 class="subsection-title">Visualizing the Bond&rsquo;s Life</h3>
-
-  <p>
-    The timeline below illustrates the cash flows over a bond&rsquo;s life. The issuer receives cash at
-    issuance, pays interest each period, and repays the principal plus the final interest payment at maturity.
-  </p>
-
-  <figure class="figure">
-    <img src="images/ch12/fig12-5.png"
-         alt="Timeline showing bond cash flows: Receive $8M at issuance, pay $400K interest each period, pay $8.4M at maturity">
-    <figcaption class="figure-caption">Figure 12-5. Cash Flows Over a Bond&rsquo;s Life</figcaption>
-  </figure>
-
-  <h3 class="subsection-title">Repayment at Maturity<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/94edc51b-3074-4974-bad7-0559f84890f7" target="_blank" rel="noopener" title="Lecture 25 · 4:30 — Journal Entries for Bond Payments and Maturity (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
-
-  <p>
-    At the maturity date, the company must repay the full face value of the bond <em>plus</em> the final
-    interest installment. The journal entry at maturity:
-  </p>
-
-  <div class="journal-entry">
-    <div class="je-date">At Maturity Date</div>
-    <div class="je-line">
-      <span class="je-acct">Interest Expense</span>
-      <span class="je-dr">400,000</span>
-      <span class="je-cr"></span>
-    </div>
-    <div class="je-line">
-      <span class="je-acct">Bonds Payable</span>
-      <span class="je-dr">8,000,000</span>
-      <span class="je-cr"></span>
-    </div>
-    <div class="je-line credit">
-      <span class="je-acct">Cash</span>
-      <span class="je-dr"></span>
-      <span class="je-cr">8,400,000</span>
-    </div>
-    <div class="je-narration">To record final interest payment and repayment of bond principal at maturity.</div>
-  </div>
-
-  <div class="callout think">
-    <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
-    <p>
-      In this introductory example, we assumed the <strong>coupon rate equals the market interest rate</strong>,
-      so the bond was issued at <em>exactly</em> par value. In practice, if the market rate differs from the
-      coupon rate, the bond may be issued at a <strong>premium</strong> (above par) or a <strong>discount</strong>
-      (below par). These more complex scenarios&mdash;including premium/discount amortization&mdash;are covered
-      in depth in upper-level accounting courses.
-    </p>
-    <p style="margin-top:0.5rem;">
-      For now, focus on the core concept: companies issue bonds to raise large sums of capital, record
-      the cash received and the liability at issuance, and make periodic interest payments until the principal
-      is repaid at maturity.
-    </p>
-  </div>
-
-
-  <!-- ============================================================ -->
-  <!-- SECTION 3: LONG-TERM NOTES PAYABLE                           -->
-  <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-notes">3. Long-Term Notes Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/3bbd91d0-0aae-4b78-a52b-7fadd3b62f13" target="_blank" rel="noopener" title="Lecture 25 · 8:08 — Long-Term Notes Payable (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
-
-  <p>
-    A <strong>long-term note payable</strong> functions similarly to a bond: the company borrows money and
-    pays interest. The key difference is in size and structure. While bonds are typically issued in large
-    denominations to many investors, notes payable represent a direct borrowing arrangement, usually with
-    a single lender such as a bank.
-  </p>
-
-  <p>
-    There are two common repayment structures for notes payable:
-  </p>
-  <ul>
-    <li><strong>Lump-sum payment at maturity</strong> &mdash; The entire principal is repaid on the
-      maturity date (similar to a bond).</li>
-    <li><strong>Serial installment payments</strong> &mdash; The principal is paid down gradually through
-      a series of periodic payments over the life of the note.</li>
-  </ul>
-
-  <p>
-    Regardless of the repayment structure, the company must always <strong>accrue interest expense</strong>
-    over time, because interest accrues on the outstanding balance.
-  </p>
-
-  <h3 class="subsection-title">Issuance of a Long-Term Note<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/a583f5ab-bc42-480e-a387-f37dc3f09bd2" target="_blank" rel="noopener" title="Lecture 25 · 12:57 — PowerPoint Example: Journalizing Long-Term Notes Payable (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
-
-  <p>
-    At the date of issuance, the journal entry is identical to that of a bond: the borrower receives cash
-    and records the liability.
-  </p>
-
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#128221;</span> EXAMPLE</div>
-    <p>
-      On <strong>December 31, 2027</strong>, Quillstone Learning signs a <strong>$24,000 note payable</strong>.
-      The note is due in <strong>four annual installments of $6,000</strong>, plus <strong>8% interest</strong>
-      on the unpaid balance, to be paid each December 31.
-    </p>
-  </div>
-
-  <div class="journal-entry">
-    <div class="je-date">Dec. 31, 2027</div>
-    <div class="je-line">
-      <span class="je-acct">Cash</span>
-      <span class="je-dr">24,000</span>
-      <span class="je-cr"></span>
-    </div>
-    <div class="je-line credit">
-      <span class="je-acct">Notes Payable</span>
-      <span class="je-dr"></span>
-      <span class="je-cr">24,000</span>
-    </div>
-    <div class="je-narration">To record issuance of a 4-year, 8% note payable.</div>
-  </div>
-
-  <h3 class="subsection-title" id="sec-amort">Understanding the Amortization Schedule<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/d256b196-6863-4832-8fb3-7cbe575dad3a" target="_blank" rel="noopener" title="Lecture 25 · 14:57 — Creating and Reading an Amortization Schedule (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
-
-  <p>
-    An <strong>amortization schedule</strong> is a table that details how each loan payment is allocated
-    between <strong>principal</strong> (paying down the debt) and <strong>interest</strong> (the cost of
-    borrowing). It also tracks the beginning and ending balances of the loan for each period.
-  </p>
-
-  <div class="callout key-term">
-    <div class="callout-label"><span class="icon">&#128273;</span> KEY FORMULA</div>
-    <p>
-      Interest is always computed on the <strong>beginning balance</strong> of the period:
-    </p>
-    \[
-      \text{Interest Expense} = \text{Beginning Balance} \times \text{Interest Rate} \times \text{Time}
-    \]
-    <p style="margin-top:0.5rem;">
-      For an annual note with annual payments, <em>Time</em> = 1 year, so the formula simplifies to
-      Beginning Balance &times; Interest Rate.
-    </p>
-  </div>
-
-  <p>
-    Let&rsquo;s build the amortization schedule for the Quillstone Learning note. The company repays
-    $6,000 of principal each year, plus interest computed on the beginning balance at 8%.
-  </p>
-
-  <table class="amort-table">
+  <table>
     <thead>
       <tr>
-        <th>Date</th>
-        <th>Beginning<br>Balance</th>
-        <th>Interest<br>Expense (8%)</th>
-        <th>Principal<br>Payment</th>
-        <th>Total Cash<br>Payment</th>
-        <th>Ending<br>Balance</th>
+        <th>Characteristic</th>
+        <th>Description</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td>Dec. 31, 2027</td>
-        <td colspan="4" style="text-align:center; color:var(--text-light); font-style:italic;">Note issued</td>
-        <td>$24,000</td>
-      </tr>
-      <tr class="row-highlight">
-        <td>Dec. 31, 2028</td>
-        <td>$24,000</td>
-        <td>$1,920</td>
-        <td>$6,000</td>
-        <td>$7,920</td>
-        <td>$18,000</td>
+        <td><strong>Separate Legal Entity</strong></td>
+        <td>A corporation is organized independently of its owners. It can own property, enter contracts, sue and be sued in its own name.</td>
       </tr>
       <tr>
-        <td>Dec. 31, 2029</td>
-        <td>$18,000</td>
-        <td>$1,440</td>
-        <td>$6,000</td>
-        <td>$7,440</td>
-        <td>$12,000</td>
+        <td><strong>Number of Owners</strong></td>
+        <td>Corporations can have one or more owners (stockholders). A <em>public</em> corporation&rsquo;s stock trades on exchanges like the NYSE or NASDAQ. A <em>private</em> (closely held) corporation&rsquo;s stock is not publicly traded.</td>
       </tr>
       <tr>
-        <td>Dec. 31, 2030</td>
-        <td>$12,000</td>
-        <td>$960</td>
-        <td>$6,000</td>
-        <td>$6,960</td>
-        <td>$6,000</td>
+        <td><strong>No Personal Liability</strong></td>
+        <td>Stockholders are not personally liable for the corporation&rsquo;s debts. Their risk is limited to the amount they invested.</td>
       </tr>
       <tr>
-        <td>Dec. 31, 2031</td>
-        <td>$6,000</td>
-        <td>$480</td>
-        <td>$6,000</td>
-        <td>$6,480</td>
-        <td>$0</td>
+        <td><strong>Lack of Mutual Agency</strong></td>
+        <td>Individual stockholders cannot bind the corporation to a contract. Unlike in a partnership, one owner cannot commit the business without authority.</td>
+      </tr>
+      <tr>
+        <td><strong>Indefinite Life</strong></td>
+        <td>A corporation has a continuous (indefinite) life. The death or departure of a stockholder does not dissolve the business.</td>
+      </tr>
+      <tr>
+        <td><strong>Taxation</strong></td>
+        <td>Corporations are separate taxable entities. Corporate income is taxed at the corporate level and again when distributed to stockholders as dividends&mdash;this is called <strong>double taxation</strong>.</td>
+      </tr>
+      <tr>
+        <td><strong>Capital Accumulation</strong></td>
+        <td>Corporations can raise large amounts of capital by issuing stock to many investors through an Initial Public Offering (IPO). This gives them a financing advantage over other business forms.</td>
       </tr>
     </tbody>
   </table>
 
   <div class="callout think">
-    <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+    <div class="callout-label"><span class="icon">&#129300;</span> THINK ABOUT IT</div>
     <p>
-      Notice that the <strong>total cash payment decreases</strong> each year even though the principal
-      payment stays at $6,000. Why? Because the interest expense is computed on the <em>beginning balance</em>,
-      which gets smaller each year. As you pay down the principal, you owe less interest.
-    </p>
-    <p style="margin-top:0.5rem;">
-      Also, be careful with dates: the ending balance on December 31, 2028, is <strong>exactly</strong> the
-      beginning balance on January 1, 2029. These are two names for the same number at the same point in time.
+      Double taxation is the biggest disadvantage of the corporate form. The corporation pays income
+      tax on its earnings, and then stockholders pay personal income tax on the dividends they receive.
+      The same dollar of profit is taxed twice. Despite this, corporations remain the dominant form of
+      business because their ability to raise capital and limit personal liability outweighs the tax
+      disadvantage.
     </p>
   </div>
 
-  <h3 class="subsection-title">How to Read the Amortization Schedule<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/a1b380ae-f978-4185-85dd-9b483c263730" target="_blank" rel="noopener" title="Lecture 25 · 18:16 — Updating the Balances Over Time (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+  <h3 class="subsection-title">Advantages and Disadvantages of Corporations</h3>
 
-  <p>
-    Let&rsquo;s walk through the first year step by step:
-  </p>
-
-  <ol>
-    <li><strong>Beginning Balance</strong>: On January 1, 2028, the outstanding loan is $24,000.</li>
-    <li><strong>Interest Expense</strong>: \( \$24{,}000 \times 8\% = \$1{,}920 \). This represents the
-      cost of borrowing $24,000 for one year at 8%.</li>
-    <li><strong>Principal Payment</strong>: The company agreed to pay $6,000 toward the principal each year.</li>
-    <li><strong>Total Cash Payment</strong>: \( \$6{,}000 + \$1{,}920 = \$7{,}920 \). This is the total
-      amount the company pays on December 31, 2028.</li>
-    <li><strong>Ending Balance</strong>: \( \$24{,}000 - \$6{,}000 = \$18{,}000 \). Only the principal
-      payment reduces the outstanding balance&mdash;interest does not.</li>
-  </ol>
-
-  <p>
-    For the second year, we start with the new beginning balance of $18,000:
-    \( \$18{,}000 \times 8\% = \$1{,}440 \) in interest expense, and the total cash payment is
-    \( \$6{,}000 + \$1{,}440 = \$7{,}440 \). The pattern continues until the note is fully paid off.
-  </p>
-
-  <h3 class="subsection-title">Journalizing the Installment Payment<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/1910aaf4-4aa3-4d83-8052-6bf9f670adec" target="_blank" rel="noopener" title="Lecture 25 · 20:35 — Journal Entry for the First Installment Payment (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
-
-  <p>
-    When Quillstone Learning makes its first installment payment on December 31, 2028, the journal entry
-    records three things: (1) the reduction of the note&rsquo;s principal, (2) the interest expense for
-    the period, and (3) the total cash paid.
-  </p>
-
-  <div class="journal-entry">
-    <div class="je-date">Dec. 31, 2028 — First Installment Payment</div>
-    <div class="je-line">
-      <span class="je-acct">Interest Expense</span>
-      <span class="je-dr">1,920</span>
-      <span class="je-cr"></span>
+  <div class="adv-disadv">
+    <div class="adv-col">
+      <h4>&#10003; Advantages</h4>
+      <ul>
+        <li>Can raise more money than proprietorships or partnerships</li>
+        <li>Continuous (indefinite) life</li>
+        <li>Easy transfer of ownership (buying/selling stock)</li>
+        <li>No mutual agency among stockholders</li>
+        <li>Stockholders have limited liability</li>
+      </ul>
     </div>
-    <div class="je-line">
-      <span class="je-acct">Notes Payable</span>
-      <span class="je-dr">6,000</span>
-      <span class="je-cr"></span>
+    <div class="disadv-col">
+      <h4>&#10007; Disadvantages</h4>
+      <ul>
+        <li>Ownership and management are often separated</li>
+        <li>Earnings may be subject to double taxation</li>
+        <li>Government regulation is expensive</li>
+        <li>Start-up costs are higher than other business forms</li>
+      </ul>
     </div>
-    <div class="je-line credit">
-      <span class="je-acct">Cash</span>
-      <span class="je-dr"></span>
-      <span class="je-cr">7,920</span>
-    </div>
-    <div class="je-narration">To record first annual installment: $6,000 principal + $1,920 interest.</div>
   </div>
-
-  <p>
-    After this entry, the Notes Payable balance decreases from $24,000 to $18,000. The same journal entry
-    structure is repeated for each subsequent payment, with the interest amount declining each year as
-    shown in the amortization schedule.
-  </p>
 
   <figure class="figure">
     <img src="images/ch12/fig12-2.png"
-         alt="Illustration of notes payable amortization showing declining interest and constant principal payments">
-    <figcaption class="figure-caption">Figure 12-2. Notes Payable: How Each Payment Is Allocated</figcaption>
+         alt="Infographic comparing the seven key characteristics of corporations">
+    <figcaption class="figure-caption">Figure 12-2. Characteristics of a Corporation</figcaption>
   </figure>
 
 
   <!-- ============================================================ -->
-  <!-- SECTION 4: MORTGAGES PAYABLE                                  -->
+  <!-- SECTION 2: STOCKHOLDERS' EQUITY BASICS                       -->
   <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-mortgage">4. Mortgages Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/04cecae7-cae8-40d5-b5ba-998087f50e18" target="_blank" rel="noopener" title="Lecture 25 · 10:13 — Mortgages Payable (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/0398fed5-19e4-4103-9628-2c3c296e8956" target="_blank" rel="noopener" title="Lecture 25 · 20:56 — Mortgages Payable: Characteristics and Journal Entries (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h2>
+  <h2 class="section-title" id="s2">2. Stockholders&rsquo; Equity Basics</h2>
+
+  <h3 class="subsection-title">Categories of Stock<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/1f4e3b56-3bf2-45d9-bcc2-62b6f07ae22a" target="_blank" rel="noopener" title="Lecture 26 · 7:37 — Stockholders&#x27; Equity Basics: Categories of Stock (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    A <strong>mortgage payable</strong> is a specific type of long-term debt that is
-    <strong>secured by a specific asset</strong>&mdash;typically real property such as land or a building.
-    Mortgages are fundamentally similar to notes payable, but they differ in two important ways:
+    When a corporation is created, the state grants it a <strong>corporate charter</strong> (articles of
+    incorporation). The charter specifies the maximum number of shares the corporation is allowed to
+    issue. Understanding the categories of stock is fundamental:
   </p>
-
-  <div class="compare-cols">
-    <div class="compare-col">
-      <h4 style="color:var(--primary);">Long-Term Notes Payable</h4>
-      <ul style="font-size:0.88rem; padding-left:1.2rem;">
-        <li>Generally <strong>unsecured</strong> (not backed by a specific asset)</li>
-        <li>Payment amounts may <strong>vary</strong> from period to period</li>
-        <li>Typically shorter terms (2&ndash;10 years)</li>
-      </ul>
-    </div>
-    <div class="compare-col">
-      <h4 style="color:var(--accent);">Mortgages Payable</h4>
-      <ul style="font-size:0.88rem; padding-left:1.2rem;">
-        <li><strong>Secured</strong> by a specific asset (building, land, etc.)</li>
-        <li><strong>Fixed payment amount</strong> each period</li>
-        <li>Longer terms (15&ndash;30 years typical)</li>
-      </ul>
-    </div>
-  </div>
 
   <div class="callout key-term">
     <div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
-    <p>
-      <strong>Mortgage Payable</strong> &mdash; A long-term debt obligation that is secured by a
-      <em>security interest</em> in specific property. The borrower makes equal periodic payments (typically
-      monthly) over an extended term. If the borrower defaults, the lender can seize the pledged property.
-    </p>
+    <ul style="margin-bottom:0;">
+      <li><strong>Authorized Stock</strong> &mdash; The maximum number of shares a corporation is legally
+        permitted to issue, as specified in the corporate charter.</li>
+      <li><strong>Issued Stock</strong> &mdash; Shares that have actually been issued (sold) by the
+        corporation. Issued stock must always be less than or equal to authorized stock.</li>
+      <li><strong>Outstanding Stock</strong> &mdash; Shares currently held by outside stockholders
+        (investors). This is the stock that &ldquo;matters&rdquo; for dividends and voting.</li>
+      <li><strong>Treasury Stock</strong> &mdash; Shares that were previously issued but have been
+        repurchased by the company. Treasury stock is <em>issued</em> but <em>not outstanding</em>.</li>
+    </ul>
   </div>
 
-  <h3 class="subsection-title">Recording a Mortgage at Inception<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/33967f15-2c67-426d-af85-b3eef9ee05a4" target="_blank" rel="noopener" title="Lecture 25 · 21:44 — Example: Purchasing a Building with a Mortgage (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
-
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#128221;</span> EXAMPLE</div>
-    <p>
-      On <strong>December 31, 2027</strong>, Quillstone Learning purchases a building for
-      <strong>$160,000</strong>. They pay <strong>$40,000 in cash</strong> and sign a <strong>30-year
-      mortgage</strong> for the remaining <strong>$120,000</strong> at <strong>7.5% annual interest</strong>,
-      payable in <strong>360 monthly payments</strong> (30 &times; 12) of <strong>$839.06</strong> each
-      (the last one is $835.48, to absorb rounding),
-      beginning January 31, 2028.
-    </p>
+  <div class="callout formula">
+    <div class="callout-label"><span class="icon">&#128202;</span> FORMULA</div>
+    \[ \text{Outstanding Stock} = \text{Issued Stock} - \text{Treasury Stock} \]
   </div>
 
   <p>
-    At the time of acquisition, Quillstone Learning records the full cost of the building and shows
-    how the purchase was financed:
+    The following diagram illustrates how these categories relate to each other. Think of it as nested
+    boxes: authorized stock is the outermost boundary, issued stock fits inside it, and issued stock
+    is further divided into outstanding shares and treasury shares.
   </p>
 
-  <div class="journal-entry">
-    <div class="je-date">Dec. 31, 2027</div>
-    <div class="je-line">
-      <span class="je-acct">Building</span>
-      <span class="je-dr">160,000</span>
-      <span class="je-cr"></span>
+  <div class="stock-categories">
+    <div class="cat-authorized">
+      <div class="cat-label">AUTHORIZED STOCK</div>
+      <div class="cat-issued">
+        <div class="cat-label">ISSUED STOCK</div>
+        <div class="cat-inner">
+          <div class="cat-box cat-outstanding">
+            Outstanding Stock<br>
+            <span style="font-size:0.75rem; font-weight:400;">Held by stockholders</span>
+          </div>
+          <div class="cat-box cat-treasury">
+            Treasury Stock<br>
+            <span style="font-size:0.75rem; font-weight:400;">Repurchased by company</span>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="je-line credit">
-      <span class="je-acct">Cash</span>
-      <span class="je-dr"></span>
-      <span class="je-cr">40,000</span>
-    </div>
-    <div class="je-line credit">
-      <span class="je-acct">Mortgage Payable</span>
-      <span class="je-dr"></span>
-      <span class="je-cr">120,000</span>
-    </div>
-    <div class="je-narration">To record purchase of building: $40,000 down payment + $120,000 mortgage.</div>
   </div>
 
-  <h3 class="subsection-title">The Mortgage Amortization Schedule<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/16600a1b-9781-46ee-aa0a-6e66b912dd37" target="_blank" rel="noopener" title="Lecture 25 · 22:39 — Reading the Mortgage Amortization Schedule (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+  <h3 class="subsection-title">Stockholders&rsquo; Rights<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/1e047599-5686-4576-91db-21c15059e9df" target="_blank" rel="noopener" title="Lecture 26 · 11:58 — Stock Certificates and Stockholders&#x27; Rights (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    A mortgage amortization schedule works exactly like the notes payable schedule, except the
-    <strong>total payment is fixed</strong> each period. Because the total payment remains constant while
-    the outstanding balance decreases, the allocation between interest and principal shifts over time:
+    When you purchase stock in a corporation, you receive a <strong>stock certificate</strong>&mdash;paper
+    (or electronic) evidence of your ownership. As a stockholder, you have four basic rights (unless a
+    right is withheld by contract):
   </p>
 
-  <ul>
-    <li><strong>Interest portion decreases</strong> as the outstanding balance gets smaller.</li>
-    <li><strong>Principal portion increases</strong> because more of each fixed payment goes toward
-      reducing the debt.</li>
-  </ul>
-
-  <p>
-    The interest for each month is computed using the <strong>monthly interest rate</strong>:
-  </p>
-
-  \[
-    \text{Monthly Interest} = \text{Beginning Balance} \times \frac{\text{Annual Rate}}{12}
-  \]
-
-  <p>
-    Let&rsquo;s examine the first few payments of Quillstone Learning&rsquo;s mortgage:
-  </p>
-
-  <table class="amort-table">
+  <table>
     <thead>
       <tr>
-        <th>Payment<br>Date</th>
-        <th>Beginning<br>Balance</th>
-        <th>Fixed Monthly<br>Payment</th>
-        <th>Interest<br>Expense</th>
-        <th>Principal<br>Reduction</th>
-        <th>Ending<br>Balance</th>
+        <th>Right</th>
+        <th>Description</th>
       </tr>
     </thead>
     <tbody>
-      <tr class="row-highlight">
-        <td>Jan. 31, 2028</td>
-        <td>$120,000.00</td>
-        <td>$839.06</td>
-        <td>$750.00</td>
-        <td>$89.06</td>
-        <td>$119,910.94</td>
+      <tr>
+        <td><strong>Vote</strong></td>
+        <td>Each share of common stock carries one vote. Stockholders vote on corporate matters at annual meetings, including the election of the Board of Directors. This is the <em>only</em> way stockholders participate in management.</td>
       </tr>
       <tr>
-        <td>Feb. 29, 2028</td>
-        <td>$119,910.94</td>
-        <td>$839.06</td>
-        <td>$749.44</td>
-        <td>$89.62</td>
-        <td>$119,821.32</td>
+        <td><strong>Dividends</strong></td>
+        <td>Stockholders receive a proportionate share of any dividend that the Board of Directors declares. Dividends are <em>not</em> automatic&mdash;the board must declare them.</td>
       </tr>
       <tr>
-        <td>Mar. 31, 2028</td>
-        <td>$119,821.32</td>
-        <td>$839.06</td>
-        <td>$748.88</td>
-        <td>$90.18</td>
-        <td>$119,731.14</td>
+        <td><strong>Liquidation</strong></td>
+        <td>If the corporation goes out of business, stockholders receive their proportionate share of any assets remaining <em>after all creditors have been paid</em>.</td>
       </tr>
       <tr>
-        <td>&hellip;</td>
-        <td>&hellip;</td>
-        <td>$839.06</td>
-        <td>&darr;</td>
-        <td>&uarr;</td>
-        <td>&hellip;</td>
-      </tr>
-      <tr>
-        <td>Payment 360</td>
-        <td>&asymp; $830</td>
-        <td>$835.48</td>
-        <td>&asymp; $5</td>
-        <td>&asymp; $830</td>
-        <td>$0.00</td>
+        <td><strong>Preemptive Right</strong></td>
+        <td>Stockholders have the right to maintain their proportional ownership when new shares are issued. However, this right is usually withheld by contract in most corporations.</td>
       </tr>
     </tbody>
   </table>
 
-  <h3 class="subsection-title">Visualizing the Payment Shift<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/33bd3408-dcda-47f8-a209-a1ccce3eb196" target="_blank" rel="noopener" title="Lecture 25 · 24:43 — Calculating Interest and Principal Reductions (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+  <div class="callout think">
+    <div class="callout-label"><span class="icon">&#129300;</span> THINK ABOUT IT</div>
+    <p>
+      Many students assume that owning stock guarantees you will receive dividends. That is <strong>not
+      true</strong>. Dividends are declared at the discretion of the Board of Directors. A company may
+      choose to reinvest its profits rather than distribute them. Stockholders have the <em>right</em>
+      to receive dividends if declared&mdash;but declaration is not guaranteed.
+    </p>
+  </div>
+
+  <h3 class="subsection-title">Classes of Stock<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/4bfac794-69dd-4fa5-9496-9c124e1998c1" target="_blank" rel="noopener" title="Lecture 26 · 18:19 — Capital Stock and Classes of Stock (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    Notice how the proportion of each payment allocated to interest versus principal changes dramatically
-    over the life of the mortgage:
+    Corporations can issue different <strong>classes of stock</strong>. Every corporation must issue
+    <strong>common stock</strong>, which represents the basic ownership of the corporation.
+    Additionally, a corporation may issue <strong>preferred stock</strong>, which gives its owners
+    certain advantages over common stockholders.
   </p>
 
-  <div class="payment-bar-container">
-    <div class="payment-bar-label">Payment 1 (Jan. 2028) &mdash; $839.06 total</div>
-    <div class="payment-bar">
-      <div class="bar-interest" style="width:89.4%;">Interest $750.00 (89%)</div>
-      <div class="bar-principal" style="width:10.6%;">$89.06 (11%)</div>
-    </div>
-
-    <div class="payment-bar-label">Payment 180 (Midpoint, ~15 years) &mdash; $839.06 total</div>
-    <div class="payment-bar">
-      <div class="bar-interest" style="width:67.6%;">Interest ≈ $567 (68%)</div>
-      <div class="bar-principal" style="width:32.4%;">Principal ≈ $272 (32%)</div>
-    </div>
-
-    <div class="payment-bar-label">Payment 360 (Final) &mdash; $835.48 total</div>
-    <div class="payment-bar">
-      <div class="bar-interest" style="width:0.6%;">≈$5</div>
-      <div class="bar-principal" style="width:99.4%;">Principal ≈ $830 (99%+)</div>
-    </div>
+  <div class="callout key-term">
+    <div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+    <ul style="margin-bottom:0;">
+      <li><strong>Common Stock</strong> &mdash; The basic ownership stock of a corporation. Common
+        stockholders have voting rights and receive dividends after preferred stockholders.</li>
+      <li><strong>Preferred Stock</strong> &mdash; Stock that gives owners advantages over common
+        stockholders, such as priority in receiving dividends and priority in receiving assets upon
+        liquidation. Preferred stockholders typically give up voting rights in exchange for these
+        advantages.</li>
+      <li><strong>Par Value</strong> &mdash; An arbitrary amount assigned by the company to each share
+        of stock. Par value has no relation to the stock&rsquo;s market value. Most companies set par
+        value very low (e.g., $1 or even $0.01).</li>
+      <li><strong>No-Par Stock</strong> &mdash; Stock that has no par value assigned to it.</li>
+      <li><strong>Stated Value</strong> &mdash; An amount assigned to no-par stock that functions like
+        par value for accounting purposes.</li>
+    </ul>
   </div>
+
+  <h3 class="subsection-title">Two Sources of Stockholders&rsquo; Equity<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/1d1acaf9-711c-410e-8790-a381d119e1b9" target="_blank" rel="noopener" title="Lecture 26 · 0:00 — Introduction and Review of the Accounting Equation (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/7c04e2a6-c2f8-4b3b-a20d-31106abf7bae" target="_blank" rel="noopener" title="Lecture 26 · 19:38 — Review: Two Sources of Stockholders&#x27; Equity (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+
+  <p>
+    A corporation&rsquo;s stockholders&rsquo; equity comes from two distinct sources. State law requires
+    corporations to report these separately because some capital must be maintained by the company and
+    cannot be used for dividends.
+  </p>
+
+  <ol>
+    <li><strong>Paid-in Capital (Contributed Capital)</strong> &mdash; Amounts received from stockholders
+      in exchange for stock. This is <em>externally generated</em> capital that results from transactions
+      with investors. Common Stock is the main source of paid-in capital.</li>
+    <li><strong>Retained Earnings (Earned Capital)</strong> &mdash; Equity earned through profitable
+      operations that has not been distributed to stockholders as dividends. This is <em>internally
+      generated</em> capital resulting from the corporation&rsquo;s own business activities.</li>
+  </ol>
+
+
+  <!-- ============================================================ -->
+  <!-- SECTION 3: ISSUANCE OF STOCK                                  -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="s3">3. Issuing Stock<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/80acdbc6-ec27-4caa-9bdd-d0d93ceb7772" target="_blank" rel="noopener" title="Lecture 26 · 20:12 — How is the Issuance of Stock Accounted For? (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
+
+  <p>
+    Companies raise capital by issuing stock. A company can sell its stock directly to investors or
+    use the services of an <strong>underwriter</strong>&mdash;a firm that handles the issuance of stock
+    to the public. An underwriter assumes some of the risk by agreeing to buy unsold shares.
+    Stocks of public companies trade on exchanges such as the <strong>New York Stock Exchange (NYSE)</strong>
+    or the <strong>NASDAQ Stock Market</strong>.
+  </p>
+  <p>
+    The <strong>issue price</strong> is the amount a corporation receives when it first issues stock.
+    This is the price at which the stock initially sells. After issuance, the stock trades on the open
+    market at fluctuating prices&mdash;but those daily market price changes are <em>not</em> recorded on the
+    corporation&rsquo;s balance sheet. The corporation only records the initial issuance transaction.
+  </p>
 
   <div class="callout think">
-    <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+    <div class="callout-label"><span class="icon">&#129300;</span> THINK ABOUT IT</div>
     <p>
-      In the early years of a mortgage, the <strong>vast majority</strong> of each payment goes toward
-      interest, not principal. In our example, only $89.06 out of the $839.06 first payment actually
-      reduces the debt&mdash;that&rsquo;s less than 11%! This is why it takes so long to build equity
-      in a home during the early years of a mortgage.
-    </p>
-    <p style="margin-top:0.5rem;">
-      As the loan matures, this relationship gradually reverses: interest and principal are about equal around payment 250
-      (about 20.8 years in), and by the final payment, almost the
-      entire amount goes to principal.
+      Students often confuse the issue price with the market price. The <strong>issue price</strong> is
+      what the corporation receives at the initial sale. After that, the stock may trade at $50, $100,
+      or $5 on the open market&mdash;none of those changes affect the corporation&rsquo;s books. The
+      corporation already received its cash at issuance.
     </p>
   </div>
 
-  <h3 class="subsection-title">Journalizing a Mortgage Payment<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/19f6a576-7aef-4995-80fb-09a184a3b024" target="_blank" rel="noopener" title="Lecture 25 · 28:27 — Journalizing the First Mortgage Payment (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+  <h3 class="subsection-title">Issuing Common Stock at Par Value<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/40eb780e-8885-4906-876a-9b76fed1020e" target="_blank" rel="noopener" title="Lecture 26 · 21:47 — Issuing Common Stock at Par Value (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    The journal entry for a mortgage payment has the <strong>exact same structure</strong> as a notes
-    payable installment: debit Interest Expense and Mortgage Payable, credit Cash.
+    When a corporation issues stock at exactly its par value, the journal entry is straightforward.
+    The Common Stock account is always recorded at par value.
   </p>
 
-  <div class="journal-entry">
-    <div class="je-date">Jan. 31, 2028 — First Mortgage Payment</div>
-    <div class="je-line">
-      <span class="je-acct">Interest Expense</span>
-      <span class="je-dr">750.00</span>
-      <span class="je-cr"></span>
+  <div class="callout example">
+    <div class="callout-label"><span class="icon">&#128220;</span> EXAMPLE &mdash; Issuing at Par</div>
+    <p>
+      Quillstone Learning&rsquo;s corporate charter authorizes 40,000,000 shares of $1 par common
+      stock. The company issues 24,000 shares at the par value of $1 per share.
+    </p>
+    <div class="journal-entry">
+      <div class="je-date">December 1, 2026</div>
+      <div class="je-line">
+        <span class="je-acct">Cash</span>
+        <span class="je-dr">24,000</span>
+        <span class="je-cr"></span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Common Stock&mdash;$1 Par Value</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">24,000</span>
+      </div>
+      <div class="je-narration">Issued 24,000 shares of common stock at par ($1 &times; 24,000 shares).</div>
     </div>
-    <div class="je-line">
-      <span class="je-acct">Mortgage Payable</span>
-      <span class="je-dr">89.06</span>
-      <span class="je-cr"></span>
+    <p style="margin-bottom:0; font-size:0.9rem;">
+      Cash received = 24,000 shares &times; $1 per share = <strong>$24,000</strong>. Since the stock
+      was issued at par, the entire amount goes to the Common Stock account.
+    </p>
+  </div>
+
+  <h3 class="subsection-title">Issuing Common Stock at a Premium<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/7f23cc80-bec2-4237-bdbb-2a4bcc79882d" target="_blank" rel="noopener" title="Lecture 26 · 22:42 — Issuing Common Stock at a Premium (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
+
+  <p>
+    Most corporations set par value very low and issue stock at a price <em>above</em> par. The amount
+    above par is called a <strong>premium</strong>. A premium on stock issuance is <em>not</em> a gain,
+    income, or profit&mdash;it is simply another type of paid-in capital. The premium is recorded in an
+    account called <strong>Paid-in Capital in Excess of Par&mdash;Common</strong> (also known as
+    Additional Paid-in Capital, or APIC).
+  </p>
+
+  <div class="callout think">
+    <div class="callout-label"><span class="icon">&#129300;</span> THINK ABOUT IT</div>
+    <p>
+      Here is the golden rule for stock issuance: <strong>Common Stock is ALWAYS recorded at par
+      value</strong>. Whatever the market price, whatever the issue price&mdash;the Common Stock
+      account always gets debited or credited at the par value per share. Any amount over par goes
+      to the Paid-in Capital in Excess of Par account.
+    </p>
+  </div>
+
+  <div class="callout example">
+    <div class="callout-label"><span class="icon">&#128220;</span> EXAMPLE &mdash; Issuing at a Premium</div>
+    <p>
+      Quillstone Learning issues an additional 4,000 shares of its $1 par common stock at a market
+      price of $9 per share. The $8 difference between the issue price ($9) and par value ($1) is the
+      premium.
+    </p>
+    <div class="journal-entry">
+      <div class="je-date">January 15, 2027</div>
+      <div class="je-line">
+        <span class="je-acct">Cash</span>
+        <span class="je-dr">36,000</span>
+        <span class="je-cr"></span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Common Stock&mdash;$1 Par Value</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">4,000</span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Paid-in Capital in Excess of Par&mdash;Common</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">32,000</span>
+      </div>
+      <div class="je-narration">Issued 4,000 shares of $1 par common stock at $9 per share.</div>
     </div>
-    <div class="je-line credit">
-      <span class="je-acct">Cash</span>
-      <span class="je-dr"></span>
-      <span class="je-cr">839.06</span>
+    <p style="margin-bottom:0; font-size:0.9rem;">
+      Cash: 4,000 &times; $9 = $36,000 &bull;
+      Common Stock: 4,000 &times; $1 par = $4,000 &bull;
+      APIC: 4,000 &times; $8 premium = $32,000
+    </p>
+  </div>
+
+  <p>
+    After these two issuances, Quillstone Learning has issued 28,000 shares (24,000 + 4,000)
+    of its authorized 40,000,000 shares. The stockholders&rsquo; equity section of the balance sheet
+    would appear as follows (assuming Retained Earnings of $3,600):
+  </p>
+
+  <div class="equity-section">
+    <div class="eq-header">
+      QUILLSTONE LEARNING, INC.<br>
+      <div>Balance Sheet (Partial)</div>
+      <div>January 15, 2027</div>
     </div>
-    <div class="je-narration">To record first monthly mortgage payment.</div>
+    <div class="eq-label">Stockholders&rsquo; Equity</div>
+    <div class="eq-line indent">
+      <span>Common Stock, $1 Par Value; 40,000,000 shares authorized,<br>28,000 shares issued and outstanding</span>
+      <span>$28,000</span>
+    </div>
+    <div class="eq-line indent">
+      <span>Paid-in Capital in Excess of Par&mdash;Common</span>
+      <span>32,000</span>
+    </div>
+    <div class="eq-line indent total">
+      <span>Total Paid-in Capital</span>
+      <span>$60,000</span>
+    </div>
+    <div class="eq-line indent">
+      <span>Retained Earnings</span>
+      <span>3,600</span>
+    </div>
+    <div class="eq-line grand-total">
+      <span>Total Stockholders&rsquo; Equity</span>
+      <span>$63,600</span>
+    </div>
+  </div>
+
+  <h3 class="subsection-title">Issuing No-Par Common Stock<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/9418ed18-0735-4d96-a824-958996268dd0" target="_blank" rel="noopener" title="Lecture 26 · 26:01 — Issuing No-Par Common Stock (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
+
+  <p>
+    When a company issues <strong>no-par stock</strong>, the entire amount received goes directly to the
+    Common Stock account. Since there is no par value, there can be no &ldquo;excess of par&rdquo;&mdash;so
+    no Paid-in Capital in Excess of Par account is needed.
+  </p>
+
+  <div class="callout example">
+    <div class="callout-label"><span class="icon">&#128220;</span> EXAMPLE &mdash; No-Par Stock</div>
+    <p>
+      Assume Quillstone Learning&rsquo;s common stock is no-par. The company issues 24,000 shares
+      for $1 per share and later 4,000 shares for $9 per share.
+    </p>
+    <div class="journal-entry">
+      <div class="je-date">Issuance 1</div>
+      <div class="je-line">
+        <span class="je-acct">Cash</span>
+        <span class="je-dr">24,000</span>
+        <span class="je-cr"></span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Common Stock&mdash;No Par Value</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">24,000</span>
+      </div>
+      <div class="je-narration">Issued 24,000 shares of no-par common stock at $1 per share.</div>
+    </div>
+    <div class="journal-entry">
+      <div class="je-date">Issuance 2</div>
+      <div class="je-line">
+        <span class="je-acct">Cash</span>
+        <span class="je-dr">36,000</span>
+        <span class="je-cr"></span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Common Stock&mdash;No Par Value</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">36,000</span>
+      </div>
+      <div class="je-narration">Issued 4,000 shares of no-par common stock at $9 per share.</div>
+    </div>
+    <p style="margin-bottom:0; font-size:0.9rem;">
+      Total Common Stock = $24,000 + $36,000 = <strong>$60,000</strong>. Notice that the total
+      paid-in capital ($60,000) is the same as with par value stock&mdash;but it all sits in the
+      Common Stock account rather than being split between Common Stock and APIC.
+    </p>
+  </div>
+
+  <h3 class="subsection-title">Issuing Stated Value Common Stock<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/0608677d-5f35-4acd-abb2-121940685c64" target="_blank" rel="noopener" title="Lecture 26 · 28:20 — Issuing Stated Value Common Stock (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
+
+  <p>
+    Accounting for <strong>stated value</strong> stock is virtually identical to par value stock. The
+    only difference is that the account name uses &ldquo;Stated Value&rdquo; instead of &ldquo;Par
+    Value,&rdquo; and the excess account is titled <strong>Paid-in Capital in Excess of
+    Stated Value&mdash;Common</strong>.
+  </p>
+
+  <div class="callout example">
+    <div class="callout-label"><span class="icon">&#128220;</span> EXAMPLE &mdash; Stated Value Stock</div>
+    <p>
+      Quillstone Learning issues 4,000 shares of $1 stated value common stock for $9 per share.
+    </p>
+    <div class="journal-entry">
+      <div class="je-line">
+        <span class="je-acct">Cash</span>
+        <span class="je-dr">36,000</span>
+        <span class="je-cr"></span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Common Stock&mdash;$1 Stated Value</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">4,000</span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Paid-in Capital in Excess of Stated Value&mdash;Common</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">32,000</span>
+      </div>
+      <div class="je-narration">Issued 4,000 shares of $1 stated value stock at $9 per share.</div>
+    </div>
+  </div>
+
+  <h3 class="subsection-title">Issuing Common Stock for Assets Other Than Cash<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/6e2d044f-6c9b-4077-bd41-c92b908cc3ad" target="_blank" rel="noopener" title="Lecture 26 · 29:40 — Issuing Common Stock for Assets Other Than Cash (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
+
+  <p>
+    A corporation may issue stock in exchange for assets other than cash, such as equipment, land, or
+    furniture. In these transactions, the asset is recorded at the <strong>fair value</strong> of
+    the stock issued.
+    The Common Stock account is still recorded at par value, and any excess goes to APIC.
+  </p>
+
+  <div class="callout example">
+    <div class="callout-label"><span class="icon">&#128220;</span> EXAMPLE &mdash; Stock for Non-Cash Assets</div>
+    <p>
+      Quillstone Learning receives furniture in exchange for 6,000 shares of its $1 par common
+      stock, which have a fair value of $22,000.
+    </p>
+    <div class="journal-entry">
+      <div class="je-line">
+        <span class="je-acct">Furniture</span>
+        <span class="je-dr">22,000</span>
+        <span class="je-cr"></span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Common Stock&mdash;$1 Par Value</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">6,000</span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Paid-in Capital in Excess of Par&mdash;Common</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">16,000</span>
+      </div>
+      <div class="je-narration">Issued 6,000 shares of $1 par stock (fair value $22,000) in exchange for furniture.</div>
+    </div>
+    <p style="margin-bottom:0; font-size:0.9rem;">
+      Common Stock: 6,000 &times; $1 = $6,000 &bull;
+      APIC: $22,000 &minus; $6,000 = $16,000 &bull;
+      The contributed asset is recorded at the stock&rsquo;s fair value, not at cost to the contributor.
+    </p>
+  </div>
+
+  <h3 class="subsection-title">Issuing Preferred Stock<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/ae903ff5-c527-4456-9c3c-532c24e37e5b" target="_blank" rel="noopener" title="Lecture 26 · 30:46 — Issuing Preferred Stock (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
+
+  <p>
+    Accounting for preferred stock follows the same pattern as common stock. The key difference is that
+    preferred stock has a <strong>stated dividend rate</strong> (e.g., 8%), which represents the annual
+    dividend preference per share. This dividend is calculated on the par value, not the market price.
+  </p>
+
+  <div class="callout example">
+    <div class="callout-label"><span class="icon">&#128220;</span> EXAMPLE &mdash; Issuing Preferred Stock</div>
+    <p>
+      Quillstone Learning is authorized to issue 1,500 shares of preferred stock. On February 3, 2027,
+      the company issues 800 shares of $25 par, 8% preferred stock at $32 per share.
+    </p>
+    <p style="font-size:0.9rem;">
+      The &ldquo;8%&rdquo; refers to the stated dividend: 8% &times; $25 par = <strong>$2 per share</strong>
+      annual dividend preference. This means preferred stockholders are entitled to receive $2 per share
+      in dividends <em>before</em> common stockholders receive anything.
+    </p>
+    <div class="journal-entry">
+      <div class="je-date">February 3, 2027</div>
+      <div class="je-line">
+        <span class="je-acct">Cash</span>
+        <span class="je-dr">25,600</span>
+        <span class="je-cr"></span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Preferred Stock&mdash;$25 Par Value</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">20,000</span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Paid-in Capital in Excess of Par&mdash;Preferred</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">5,600</span>
+      </div>
+      <div class="je-narration">Issued 800 shares of $25 par, 8% preferred stock at $32 per share.</div>
+    </div>
+    <p style="margin-bottom:0; font-size:0.9rem;">
+      Cash: 800 &times; $32 = $25,600 &bull;
+      Preferred Stock: 800 &times; $25 par = $20,000 &bull;
+      APIC&mdash;Preferred: 800 &times; $7 = $5,600
+    </p>
+  </div>
+
+  <p>
+    After issuing both common and preferred stock, the complete stockholders&rsquo; equity section shows
+    preferred stock listed first, followed by common stock. Here is how the balance sheet would appear
+    (assuming 34,000 shares of common stock have been issued and outstanding):
+  </p>
+
+  <div class="equity-section">
+    <div class="eq-header">
+      QUILLSTONE LEARNING, INC.<br>
+      <div>Balance Sheet (Partial)</div>
+      <div>February 3, 2027</div>
+    </div>
+    <div class="eq-label">Stockholders&rsquo; Equity</div>
+    <div class="eq-line indent">
+      <span>Preferred Stock, $25 Par Value, 8%; 1,500 shares authorized,<br>800 shares issued and outstanding</span>
+      <span>$20,000</span>
+    </div>
+    <div class="eq-line indent">
+      <span>Paid-in Capital in Excess of Par&mdash;Preferred</span>
+      <span>5,600</span>
+    </div>
+    <div class="eq-line indent">
+      <span>Common Stock, $1 Par Value; 40,000,000 shares authorized,<br>34,000 shares issued and outstanding</span>
+      <span>34,000</span>
+    </div>
+    <div class="eq-line indent">
+      <span>Paid-in Capital in Excess of Par&mdash;Common</span>
+      <span>48,000</span>
+    </div>
+    <div class="eq-line indent total">
+      <span>Total Paid-in Capital</span>
+      <span>$107,600</span>
+    </div>
+    <div class="eq-line indent">
+      <span>Retained Earnings</span>
+      <span>3,600</span>
+    </div>
+    <div class="eq-line grand-total">
+      <span>Total Stockholders&rsquo; Equity</span>
+      <span>$111,200</span>
+    </div>
   </div>
 
   <figure class="figure">
     <img src="images/ch12/fig12-3.png"
-         alt="Chart showing how mortgage payments shift from interest-heavy to principal-heavy over time">
-    <figcaption class="figure-caption">Figure 12-3. How a Fixed Mortgage Payment Is Allocated Over Time</figcaption>
+         alt="Summary diagram comparing issuance at par value, at a premium, no-par stock, and preferred stock">
+    <figcaption class="figure-caption">Figure 12-3. Summary of Stock Issuance Methods</figcaption>
   </figure>
 
 
   <!-- ============================================================ -->
-  <!-- SECTION 5: PRACTICAL APPLICATION — EXCEL                      -->
+  <!-- SECTION 4: CASH DIVIDENDS                                     -->
   <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-excel">5. Practical Application: Calculating Mortgage Payments</h2>
+  <h2 class="section-title" id="s4">4. Cash Dividends<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/540d975a-d43e-42b3-9ded-110cf33a3938" target="_blank" rel="noopener" title="Lecture 26 · 33:31 — Accounting for Cash Dividends (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
 
   <p>
-    While you may not need to calculate mortgage payments by hand on an exam, understanding how they
-    are computed is highly practical for real-world financial decision-making.
+    A profitable corporation may distribute some of its earnings to stockholders in the form of
+    <strong>dividends</strong>. Dividends represent a redistribution of the company&rsquo;s earnings
+    to its owners. The <strong>Board of Directors</strong> has sole authority to declare dividends&mdash;they
+    are never automatic.
   </p>
-
-  <h3 class="subsection-title">The PMT Function<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/96e7b282-0db8-4540-92ca-71d021ac1824" target="_blank" rel="noopener" title="Lecture 25 · 30:56 — Excel Demonstration: Calculating Mortgage Payments (PMT Function) (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
-
   <p>
-    Spreadsheet programs like Microsoft Excel and Google Sheets include a built-in <strong>PMT</strong>
-    (Payment) function that calculates the fixed periodic payment for a fully amortizing loan.
+    Many states restrict using the <strong>par or stated value</strong> of issued stock for dividends (the rules vary by state). The portion of stockholders&rsquo;
+    equity that cannot be used for dividends is called <strong>legal capital</strong>. In the accounts, dividends are paid
+    from <strong>retained earnings</strong>&mdash;the company&rsquo;s accumulated profits.
   </p>
 
   <div class="callout key-term">
-    <div class="callout-label"><span class="icon">&#128273;</span> PMT FUNCTION SYNTAX</div>
-    <p style="font-family:'Courier New',monospace; font-size:0.88rem;">
-      <strong>=PMT(rate, nper, pv, [fv], [type])</strong>
-    </p>
-    <ul style="margin-top:0.5rem; padding-left:1.5rem; font-size:0.88rem;">
-      <li><strong>rate</strong> &mdash; Interest rate <em>per period</em> (annual rate &divide; 12 for monthly)</li>
-      <li><strong>nper</strong> &mdash; Total number of payment periods</li>
-      <li><strong>pv</strong> &mdash; Present value (loan amount; enter as negative for cash outflow)</li>
-      <li><strong>fv</strong> &mdash; Future value (usually 0 for a fully amortizing loan)</li>
-      <li><strong>type</strong> &mdash; When payments are due (0 = end of period, 1 = beginning)</li>
+    <div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+    <ul style="margin-bottom:0;">
+      <li><strong>Dividend</strong> &mdash; A distribution of a corporation&rsquo;s earnings to its
+        stockholders. Cash dividends reduce both assets (Cash) and equity (Retained Earnings).</li>
+      <li><strong>Legal Capital</strong> &mdash; The portion of stockholders&rsquo; equity that cannot
+        be distributed as dividends, typically equal to the par or stated value of issued stock.</li>
     </ul>
   </div>
 
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#128221;</span> EXAMPLE — Using PMT</div>
-    <p>
-      Suppose you have a <strong>$30,000 mortgage</strong> at <strong>4.8% annual interest</strong>,
-      paid over <strong>4 years with monthly payments</strong> (48 total payments).
-    </p>
-    <p style="margin-top:0.5rem; font-family:'Courier New',monospace; font-size:0.88rem;">
-      =PMT(4.8%/12, 48, -30000, 0) = <strong>$688.16</strong>
-    </p>
-    <p style="margin-top:0.5rem;">
-      This tells you that a fixed monthly payment of <strong>$688.16</strong> will fully pay off the
-      $30,000 loan in exactly 48 months, including all interest.
-    </p>
-  </div>
-
-  <h3 class="subsection-title">Building an Amortization Table<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/ac9504bd-31ee-49ad-b146-becfa6bc2590" target="_blank" rel="noopener" title="Lecture 25 · 34:31 — Excel Demonstration: Constructing the Amortization Schedule (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+  <h3 class="subsection-title">Three Important Dividend Dates<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/05795cf2-602b-4d92-929f-3c256810f9c8" target="_blank" rel="noopener" title="Lecture 26 · 35:04 — Three Relevant Dividend Dates (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    Once you know the fixed payment, you can build the full amortization schedule by repeating
-    the same process we used for the mortgage example:
+    A corporation declares a dividend before paying it. Three dates are relevant in the dividend
+    process:
   </p>
 
-  <ol>
-    <li>Start with the loan balance ($30,000).</li>
-    <li>Compute monthly interest: Beginning Balance &times; (Annual Rate &divide; 12).
-      <br>Period 1: \( \$30{,}000 \times \frac{4.8\%}{12} = \$120.00 \)</li>
-    <li>Compute principal reduction: Fixed Payment &minus; Interest.
-      <br>Period 1: \( \$688.16 - \$120.00 = \$568.16 \)</li>
-    <li>Compute new balance: Beginning Balance &minus; Principal Reduction.
-      <br>Period 1: \( \$30{,}000 - \$568.16 = \$29{,}431.84 \)</li>
-    <li>Repeat for all 48 periods. The balance reaches $0 at the end (the last payment absorbs a small rounding difference).</li>
-  </ol>
-
-  <div class="callout think">
-    <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT — Goal Seek</div>
-    <p>
-      If you don&rsquo;t know the PMT function, you can use Excel&rsquo;s <strong>Goal Seek</strong> tool
-      (Data &rarr; What-If Analysis &rarr; Goal Seek). Set up the amortization table with a placeholder
-      payment amount, then tell Goal Seek to set the <em>final balance cell</em> to zero by changing the
-      <em>payment amount cell</em>. Excel will automatically calculate the correct payment of $688.16.
-    </p>
-  </div>
-
-
-  <!-- ============================================================ -->
-  <!-- SECTION 6: DEBT TO EQUITY RATIO                               -->
-  <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-ratio">6. Evaluating Performance: The Debt to Equity Ratio<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/e2d93446-ece6-4b2c-bc10-448d0dad27ee" target="_blank" rel="noopener" title="Lecture 25 · 28:51 — Evaluating Business Performance: The Debt to Equity Ratio (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h2>
-
-  <p>
-    When companies take on long-term debt, investors and creditors want to know how much of the
-    company&rsquo;s assets are financed by <strong>debt</strong> versus <strong>equity</strong>. The
-    <strong>debt to equity ratio</strong> provides this information.
-  </p>
-
-  <div class="ratio-card">
-    <h4>Debt to Equity Ratio</h4>
-    <div class="ratio-formula">
-      Total Liabilities &divide; Total Equity
+  <div class="div-timeline">
+    <div class="div-date">
+      <div class="date-label">May 1</div>
+      <div class="dot"></div>
+      <div class="date-name">Declaration Date</div>
+      <div class="date-action">Board announces dividend;<br>liability is created</div>
     </div>
+    <div class="div-date">
+      <div class="date-label">May 15</div>
+      <div class="dot"></div>
+      <div class="date-name">Date of Record</div>
+      <div class="date-action">Cutoff to determine which<br>stockholders receive dividend;<br><strong>no journal entry</strong></div>
+    </div>
+    <div class="div-date">
+      <div class="date-label">May 30</div>
+      <div class="dot"></div>
+      <div class="date-name">Payment Date</div>
+      <div class="date-action">Cash distributed<br>to stockholders</div>
+    </div>
+  </div>
+
+  <div class="callout think">
+    <div class="callout-label"><span class="icon">&#129300;</span> THINK ABOUT IT</div>
     <p>
-      This ratio measures <strong>financial leverage</strong>&mdash;the extent to which a company relies
-      on borrowed funds to finance its operations.
-    </p>
-    <p style="margin-top:0.5rem;">
-      &bull; <strong>Ratio &gt; 1</strong>: The company finances more of its assets with debt than equity
-      (higher leverage, higher risk).<br>
-      &bull; <strong>Ratio &lt; 1</strong>: The company relies more on equity than debt
-      (lower leverage, lower risk).
+      This is a common exam question: <strong>No journal entry is recorded on the date of record.</strong>
+      The date of record is simply the cutoff date to determine who owns the stock and will receive the
+      dividend check. Journal entries are only made on the declaration date and the payment date.
     </p>
   </div>
 
-  <h3 class="subsection-title">Example: Larkmont Beverage&rsquo;s Debt to Equity Ratio</h3>
+  <h3 class="subsection-title">Declaring and Paying Dividends&mdash;Step by Step<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/c9410377-344d-4218-9f94-329ef6f34b2a" target="_blank" rel="noopener" title="Lecture 26 · 35:56 — Declaring a Cash Dividend (May 1 Example) (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    Larkmont Beverage reported the following on its Fiscal 2026 Annual Report (in millions):
+    Let&rsquo;s walk through the complete dividend process using Quillstone Learning as our example.
+    Note that dividends are paid only on <strong>outstanding shares</strong>&mdash;a corporation never
+    pays dividends on treasury stock.
   </p>
 
-  <table class="amort-table" style="max-width:500px;">
-    <thead>
-      <tr>
-        <th></th>
-        <th>Dec. 31, 2026</th>
-        <th>Dec. 31, 2025</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="text-align:left;">Total Liabilities</td>
-        <td>$70,200</td>
-        <td>$72,600</td>
-      </tr>
-      <tr>
-        <td style="text-align:left;">Total Equity</td>
-        <td>$15,600</td>
-        <td>$12,100</td>
-      </tr>
-    </tbody>
-  </table>
+  <div class="callout example">
+    <div class="callout-label"><span class="icon">&#128220;</span> EXAMPLE &mdash; Cash Dividend Process</div>
 
-  <p>
-    Computing the ratio for each year:
-  </p>
-
-  \[
-    2026\!: \quad \frac{\$70{,}200}{\$15{,}600} = 4.50 \qquad\qquad
-    2025\!: \quad \frac{\$72{,}600}{\$12{,}100} = 6.00
-  \]
-
-  <p>
-    Both years show ratios well above 1, indicating that Larkmont Beverage relies heavily on debt financing.
-    However, the ratio <strong>improved</strong> from 6.00 in 2025 to 4.50 in 2026, meaning Larkmont Beverage
-    reduced its reliance on debt relative to equity.
-  </p>
-
-  <div class="callout think">
-    <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
-      A high debt to equity ratio is not necessarily &ldquo;bad.&rdquo; Many successful companies
-      intentionally use significant debt financing because the cost of debt (interest) is often lower
-      than the cost of equity, and interest expense is generally <strong>tax-deductible</strong>. However, higher
-      leverage means higher risk: if the company cannot generate enough cash flow to service its debt,
-      it could face financial distress. Analysts always evaluate this ratio <strong>in the context of
-      the industry</strong>&mdash;capital-intensive industries (utilities, real estate) naturally carry
-      higher ratios than technology companies.
+      Assume that after the issuances above, Quillstone Learning repurchased 500 of its common shares
+      as treasury stock. On May 1, Quillstone Learning declares a $0.04 per share cash dividend on its 33,500
+      outstanding shares of common stock (34,000 issued &minus; 500 treasury shares). Total
+      dividend = $0.04 &times; 33,500 = <strong>$1,340</strong>. (The preferred stockholders also receive their $2 per
+      share dividend, which must be paid before any common dividend; to keep the example simple, the entries below
+      show only the common dividend.)
+    </p>
+
+    <p><strong>Step 1 &mdash; Declaration Date (May 1):</strong></p>
+    <div class="journal-entry">
+      <div class="je-date">May 1, 2027</div>
+      <div class="je-line">
+        <span class="je-acct">Cash Dividends</span>
+        <span class="je-dr">1,340</span>
+        <span class="je-cr"></span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Dividends Payable&mdash;Common</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">1,340</span>
+      </div>
+      <div class="je-narration">Declared cash dividend: $0.04 &times; 33,500 shares = $1,340.</div>
+    </div>
+    <p style="font-size:0.9rem;">
+      <strong>Effect:</strong> Equity decreases (Cash Dividends will reduce Retained Earnings at closing).
+      Liabilities increase (Dividends Payable). Assets are unchanged.
+    </p>
+
+    <p><strong>Step 2 &mdash; Date of Record (May 15):</strong></p>
+    <p style="font-size:0.9rem; padding: 0.5rem; background: var(--bg-light); border-radius: 4px; text-align:center;">
+      <strong>No journal entry.</strong> This date simply identifies which stockholders will receive
+      the dividend.
+    </p>
+
+    <p><strong>Step 3 &mdash; Payment Date (May 30):</strong></p>
+    <div class="journal-entry">
+      <div class="je-date">May 30, 2027</div>
+      <div class="je-line">
+        <span class="je-acct">Dividends Payable&mdash;Common</span>
+        <span class="je-dr">1,340</span>
+        <span class="je-cr"></span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Cash</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">1,340</span>
+      </div>
+      <div class="je-narration">Paid cash dividend to common stockholders.</div>
+    </div>
+    <p style="font-size:0.9rem;">
+      <strong>Effect:</strong> Assets decrease (Cash). Liabilities decrease (Dividends Payable). Equity
+      is unchanged (the equity reduction already occurred at declaration).
+    </p>
+
+    <p><strong>Step 4 &mdash; Closing Entry (December 31):</strong></p>
+    <div class="journal-entry">
+      <div class="je-date">December 31, 2027</div>
+      <div class="je-line">
+        <span class="je-acct">Retained Earnings</span>
+        <span class="je-dr">1,340</span>
+        <span class="je-cr"></span>
+      </div>
+      <div class="je-line credit">
+        <span class="je-acct">Cash Dividends</span>
+        <span class="je-dr"></span>
+        <span class="je-cr">1,340</span>
+      </div>
+      <div class="je-narration">Closed Cash Dividends to Retained Earnings.</div>
+    </div>
+    <p style="margin-bottom:0; font-size:0.9rem;">
+      The Cash Dividends account is a <em>temporary</em> account (like expenses and revenues) that is
+      closed to Retained Earnings at year-end. The <strong>net effect</strong> of the entire dividend
+      process: Assets (Cash) decrease and Stockholders&rsquo; Equity (Retained Earnings) decreases by
+      the same amount ($1,340).
     </p>
   </div>
 
   <figure class="figure">
     <img src="images/ch12/fig12-4.png"
-         alt="Infographic showing the debt to equity ratio formula and interpretation">
-    <figcaption class="figure-caption">Figure 12-4. The Debt to Equity Ratio</figcaption>
+         alt="Flow diagram showing the three dividend dates and their journal entries">
+    <figcaption class="figure-caption">Figure 12-4. The Dividend Process: Declaration &rarr; Record &rarr; Payment</figcaption>
   </figure>
+
+
+  <!-- ============================================================ -->
+  <!-- SECTION 5: EARNINGS PER SHARE (EPS)                           -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="s5">5. Earnings Per Share (EPS)<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/eaeee06c-a479-41fc-a115-22b363caa096" target="_blank" rel="noopener" title="Lecture 26 · 43:27 — Evaluating Business Performance: Earnings Per Share (EPS) (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
+
+  <p>
+    Investors constantly compare companies&rsquo; profitability. Since companies differ dramatically in
+    size, comparing total net income is not meaningful. A company earning $10 million in net income with
+    1 million shares outstanding is very different from one earning $10 million with 100 million shares.
+    <strong>Earnings per share (EPS)</strong> provides the standardized measure investors need.
+  </p>
+  <p>
+    EPS is the most widely used of all financial statistics. It is reported on the final segment of
+    every public corporation&rsquo;s income statement and tells you how much net income the corporation earned for
+    each share of common stock outstanding.
+  </p>
+
+  <div class="callout formula">
+    <div class="callout-label"><span class="icon">&#128202;</span> FORMULA</div>
+    \[ \text{Earnings Per Share (EPS)} = \frac{\text{Net Income} - \text{Preferred Dividends}}{\text{Average Number of Common Shares Outstanding}} \]
+  </div>
+
+  <div class="callout think">
+    <div class="callout-label"><span class="icon">&#129300;</span> THINK ABOUT IT</div>
+    <p>
+      Why do we subtract preferred dividends in the EPS formula? Because preferred stockholders have
+      a <em>prior claim</em> on earnings. The EPS formula measures the earnings available specifically
+      to <strong>common</strong> stockholders. After preferred stockholders receive their stated
+      dividends, whatever remains belongs to common stockholders.
+    </p>
+  </div>
+
+  <h3 class="subsection-title">Why Use Average Shares Outstanding?<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/fd07d131-b5f1-4005-bc88-37a59e05341c" target="_blank" rel="noopener" title="Lecture 26 · 45:57 — Calculating Average Common Shares Outstanding (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/43fc836c-ee6f-4f44-9c12-88e7c0c0ac29" target="_blank" rel="noopener" title="Lecture 26 · 47:31 — EPS Calculation Example (Kohl&#x27;s Corporation) (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+
+  <p>
+    The denominator uses the <strong>average</strong> number of common shares outstanding rather than
+    the ending number. This is because net income is a <em>flow metric</em>&mdash;it accumulates over
+    the entire accounting period. Since shares outstanding can fluctuate during the year (new issuances,
+    repurchases), using the average matches the earnings period with the shares that were outstanding
+    during that period. Strictly, GAAP uses a <strong>weighted</strong> average (each share counted for the part of
+    the year it was outstanding); averaging the beginning and ending shares, as below, is a common approximation.
+  </p>
+
+  <div class="callout example">
+    <div class="callout-label"><span class="icon">&#128220;</span> EXAMPLE &mdash; EPS Calculation (Tolliver&rsquo;s)</div>
+    <p>
+      Tolliver&rsquo;s Corporation reports the following for fiscal 2026:
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th style="text-align:right;">Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Net Income</td>
+          <td style="text-align:right;">$722 million</td>
+        </tr>
+        <tr>
+          <td>Preferred Dividends</td>
+          <td style="text-align:right;">$0</td>
+        </tr>
+        <tr>
+          <td>Common Shares Outstanding (Beginning)</td>
+          <td style="text-align:right;">198 million</td>
+        </tr>
+        <tr>
+          <td>Common Shares Outstanding (Ending)</td>
+          <td style="text-align:right;">182 million</td>
+        </tr>
+      </tbody>
+    </table>
+    <p><strong>Step 1:</strong> Calculate average shares outstanding:</p>
+    \[ \text{Average Shares} = \frac{198 + 182}{2} = 190 \text{ million shares} \]
+    <p><strong>Step 2:</strong> Calculate EPS:</p>
+    \[ \text{EPS} = \frac{\$722\text{M} - \$0}{190\text{M}} = \$3.80 \text{ per share} \]
+    <p style="margin-bottom:0; font-size:0.9rem;">
+      This means Tolliver&rsquo;s earned <strong>$3.80 for every share</strong> of common stock outstanding.
+      Investors use this number to compare against prior years (is EPS growing?) and to compare that growth
+      with competitors in the same industry.
+    </p>
+  </div>
+
+  <h3 class="subsection-title">Interpreting EPS</h3>
+
+  <p>
+    EPS alone does not tell you whether a stock is a good investment. You must consider the context:
+  </p>
+  <ul>
+    <li><strong>Trend analysis:</strong> Is EPS increasing or decreasing over time? A rising EPS trend
+      signals improving profitability.</li>
+    <li><strong>Industry comparison:</strong> Compare EPS growth with peers rather than the dollar level of EPS.
+      Companies have different numbers of shares, so a higher EPS than a peer&rsquo;s does not by itself mean better performance.</li>
+    <li><strong>Price context:</strong> EPS must be evaluated relative to the stock price (this is the
+      Price/Earnings ratio, covered in more advanced courses).</li>
+  </ul>
+
+  <figure class="figure">
+    <img src="images/ch12/fig12-5.png"
+         alt="Step-by-step visual showing the EPS formula with the Tolliver's example calculation">
+    <figcaption class="figure-caption">Figure 12-5. Calculating Earnings Per Share</figcaption>
+  </figure>
+
+
+  <!-- ============================================================ -->
+  <!-- SECTION 6: REPORTING STOCKHOLDERS' EQUITY                     -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="s6">6. Reporting Stockholders&rsquo; Equity on the Balance Sheet<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/0d947d2c-da7c-4557-a1fc-4ef4df66e6c4" target="_blank" rel="noopener" title="Lecture 26 · 33:00 — Partial Balance Sheet Review (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
+
+  <p>
+    The stockholders&rsquo; equity section of the balance sheet provides a complete picture of how the
+    corporation is funded by its owners. The standard reporting order is:
+  </p>
+
+  <ol>
+    <li><strong>Preferred Stock</strong> (at par value) &mdash; listed first</li>
+    <li><strong>Paid-in Capital in Excess of Par&mdash;Preferred</strong></li>
+    <li><strong>Common Stock</strong> (at par value)</li>
+    <li><strong>Paid-in Capital in Excess of Par&mdash;Common</strong></li>
+    <li><strong>Total Paid-in Capital</strong> (subtotal of items 1&ndash;4)</li>
+    <li><strong>Retained Earnings</strong></li>
+    <li><strong>Less: Treasury Stock</strong> (if any, shown as a deduction)</li>
+    <li><strong>Total Stockholders&rsquo; Equity</strong></li>
+  </ol>
+
+  <p>
+    Each stock line item must disclose: the par (or stated) value per share, the number of shares
+    authorized, and the number of shares issued and outstanding. If treasury stock exists, the
+    number of shares issued and the number outstanding will differ.
+  </p>
+
+  <div class="callout think">
+    <div class="callout-label"><span class="icon">&#129300;</span> THINK ABOUT IT</div>
+    <p>
+      Notice the order: <strong>Preferred Stock comes before Common Stock</strong> in the stockholders&rsquo;
+      equity section. This is because preferred stockholders have priority rights&mdash;they get dividends
+      first and assets first in liquidation. The reporting order on the balance sheet reflects this
+      priority.
+    </p>
+  </div>
 
 
   <!-- ============================================================ -->
@@ -1093,21 +1276,13 @@
   <div class="chapter-summary">
     <h2>Chapter Summary</h2>
     <ul>
-      <li><strong>Long-term liabilities</strong> are obligations that extend beyond one year or one operating
-        cycle and are reported in the long-term liability section of the balance sheet.</li>
-      <li><strong>Bonds payable</strong> allow companies to raise large sums of capital. The issuer receives
-        cash at issuance, makes periodic interest payments based on the coupon rate, and repays the full par
-        value at maturity.</li>
-      <li><strong>Long-term notes payable</strong> involve borrowing money with periodic installment payments.
-        An amortization schedule tracks each payment&rsquo;s allocation between principal and interest, with
-        interest computed on the beginning balance each period.</li>
-      <li><strong>Mortgages payable</strong> are secured by specific assets and require equal fixed payments.
-        As the outstanding balance decreases, the interest portion of each payment falls while the principal
-        portion rises.</li>
-      <li>The <strong>PMT function</strong> in Excel calculates the fixed payment needed to fully amortize a
-        loan over a specified number of periods at a given interest rate.</li>
-      <li>The <strong>debt to equity ratio</strong> (Total Liabilities &divide; Total Equity) measures financial
-        leverage and indicates the proportion of assets financed by debt versus equity.</li>
+      <li>A <strong>corporation</strong> is a separate legal entity organized under state law. Its key advantages include limited liability, indefinite life, ease of capital accumulation, and transferability of ownership. Its main disadvantage is <strong>double taxation</strong>.</li>
+      <li><strong>Authorized stock</strong> is the maximum number of shares a corporation may issue. <strong>Issued stock</strong> has been sold by the corporation. <strong>Outstanding stock</strong> is held by outside stockholders. <strong>Treasury stock</strong> is issued stock that has been repurchased (Outstanding = Issued &minus; Treasury).</li>
+      <li>Stockholders have four basic rights: <em>vote</em>, <em>dividends</em>, <em>liquidation</em>, and <em>preemptive right</em>.</li>
+      <li>When issuing <strong>par value stock</strong>, Common Stock is always recorded at par. Any amount received above par is recorded in <strong>Paid-in Capital in Excess of Par</strong>. For <strong>no-par stock</strong>, the entire amount goes to Common Stock.</li>
+      <li><strong>Preferred stock</strong> issuance follows the same pattern, with a stated dividend rate (e.g., 8%) applied to par value to determine the annual dividend preference per share.</li>
+      <li><strong>Cash dividends</strong> involve three dates: <em>declaration</em> (liability created), <em>record</em> (no journal entry), and <em>payment</em> (cash paid). Dividends are only paid on outstanding shares.</li>
+      <li><strong>Earnings Per Share (EPS)</strong> = (Net Income &minus; Preferred Dividends) &divide; Average Common Shares Outstanding. EPS is the most widely used profitability metric, enabling investors to compare companies of different sizes.</li>
     </ul>
   </div>
 
@@ -1118,59 +1293,76 @@
   <div class="glossary">
     <h2>Key Terms</h2>
     <dl>
-      <dt>Long-Term Liabilities</dt>
-      <dd>Obligations that do not need to be paid within one year or the entity&rsquo;s operating cycle,
-        whichever is longer. Reported below current liabilities on the balance sheet.</dd>
+      <dt>Corporation</dt>
+      <dd>A business organized under state law as a separate legal entity from its owners. Created by filing a certificate of formation (or articles of incorporation) with a state.</dd>
 
-      <dt>Bonds Payable</dt>
-      <dd>Long-term debt instruments issued to investors. The issuer promises to pay the par (face) value
-        at maturity and make periodic interest payments based on the coupon rate.</dd>
+      <dt>Stockholder</dt>
+      <dd>An owner of a corporation, also called a shareholder. Stockholders invest in the corporation by purchasing shares of stock.</dd>
 
-      <dt>Par Value (Face Value)</dt>
-      <dd>The principal amount printed on a bond certificate that the issuer promises to repay at maturity.</dd>
+      <dt>Authorized Stock</dt>
+      <dd>The maximum number of shares of stock that a corporate charter allows the corporation to issue.</dd>
 
-      <dt>Coupon Rate (Stated Rate)</dt>
-      <dd>The interest rate stated on a bond certificate, used to calculate periodic interest payments to
-        bondholders.</dd>
+      <dt>Issued Stock</dt>
+      <dd>Stock that has been issued (sold) by the corporation. May or may not be held by outside stockholders.</dd>
 
-      <dt>Maturity Date</dt>
-      <dd>The date on which the principal of a bond or note must be repaid in full.</dd>
+      <dt>Outstanding Stock</dt>
+      <dd>Issued stock that is currently held by stockholders (as opposed to treasury stock held by the corporation).</dd>
 
-      <dt>Long-Term Notes Payable</dt>
-      <dd>A borrowing arrangement where the company signs a promissory note to repay the principal (in
-        installments or at maturity) plus interest over a period exceeding one year.</dd>
+      <dt>Treasury Stock</dt>
+      <dd>A corporation&rsquo;s own previously issued stock that has been repurchased. Treasury stock is issued but not outstanding, does not vote, and does not receive dividends.</dd>
 
-      <dt>Amortization Schedule</dt>
-      <dd>A table that details the allocation of each loan payment between principal and interest, tracking
-        the beginning and ending balance for each period.</dd>
+      <dt>Common Stock</dt>
+      <dd>The basic ownership stock of a corporation, carrying voting rights and the right to dividends after preferred stockholders are paid.</dd>
 
-      <dt>Mortgage Payable</dt>
-      <dd>A long-term debt that is secured by a specific asset (e.g., a building). Typically requires
-        equal fixed periodic payments over an extended term (15&ndash;30 years).</dd>
+      <dt>Preferred Stock</dt>
+      <dd>Stock that gives its owners certain advantages over common stockholders, such as priority in receiving dividends and assets upon liquidation. Usually does not carry voting rights.</dd>
 
-      <dt>Installment Payment</dt>
-      <dd>A periodic payment that includes both principal and interest, gradually reducing the outstanding
-        balance of a loan over time.</dd>
+      <dt>Par Value</dt>
+      <dd>An arbitrary amount assigned by a company to each share of its stock. Has no relation to market value. Common Stock is always recorded at par value on the books.</dd>
 
-      <dt>PMT Function</dt>
-      <dd>A spreadsheet function that calculates the fixed periodic payment required to fully amortize a
-        loan at a given interest rate over a specified number of periods.</dd>
+      <dt>No-Par Stock</dt>
+      <dd>Stock that has no par value assigned to it. When issued, the entire amount received is credited to the Common Stock account.</dd>
 
-      <dt>Debt to Equity Ratio</dt>
-      <dd>A financial leverage ratio computed as Total Liabilities divided by Total Equity. A ratio greater
-        than 1 indicates the company finances more assets with debt than with equity.</dd>
+      <dt>Stated Value</dt>
+      <dd>An amount assigned to no-par stock that functions like par value for accounting purposes.</dd>
 
-      <dt>Financial Leverage</dt>
-      <dd>The use of borrowed funds to finance assets. Higher leverage can amplify returns but also
-        increases financial risk.</dd>
+      <dt>Paid-in Capital in Excess of Par</dt>
+      <dd>The amount received from stockholders above the par (or stated) value of the stock. Also called additional paid-in capital (APIC).</dd>
+
+      <dt>Paid-in Capital</dt>
+      <dd>Amounts received from stockholders in exchange for stock. Also called contributed capital. Represents externally generated equity.</dd>
+
+      <dt>Retained Earnings</dt>
+      <dd>Equity earned by profitable operations that has not been distributed to stockholders as dividends. Represents internally generated equity.</dd>
+
+      <dt>Dividend</dt>
+      <dd>A distribution of a corporation&rsquo;s earnings to its stockholders. Cash dividends reduce both Cash (asset) and Retained Earnings (equity).</dd>
+
+      <dt>Legal Capital</dt>
+      <dd>The portion of stockholders&rsquo; equity that cannot be used for dividends. Typically equal to the par or stated value of all issued stock.</dd>
+
+      <dt>Declaration Date</dt>
+      <dd>The date the board of directors announces a dividend. Creates a liability (Dividends Payable).</dd>
+
+      <dt>Date of Record</dt>
+      <dd>The cutoff date that determines which stockholders will receive the dividend. No journal entry is recorded.</dd>
+
+      <dt>Payment Date</dt>
+      <dd>The date the corporation distributes cash to stockholders. Reduces both Cash and Dividends Payable.</dd>
+
+      <dt>Underwriter</dt>
+      <dd>A firm that handles the issuance of a company&rsquo;s stock to the public, often assuming some risk by agreeing to buy unsold shares.</dd>
+
+      <dt>Earnings Per Share (EPS)</dt>
+      <dd>A profitability ratio: (Net Income &minus; Preferred Dividends) &divide; Average Common Shares Outstanding. The most widely used financial statistic for comparing corporate performance.</dd>
     </dl>
   </div>
 
 
   <!-- ===== CHAPTER NAVIGATION ===== -->
   <nav class="chapter-nav">
-    <a href="ch11.html">&larr; Chapter 11: Current Liabilities</a>
-    <a href="ch13.html">Chapter 13: Stockholders&rsquo; Equity &rarr;</a>
+    <a href="ch11.html">&larr; Chapter 11: Long-Term Liabilities</a>
+    <span></span>
   </nav>
 
 </div><!-- end chapter-container -->

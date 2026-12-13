@@ -10,9 +10,9 @@
     { file: 'ch07.html', num: '7', title: 'Internal Control and Cash', short: 'Ch 7' },
     { file: 'ch08.html', num: '8', title: 'Receivables', short: 'Ch 8' },
     { file: 'ch09.html', num: '9', title: 'Plant Assets', short: 'Ch 9' },
-    { file: 'ch11.html', num: '11', title: 'Current Liabilities', short: 'Ch 11' },
-    { file: 'ch12.html', num: '12', title: 'Long-Term Liabilities', short: 'Ch 12' },
-    { file: 'ch13.html', num: '13', title: "Stockholders' Equity", short: 'Ch 13' }
+    { file: 'ch10.html', num: '10', title: 'Current Liabilities', short: 'Ch 10' },
+    { file: 'ch11.html', num: '11', title: 'Long-Term Liabilities', short: 'Ch 11' },
+    { file: 'ch12.html', num: '12', title: "Stockholders' Equity", short: 'Ch 12' }
   ];
 
   var currentFile = location.pathname.split('/').pop() || 'index.html';

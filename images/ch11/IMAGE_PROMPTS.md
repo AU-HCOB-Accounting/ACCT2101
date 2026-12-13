@@ -1,176 +1,162 @@
-# Chapter 11: Current Liabilities — Image Generation Prompts
+# Chapter 11: Long-Term Liabilities — Image Generation Prompts
 
-## 1. fig11-1.png (liability-categories)
-**Used in:** Section 1 — Big Picture: Categories of Liabilities (Figure 11-1)
-**Purpose:** Visual overview showing how liabilities are categorized into current vs. long-term, and current liabilities further divided into known, estimated, and contingent
+## 1. fig11-1.png (long-term-liabilities-overview)
+**Used in:** Section 1 — What Are Long-Term Liabilities? (Figure 11-1)
+**Purpose:** Visual overview of the three types of long-term liabilities
 
 **Prompt:**
-Create a clean, professional educational infographic for a university accounting textbook showing how liabilities are categorized. Use a hierarchical layout.
+Create a clean, professional educational infographic for a university accounting textbook showing three types of long-term liabilities. Use a horizontal layout with three rounded-rectangle cards side by side, connected at the top by a banner labeled "Long-Term Liabilities."
 
-**Top Level — "Liabilities" banner:**
-- Splits into two main branches
+**Card 1 — Bonds Payable:**
+- Icon: a certificate/bond document icon
+- Color: Dark navy (#1a3a5c) header
+- Bullet points:
+  - "Issued to many investors"
+  - "Par (face) value + coupon rate"
+  - "Periodic interest payments"
+  - "Principal repaid at maturity"
+  - "Used to raise large capital"
 
-**Left Branch — "Current Liabilities":**
-- Color: Navy blue (#1a3a5c) header
-- Further divides into three sub-categories shown as rounded-rectangle cards:
+**Card 2 — Long-Term Notes Payable:**
+- Icon: a promissory note/document with pen icon
+- Color: Blue (#1976d2) header
+- Bullet points:
+  - "Direct borrowing from lender"
+  - "Usually one creditor (e.g., bank)"
+  - "Installment or lump-sum repayment"
+  - "Generally unsecured"
 
-  **Card 1 — "Known Amount" (blue border #1976d2):**
-  - Accounts Payable (from purchases)
-  - Sales Tax Payable (from sales)
-  - Unearned Revenue (from customer advances)
-  - Short-Term Notes Payable (from issuing notes)
-  - Income Tax Payable
-  - Current Portion of Long-Term Debt
+**Card 3 — Mortgages Payable:**
+- Icon: a house/building with key icon
+- Color: Gold/amber (#d4a84b) header
+- Bullet points:
+  - "Secured by specific property"
+  - "Fixed periodic payments"
+  - "Long terms (15–30 years)"
+  - "Lender can seize property if default"
 
-  **Card 2 — "Estimated Amount" (orange border #e65100):**
-  - Bonus Plans
-  - Vacation Pay
-  - Health & Pension Benefits
-  - Warranties
+Bottom label: "All reported in the Long-Term Liability section of the Balance Sheet"
 
-  **Card 3 — "Contingent" (purple border #7b1fa2):**
-  - Lawsuits
-  - Depends on future event
-  - May or may not become actual liability
-
-**Right Branch — "Long-Term (Non-Current) Liabilities":**
-- Color: Gray (#607d8b) header
-- Items: Notes Payable, Mortgage Payable, Bonds Payable
-- Label: "Covered in Chapter 12"
-
-Below the cards, show three key questions:
-1. How do we pay or settle?
-2. How do we calculate interest?
-3. How and when do we record?
-
-Style: White background, clean sans-serif font (Helvetica), subtle drop shadows on cards. Professional textbook quality. 900×550px landscape.
+Style: White background, clean sans-serif font (like Helvetica), subtle drop shadows on cards, no decorative elements. Professional textbook quality. 860px wide, ~380px tall.
 
 ---
 
-## 2. fig11-2.png (notes-payable-timeline)
-**Used in:** Section 2.5 — Short-Term Notes Payable, Example 2 (Figure 11-2)
-**Purpose:** Timeline showing a note payable that spans two accounting periods with interest accrual at year-end
+## 2. fig11-2.png (notes-payable-amortization)
+**Used in:** Section 3 — Long-Term Notes Payable (Figure 11-2)
+**Purpose:** Visual showing how each notes payable payment is allocated between principal and interest
 
 **Prompt:**
-Create a professional educational timeline diagram for a university accounting textbook showing a note payable that spans two accounting periods with interest accrual at year-end.
+Create a professional educational stacked bar chart for a university accounting textbook showing how each notes payable payment is allocated between principal and interest.
 
-Show a horizontal timeline from November 2026 to April 2027:
+Show 4 vertical stacked bars (one per year: 2027, 2028, 2029, 2030), each representing a total annual payment:
+- **Blue portion** (#1a3a5c): Principal payment ($5,000 each year — constant)
+- **Red/coral portion** (#e57373): Interest expense (decreasing: $1,200, $900, $600, $300)
 
-**Point 1 — "Nov. 1, 2026" (left):**
-- Label: "Borrow $10,000 at 6% for 5 months"
-- Entry box: "Dr. Cash 10,000 / Cr. Notes Payable 10,000"
+Above each bar, show the total payment amount: $6,200, $5,900, $5,600, $5,300.
 
-**Point 2 — "Dec. 31, 2026" (middle, highlighted with dashed vertical line):**
-- Label: "YEAR-END: Accrue 2 months interest"
-- Calculation: "$10,000 × 6% × 2/12 = $100"
-- Entry box: "Dr. Interest Expense 100 / Cr. Interest Payable 100"
-- Visual emphasis on the period boundary
+X-axis: Year labels (Dec. 31, 2027 through Dec. 31, 2030)
+Y-axis: Dollar amount ($0 to $7,000)
 
-**Point 3 — "Apr. 1, 2027" (right):**
-- Label: "MATURITY: Pay note + total interest $250"
-- Show split: "$100 (2026) + $150 (2027) = $250 total interest"
-- Entry box showing four lines: "Dr. Notes Payable 10,000 / Dr. Interest Payable 100 / Dr. Interest Expense 150 / Cr. Cash 10,250"
+Add a legend: Blue = Principal ($5,000 constant), Red = Interest (decreasing)
+Add an annotation arrow pointing to the decreasing red portions with text: "Interest decreases as balance shrinks"
 
-Color-code the two accounting periods:
-- 2026 portion (Nov-Dec): Light blue shading
-- 2027 portion (Jan-Mar): Light green shading
+Below the chart, show the outstanding balance at each point: $20,000 → $15,000 → $10,000 → $5,000 → $0
 
-Style: Navy blue (#1a3a5c) primary color, white background, clean sans-serif font. Timeline line should be prominent. 900×400px landscape.
+Style: Clean chart on white background, sans-serif font, navy blue and coral red color scheme. 860px wide, ~450px tall.
 
 ---
 
-## 3. fig11-3.png (warranty-process)
-**Used in:** Section 3.3 — Warranties (Figure 11-3)
-**Purpose:** Flowchart showing the two stages of warranty accounting: estimation at sale time and fulfillment at claim time
+## 3. fig11-3.png (mortgage-payment-breakdown)
+**Used in:** Section 4 — Mortgages Payable (Figure 11-3)
+**Purpose:** Area chart or stacked visualization showing how fixed mortgage payments shift from interest-heavy to principal-heavy
 
 **Prompt:**
-Create a professional educational flowchart for a university accounting textbook showing the two stages of warranty accounting. Show two stages connected by a timeline arrow.
+Create a professional educational area chart for a university accounting textbook showing how fixed mortgage payments shift from interest-heavy to principal-heavy over 30 years.
 
-**Stage 1 — "At the Time of Sale" (left side, blue #1976d2):**
-- Icon: Sales/receipt icon
-- Label: "Estimate & Record"
-- Journal entry box: "Dr. Warranty Expense 1,500 / Cr. Estimated Warranty Payable 1,500"
-- Annotation: "Based on historical data (3% × $50,000 sales)"
-- Callout: "MATCHING PRINCIPLE — expense matches the period of revenue"
+Show a stacked area chart spanning 360 months (x-axis) where the total height remains constant at $599.98 (the fixed monthly payment):
+- **Bottom area (red/coral #e57373)**: Interest portion — starts very large (~$500) and gradually decreases to near $0
+- **Top area (green #4caf50)**: Principal portion — starts very small (~$100) and gradually increases to ~$600
 
-**Arrow connecting stages:**
-- Label: "Time passes... customer discovers defect"
+Key visual features:
+- The crossover point (where interest = principal) should be clearly marked at approximately month 180 with a dashed vertical line and label "Crossover Point"
+- Left side label: "Early payments: mostly interest"
+- Right side label: "Later payments: mostly principal"
 
-**Stage 2 — "When Claims Are Made" (right side, orange #e65100):**
-- Icon: Return/exchange icon
-- Label: "Reduce Liability"
-- Journal entry box: "Dr. Estimated Warranty Payable 800 / Cr. Merchandise Inventory 800"
-- Annotation: "Replace defective goods"
-- Callout: "NO NEW EXPENSE — already recorded at Stage 1"
+X-axis: Month (0, 60, 120, 180, 240, 300, 360)
+Y-axis: Dollar amount ($0 to $600)
+Fixed line at $599.98 across the top
 
-Below both stages, show a comparison:
-- Stage 1: "Income Statement affected (expense recorded)"
-- Stage 2: "Income Statement NOT affected (only balance sheet changes)"
+Legend: Red = Interest, Green = Principal
 
-Style: Navy blue (#1a3a5c) primary, white background, clean sans-serif font, rounded boxes with subtle shadows. 900×450px landscape.
+Style: Clean chart on white background, sans-serif font. Professional textbook quality. 860px wide, ~400px tall.
 
 ---
 
-## 4. fig11-4.png (contingency-decision)
-**Used in:** Section 4 — Contingent Liabilities (Figure 11-4)
-**Purpose:** Decision flowchart for determining how to report a contingent liability
+## 4. fig11-4.png (debt-equity-ratio)
+**Used in:** Section 6 — Debt to Equity Ratio (Figure 11-4)
+**Purpose:** Infographic showing the debt to equity ratio formula and interpretation
 
 **Prompt:**
-Create a professional educational decision flowchart for a university accounting textbook showing how to determine the reporting treatment for a contingent liability.
+Create a professional educational infographic for a university accounting textbook showing the debt to equity ratio formula, interpretation, and example.
 
-**Start box (top center):**
-- "Contingent Liability Exists"
+**Top section — Formula:**
+- Large formula display: "Total Liabilities ÷ Total Equity"
+- Subtitle: "Measures Financial Leverage"
 
-**Decision 1 — "What is the likelihood?"**
-- Three branches:
+**Middle section — Interpretation Scale:**
+- A horizontal scale/gauge from 0 to 5+
+- Below 1.0 marked in green: "More equity than debt (lower risk)"
+- At 1.0 marked with a bold line: "Equal debt and equity"
+- Above 1.0 marked in orange→red gradient: "More debt than equity (higher leverage)"
 
-**Branch 1 — "Remote" (green #4caf50):**
-- Result: "Do Nothing"
-- No accrual, no disclosure
+**Bottom section — PepsiCo Example (two side-by-side boxes):**
+- Box 1 (2021): Total Liabilities $76,226M ÷ Total Equity $16,151M = **4.72**
+- Box 2 (2020): Total Liabilities $79,366M ÷ Total Equity $13,552M = **5.86**
+- Arrow between them with text: "Improved — less reliance on debt"
 
-**Branch 2 — "Reasonably Possible" (orange #ff9800):**
-- Result: "Disclose in Notes Only"
-- Describe situation in notes to financial statements
-- Do not record a journal entry
+**Side note callout:**
+"A high ratio is common in capital-intensive industries. Always compare within the same industry."
 
-**Branch 3 — "Probable" (red #e53935):**
-- Leads to Decision 2: "Can the amount be estimated?"
-  - **No:** "Disclose in Notes Only" (describe in notes, no accrual)
-  - **Yes:** "ACCRUE: Record Journal Entry AND Disclose in Notes"
-    - Show entry: "Dr. Loss / Cr. Liability"
-    - This is the only scenario requiring a journal entry
-    - Highlight this outcome with a bold border
-
-Style: Navy blue (#1a3a5c) primary, white background. Use traffic-light colors (green/orange/red) for the three likelihood levels. Clean diamond shapes for decisions, rounded rectangles for outcomes. Sans-serif font. 900×500px landscape.
+Style: Navy blue (#1a3a5c) primary color, white background, clean sans-serif font, subtle shadows. 860px wide, ~500px tall.
 
 ---
 
-## 5. fig11-5.png (times-interest-earned)
-**Used in:** Section 5 — Times-Interest-Earned Ratio (Figure 11-5)
-**Purpose:** Bar chart comparing PepsiCo's times-interest-earned ratio across two years
+## 5. fig11-5.png (bond-life-timeline)
+**Used in:** Section 2 — Visualizing the Bond's Life (Figure 11-5)
+**Purpose:** Timeline showing cash flows over a bond's life from issuance through periodic interest payments to maturity
 
 **Prompt:**
-Create a professional educational bar chart for a university accounting textbook comparing PepsiCo's times-interest-earned ratio across two years.
+Create a clean, professional educational timeline diagram for a university accounting textbook showing the cash flows over a bond's life.
 
-**Chart layout:**
-- Two grouped vertical bars side by side
-- X-axis: "Year Ended Dec. 2025" and "Year Ended Dec. 2026"
-- Y-axis: Ratio value (0 to 10)
-- Bar values: 8.99 (2025) and 6.24 (2026)
-- Display exact values above each bar
+Show a horizontal timeline with 5 labeled points connected by a thick navy line:
 
-**Color coding:**
-- 2025 bar: Medium blue (#2b579a)
-- 2026 bar: Navy (#1a3a5c)
+**Point 1 — "Issuance" (left end, large red dot):**
+- Label above: "Issuance"
+- Label below: "Receive $10M"
+- Arrow pointing DOWN into the timeline (cash inflow)
 
-**Reference line:**
-- Horizontal dashed line at ratio = 1.0, labeled "Danger Zone (below 1.0)"
-- Area below the line subtly shaded in light red
+**Point 2 — "Period 1" (small navy dot):**
+- Label above: "Period 1"
+- Label below: "Pay $600K"
+- Arrow pointing UP from the timeline (cash outflow)
 
-**Annotation:**
-- Arrow pointing down between the two bars with label: "Ratio declined but still well above 1.0"
+**Point 3 — "Period 2" (small navy dot):**
+- Label above: "Period 2"
+- Label below: "Pay $600K"
+- Arrow pointing UP
 
-**Formula reminder box (small, bottom right):**
-- "TIE = (NI + Tax Exp + Int Exp) ÷ Int Exp"
+**Point 4 — "…" (small navy dot):**
+- Label above: "…"
+- Label below: "Pay $600K"
+- Arrow pointing UP
 
-Style: White background, clean sans-serif font (Helvetica), subtle grid lines. Professional textbook quality. 700×400px landscape.
+**Point 5 — "Maturity" (right end, large red dot):**
+- Label above: "Maturity"
+- Label below: "Pay $10.6M" with sub-label "(Principal $10M + Final Interest $600K)"
+- Arrow pointing UP (largest arrow)
+
+Color-code the cash flows:
+- Green arrow for inflow (issuance)
+- Red arrows for outflows (interest + maturity)
+
+Style: White background, clean sans-serif font (Helvetica), navy blue (#1a3a5c) timeline, generous spacing between nodes so labels don't overlap. Professional textbook quality. 860px wide, ~300px tall.

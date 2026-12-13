@@ -1,162 +1,146 @@
-# Chapter 12: Long-Term Liabilities — Image Generation Prompts
+# Chapter 12: Stockholders' Equity — Image Generation Prompts
 
-## 1. fig12-1.png (long-term-liabilities-overview)
-**Used in:** Section 1 — What Are Long-Term Liabilities? (Figure 12-1)
-**Purpose:** Visual overview of the three types of long-term liabilities
+## 1. fig12-1.png (stockholders-equity-overview)
+**Used in:** Opening Section — Two Components of Stockholders' Equity (Figure 12-1)
+**Purpose:** Visual overview showing how stockholders' equity splits into contributed capital and earned capital
 
 **Prompt:**
-Create a clean, professional educational infographic for a university accounting textbook showing three types of long-term liabilities. Use a horizontal layout with three rounded-rectangle cards side by side, connected at the top by a banner labeled "Long-Term Liabilities."
+Create a clean, professional educational diagram for a university accounting textbook showing how stockholders' equity splits into contributed capital and earned capital. Show the Accounting Equation at the top: A = L + SE, with SE highlighted.
 
-**Card 1 — Bonds Payable:**
-- Icon: a certificate/bond document icon
-- Color: Dark navy (#1a3a5c) header
-- Bullet points:
-  - "Issued to many investors"
-  - "Par (face) value + coupon rate"
-  - "Periodic interest payments"
-  - "Principal repaid at maturity"
-  - "Used to raise large capital"
+Below, show SE splitting into two main branches with connecting lines:
 
-**Card 2 — Long-Term Notes Payable:**
-- Icon: a promissory note/document with pen icon
-- Color: Blue (#1976d2) header
-- Bullet points:
-  - "Direct borrowing from lender"
-  - "Usually one creditor (e.g., bank)"
-  - "Installment or lump-sum repayment"
-  - "Generally unsecured"
+**Branch 1 — Contributed Capital (Paid-in Capital):**
+- Box with blue header (#1a3a5c)
+- Content: "Amounts received from stockholders for stock"
+- Sub-items: "Common Stock", "Preferred Stock", "Paid-in Capital in Excess of Par"
+- Label: "Externally Generated"
 
-**Card 3 — Mortgages Payable:**
-- Icon: a house/building with key icon
-- Color: Gold/amber (#d4a84b) header
-- Bullet points:
-  - "Secured by specific property"
-  - "Fixed periodic payments"
-  - "Long terms (15–30 years)"
-  - "Lender can seize property if default"
+**Branch 2 — Earned Capital (Retained Earnings):**
+- Box with gold header (#d4a84b)
+- Content: "Equity earned by profitable operations, not distributed as dividends"
+- Formula inside: "End R/E = Beg R/E + Net Income − Dividends"
+- Label: "Internally Generated"
 
-Bottom label: "All reported in the Long-Term Liability section of the Balance Sheet"
-
-Style: White background, clean sans-serif font (like Helvetica), subtle drop shadows on cards, no decorative elements. Professional textbook quality. 860px wide, ~380px tall.
+Style: White background, clean sans-serif font (Helvetica), subtle drop shadows on boxes, navy blue (#1a3a5c) primary color. Professional textbook quality. 900px wide, ~450px tall.
 
 ---
 
-## 2. fig12-2.png (notes-payable-amortization)
-**Used in:** Section 3 — Long-Term Notes Payable (Figure 12-2)
-**Purpose:** Visual showing how each notes payable payment is allocated between principal and interest
+## 2. fig12-2.png (corporation-characteristics)
+**Used in:** Section 1 — Characteristics of a Corporation (Figure 12-2)
+**Purpose:** Visual summary of the seven key characteristics of corporations
 
 **Prompt:**
-Create a professional educational stacked bar chart for a university accounting textbook showing how each notes payable payment is allocated between principal and interest.
+Create a clean, professional educational infographic for a university accounting textbook showing the seven key characteristics of a corporation. Use a circular or hub-and-spoke layout with "CORPORATION" in a central circle (navy blue #1a3a5c background, white text).
 
-Show 4 vertical stacked bars (one per year: 2027, 2028, 2029, 2030), each representing a total annual payment:
-- **Blue portion** (#1a3a5c): Principal payment ($5,000 each year — constant)
-- **Red/coral portion** (#e57373): Interest expense (decreasing: $1,200, $900, $600, $300)
+Seven spokes radiate outward to rounded-rectangle cards:
 
-Above each bar, show the total payment amount: $6,200, $5,900, $5,600, $5,300.
+1. **Separate Legal Entity** — icon: building with shield
+2. **Unlimited Owners** — icon: group of people
+3. **Limited Liability** — icon: shield with checkmark
+4. **No Mutual Agency** — icon: handshake with X
+5. **Indefinite Life** — icon: infinity symbol
+6. **Double Taxation** — icon: two dollar signs
+7. **Capital Accumulation** — icon: stack of coins
 
-X-axis: Year labels (Dec. 31, 2027 through Dec. 31, 2030)
-Y-axis: Dollar amount ($0 to $7,000)
+Each card has a one-line description below the title. Cards 1-5 use blue (#1a3a5c) headers (advantages). Card 6 uses red (#c0392b) header (disadvantage). Card 7 uses blue.
 
-Add a legend: Blue = Principal ($5,000 constant), Red = Interest (decreasing)
-Add an annotation arrow pointing to the decreasing red portions with text: "Interest decreases as balance shrinks"
-
-Below the chart, show the outstanding balance at each point: $20,000 → $15,000 → $10,000 → $5,000 → $0
-
-Style: Clean chart on white background, sans-serif font, navy blue and coral red color scheme. 860px wide, ~450px tall.
+Style: White background, clean sans-serif font, subtle shadows. Navy blue primary (#1a3a5c). 900px wide, ~500px tall.
 
 ---
 
-## 3. fig12-3.png (mortgage-payment-breakdown)
-**Used in:** Section 4 — Mortgages Payable (Figure 12-3)
-**Purpose:** Area chart or stacked visualization showing how fixed mortgage payments shift from interest-heavy to principal-heavy
+## 3. fig12-3.png (stock-issuance-summary)
+**Used in:** Section 3 — Summary of Stock Issuance Methods (Figure 12-3)
+**Purpose:** Side-by-side comparison of how different types of stock issuance are recorded
 
 **Prompt:**
-Create a professional educational area chart for a university accounting textbook showing how fixed mortgage payments shift from interest-heavy to principal-heavy over 30 years.
+Create a clean, professional educational comparison chart for a university accounting textbook showing how different types of stock issuance are recorded. Use a 2×2 grid layout with four rounded-rectangle panels:
 
-Show a stacked area chart spanning 360 months (x-axis) where the total height remains constant at $599.98 (the fixed monthly payment):
-- **Bottom area (red/coral #e57373)**: Interest portion — starts very large (~$500) and gradually decreases to near $0
-- **Top area (green #4caf50)**: Principal portion — starts very small (~$100) and gradually increases to ~$600
+**Panel 1 — "At Par Value":**
+- Entry: Dr. Cash (par × shares) / Cr. Common Stock (par × shares)
+- Note: "Entire amount → Common Stock"
+- Color: Blue border (#1a3a5c)
 
-Key visual features:
-- The crossover point (where interest = principal) should be clearly marked at approximately month 180 with a dashed vertical line and label "Crossover Point"
-- Left side label: "Early payments: mostly interest"
-- Right side label: "Later payments: mostly principal"
+**Panel 2 — "At a Premium":**
+- Entry: Dr. Cash (market × shares) / Cr. Common Stock (par × shares) / Cr. APIC (excess × shares)
+- Note: "Common Stock ALWAYS at par; excess → APIC"
+- Color: Blue border, with a gold highlight (#d4a84b) on the APIC line
+- Star icon: "Golden Rule!"
 
-X-axis: Month (0, 60, 120, 180, 240, 300, 360)
-Y-axis: Dollar amount ($0 to $600)
-Fixed line at $599.98 across the top
+**Panel 3 — "No-Par Stock":**
+- Entry: Dr. Cash (total) / Cr. Common Stock (total)
+- Note: "No par → No APIC; entire amount → Common Stock"
+- Color: Green border (#4caf50)
 
-Legend: Red = Interest, Green = Principal
+**Panel 4 — "Preferred Stock":**
+- Entry: Dr. Cash / Cr. Preferred Stock (par × shares) / Cr. APIC-Preferred (excess × shares)
+- Note: "Same pattern as common; stated dividend rate (e.g., 6%) × par = annual dividend"
+- Color: Purple/dark border (#6a1b9a)
 
-Style: Clean chart on white background, sans-serif font. Professional textbook quality. 860px wide, ~400px tall.
+Style: White background, clean sans-serif font, monospace font for journal entries. Navy blue (#1a3a5c) title. 900px wide, ~550px tall.
 
 ---
 
-## 4. fig12-4.png (debt-equity-ratio)
-**Used in:** Section 6 — Debt to Equity Ratio (Figure 12-4)
-**Purpose:** Infographic showing the debt to equity ratio formula and interpretation
+## 4. fig12-4.png (dividend-process-flow)
+**Used in:** Section 4 — The Dividend Process (Figure 12-4)
+**Purpose:** Timeline showing the three dividend dates with their journal entries and effects
 
 **Prompt:**
-Create a professional educational infographic for a university accounting textbook showing the debt to equity ratio formula, interpretation, and example.
+Create a clean, professional educational timeline diagram for a university accounting textbook showing the three key dates in the dividend process. Show a horizontal timeline with three key dates connected by a line:
 
-**Top section — Formula:**
-- Large formula display: "Total Liabilities ÷ Total Equity"
-- Subtitle: "Measures Financial Leverage"
+**Date 1 — "Declaration Date (May 1)":**
+- Box below timeline
+- Journal entry: Dr. Cash Dividends $1,135 / Cr. Dividends Payable $1,135
+- Effect icons: Equity ↓, Liabilities ↑, Assets unchanged
+- Color: Blue (#1a3a5c)
 
-**Middle section — Interpretation Scale:**
-- A horizontal scale/gauge from 0 to 5+
-- Below 1.0 marked in green: "More equity than debt (lower risk)"
-- At 1.0 marked with a bold line: "Equal debt and equity"
-- Above 1.0 marked in orange→red gradient: "More debt than equity (higher leverage)"
+**Date 2 — "Date of Record (May 15)":**
+- Box below timeline
+- Large text: "NO JOURNAL ENTRY"
+- Subtitle: "Cutoff date — determines who receives dividend"
+- Color: Gray (#78909c) with dashed border
+- A red "NO ENTRY" icon or symbol
 
-**Bottom section — PepsiCo Example (two side-by-side boxes):**
-- Box 1 (2021): Total Liabilities $76,226M ÷ Total Equity $16,151M = **4.72**
-- Box 2 (2020): Total Liabilities $79,366M ÷ Total Equity $13,552M = **5.86**
-- Arrow between them with text: "Improved — less reliance on debt"
+**Date 3 — "Payment Date (May 30)":**
+- Box below timeline
+- Journal entry: Dr. Dividends Payable $1,135 / Cr. Cash $1,135
+- Effect icons: Assets ↓, Liabilities ↓, Equity unchanged
+- Color: Green (#2e7d32)
 
-**Side note callout:**
-"A high ratio is common in capital-intensive industries. Always compare within the same industry."
+At the bottom, a summary bar: "Net Effect: Assets (Cash) ↓ and Stockholders' Equity (R/E) ↓ by $1,135"
 
-Style: Navy blue (#1a3a5c) primary color, white background, clean sans-serif font, subtle shadows. 860px wide, ~500px tall.
+Style: White background, clean sans-serif font, timeline with colored dots at each date. 900px wide, ~500px tall.
 
 ---
 
-## 5. fig12-5.png (bond-life-timeline)
-**Used in:** Section 2 — Visualizing the Bond's Life (Figure 12-5)
-**Purpose:** Timeline showing cash flows over a bond's life from issuance through periodic interest payments to maturity
+## 5. fig12-5.png (eps-calculation)
+**Used in:** Section 5 — EPS Calculation (Figure 12-5)
+**Purpose:** Step-by-step visual showing EPS formula with the Kohl's example
 
 **Prompt:**
-Create a clean, professional educational timeline diagram for a university accounting textbook showing the cash flows over a bond's life.
+Create a clean, professional educational diagram for a university accounting textbook showing how to calculate Earnings Per Share (EPS) step by step. Layout in three visual steps:
 
-Show a horizontal timeline with 5 labeled points connected by a thick navy line:
+**Step 1 — "The Formula":**
+- Large centered formula: EPS = (Net Income − Preferred Dividends) / Average Common Shares Outstanding
+- Below formula, annotation arrows explaining each component:
+  - "Earnings available to common stockholders" pointing to numerator
+  - "Average shares during the period (not ending)" pointing to denominator
+- Color: Navy blue box (#1a3a5c)
 
-**Point 1 — "Issuance" (left end, large red dot):**
-- Label above: "Issuance"
-- Label below: "Receive $10M"
-- Arrow pointing DOWN into the timeline (cash inflow)
+**Step 2 — "Calculate Average Shares":**
+- Show: (Beginning 201M + Ending 186M) / 2 = 193.5M shares
+- Visual: two circles merging into one
+- Color: Blue (#2b579a)
 
-**Point 2 — "Period 1" (small navy dot):**
-- Label above: "Period 1"
-- Label below: "Pay $600K"
-- Arrow pointing UP from the timeline (cash outflow)
+**Step 3 — "Compute EPS":**
+- Show: ($673M − $0) / 193.5M = $3.48 per share
+- Large result highlighted in a gold box (#d4a84b): "$3.48"
+- Label: "Kohl's earned $3.48 for every share of common stock"
 
-**Point 3 — "Period 2" (small navy dot):**
-- Label above: "Period 2"
-- Label below: "Pay $600K"
-- Arrow pointing UP
+At bottom, a small "Interpretation Tips" section with three bullet icons:
+- "Compare to prior years (trend)"
+- "Compare to industry median"
+- "Consider stock price (P/E ratio)"
 
-**Point 4 — "…" (small navy dot):**
-- Label above: "…"
-- Label below: "Pay $600K"
-- Arrow pointing UP
+Style: White background, clean sans-serif font, monospace for numbers. Navy blue (#1a3a5c) primary. 900px wide, ~550px tall.
 
-**Point 5 — "Maturity" (right end, large red dot):**
-- Label above: "Maturity"
-- Label below: "Pay $10.6M" with sub-label "(Principal $10M + Final Interest $600K)"
-- Arrow pointing UP (largest arrow)
-
-Color-code the cash flows:
-- Green arrow for inflow (issuance)
-- Red arrows for outflows (interest + maturity)
-
-Style: White background, clean sans-serif font (Helvetica), navy blue (#1a3a5c) timeline, generous spacing between nodes so labels don't overlap. Professional textbook quality. 860px wide, ~300px tall.
+---

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chapter 11 – Current Liabilities</title>
+  <title>Chapter 11 – Long-Term Liabilities</title>
   <link rel="stylesheet" href="shared.css">
   <script>
     window.MathJax = { tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']] } };
@@ -51,166 +51,34 @@
       margin-top: 0.3rem;
     }
 
-    /* Liability category cards */
-    .liability-cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.2rem;
-      margin: 1.5rem 0;
-    }
-    .liability-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-top: 4px solid var(--primary);
-      border-radius: var(--radius);
-      padding: 1.2rem;
-      box-shadow: var(--shadow-sm);
-    }
-    .liability-card.estimated { border-top-color: var(--accent); }
-    .liability-card.contingent { border-top-color: #7b1fa2; }
-    .liability-card h4 {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: var(--primary);
-      margin-bottom: 0.6rem;
-    }
-    .liability-card.estimated h4 { color: var(--accent); }
-    .liability-card.contingent h4 { color: #7b1fa2; }
-    .liability-card ul {
-      margin: 0; padding-left: 1.2rem;
-      font-size: 0.88rem;
-    }
-    .liability-card ul li { margin-bottom: 0.3rem; }
-
-    /* Formula box */
-    .formula-box {
-      background: linear-gradient(135deg, var(--primary) 0%, #2b579a 100%);
-      color: #fff;
-      border-radius: var(--radius);
-      padding: 1.5rem 2rem;
-      text-align: center;
-      margin: 1.5rem 0;
-      box-shadow: var(--shadow);
-    }
-    .formula-box .formula-label {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      opacity: 0.85;
-      margin-bottom: 0.5rem;
-    }
-    .formula-box .formula-math {
-      font-size: 1.15rem;
-      font-weight: 700;
-    }
-
-    /* Timeline visual */
-    .timeline {
-      position: relative;
-      padding: 1rem 0 1rem 2.5rem;
-      margin: 1.5rem 0;
-    }
-    .timeline::before {
-      content: '';
-      position: absolute;
-      left: 0.9rem;
-      top: 0;
-      bottom: 0;
-      width: 3px;
-      background: var(--primary-light);
-      border-radius: 2px;
-    }
-    .timeline-item {
-      position: relative;
-      margin-bottom: 1.5rem;
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius);
-      padding: 1rem 1.2rem;
-      box-shadow: var(--shadow-sm);
-    }
-    .timeline-item::before {
-      content: '';
-      position: absolute;
-      left: -1.85rem;
-      top: 1.2rem;
-      width: 12px;
-      height: 12px;
-      background: var(--primary);
-      border: 3px solid var(--bg-light);
-      border-radius: 50%;
-    }
-    .timeline-item .tl-date {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--primary);
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      margin-bottom: 0.4rem;
-    }
-
-    /* Contingency decision table */
-    .contingency-table {
+    /* Amortization schedule table */
+    .amort-table {
       width: 100%;
       border-collapse: collapse;
       margin: 1.5rem 0;
-      font-size: 0.88rem;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-size: 0.85rem;
     }
-    .contingency-table th {
+    .amort-table th {
       background: var(--primary);
       color: #fff;
-      padding: 0.7rem 1rem;
-      text-align: left;
+      padding: 0.6rem 0.8rem;
+      text-align: center;
+      font-weight: 600;
+      font-size: 0.8rem;
+    }
+    .amort-table td {
+      padding: 0.5rem 0.8rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .amort-table tr:nth-child(even) { background: var(--bg-light); }
+    .amort-table tr:hover { background: #e3f2fd; }
+    .amort-table .row-highlight {
+      background: #fff3e0 !important;
       font-weight: 600;
     }
-    .contingency-table td {
-      padding: 0.7rem 1rem;
-      border-bottom: 1px solid var(--border-light);
-      vertical-align: top;
-    }
-    .contingency-table tr:nth-child(even) { background: var(--bg-light); }
-    .contingency-table .badge {
-      display: inline-block;
-      padding: 0.15rem 0.5rem;
-      border-radius: 4px;
-      font-size: 0.75rem;
-      font-weight: 700;
-      color: #fff;
-    }
-    .badge-remote { background: #4caf50; }
-    .badge-possible { background: #ff9800; }
-    .badge-probable { background: #e53935; }
-
-    /* Ratio card */
-    .ratio-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-top: 4px solid var(--primary);
-      border-radius: var(--radius);
-      padding: 1.5rem;
-      box-shadow: var(--shadow-sm);
-      max-width: 520px;
-      margin: 1.5rem auto;
-    }
-    .ratio-card h4 {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--primary);
-      margin-bottom: 0.8rem;
-      text-align: center;
-    }
-    .ratio-card .ratio-formula {
-      background: var(--bg-light);
-      border-radius: 4px;
-      padding: 0.8rem;
-      font-size: 0.88rem;
-      text-align: center;
-      margin: 0.8rem 0;
-      font-family: 'Courier New', monospace;
-    }
+    .amort-table td:first-child { font-weight: 600; color: var(--primary); }
 
     /* Comparison columns */
     .compare-cols {
@@ -235,40 +103,137 @@
       border-bottom: 2px solid var(--border-light);
     }
 
-    /* Interest calc helper */
-    .interest-calc {
-      max-width: 420px;
-      margin: 1.5rem auto;
+    /* Ratio card */
+    .ratio-card {
       background: var(--bg-white);
-      border: 2px solid var(--primary-light);
+      border: 1px solid var(--border-light);
+      border-top: 4px solid var(--primary);
       border-radius: var(--radius);
-      padding: 1.2rem;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
       box-shadow: var(--shadow-sm);
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 0.88rem;
+      max-width: 500px;
     }
-    .interest-calc .ic-title {
-      text-align: center;
+    .ratio-card h4 {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-size: 1rem;
       font-weight: 700;
       color: var(--primary);
+      margin-bottom: 0.6rem;
+    }
+    .ratio-card .ratio-formula {
+      background: var(--bg-light);
+      border-radius: 4px;
+      padding: 0.8rem;
+      font-size: 0.95rem;
+      text-align: center;
+      margin: 0.8rem 0;
+      font-family: 'Courier New', monospace;
+    }
+    .ratio-card p {
+      font-size: 0.88rem;
+      text-align: left;
+      margin-bottom: 0.3rem;
+    }
+
+    /* Mortgage breakdown bar */
+    .payment-bar-container {
+      margin: 1.5rem 0;
+    }
+    .payment-bar-label {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 0.3rem;
+    }
+    .payment-bar {
+      display: flex;
+      height: 36px;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
       margin-bottom: 0.5rem;
     }
-    .interest-calc .ic-row {
+    .payment-bar .bar-interest {
+      background: #e57373;
       display: flex;
-      justify-content: space-between;
-      padding: 0.25rem 0.5rem;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 600;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
     }
-    .interest-calc .ic-row.total {
+    .payment-bar .bar-principal {
+      background: #4caf50;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 600;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    /* Bond timeline visual */
+    .bond-timeline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.5rem 0;
+      position: relative;
+      margin: 1.5rem 0;
+    }
+    .bond-timeline::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 60px;
+      right: 60px;
+      height: 3px;
+      background: var(--primary);
+      transform: translateY(-50%);
+    }
+    .bt-node {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      min-width: 80px;
+    }
+    .bt-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 3px solid #fff;
+      box-shadow: 0 0 0 2px var(--primary);
+      margin: 0 auto 0.5rem;
+    }
+    .bt-dot.large {
+      width: 24px;
+      height: 24px;
+      background: var(--accent);
+      box-shadow: 0 0 0 2px var(--accent);
+    }
+    .bt-label {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+    .bt-amount {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-size: 0.78rem;
       font-weight: 700;
       color: var(--primary);
-      border-top: 2px solid var(--primary);
-      margin-top: 0.3rem;
-      padding-top: 0.4rem;
+      margin-top: 0.2rem;
     }
 
     @media (max-width: 768px) {
-      .liability-cards { grid-template-columns: 1fr; }
       .compare-cols { grid-template-columns: 1fr; }
+      .bond-timeline { flex-wrap: wrap; gap: 1rem; }
+      .bond-timeline::before { display: none; }
     }
   </style>
   <script src="nav.js" defer></script>
@@ -280,80 +245,45 @@
   <!-- ===== CHAPTER HEADER ===== -->
   <header class="chapter-header">
     <div class="chapter-label">Chapter 11</div>
-    <h1 class="chapter-title">Current Liabilities</h1>
-    <p class="chapter-subtitle">Accounting for Known Liabilities, Estimated Liabilities, Contingent Liabilities, and the Times-Interest-Earned Ratio</p>
+    <h1 class="chapter-title">Long-Term Liabilities</h1>
+    <p class="chapter-subtitle">Bonds Payable, Long-Term Notes Payable, Mortgages Payable, and Financial Leverage</p>
   </header>
 
   <!-- ===== LEARNING OBJECTIVES ===== -->
   <div class="learning-objectives">
     <h2>Learning Objectives</h2>
     <ol>
-      <li>Account for current liabilities of known amount, including accounts payable, sales tax payable, unearned revenue, and short-term notes payable.</li>
-      <li>Account for current liabilities that must be estimated, including bonus plans, vacation pay, and warranties.</li>
-      <li>Account for contingent liabilities and determine the appropriate reporting treatment based on likelihood.</li>
-      <li>Use the times-interest-earned ratio to evaluate a business&rsquo;s ability to pay interest expense.</li>
+      <li>Describe the nature of long-term liabilities and how they are reported on the balance sheet.</li>
+      <li>Explain the fundamental concepts of bonds payable, including issuance, interest payments, and repayment at maturity.</li>
+      <li>Journalize transactions for long-term notes payable and prepare an amortization schedule.</li>
+      <li>Journalize transactions for mortgages payable and understand how fixed payments are allocated between principal and interest.</li>
+      <li>Use the debt to equity ratio to evaluate business performance and financial leverage.</li>
     </ol>
-  </div>
-
-
-  <!-- ===== OPENING SCENARIO ===== -->
-  <div class="callout scenario">
-    <div class="callout-label"><span class="icon">&#127758;</span> OPENING SCENARIO</div>
-    <p>
-      Imagine you own a small business. You sold products last month, so you owe sales tax to the state. You purchased
-      inventory on a 90-day promissory note. Your employees have earned vacation time you haven&rsquo;t paid yet. And
-      a customer just threatened a lawsuit over a defective product. Each of these situations creates a different type
-      of <strong>current liability</strong>&mdash;some with amounts you know exactly, some you must estimate, and some
-      that may or may not become real obligations. In this chapter, we will learn how to identify, measure, and record
-      each category so the balance sheet faithfully represents what the business owes.
-    </p>
   </div>
 <!-- video-links:map:begin -->
 <details class="vmap">
-  <summary>&#128249; Video lectures for this chapter (1 video &middot; 40 topics)</summary>
+  <summary>&#128249; Video lectures for this chapter (1 video &middot; 18 topics)</summary>
   <p class="vmap-note">Each link opens the lecture video at that topic. Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.</p>
-  <h4>Lecture 24 &mdash; Current Liabilities</h4>
+  <h4>Lecture 25 &mdash; Long – Term Liabilities</h4>
   <ul>
-    <li><a href="https://echo360.org/public/media/c4625dc7-de86-4ed0-82ea-f1c00293fd31" target="_blank" rel="noopener"><span class="vmap-t">0:00</span> Chapter 11 Introduction and Learning Objectives</a></li>
-    <li><a href="https://echo360.org/public/media/3cbf6b6f-4902-4d81-b907-bb5baa59ca15" target="_blank" rel="noopener"><span class="vmap-t">1:24</span> Big Picture Overview: Categories of Liabilities</a></li>
-    <li><a href="https://echo360.org/public/media/7810eda3-8baf-426a-ac73-5b60495bf323" target="_blank" rel="noopener"><span class="vmap-t">3:00</span> Types of Current Liabilities</a></li>
-    <li><a href="https://echo360.org/public/media/2bec7142-011e-4830-aff7-6250ef630b43" target="_blank" rel="noopener"><span class="vmap-t">5:32</span> Known vs. Unknown Liability Amounts</a></li>
-    <li><a href="https://echo360.org/public/media/525616f9-9c79-4477-a529-43bdd5db601d" target="_blank" rel="noopener"><span class="vmap-t">8:49</span> Key Questions for Accounting Liabilities</a></li>
-    <li><a href="https://echo360.org/public/media/293543db-def7-406f-929e-f371662febcc" target="_blank" rel="noopener"><span class="vmap-t">11:00</span> Learning Objective 1: Liabilities of Known Amount</a></li>
-    <li><a href="https://echo360.org/public/media/f593fce8-95e8-4314-9b05-0f0793d4b7c7" target="_blank" rel="noopener"><span class="vmap-t">12:50</span> Example: Sales Tax Payable</a></li>
-    <li><a href="https://echo360.org/public/media/8ee1bceb-abc8-4f07-b237-94972fc066dc" target="_blank" rel="noopener"><span class="vmap-t">16:04</span> Remitting Sales Tax</a></li>
-    <li><a href="https://echo360.org/public/media/ac8a68b9-4b12-4b62-80e5-b7e14fc9d0bd" target="_blank" rel="noopener"><span class="vmap-t">17:28</span> Example: Income Tax Payable</a></li>
-    <li><a href="https://echo360.org/public/media/223bc73a-17fa-4b62-99f7-b3d56ce943a2" target="_blank" rel="noopener"><span class="vmap-t">19:48</span> Example: Unearned Revenues</a></li>
-    <li><a href="https://echo360.org/public/media/cf5f6c0b-24fe-4f2f-82e6-b60e32406418" target="_blank" rel="noopener"><span class="vmap-t">21:23</span> Settling Unearned Revenues (Recap)</a></li>
-    <li><a href="https://echo360.org/public/media/48816c7f-674e-4e2b-92d7-5d1c67a7c19d" target="_blank" rel="noopener"><span class="vmap-t">21:25</span> Introduction to Promissory Notes</a></li>
-    <li><a href="https://echo360.org/public/media/fcfe690f-1e02-4763-b871-b63be1466bfb" target="_blank" rel="noopener"><span class="vmap-t">22:48</span> The Maker vs. The Payee</a></li>
-    <li><a href="https://echo360.org/public/media/15f18b08-3d8b-42ca-bc41-53f455c36175" target="_blank" rel="noopener"><span class="vmap-t">25:27</span> Example: Short-Term Notes Payable for Inventory</a></li>
-    <li><a href="https://echo360.org/public/media/06f1e183-7c48-4c74-bec9-0e8f9329cd24" target="_blank" rel="noopener"><span class="vmap-t">27:00</span> Paying the Note and Interest at Maturity</a></li>
-    <li><a href="https://echo360.org/public/media/0469c0de-39a9-45f7-99a4-9f67f66ef065" target="_blank" rel="noopener"><span class="vmap-t">27:51</span> Computing Interest on a Note</a></li>
-    <li><a href="https://echo360.org/public/media/5202b006-1a55-414e-b752-28a7b115a368" target="_blank" rel="noopener"><span class="vmap-t">29:49</span> Calculating the Time Fraction: Months vs. Days</a></li>
-    <li><a href="https://echo360.org/public/media/f6d9ffab-ec89-423f-acfb-460f9482c7bc" target="_blank" rel="noopener"><span class="vmap-t">33:56</span> Recording the Payment at Maturity</a></li>
-    <li><a href="https://echo360.org/public/media/4bf46666-b4d2-413d-84ce-c61f178b17cf" target="_blank" rel="noopener"><span class="vmap-t">35:15</span> Borrowing Cash with a Note Payable</a></li>
-    <li><a href="https://echo360.org/public/media/0ff5cf9a-548f-4175-be6f-8e11fb433303" target="_blank" rel="noopener"><span class="vmap-t">36:28</span> Accruing Interest at Year-End</a></li>
-    <li><a href="https://echo360.org/public/media/7922b72d-de36-4c41-bb57-609041ac68a9" target="_blank" rel="noopener"><span class="vmap-t">37:45</span> Calculating Year-End Interest Accrual</a></li>
-    <li><a href="https://echo360.org/public/media/630b1efa-c26f-465f-9775-9dace409d690" target="_blank" rel="noopener"><span class="vmap-t">38:23</span> Payment of the Note Across Two Accounting Periods</a></li>
-    <li><a href="https://echo360.org/public/media/a3d03b16-bbd8-4a99-9e58-c0db5fa79dda" target="_blank" rel="noopener"><span class="vmap-t">42:22</span> Current Portion of Long-Term Notes Payable</a></li>
-    <li><a href="https://echo360.org/public/media/e82fd4ea-73cb-4adc-b2f2-ece3f49cf897" target="_blank" rel="noopener"><span class="vmap-t">42:46</span> Example: Current vs. Long-Term Portion</a></li>
-    <li><a href="https://echo360.org/public/media/d6a5f0a9-184f-40ce-a08b-f48fb6605079" target="_blank" rel="noopener"><span class="vmap-t">44:29</span> Learning Objective 3: Estimated Liabilities</a></li>
-    <li><a href="https://echo360.org/public/media/f80be4be-a5e3-4525-bb11-5420ff0fc270" target="_blank" rel="noopener"><span class="vmap-t">45:06</span> Bonus Plans</a></li>
-    <li><a href="https://echo360.org/public/media/3c4e0b38-ceaf-49ac-94c3-5de711978aad" target="_blank" rel="noopener"><span class="vmap-t">46:56</span> Calculating the Bonus Payable</a></li>
-    <li><a href="https://echo360.org/public/media/fbf6beec-b37e-475f-b12e-0cee5b003859" target="_blank" rel="noopener"><span class="vmap-t">49:18</span> Recording the Bonus Payable</a></li>
-    <li><a href="https://echo360.org/public/media/9becc7a5-5592-4fe9-885c-e91cf00220a7" target="_blank" rel="noopener"><span class="vmap-t">52:00</span> Vacation, Health, and Pension Benefits</a></li>
-    <li><a href="https://echo360.org/public/media/1b86d27c-8057-4691-b3af-29347fa56be9" target="_blank" rel="noopener"><span class="vmap-t">53:26</span> Warranties and the Matching Principle</a></li>
-    <li><a href="https://echo360.org/public/media/c95ee70e-a5ff-447f-b281-a6d0f8577bb6" target="_blank" rel="noopener"><span class="vmap-t">54:24</span> Example: Estimating Warranty Expense</a></li>
-    <li><a href="https://echo360.org/public/media/0c87db49-4ed8-41ee-9497-dd4f81c5b5d8" target="_blank" rel="noopener"><span class="vmap-t">57:28</span> Honoring a Warranty Claim</a></li>
-    <li><a href="https://echo360.org/public/media/9713f8d1-9ebf-46b4-a108-bb8a9b330912" target="_blank" rel="noopener"><span class="vmap-t">58:55</span> Honoring Warranty Claims (Continued)</a></li>
-    <li><a href="https://echo360.org/public/media/0d3316c6-bbe1-4443-871f-66798bf00757" target="_blank" rel="noopener"><span class="vmap-t">1:01:02</span> Learning Objective 4: Contingent Liabilities</a></li>
-    <li><a href="https://echo360.org/public/media/3394a8ca-002b-43d9-9217-ac95b5906e12" target="_blank" rel="noopener"><span class="vmap-t">1:05:21</span> Accounting for Contingencies Based on Likelihood</a></li>
-    <li><a href="https://echo360.org/public/media/7447d2d2-72ac-4af2-bfa2-b934f6cac515" target="_blank" rel="noopener"><span class="vmap-t">1:09:27</span> Loss Contingencies Example (Lawsuit)</a></li>
-    <li><a href="https://echo360.org/public/media/986bcd6a-374d-48fe-a626-6554f598add7" target="_blank" rel="noopener"><span class="vmap-t">1:11:59</span> Learning Objective 5: Times-Interest-Earned Ratio</a></li>
-    <li><a href="https://echo360.org/public/media/b88eaa5f-7796-48ae-bd5b-59ea85bfb473" target="_blank" rel="noopener"><span class="vmap-t">1:13:16</span> Understanding the Times-Interest-Earned Formula</a></li>
-    <li><a href="https://echo360.org/public/media/1991ebe4-5191-4064-8799-f497bb3b04ab" target="_blank" rel="noopener"><span class="vmap-t">1:18:13</span> Example: Kohl&#x27;s Corporation</a></li>
-    <li><a href="https://echo360.org/public/media/7f4912b0-93d8-4acb-8005-86684098a5ce" target="_blank" rel="noopener"><span class="vmap-t">1:19:33</span> Conclusion</a></li>
+    <li><a href="https://echo360.org/public/media/f4df90c9-77d4-4591-9a84-c988731d1083" target="_blank" rel="noopener"><span class="vmap-t">0:00</span> Introduction and Chapter Overview</a></li>
+    <li><a href="https://echo360.org/public/media/90f67897-f709-4854-a8af-294824a21f76" target="_blank" rel="noopener"><span class="vmap-t">1:10</span> The Concept of Bonds Payable</a></li>
+    <li><a href="https://echo360.org/public/media/94edc51b-3074-4974-bad7-0559f84890f7" target="_blank" rel="noopener"><span class="vmap-t">4:30</span> Journal Entries for Bond Payments and Maturity</a></li>
+    <li><a href="https://echo360.org/public/media/3bbd91d0-0aae-4b78-a52b-7fadd3b62f13" target="_blank" rel="noopener"><span class="vmap-t">8:08</span> Long-Term Notes Payable</a></li>
+    <li><a href="https://echo360.org/public/media/04cecae7-cae8-40d5-b5ba-998087f50e18" target="_blank" rel="noopener"><span class="vmap-t">10:13</span> Mortgages Payable</a></li>
+    <li><a href="https://echo360.org/public/media/a583f5ab-bc42-480e-a387-f37dc3f09bd2" target="_blank" rel="noopener"><span class="vmap-t">12:57</span> PowerPoint Example: Journalizing Long-Term Notes Payable</a></li>
+    <li><a href="https://echo360.org/public/media/d256b196-6863-4832-8fb3-7cbe575dad3a" target="_blank" rel="noopener"><span class="vmap-t">14:57</span> Creating and Reading an Amortization Schedule</a></li>
+    <li><a href="https://echo360.org/public/media/a1b380ae-f978-4185-85dd-9b483c263730" target="_blank" rel="noopener"><span class="vmap-t">18:16</span> Updating the Balances Over Time</a></li>
+    <li><a href="https://echo360.org/public/media/1910aaf4-4aa3-4d83-8052-6bf9f670adec" target="_blank" rel="noopener"><span class="vmap-t">20:35</span> Journal Entry for the First Installment Payment</a></li>
+    <li><a href="https://echo360.org/public/media/0398fed5-19e4-4103-9628-2c3c296e8956" target="_blank" rel="noopener"><span class="vmap-t">20:56</span> Mortgages Payable: Characteristics and Journal Entries</a></li>
+    <li><a href="https://echo360.org/public/media/33967f15-2c67-426d-af85-b3eef9ee05a4" target="_blank" rel="noopener"><span class="vmap-t">21:44</span> Example: Purchasing a Building with a Mortgage</a></li>
+    <li><a href="https://echo360.org/public/media/16600a1b-9781-46ee-aa0a-6e66b912dd37" target="_blank" rel="noopener"><span class="vmap-t">22:39</span> Reading the Mortgage Amortization Schedule</a></li>
+    <li><a href="https://echo360.org/public/media/33bd3408-dcda-47f8-a209-a1ccce3eb196" target="_blank" rel="noopener"><span class="vmap-t">24:43</span> Calculating Interest and Principal Reductions</a></li>
+    <li><a href="https://echo360.org/public/media/19f6a576-7aef-4995-80fb-09a184a3b024" target="_blank" rel="noopener"><span class="vmap-t">28:27</span> Journalizing the First Mortgage Payment</a></li>
+    <li><a href="https://echo360.org/public/media/e2d93446-ece6-4b2c-bc10-448d0dad27ee" target="_blank" rel="noopener"><span class="vmap-t">28:51</span> Evaluating Business Performance: The Debt to Equity Ratio</a></li>
+    <li><a href="https://echo360.org/public/media/96e7b282-0db8-4540-92ca-71d021ac1824" target="_blank" rel="noopener"><span class="vmap-t">30:56</span> Excel Demonstration: Calculating Mortgage Payments (PMT Function)</a></li>
+    <li><a href="https://echo360.org/public/media/ac9504bd-31ee-49ad-b146-becfa6bc2590" target="_blank" rel="noopener"><span class="vmap-t">34:31</span> Excel Demonstration: Constructing the Amortization Schedule</a></li>
+    <li><a href="https://echo360.org/public/media/75b607e0-68ad-4f9a-aaf8-3ede2c63b753" target="_blank" rel="noopener"><span class="vmap-t">37:31</span> Excel Demonstration: Using the Goal Seek Tool</a></li>
   </ul>
 </details>
 <!-- video-links:map:end -->
@@ -365,1016 +295,882 @@
 
 
   <!-- ============================================================ -->
-  <!-- SECTION 1: BIG PICTURE — CATEGORIES OF LIABILITIES           -->
+  <!-- SECTION 1: INTRODUCTION TO LONG-TERM LIABILITIES             -->
   <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-overview">1. Big Picture: Categories of Liabilities<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/3cbf6b6f-4902-4d81-b907-bb5baa59ca15" target="_blank" rel="noopener" title="Lecture 24 · 1:24 — Big Picture Overview: Categories of Liabilities (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/293543db-def7-406f-929e-f371662febcc" target="_blank" rel="noopener" title="Lecture 24 · 11:00 — Learning Objective 1: Liabilities of Known Amount (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h2>
+  <h2 class="section-title" id="sec-intro">1. What Are Long-Term Liabilities?<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/f4df90c9-77d4-4591-9a84-c988731d1083" target="_blank" rel="noopener" title="Lecture 25 · 0:00 — Introduction and Chapter Overview (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
 
   <p>
-    Before diving into the details, it helps to see the full landscape. <strong>Liabilities</strong> are debts owed
-    to creditors. They have three defining characteristics:
-  </p>
-  <ol>
-    <li>They arise from a <strong>past transaction or event</strong>.</li>
-    <li>They create a <strong>present obligation</strong> for future payment of cash or services.</li>
-    <li>They are an <strong>unavoidable obligation</strong>.</li>
-  </ol>
-
-  <p>
-    To settle a liability, a company can either <strong>pay cash</strong> or <strong>provide services</strong>. For
-    example, most payables are settled with cash, but unearned revenue is settled by performing the promised work.
-  </p>
-
-  <p>
-    Liabilities are divided into two broad categories based on <em>when</em> they must be settled:
+    In <a href="ch10.html">Chapter 10</a>, we examined <strong>current liabilities</strong>&mdash;obligations due
+    within one year or one operating cycle, whichever is longer. Now we turn to the other side of the balance sheet:
+    <strong>long-term liabilities</strong>. These are obligations that extend <em>beyond</em> one year (or one operating
+    cycle) and are reported in the <strong>long-term liability section</strong> of the balance sheet.
   </p>
 
   <div class="callout key-term">
-    <div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
+    <div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
     <p>
-      <strong>Current Liabilities</strong> &mdash; Obligations that must be paid within <strong>one year</strong> or
-      within the entity&rsquo;s <strong>operating cycle</strong>, whichever is longer. If the operating cycle exceeds
-      one year, we use the operating cycle as the cutoff; otherwise, we use one year.
+      <strong>Long-Term Liabilities</strong> &mdash; Liabilities that do <em>not</em> need to be paid within one year
+      or within the entity&rsquo;s operating cycle, whichever is longer. They appear below current liabilities on the
+      balance sheet. Three of the most common types are:
     </p>
-    <p style="margin-top:0.8rem;">
-      <strong>Long-Term Liabilities (Non-Current)</strong> &mdash; Obligations that do <em>not</em> need to be paid
-      within one year or the operating cycle. Common examples include long-term notes payable, mortgage payable, and
-      bonds payable. These are covered in Chapter 12.
-    </p>
+    <ol style="margin-top:0.5rem; padding-left:1.5rem;">
+      <li><strong>Bonds Payable</strong></li>
+      <li><strong>Long-Term Notes Payable</strong></li>
+      <li><strong>Mortgages Payable</strong></li>
+    </ol>
   </div>
 
   <p>
-    Within current liabilities, there are further distinctions based on <em>how certain</em> the amount is:
+    Companies borrow long-term for many reasons: to finance the purchase of property and equipment, to fund expansion
+    projects, or to restructure existing debt. Understanding how these obligations are recorded, paid, and reported is
+    essential to reading any company&rsquo;s financial statements.
   </p>
-
-  <div class="liability-cards">
-    <div class="liability-card">
-      <h4>Known Amount</h4>
-      <ul>
-        <li>Accounts Payable (from purchases)</li>
-        <li>Sales Tax Payable (from sales)</li>
-        <li>Unearned Revenue (from customer advances)</li>
-        <li>Short-Term Notes Payable (from issuing notes)</li>
-        <li>Income Tax Payable</li>
-        <li>Current Portion of Long-Term Debt</li>
-      </ul>
-    </div>
-    <div class="liability-card estimated">
-      <h4>Estimated Amount</h4>
-      <ul>
-        <li>Bonus Plans</li>
-        <li>Vacation Pay</li>
-        <li>Health &amp; Pension Benefits</li>
-        <li>Warranties</li>
-      </ul>
-    </div>
-    <div class="liability-card contingent">
-      <h4>Contingent</h4>
-      <ul>
-        <li>Lawsuits</li>
-        <li>Product recalls</li>
-        <li>Environmental obligations</li>
-        <li>Depends on a future event</li>
-      </ul>
-    </div>
-  </div>
 
   <figure class="figure">
     <img src="images/ch11/fig11-1.png"
-         alt="Diagram showing Current Liabilities categorized into Known Amount, Estimated, and Contingent">
-    <figcaption class="figure-caption">Figure 11-1. Categories of Current Liabilities</figcaption>
+         alt="Diagram showing three types of long-term liabilities: Bonds Payable, Notes Payable, and Mortgages Payable">
+    <figcaption class="figure-caption">Figure 11-1. Three Types of Long-Term Liabilities</figcaption>
   </figure>
 
-  <p>
-    For every type of current liability, three questions guide our accounting:
-  </p>
-  <ol>
-    <li><strong>How do we pay or settle the liability?</strong> (Cash or services?)</li>
-    <li><strong>How do we calculate the interest?</strong> (If applicable&mdash;especially for notes payable.)</li>
-    <li><strong>How and when do we record the liability?</strong> (At what point does the obligation get recognized?)</li>
-  </ol>
-
 
   <!-- ============================================================ -->
-  <!-- SECTION 2: LIABILITIES OF KNOWN AMOUNT                       -->
+  <!-- SECTION 2: BONDS PAYABLE — OVERVIEW                          -->
   <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-known">2. Current Liabilities of Known Amount<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/2bec7142-011e-4830-aff7-6250ef630b43" target="_blank" rel="noopener" title="Lecture 24 · 5:32 — Known vs. Unknown Liability Amounts (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
+  <h2 class="section-title" id="sec-bonds">2. Bonds Payable: An Overview<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/90f67897-f709-4854-a8af-294824a21f76" target="_blank" rel="noopener" title="Lecture 25 · 1:10 — The Concept of Bonds Payable (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
 
   <p>
-    A liability of known amount is one whose existence <em>and</em> dollar amount are certain. The company knows
-    exactly how much it owes and to whom. These are the most straightforward current liabilities to account for.
-  </p>
-
-  <!-- ---- 2.1 Accounts Payable ---- -->
-  <h3 class="subsection-title">2.1 Accounts Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/7810eda3-8baf-426a-ac73-5b60495bf323" target="_blank" rel="noopener" title="Lecture 24 · 3:00 — Types of Current Liabilities (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
-
-  <p>
-    <strong>Accounts payable</strong> arise from purchases of goods or services on credit. When a company buys
-    merchandise inventory, supplies, or services and agrees to pay later, it records an accounts payable. This is the
-    most common current liability for most businesses. The entry to record a credit purchase of inventory under the
-    perpetual system is a debit to Merchandise Inventory and a credit to Accounts Payable.
-  </p>
-
-  <!-- ---- 2.2 Sales Tax Payable ---- -->
-  <h3 class="subsection-title">2.2 Sales Tax Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/f593fce8-95e8-4314-9b05-0f0793d4b7c7" target="_blank" rel="noopener" title="Lecture 24 · 12:50 — Example: Sales Tax Payable (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/8ee1bceb-abc8-4f07-b237-94972fc066dc" target="_blank" rel="noopener" title="Lecture 24 · 16:04 — Remitting Sales Tax (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
-
-  <p>
-    When a business sells taxable products, it collects <strong>sales tax</strong> from customers in addition to the
-    selling price. The sales tax collected is <em>not</em> revenue for the business. Instead, it is a current liability
-    that the company must remit to the state or local government at regular intervals. The company is merely acting as
-    a collection agent for the government.
-  </p>
-
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Recording Sales Tax</div>
-    <p>
-      December&rsquo;s taxable sales for Quillstone Learning total $14,000. The company collects an additional 7%
-      sales tax, which equals $980 ($14,000 &times; 0.07). The customer pays a total of $14,980.
-    </p>
-    <div class="journal-entry">
-      <div class="je-date">Recording the Sale</div>
-      <div class="je-line">
-        <span class="je-acct">Cash</span>
-        <span class="je-dr">14,980</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Sales Revenue</span>
-        <span class="je-dr"></span><span class="je-cr">14,000</span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Sales Tax Payable</span>
-        <span class="je-dr"></span><span class="je-cr">980</span>
-      </div>
-    </div>
-    <p>
-      Out of the $14,980 collected, only $14,000 is the company&rsquo;s sales revenue. The remaining $980 is a
-      liability owed to the government.
-    </p>
-  </div>
-
-  <div class="callout think-about-it">
-    <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
-    <p>
-      When you shop at a store, the price on the tag is <em>not</em> the total you pay&mdash;you also pay sales tax.
-      The seller keeps only the tagged price as revenue. The tax portion is a debt the seller owes to the government.
-      <strong>Sales tax is never an expense for the business</strong>&mdash;it is strictly a current liability.
-    </p>
-  </div>
-
-  <p>When Quillstone Learning remits the tax to the government:</p>
-
-  <div class="journal-entry">
-    <div class="je-date">Remitting Sales Tax to the Government</div>
-    <div class="je-line">
-      <span class="je-acct">Sales Tax Payable</span>
-      <span class="je-dr">980</span><span class="je-cr"></span>
-    </div>
-    <div class="je-line credit">
-      <span class="je-acct">Cash</span>
-      <span class="je-dr"></span><span class="je-cr">980</span>
-    </div>
-    <div class="je-narration">To remit sales tax collected to the state government.</div>
-  </div>
-
-
-  <!-- ---- 2.3 Income Tax Payable ---- -->
-  <h3 class="subsection-title">2.3 Income Tax Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/ac8a68b9-4b12-4b62-80e5-b7e14fc9d0bd" target="_blank" rel="noopener" title="Lecture 24 · 17:28 — Example: Income Tax Payable (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
-
-  <p>
-    When a business earns income, it is subject to federal and state income taxes. Income is typically determined at
-    the end of the year, at which point the company estimates its tax liability. Unlike sales tax, income tax is a
-    <strong>true expense</strong> for the company&mdash;it reduces the company&rsquo;s net income.
-  </p>
-
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Income Tax Payable</div>
-    <p>
-      Quillstone Learning incurs an estimated federal income tax payable of $4,260 based on its income for the period.
-    </p>
-    <div class="journal-entry">
-      <div class="je-date">Recording Income Tax at Year-End</div>
-      <div class="je-line">
-        <span class="je-acct">Income Tax Expense</span>
-        <span class="je-dr">4,260</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Income Tax Payable</span>
-        <span class="je-dr"></span><span class="je-cr">4,260</span>
-      </div>
-    </div>
-    <p>
-      In the following year, when Quillstone Learning actually pays the tax:
-    </p>
-    <div class="journal-entry">
-      <div class="je-date">Paying Income Tax</div>
-      <div class="je-line">
-        <span class="je-acct">Income Tax Payable</span>
-        <span class="je-dr">4,260</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Cash</span>
-        <span class="je-dr"></span><span class="je-cr">4,260</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="callout think-about-it">
-    <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
-    <p>
-      Notice the difference: <strong>sales tax</strong> is collected from customers and forwarded to the
-      government&mdash;it is <em>not</em> an expense. <strong>Income tax</strong>, on the other hand, <em>is</em> an
-      expense because it is levied on the company&rsquo;s own income.
-    </p>
-  </div>
-
-
-  <!-- ---- 2.4 Unearned Revenue ---- -->
-  <h3 class="subsection-title">2.4 Unearned Revenue<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/223bc73a-17fa-4b62-99f7-b3d56ce943a2" target="_blank" rel="noopener" title="Lecture 24 · 19:48 — Example: Unearned Revenues (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
-
-  <p>
-    <strong>Unearned revenue</strong> (also called <em>deferred revenue</em>) arises when a business receives cash
-    <em>before</em> providing goods or performing services. Because the company has not yet fulfilled its obligation,
-    the advance payment is recorded as a liability. This liability can only be settled by <strong>providing the
-    promised services</strong>&mdash;not by paying cash back (under normal circumstances).
-  </p>
-
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Unearned Revenue</div>
-    <p>
-      On May 21, Quillstone Learning receives $1,200 in advance for a month&rsquo;s work beginning on that date.
-    </p>
-    <div class="journal-entry">
-      <div class="je-date">May 21 &mdash; Receiving the Advance</div>
-      <div class="je-line">
-        <span class="je-acct">Cash</span>
-        <span class="je-dr">1,200</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Unearned Revenue</span>
-        <span class="je-dr"></span><span class="je-cr">1,200</span>
-      </div>
-    </div>
-    <p>
-      During May, Quillstone Learning delivers one-third of the work, earning $400 ($1,200 &times; 1/3) of the
-      revenue. Revenue is recognized only when the performance obligation is satisfied.
-    </p>
-    <div class="journal-entry">
-      <div class="je-date">May 31 &mdash; Recognizing Earned Revenue</div>
-      <div class="je-line">
-        <span class="je-acct">Unearned Revenue</span>
-        <span class="je-dr">400</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Service Revenue</span>
-        <span class="je-dr"></span><span class="je-cr">400</span>
-      </div>
-      <div class="je-narration">To recognize revenue for one-third of services performed.</div>
-    </div>
-  </div>
-
-
-  <!-- ---- 2.5 Short-Term Notes Payable ---- -->
-  <h3 class="subsection-title">2.5 Short-Term Notes Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/15f18b08-3d8b-42ca-bc41-53f455c36175" target="_blank" rel="noopener" title="Lecture 24 · 25:27 — Example: Short-Term Notes Payable for Inventory (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/5202b006-1a55-414e-b752-28a7b115a368" target="_blank" rel="noopener" title="Lecture 24 · 29:49 — Calculating the Time Fraction: Months vs. Days (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
-
-  <p>
-    A <strong>short-term note payable</strong> is a written promise by a business to pay a debt, usually involving
-    <strong>interest</strong>, within one year or less. Notes payable differ from accounts payable in two key ways:
-    they involve a formal written document (a promissory note), and they typically bear interest.
+    When a company needs to raise a very large amount of capital, it may issue <strong>bonds</strong>. A bond
+    functions similarly to a promissory note: the issuing company borrows money from investors (bondholders)
+    and promises to repay the principal at a specified <strong>maturity date</strong>, while making periodic
+    <strong>interest payments</strong> along the way.
   </p>
 
   <div class="callout key-term">
     <div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
     <p>
-      <strong>Promissory Note</strong> &mdash; A written agreement containing the principal amount, the maker (borrower),
-      the payee (lender), the interest rate, and the maturity date.
+      <strong>Par Value (Face Value)</strong> &mdash; The amount printed on the face of the bond certificate.
+      This is the principal amount the issuer promises to repay at maturity.
     </p>
-    <p style="margin-top:0.8rem;">
-      <strong>Maker (Issuer)</strong> &mdash; The party who borrows money and promises to pay. The maker records
-      <strong>Notes Payable</strong> (a liability).
+    <p style="margin-top:0.5rem;">
+      <strong>Coupon Rate (Stated Rate)</strong> &mdash; The interest rate printed on the bond certificate.
+      It determines the amount of interest the issuer will pay to bondholders each period.
     </p>
-    <p style="margin-top:0.8rem;">
-      <strong>Payee</strong> &mdash; The party who lends money and will receive payment. The payee records
-      <strong>Notes Receivable</strong> (an asset).
+    <p style="margin-top:0.5rem;">
+      <strong>Maturity Date</strong> &mdash; The date on which the bond issuer must repay the full par value
+      to the bondholders.
     </p>
   </div>
 
-  <h4>Computing Interest on a Note</h4>
+  <h3 class="subsection-title">How Bond Issuance Works</h3>
 
   <p>
-    Interest compensates the lender for the use of their money. The formula for computing interest is:
+    Consider a company that issues a bond with a <strong>par value of $8,000,000</strong> and a
+    <strong>coupon rate of 5%</strong>. At the time of issuance, the company receives $8,000,000 in cash
+    from investors. The journal entry is straightforward:
   </p>
 
-  <div class="formula-box">
-    <div class="formula-label">Interest Formula</div>
-    <div class="formula-math">
-      \( \text{Interest} = \text{Principal} \times \text{Annual Interest Rate} \times \text{Time} \)
+  <div class="journal-entry">
+    <div class="je-date">At the Date of Issuance</div>
+    <div class="je-line">
+      <span class="je-acct">Cash</span>
+      <span class="je-dr">8,000,000</span>
+      <span class="je-cr"></span>
     </div>
+    <div class="je-line credit">
+      <span class="je-acct">Bonds Payable</span>
+      <span class="je-dr"></span>
+      <span class="je-cr">8,000,000</span>
+    </div>
+    <div class="je-narration">To record issuance of 5% bonds at par value.</div>
   </div>
 
-  <div class="callout think-about-it">
-    <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
-    <p>
-      The most critical thing to remember is that the interest rate is almost always expressed as an <strong>annual</strong>
-      rate. A &ldquo;10% note&rdquo; means 10% <em>per year</em>, not 10% over the note&rsquo;s term. Because of this,
-      the &ldquo;Time&rdquo; variable must represent a <strong>fraction of the year</strong>.
-    </p>
-    <ul style="margin-top:0.6rem;">
-      <li>If the term is in <strong>months</strong>: Time = Number of months &divide; 12</li>
-      <li>If the term is in <strong>days</strong>: Time = Number of days &divide; 365</li>
-    </ul>
-  </div>
-
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Interest Calculations</div>
-    <p><strong>Example A:</strong> $4,000 note at 9% for 8 months</p>
-    <p>\( \$4{,}000 \times 9\% \times \frac{8}{12} = \$240 \)</p>
-    <p style="margin-top:0.8rem;"><strong>Example B:</strong> $7,000 note at 8% for 45 days</p>
-    <p>\( \$7{,}000 \times 8\% \times \frac{45}{365} = \$69.04 \)</p>
-  </div>
-
-  <h4>Example 1: Note Payable for Inventory Purchase</h4>
-
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Purchasing Inventory with a Note</div>
-    <p>
-      On May 1, 2027, Quillstone Learning purchases merchandise inventory in exchange for a 90-day, 7% note payable
-      for $9,000.
-    </p>
-
-    <div class="journal-entry">
-      <div class="je-date">May 1, 2027 &mdash; Issuing the Note</div>
-      <div class="je-line">
-        <span class="je-acct">Merchandise Inventory</span>
-        <span class="je-dr">9,000</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Notes Payable</span>
-        <span class="je-dr"></span><span class="je-cr">9,000</span>
-      </div>
-    </div>
-
-    <p>
-      On July 30, 2027 (90 days later), Quillstone Learning pays the note plus accrued interest:
-    </p>
-
-    <div class="interest-calc">
-      <div class="ic-title">Interest Calculation</div>
-      <div class="ic-row"><span>Principal</span><span>$9,000</span></div>
-      <div class="ic-row"><span>&times; Annual Rate</span><span>7%</span></div>
-      <div class="ic-row"><span>&times; Time (90/365)</span><span>0.2466</span></div>
-      <div class="ic-row total"><span>Interest</span><span>$155</span></div>
-    </div>
-
-    <div class="journal-entry">
-      <div class="je-date">Jul. 30, 2027 &mdash; Paying the Note at Maturity</div>
-      <div class="je-line">
-        <span class="je-acct">Notes Payable</span>
-        <span class="je-dr">9,000</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line">
-        <span class="je-acct">Interest Expense</span>
-        <span class="je-dr">155</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Cash</span>
-        <span class="je-dr"></span><span class="je-cr">9,155</span>
-      </div>
-      <div class="je-narration">To record payment of 90-day, 7% note plus interest.</div>
-    </div>
-
-    <p>
-      The company pays a total of $9,155&mdash;the $9,000 face value plus $155 in interest. The Notes Payable account
-      is always recorded and removed at its <strong>face value</strong>.
-    </p>
-  </div>
-
-
-  <h4>Example 2: Borrowing Cash from a Bank (Spanning Two Periods)</h4>
+  <h3 class="subsection-title">Periodic Interest Payments</h3>
 
   <p>
-    When a note payable spans two accounting periods, the matching principle requires an <strong>adjusting entry</strong>
-    at year-end to accrue the interest expense that belongs to the current period.
+    After issuance, the company must make periodic interest payments to bondholders. The interest amount is
+    computed as:
   </p>
 
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Note Payable Across Two Periods</div>
-    <p>
-      On November 1, 2027, Quillstone Learning borrows $12,000 from Cobble Creek Bank at 9% for five months.
-    </p>
+  \[
+    \text{Annual Interest} = \text{Par Value} \times \text{Coupon Rate}
+  \]
 
-    <div class="timeline">
-      <div class="timeline-item">
-        <div class="tl-date">Nov. 1, 2027 &mdash; Borrowing</div>
-        <div class="journal-entry" style="margin:0.5rem 0 0 0;box-shadow:none;border:none;padding:0.5rem 0;">
-          <div class="je-line">
-            <span class="je-acct">Cash</span>
-            <span class="je-dr">12,000</span><span class="je-cr"></span>
-          </div>
-          <div class="je-line credit">
-            <span class="je-acct">Notes Payable</span>
-            <span class="je-dr"></span><span class="je-cr">12,000</span>
-          </div>
-        </div>
-      </div>
+  <p>
+    In our example: \( \$8{,}000{,}000 \times 5\% = \$400{,}000 \) per year (the bond pays interest annually). Each time the company makes
+    an interest payment, it records:
+  </p>
 
-      <div class="timeline-item">
-        <div class="tl-date">Dec. 31, 2027 &mdash; Year-End Adjusting Entry</div>
-        <p style="font-size:0.85rem;margin-bottom:0.5rem;">
-          Two months have passed (November and December). Interest for 2 months:
-          $12,000 &times; 9% &times; 2/12 = <strong>$180</strong>
-        </p>
-        <div class="journal-entry" style="margin:0.5rem 0 0 0;box-shadow:none;border:none;padding:0.5rem 0;">
-          <div class="je-line">
-            <span class="je-acct">Interest Expense</span>
-            <span class="je-dr">180</span><span class="je-cr"></span>
-          </div>
-          <div class="je-line credit">
-            <span class="je-acct">Interest Payable</span>
-            <span class="je-dr"></span><span class="je-cr">180</span>
-          </div>
-        </div>
-        <p style="font-size:0.82rem;color:var(--text-light);margin-top:0.5rem;">
-          Note: The principal stays in <em>Notes Payable</em>. Accrued interest goes to a separate
-          <em>Interest Payable</em> account.
-        </p>
-      </div>
-
-      <div class="timeline-item">
-        <div class="tl-date">Apr. 1, 2028 &mdash; Maturity (Payment)</div>
-        <p style="font-size:0.85rem;margin-bottom:0.5rem;">
-          Total interest for the full 5 months: $12,000 &times; 9% &times; 5/12 = <strong>$450</strong>.<br>
-          Of this, $180 was already accrued in 2027. The remaining $270 belongs to 2028 (January&ndash;March).
-        </p>
-        <div class="journal-entry" style="margin:0.5rem 0 0 0;box-shadow:none;border:none;padding:0.5rem 0;">
-          <div class="je-line">
-            <span class="je-acct">Notes Payable</span>
-            <span class="je-dr">12,000</span><span class="je-cr"></span>
-          </div>
-          <div class="je-line">
-            <span class="je-acct">Interest Payable</span>
-            <span class="je-dr">180</span><span class="je-cr"></span>
-          </div>
-          <div class="je-line">
-            <span class="je-acct">Interest Expense</span>
-            <span class="je-dr">270</span><span class="je-cr"></span>
-          </div>
-          <div class="je-line credit">
-            <span class="je-acct">Cash</span>
-            <span class="je-dr"></span><span class="je-cr">12,450</span>
-          </div>
-        </div>
-      </div>
+  <div class="journal-entry">
+    <div class="je-date">Each Interest Payment Date</div>
+    <div class="je-line">
+      <span class="je-acct">Interest Expense</span>
+      <span class="je-dr">400,000</span>
+      <span class="je-cr"></span>
     </div>
+    <div class="je-line credit">
+      <span class="je-acct">Cash</span>
+      <span class="je-dr"></span>
+      <span class="je-cr">400,000</span>
+    </div>
+    <div class="je-narration">To record periodic interest payment to bondholders.</div>
   </div>
 
-  <div class="callout think-about-it">
-    <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
-    <p>
-      Why is the interest split between two years? Because of the <strong>matching principle</strong>. Interest expense
-      must be recognized in the period it is incurred, not the period it is paid. The $180 belongs to 2027 (when the
-      money was borrowed and used for two months), and the $270 belongs to 2028 (the remaining three months).
-    </p>
-  </div>
+  <h3 class="subsection-title">Visualizing the Bond&rsquo;s Life</h3>
+
+  <p>
+    The timeline below illustrates the cash flows over a bond&rsquo;s life. The issuer receives cash at
+    issuance, pays interest each period, and repays the principal plus the final interest payment at maturity.
+  </p>
 
   <figure class="figure">
-    <img src="images/ch11/fig11-2.png"
-         alt="Timeline showing a note payable spanning two accounting periods with interest accrual">
-    <figcaption class="figure-caption">Figure 11-2. Notes Payable Across Two Accounting Periods</figcaption>
+    <img src="images/ch11/fig11-5.png"
+         alt="Timeline showing bond cash flows: Receive $8M at issuance, pay $400K interest each period, pay $8.4M at maturity">
+    <figcaption class="figure-caption">Figure 11-5. Cash Flows Over a Bond&rsquo;s Life</figcaption>
   </figure>
 
-
-  <!-- ---- 2.6 Current Portion of Long-Term Notes Payable ---- -->
-  <h3 class="subsection-title">2.6 Current Portion of Long-Term Notes Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/a3d03b16-bbd8-4a99-9e58-c0db5fa79dda" target="_blank" rel="noopener" title="Lecture 24 · 42:22 — Current Portion of Long-Term Notes Payable (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
+  <h3 class="subsection-title">Repayment at Maturity<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/94edc51b-3074-4974-bad7-0559f84890f7" target="_blank" rel="noopener" title="Lecture 25 · 4:30 — Journal Entries for Bond Payments and Maturity (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    Long-term notes payable are typically reported in the long-term liability section of the balance sheet. However,
-    when a long-term debt is paid in <strong>installments</strong>, the company must report the portion due within the
-    <em>upcoming year</em> as a <strong>current liability</strong>. The remainder continues to be classified as a
-    long-term liability.
+    At the maturity date, the company must repay the full face value of the bond <em>plus</em> the final
+    interest installment. The journal entry at maturity:
   </p>
 
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Current vs. Long-Term Portion</div>
-    <p>
-      Suppose a company issues a note with a maturity date four years from now, and installment payments are made at
-      the end of each year. At the end of the first year, one payment is made. At this point, the very next
-      payment&mdash;which is due within the upcoming year&mdash;is reclassified as the <strong>current portion of
-      long-term debt</strong>. The remaining payments due in later years stay in long-term liabilities.
-    </p>
+  <div class="journal-entry">
+    <div class="je-date">At Maturity Date</div>
+    <div class="je-line">
+      <span class="je-acct">Interest Expense</span>
+      <span class="je-dr">400,000</span>
+      <span class="je-cr"></span>
+    </div>
+    <div class="je-line">
+      <span class="je-acct">Bonds Payable</span>
+      <span class="je-dr">8,000,000</span>
+      <span class="je-cr"></span>
+    </div>
+    <div class="je-line credit">
+      <span class="je-acct">Cash</span>
+      <span class="je-dr"></span>
+      <span class="je-cr">8,400,000</span>
+    </div>
+    <div class="je-narration">To record final interest payment and repayment of bond principal at maturity.</div>
   </div>
 
-  <div class="callout key-term">
-    <div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
-    <p>
-      <strong>Current Portion of Long-Term Debt</strong> &mdash; The amount of a long-term liability that is due
-      within the next year. This portion must be reclassified and reported as a current liability on the balance sheet.
-    </p>
-  </div>
-
-
-  <!-- ============================================================ -->
-  <!-- SECTION 3: ESTIMATED LIABILITIES                              -->
-  <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-estimated">3. Current Liabilities That Must Be Estimated<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/d6a5f0a9-184f-40ce-a08b-f48fb6605079" target="_blank" rel="noopener" title="Lecture 24 · 44:29 — Learning Objective 3: Estimated Liabilities (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
-
-  <p>
-    Sometimes a business knows that a liability exists but does <strong>not know the exact amount</strong>. In these
-    situations, the company must <em>reasonably estimate</em> the amount and report it on the balance sheet. Common
-    examples include bonus plans, vacation pay, health and pension benefits, and warranties.
-  </p>
-
-
-  <!-- ---- 3.1 Bonus Plans ---- -->
-  <h3 class="subsection-title">3.1 Bonus Plans<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/f80be4be-a5e3-4525-bb11-5420ff0fc270" target="_blank" rel="noopener" title="Lecture 24 · 45:06 — Bonus Plans (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/3c4e0b38-ceaf-49ac-94c3-5de711978aad" target="_blank" rel="noopener" title="Lecture 24 · 46:56 — Calculating the Bonus Payable (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
-
-  <p>
-    Companies often promise employees a bonus based on the year&rsquo;s net income. When the bonus is a percentage of
-    net income <em>after</em> deducting the bonus itself, a special formula is required.
-  </p>
-
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Calculating Bonus Payable</div>
-    <p>
-      Quillstone Learning estimates that it will pay a 4% bonus on its annual net income <em>after</em> deducting the
-      bonus. The company reports net income of $338,000 <strong>before</strong> the calculation of the bonus.
-    </p>
-    <p>
-      The key phrase is &ldquo;4% of net income <em>after</em> the bonus.&rdquo; This means the base for our 4%
-      calculation is the net income before the bonus minus the bonus itself.
-    </p>
-
-    <div class="formula-box">
-      <div class="formula-label">Bonus Formula</div>
-      <div class="formula-math">
-        \( \text{Bonus} = \frac{\text{Net Income Before Bonus} \times \text{Bonus } \%}{1 + \text{Bonus } \%} \)
-      </div>
-    </div>
-
-    <p>Plugging in the numbers:</p>
-    <p>\( \text{Bonus} = \frac{\$338{,}000 \times 0.04}{1 + 0.04} = \frac{\$13{,}520}{1.04} = \$13{,}000 \)</p>
-
-    <div class="journal-entry">
-      <div class="je-date">Year-End &mdash; Recording the Bonus</div>
-      <div class="je-line">
-        <span class="je-acct">Employee Bonus Expense</span>
-        <span class="je-dr">13,000</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Employee Bonus Payable</span>
-        <span class="je-dr"></span><span class="je-cr">13,000</span>
-      </div>
-      <div class="je-narration">To record estimated bonus payable to employees.</div>
-    </div>
-    <p>
-      This liability remains on the balance sheet until the bonus is actually paid to employees in the following year.
-      Remember: here the liability increases with no asset received, so stockholders&rsquo; equity decreases&mdash;which is why an expense must be
-      recognized.
-    </p>
-  </div>
-
-
-  <!-- ---- 3.2 Vacation, Health, and Pension Benefits ---- -->
-  <h3 class="subsection-title">3.2 Vacation, Health, and Pension Benefits<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/9becc7a5-5592-4fe9-885c-e91cf00220a7" target="_blank" rel="noopener" title="Lecture 24 · 52:00 — Vacation, Health, and Pension Benefits (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
-
-  <p>
-    Businesses typically offer vacation, health, and pension benefits to employees. A <strong>pension plan</strong>
-    provides benefits to retired employees. As employees work and earn these benefits, the company must accrue the
-    related expense and the corresponding liability&mdash;just like standard wages and salaries.
-  </p>
-
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Vacation Benefits</div>
-    <p>
-      Quillstone Learning estimates the cost of providing vacation benefits is $1,400 per month.
-    </p>
-    <div class="journal-entry">
-      <div class="je-date">Monthly Accrual</div>
-      <div class="je-line">
-        <span class="je-acct">Vacation Benefits Expense</span>
-        <span class="je-dr">1,400</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Vacation Benefits Payable</span>
-        <span class="je-dr"></span><span class="je-cr">1,400</span>
-      </div>
-    </div>
-  </div>
-
-
-  <!-- ---- 3.3 Warranties ---- -->
-  <h3 class="subsection-title">3.3 Warranties<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/1b86d27c-8057-4691-b3af-29347fa56be9" target="_blank" rel="noopener" title="Lecture 24 · 53:26 — Warranties and the Matching Principle (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/c95ee70e-a5ff-447f-b281-a6d0f8577bb6" target="_blank" rel="noopener" title="Lecture 24 · 54:24 — Example: Estimating Warranty Expense (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
-
-  <p>
-    Many corporations guarantee their products against defects under <strong>warranty agreements</strong>. The matching
-    principle requires a business to record warranty expense in the <em>same period</em> that the company records the
-    related sales revenue&mdash;not in the future period when a customer actually makes a claim.
-  </p>
-
-  <p>
-    This concept is similar to the relationship between Accounts Receivable, the Allowance for Credit Losses, and Credit
-    Loss Expense from Chapter 8. Just as a company estimates bad debts at the time of sale, it must also estimate
-    warranty costs at the time of sale.
-  </p>
-
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Estimating and Recording Warranty Expense</div>
-    <p>
-      On June 10, 2027, Quillstone Learning makes sales on account totaling $40,000 (cost of merchandise inventory
-      sold: $26,000). Based on past data, the company estimates that warranty costs will be 4% of sales.
-    </p>
-
-    <div class="journal-entry">
-      <div class="je-date">Jun. 10, 2027 &mdash; Recording the Sale</div>
-      <div class="je-line">
-        <span class="je-acct">Accounts Receivable</span>
-        <span class="je-dr">40,000</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Sales Revenue</span>
-        <span class="je-dr"></span><span class="je-cr">40,000</span>
-      </div>
-    </div>
-
-    <div class="journal-entry">
-      <div class="je-date">Jun. 10, 2027 &mdash; Recording Cost of Goods Sold</div>
-      <div class="je-line">
-        <span class="je-acct">Cost of Goods Sold</span>
-        <span class="je-dr">26,000</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Merchandise Inventory</span>
-        <span class="je-dr"></span><span class="je-cr">26,000</span>
-      </div>
-    </div>
-
-    <p>
-      Estimated warranty expense: 4% &times; $40,000 = <strong>$1,600</strong>
-    </p>
-
-    <div class="journal-entry">
-      <div class="je-date">Jun. 10, 2027 &mdash; Estimating Warranty Expense</div>
-      <div class="je-line">
-        <span class="je-acct">Warranty Expense</span>
-        <span class="je-dr">1,600</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Warranty Liability</span>
-        <span class="je-dr"></span><span class="je-cr">1,600</span>
-      </div>
-      <div class="je-narration">To record estimated warranty costs (4% &times; $40,000).</div>
-    </div>
-  </div>
-
-  <h4>Honoring a Warranty Claim</h4>
-
-  <p>
-    When a customer actually makes a claim, the company does <em>not</em> recognize another expense&mdash;it was
-    already estimated and recorded at the time of the original sale. Instead, the company simply reduces the
-    previously created liability.
-  </p>
-
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Honoring a Warranty Claim</div>
-    <p>
-      On June 27, 2027, customers make claims totaling $850. Quillstone Learning replaces the defective goods.
-    </p>
-    <div class="journal-entry">
-      <div class="je-date">Jun. 27, 2027 &mdash; Replacing Defective Goods</div>
-      <div class="je-line">
-        <span class="je-acct">Warranty Liability</span>
-        <span class="je-dr">850</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Merchandise Inventory</span>
-        <span class="je-dr"></span><span class="je-cr">850</span>
-      </div>
-      <div class="je-narration">To record warranty claim honored with replacement goods.</div>
-    </div>
-    <p>
-      Notice that <em>no expense</em> is recorded here. The expense was already recognized on June 10 when the sale
-      occurred. This entry simply clears out the liability and reduces inventory for the replacement goods.
-    </p>
-  </div>
-
-  <div class="callout think-about-it">
+  <div class="callout think">
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
-      The warranty accounting process has two stages:
+      In this introductory example, we assumed the <strong>coupon rate equals the market interest rate</strong>,
+      so the bond was issued at <em>exactly</em> par value. In practice, if the market rate differs from the
+      coupon rate, the bond may be issued at a <strong>premium</strong> (above par) or a <strong>discount</strong>
+      (below par). These more complex scenarios&mdash;including premium/discount amortization&mdash;are covered
+      in depth in upper-level accounting courses.
     </p>
-    <ol>
-      <li><strong>At the time of sale:</strong> Estimate and record the warranty expense and liability.</li>
-      <li><strong>When claims are made:</strong> Reduce the liability (no additional expense).</li>
-    </ol>
-    <p>
-      This two-step process ensures that the expense is matched to the period of the sale, satisfying the matching
-      principle.
+    <p style="margin-top:0.5rem;">
+      For now, focus on the core concept: companies issue bonds to raise large sums of capital, record
+      the cash received and the liability at issuance, and make periodic interest payments until the principal
+      is repaid at maturity.
     </p>
   </div>
 
-  <figure class="figure">
-    <img src="images/ch11/fig11-3.png"
-         alt="Flowchart showing two stages of warranty accounting: estimation at sale and fulfillment at claim">
-    <figcaption class="figure-caption">Figure 11-3. Two Stages of Warranty Accounting</figcaption>
-  </figure>
-
 
   <!-- ============================================================ -->
-  <!-- SECTION 4: CONTINGENT LIABILITIES                             -->
+  <!-- SECTION 3: LONG-TERM NOTES PAYABLE                           -->
   <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-contingent">4. Contingent Liabilities<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/0d3316c6-bbe1-4443-871f-66798bf00757" target="_blank" rel="noopener" title="Lecture 24 · 1:01:02 — Learning Objective 4: Contingent Liabilities (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/3394a8ca-002b-43d9-9217-ac95b5906e12" target="_blank" rel="noopener" title="Lecture 24 · 1:05:21 — Accounting for Contingencies Based on Likelihood (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h2>
+  <h2 class="section-title" id="sec-notes">3. Long-Term Notes Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/3bbd91d0-0aae-4b78-a52b-7fadd3b62f13" target="_blank" rel="noopener" title="Lecture 25 · 8:08 — Long-Term Notes Payable (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
 
   <p>
-    A <strong>contingent liability</strong> is a <em>potential</em> liability that depends on a future event. For the
-    liability to be paid or settled, some specific event must occur in the future. How a business accounts for a
-    contingent liability depends entirely on the <strong>likelihood</strong> of that future event occurring.
+    A <strong>long-term note payable</strong> functions similarly to a bond: the company borrows money and
+    pays interest. The key difference is in size and structure. While bonds are typically issued in large
+    denominations to many investors, notes payable represent a direct borrowing arrangement, usually with
+    a single lender such as a bank.
+  </p>
+
+  <p>
+    There are two common repayment structures for notes payable:
+  </p>
+  <ul>
+    <li><strong>Lump-sum payment at maturity</strong> &mdash; The entire principal is repaid on the
+      maturity date (similar to a bond).</li>
+    <li><strong>Serial installment payments</strong> &mdash; The principal is paid down gradually through
+      a series of periodic payments over the life of the note.</li>
+  </ul>
+
+  <p>
+    Regardless of the repayment structure, the company must always <strong>accrue interest expense</strong>
+    over time, because interest accrues on the outstanding balance.
+  </p>
+
+  <h3 class="subsection-title">Issuance of a Long-Term Note<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/a583f5ab-bc42-480e-a387-f37dc3f09bd2" target="_blank" rel="noopener" title="Lecture 25 · 12:57 — PowerPoint Example: Journalizing Long-Term Notes Payable (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+
+  <p>
+    At the date of issuance, the journal entry is identical to that of a bond: the borrower receives cash
+    and records the liability.
+  </p>
+
+  <div class="callout example">
+    <div class="callout-label"><span class="icon">&#128221;</span> EXAMPLE</div>
+    <p>
+      On <strong>December 31, 2027</strong>, Quillstone Learning signs a <strong>$24,000 note payable</strong>.
+      The note is due in <strong>four annual installments of $6,000</strong>, plus <strong>8% interest</strong>
+      on the unpaid balance, to be paid each December 31.
+    </p>
+  </div>
+
+  <div class="journal-entry">
+    <div class="je-date">Dec. 31, 2027</div>
+    <div class="je-line">
+      <span class="je-acct">Cash</span>
+      <span class="je-dr">24,000</span>
+      <span class="je-cr"></span>
+    </div>
+    <div class="je-line credit">
+      <span class="je-acct">Notes Payable</span>
+      <span class="je-dr"></span>
+      <span class="je-cr">24,000</span>
+    </div>
+    <div class="je-narration">To record issuance of a 4-year, 8% note payable.</div>
+  </div>
+
+  <h3 class="subsection-title" id="sec-amort">Understanding the Amortization Schedule<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/d256b196-6863-4832-8fb3-7cbe575dad3a" target="_blank" rel="noopener" title="Lecture 25 · 14:57 — Creating and Reading an Amortization Schedule (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+
+  <p>
+    An <strong>amortization schedule</strong> is a table that details how each loan payment is allocated
+    between <strong>principal</strong> (paying down the debt) and <strong>interest</strong> (the cost of
+    borrowing). It also tracks the beginning and ending balances of the loan for each period.
   </p>
 
   <div class="callout key-term">
-    <div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+    <div class="callout-label"><span class="icon">&#128273;</span> KEY FORMULA</div>
     <p>
-      <strong>Contingent Liability</strong> &mdash; A potential obligation that may or may not become an actual
-      liability, depending on the outcome of a future event beyond the company&rsquo;s control. The most common
-      example is a pending lawsuit.
+      Interest is always computed on the <strong>beginning balance</strong> of the period:
+    </p>
+    \[
+      \text{Interest Expense} = \text{Beginning Balance} \times \text{Interest Rate} \times \text{Time}
+    \]
+    <p style="margin-top:0.5rem;">
+      For an annual note with annual payments, <em>Time</em> = 1 year, so the formula simplifies to
+      Beginning Balance &times; Interest Rate.
     </p>
   </div>
 
   <p>
-    The likelihood of the future event is categorized into three levels, each with different reporting requirements:
+    Let&rsquo;s build the amortization schedule for the Quillstone Learning note. The company repays
+    $6,000 of principal each year, plus interest computed on the beginning balance at 8%.
   </p>
 
-  <table class="contingency-table">
+  <table class="amort-table">
     <thead>
       <tr>
-        <th>Likelihood</th>
-        <th>Accrue (Record)?</th>
-        <th>Disclose in Notes?</th>
-        <th>Action</th>
+        <th>Date</th>
+        <th>Beginning<br>Balance</th>
+        <th>Interest<br>Expense (8%)</th>
+        <th>Principal<br>Payment</th>
+        <th>Total Cash<br>Payment</th>
+        <th>Ending<br>Balance</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td><span class="badge badge-remote">Remote</span></td>
-        <td>No</td>
-        <td>No</td>
-        <td>Do nothing.</td>
+        <td>Dec. 31, 2027</td>
+        <td colspan="4" style="text-align:center; color:var(--text-light); font-style:italic;">Note issued</td>
+        <td>$24,000</td>
+      </tr>
+      <tr class="row-highlight">
+        <td>Dec. 31, 2028</td>
+        <td>$24,000</td>
+        <td>$1,920</td>
+        <td>$6,000</td>
+        <td>$7,920</td>
+        <td>$18,000</td>
       </tr>
       <tr>
-        <td><span class="badge badge-possible">Reasonably Possible</span></td>
-        <td>No</td>
-        <td>Yes</td>
-        <td>Describe the situation in a note to the financial statements.</td>
+        <td>Dec. 31, 2029</td>
+        <td>$18,000</td>
+        <td>$1,440</td>
+        <td>$6,000</td>
+        <td>$7,440</td>
+        <td>$12,000</td>
       </tr>
       <tr>
-        <td><span class="badge badge-probable">Probable</span> (amount <em>cannot</em> be estimated)</td>
-        <td>No</td>
-        <td>Yes</td>
-        <td>Describe the situation in a note to the financial statements.</td>
+        <td>Dec. 31, 2030</td>
+        <td>$12,000</td>
+        <td>$960</td>
+        <td>$6,000</td>
+        <td>$6,960</td>
+        <td>$6,000</td>
       </tr>
       <tr>
-        <td><span class="badge badge-probable">Probable</span> (amount <em>can</em> be estimated)</td>
-        <td><strong>Yes</strong></td>
-        <td><strong>Yes</strong></td>
-        <td>Record the expense and liability. Also describe in notes.</td>
+        <td>Dec. 31, 2031</td>
+        <td>$6,000</td>
+        <td>$480</td>
+        <td>$6,000</td>
+        <td>$6,480</td>
+        <td>$0</td>
       </tr>
     </tbody>
   </table>
 
-  <figure class="figure">
-    <img src="images/ch11/fig11-4.png"
-         alt="Decision flowchart for contingent liability reporting based on likelihood and estimability">
-    <figcaption class="figure-caption">Figure 11-4. Contingent Liability Decision Framework</figcaption>
-  </figure>
-
-  <div class="callout think-about-it">
+  <div class="callout think">
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
-      Only when a contingent liability is <strong>both probable and estimable</strong> does the company make an actual
-      journal entry. In all other cases, the liability is either disclosed in the notes or ignored entirely. Think of
-      it as a two-part test: Is it likely to happen? And can we put a dollar figure on it?
+      Notice that the <strong>total cash payment decreases</strong> each year even though the principal
+      payment stays at $6,000. Why? Because the interest expense is computed on the <em>beginning balance</em>,
+      which gets smaller each year. As you pay down the principal, you owe less interest.
+    </p>
+    <p style="margin-top:0.5rem;">
+      Also, be careful with dates: the ending balance on December 31, 2028, is <strong>exactly</strong> the
+      beginning balance on January 1, 2029. These are two names for the same number at the same point in time.
     </p>
   </div>
 
-  <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Loss Contingency (Lawsuit)</div>
-    <p>
-      Vantrell Inc. is involved in a lawsuit at December 31, 2026.
-    </p>
-    <p><strong>Situation A:</strong> Assume it is <strong>probable</strong> that Vantrell will be liable for $750,000
-    as a result of this lawsuit, and the amount can be reasonably estimated.</p>
-    <div class="journal-entry">
-      <div class="je-date">Dec. 31, 2026 &mdash; Accruing the Loss Contingency</div>
-      <div class="je-line">
-        <span class="je-acct">Lawsuit Loss</span>
-        <span class="je-dr">750,000</span><span class="je-cr"></span>
-      </div>
-      <div class="je-line credit">
-        <span class="je-acct">Lawsuit Liability</span>
-        <span class="je-dr"></span><span class="je-cr">750,000</span>
-      </div>
-      <div class="je-narration">To accrue estimated loss from probable lawsuit.</div>
-    </div>
-    <p>
-      This entry decreases stockholders&rsquo; equity (through the loss) and increases liabilities.
-    </p>
-
-    <p style="margin-top:1rem;"><strong>Situation B:</strong> Assume it is <strong>not probable</strong> that Vantrell
-    will be liable for any payment.</p>
-    <p>
-      No journal entry is necessary. If the likelihood is &ldquo;reasonably possible,&rdquo; the company must still
-      describe the lawsuit in the notes to the financial statements.
-    </p>
-  </div>
-
-
-  <!-- ============================================================ -->
-  <!-- SECTION 5: TIMES-INTEREST-EARNED RATIO                       -->
-  <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-ratio">5. Times-Interest-Earned Ratio<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/986bcd6a-374d-48fe-a626-6554f598add7" target="_blank" rel="noopener" title="Lecture 24 · 1:11:59 — Learning Objective 5: Times-Interest-Earned Ratio (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/b88eaa5f-7796-48ae-bd5b-59ea85bfb473" target="_blank" rel="noopener" title="Lecture 24 · 1:13:16 — Understanding the Times-Interest-Earned Formula (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h2>
+  <h3 class="subsection-title">How to Read the Amortization Schedule<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/a1b380ae-f978-4185-85dd-9b483c263730" target="_blank" rel="noopener" title="Lecture 25 · 18:16 — Updating the Balances Over Time (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
 
   <p>
-    The <strong>times-interest-earned ratio</strong> (also called the <strong>interest-coverage ratio</strong>)
-    measures a company&rsquo;s ability to pay its interest expense from operating income. Investors and creditors use
-    this ratio to assess the risk of lending to a company.
+    Let&rsquo;s walk through the first year step by step:
+  </p>
+
+  <ol>
+    <li><strong>Beginning Balance</strong>: On January 1, 2028, the outstanding loan is $24,000.</li>
+    <li><strong>Interest Expense</strong>: \( \$24{,}000 \times 8\% = \$1{,}920 \). This represents the
+      cost of borrowing $24,000 for one year at 8%.</li>
+    <li><strong>Principal Payment</strong>: The company agreed to pay $6,000 toward the principal each year.</li>
+    <li><strong>Total Cash Payment</strong>: \( \$6{,}000 + \$1{,}920 = \$7{,}920 \). This is the total
+      amount the company pays on December 31, 2028.</li>
+    <li><strong>Ending Balance</strong>: \( \$24{,}000 - \$6{,}000 = \$18{,}000 \). Only the principal
+      payment reduces the outstanding balance&mdash;interest does not.</li>
+  </ol>
+
+  <p>
+    For the second year, we start with the new beginning balance of $18,000:
+    \( \$18{,}000 \times 8\% = \$1{,}440 \) in interest expense, and the total cash payment is
+    \( \$6{,}000 + \$1{,}440 = \$7{,}440 \). The pattern continues until the note is fully paid off.
+  </p>
+
+  <h3 class="subsection-title">Journalizing the Installment Payment<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/1910aaf4-4aa3-4d83-8052-6bf9f670adec" target="_blank" rel="noopener" title="Lecture 25 · 20:35 — Journal Entry for the First Installment Payment (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+
+  <p>
+    When Quillstone Learning makes its first installment payment on December 31, 2028, the journal entry
+    records three things: (1) the reduction of the note&rsquo;s principal, (2) the interest expense for
+    the period, and (3) the total cash paid.
+  </p>
+
+  <div class="journal-entry">
+    <div class="je-date">Dec. 31, 2028 — First Installment Payment</div>
+    <div class="je-line">
+      <span class="je-acct">Interest Expense</span>
+      <span class="je-dr">1,920</span>
+      <span class="je-cr"></span>
+    </div>
+    <div class="je-line">
+      <span class="je-acct">Notes Payable</span>
+      <span class="je-dr">6,000</span>
+      <span class="je-cr"></span>
+    </div>
+    <div class="je-line credit">
+      <span class="je-acct">Cash</span>
+      <span class="je-dr"></span>
+      <span class="je-cr">7,920</span>
+    </div>
+    <div class="je-narration">To record first annual installment: $6,000 principal + $1,920 interest.</div>
+  </div>
+
+  <p>
+    After this entry, the Notes Payable balance decreases from $24,000 to $18,000. The same journal entry
+    structure is repeated for each subsequent payment, with the interest amount declining each year as
+    shown in the amortization schedule.
+  </p>
+
+  <figure class="figure">
+    <img src="images/ch11/fig11-2.png"
+         alt="Illustration of notes payable amortization showing declining interest and constant principal payments">
+    <figcaption class="figure-caption">Figure 11-2. Notes Payable: How Each Payment Is Allocated</figcaption>
+  </figure>
+
+
+  <!-- ============================================================ -->
+  <!-- SECTION 4: MORTGAGES PAYABLE                                  -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="sec-mortgage">4. Mortgages Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/04cecae7-cae8-40d5-b5ba-998087f50e18" target="_blank" rel="noopener" title="Lecture 25 · 10:13 — Mortgages Payable (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/0398fed5-19e4-4103-9628-2c3c296e8956" target="_blank" rel="noopener" title="Lecture 25 · 20:56 — Mortgages Payable: Characteristics and Journal Entries (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h2>
+
+  <p>
+    A <strong>mortgage payable</strong> is a specific type of long-term debt that is
+    <strong>secured by a specific asset</strong>&mdash;typically real property such as land or a building.
+    Mortgages are fundamentally similar to notes payable, but they differ in two important ways:
+  </p>
+
+  <div class="compare-cols">
+    <div class="compare-col">
+      <h4 style="color:var(--primary);">Long-Term Notes Payable</h4>
+      <ul style="font-size:0.88rem; padding-left:1.2rem;">
+        <li>Generally <strong>unsecured</strong> (not backed by a specific asset)</li>
+        <li>Payment amounts may <strong>vary</strong> from period to period</li>
+        <li>Typically shorter terms (2&ndash;10 years)</li>
+      </ul>
+    </div>
+    <div class="compare-col">
+      <h4 style="color:var(--accent);">Mortgages Payable</h4>
+      <ul style="font-size:0.88rem; padding-left:1.2rem;">
+        <li><strong>Secured</strong> by a specific asset (building, land, etc.)</li>
+        <li><strong>Fixed payment amount</strong> each period</li>
+        <li>Longer terms (15&ndash;30 years typical)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout key-term">
+    <div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+    <p>
+      <strong>Mortgage Payable</strong> &mdash; A long-term debt obligation that is secured by a
+      <em>security interest</em> in specific property. The borrower makes equal periodic payments (typically
+      monthly) over an extended term. If the borrower defaults, the lender can seize the pledged property.
+    </p>
+  </div>
+
+  <h3 class="subsection-title">Recording a Mortgage at Inception<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/33967f15-2c67-426d-af85-b3eef9ee05a4" target="_blank" rel="noopener" title="Lecture 25 · 21:44 — Example: Purchasing a Building with a Mortgage (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+
+  <div class="callout example">
+    <div class="callout-label"><span class="icon">&#128221;</span> EXAMPLE</div>
+    <p>
+      On <strong>December 31, 2027</strong>, Quillstone Learning purchases a building for
+      <strong>$160,000</strong>. They pay <strong>$40,000 in cash</strong> and sign a <strong>30-year
+      mortgage</strong> for the remaining <strong>$120,000</strong> at <strong>7.5% annual interest</strong>,
+      payable in <strong>360 monthly payments</strong> (30 &times; 12) of <strong>$839.06</strong> each
+      (the last one is $835.48, to absorb rounding),
+      beginning January 31, 2028.
+    </p>
+  </div>
+
+  <p>
+    At the time of acquisition, Quillstone Learning records the full cost of the building and shows
+    how the purchase was financed:
+  </p>
+
+  <div class="journal-entry">
+    <div class="je-date">Dec. 31, 2027</div>
+    <div class="je-line">
+      <span class="je-acct">Building</span>
+      <span class="je-dr">160,000</span>
+      <span class="je-cr"></span>
+    </div>
+    <div class="je-line credit">
+      <span class="je-acct">Cash</span>
+      <span class="je-dr"></span>
+      <span class="je-cr">40,000</span>
+    </div>
+    <div class="je-line credit">
+      <span class="je-acct">Mortgage Payable</span>
+      <span class="je-dr"></span>
+      <span class="je-cr">120,000</span>
+    </div>
+    <div class="je-narration">To record purchase of building: $40,000 down payment + $120,000 mortgage.</div>
+  </div>
+
+  <h3 class="subsection-title">The Mortgage Amortization Schedule<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/16600a1b-9781-46ee-aa0a-6e66b912dd37" target="_blank" rel="noopener" title="Lecture 25 · 22:39 — Reading the Mortgage Amortization Schedule (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+
+  <p>
+    A mortgage amortization schedule works exactly like the notes payable schedule, except the
+    <strong>total payment is fixed</strong> each period. Because the total payment remains constant while
+    the outstanding balance decreases, the allocation between interest and principal shifts over time:
   </p>
 
   <ul>
-    <li>A <strong>high ratio</strong> indicates the company easily covers its interest payments.</li>
-    <li>A <strong>low ratio</strong> (especially below 1) means the company does not generate enough operating income to cover its interest, which signals financial distress.</li>
+    <li><strong>Interest portion decreases</strong> as the outstanding balance gets smaller.</li>
+    <li><strong>Principal portion increases</strong> because more of each fixed payment goes toward
+      reducing the debt.</li>
   </ul>
 
-  <div class="formula-box">
-    <div class="formula-label">Times-Interest-Earned Ratio</div>
-    <div class="formula-math">
-      \( \text{Times-Interest-Earned} = \frac{\text{Net Income} + \text{Income Tax Expense} + \text{Interest Expense}}{\text{Interest Expense}} \)
+  <p>
+    The interest for each month is computed using the <strong>monthly interest rate</strong>:
+  </p>
+
+  \[
+    \text{Monthly Interest} = \text{Beginning Balance} \times \frac{\text{Annual Rate}}{12}
+  \]
+
+  <p>
+    Let&rsquo;s examine the first few payments of Quillstone Learning&rsquo;s mortgage:
+  </p>
+
+  <table class="amort-table">
+    <thead>
+      <tr>
+        <th>Payment<br>Date</th>
+        <th>Beginning<br>Balance</th>
+        <th>Fixed Monthly<br>Payment</th>
+        <th>Interest<br>Expense</th>
+        <th>Principal<br>Reduction</th>
+        <th>Ending<br>Balance</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="row-highlight">
+        <td>Jan. 31, 2028</td>
+        <td>$120,000.00</td>
+        <td>$839.06</td>
+        <td>$750.00</td>
+        <td>$89.06</td>
+        <td>$119,910.94</td>
+      </tr>
+      <tr>
+        <td>Feb. 29, 2028</td>
+        <td>$119,910.94</td>
+        <td>$839.06</td>
+        <td>$749.44</td>
+        <td>$89.62</td>
+        <td>$119,821.32</td>
+      </tr>
+      <tr>
+        <td>Mar. 31, 2028</td>
+        <td>$119,821.32</td>
+        <td>$839.06</td>
+        <td>$748.88</td>
+        <td>$90.18</td>
+        <td>$119,731.14</td>
+      </tr>
+      <tr>
+        <td>&hellip;</td>
+        <td>&hellip;</td>
+        <td>$839.06</td>
+        <td>&darr;</td>
+        <td>&uarr;</td>
+        <td>&hellip;</td>
+      </tr>
+      <tr>
+        <td>Payment 360</td>
+        <td>&asymp; $830</td>
+        <td>$835.48</td>
+        <td>&asymp; $5</td>
+        <td>&asymp; $830</td>
+        <td>$0.00</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3 class="subsection-title">Visualizing the Payment Shift<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/33bd3408-dcda-47f8-a209-a1ccce3eb196" target="_blank" rel="noopener" title="Lecture 25 · 24:43 — Calculating Interest and Principal Reductions (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+
+  <p>
+    Notice how the proportion of each payment allocated to interest versus principal changes dramatically
+    over the life of the mortgage:
+  </p>
+
+  <div class="payment-bar-container">
+    <div class="payment-bar-label">Payment 1 (Jan. 2028) &mdash; $839.06 total</div>
+    <div class="payment-bar">
+      <div class="bar-interest" style="width:89.4%;">Interest $750.00 (89%)</div>
+      <div class="bar-principal" style="width:10.6%;">$89.06 (11%)</div>
+    </div>
+
+    <div class="payment-bar-label">Payment 180 (Midpoint, ~15 years) &mdash; $839.06 total</div>
+    <div class="payment-bar">
+      <div class="bar-interest" style="width:67.6%;">Interest ≈ $567 (68%)</div>
+      <div class="bar-principal" style="width:32.4%;">Principal ≈ $272 (32%)</div>
+    </div>
+
+    <div class="payment-bar-label">Payment 360 (Final) &mdash; $835.48 total</div>
+    <div class="payment-bar">
+      <div class="bar-interest" style="width:0.6%;">≈$5</div>
+      <div class="bar-principal" style="width:99.4%;">Principal ≈ $830 (99%+)</div>
     </div>
   </div>
 
-  <div class="callout think-about-it">
+  <div class="callout think">
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
-      Why do we add taxes and interest <em>back</em> to net income in the numerator? Because we need to find the total
-      earnings available to pay interest&mdash;<em>before</em> interest and taxes were deducted. The numerator is
-      essentially <strong>EBIT</strong> (Earnings Before Interest and Taxes), also called <strong>Operating
-      Income</strong>.
+      In the early years of a mortgage, the <strong>vast majority</strong> of each payment goes toward
+      interest, not principal. In our example, only $89.06 out of the $839.06 first payment actually
+      reduces the debt&mdash;that&rsquo;s less than 11%! This is why it takes so long to build equity
+      in a home during the early years of a mortgage.
     </p>
-    <p style="margin-top:0.6rem;">
-      Think of it this way: Start with net income (what&rsquo;s left after everything). Add back interest expense
-      (because we want to see what was available <em>before</em> paying interest). Add back tax expense (because taxes
-      are calculated <em>after</em> interest is deducted, so adding them back gives us the pre-interest, pre-tax
-      income).
+    <p style="margin-top:0.5rem;">
+      As the loan matures, this relationship gradually reverses: interest and principal are about equal around payment 250
+      (about 20.8 years in), and by the final payment, almost the
+      entire amount goes to principal.
     </p>
   </div>
 
+  <h3 class="subsection-title">Journalizing a Mortgage Payment<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/19f6a576-7aef-4995-80fb-09a184a3b024" target="_blank" rel="noopener" title="Lecture 25 · 28:27 — Journalizing the First Mortgage Payment (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+
+  <p>
+    The journal entry for a mortgage payment has the <strong>exact same structure</strong> as a notes
+    payable installment: debit Interest Expense and Mortgage Payable, credit Cash.
+  </p>
+
+  <div class="journal-entry">
+    <div class="je-date">Jan. 31, 2028 — First Mortgage Payment</div>
+    <div class="je-line">
+      <span class="je-acct">Interest Expense</span>
+      <span class="je-dr">750.00</span>
+      <span class="je-cr"></span>
+    </div>
+    <div class="je-line">
+      <span class="je-acct">Mortgage Payable</span>
+      <span class="je-dr">89.06</span>
+      <span class="je-cr"></span>
+    </div>
+    <div class="je-line credit">
+      <span class="je-acct">Cash</span>
+      <span class="je-dr"></span>
+      <span class="je-cr">839.06</span>
+    </div>
+    <div class="je-narration">To record first monthly mortgage payment.</div>
+  </div>
+
+  <figure class="figure">
+    <img src="images/ch11/fig11-3.png"
+         alt="Chart showing how mortgage payments shift from interest-heavy to principal-heavy over time">
+    <figcaption class="figure-caption">Figure 11-3. How a Fixed Mortgage Payment Is Allocated Over Time</figcaption>
+  </figure>
+
+
+  <!-- ============================================================ -->
+  <!-- SECTION 5: PRACTICAL APPLICATION — EXCEL                      -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="sec-excel">5. Practical Application: Calculating Mortgage Payments</h2>
+
+  <p>
+    While you may not need to calculate mortgage payments by hand on an exam, understanding how they
+    are computed is highly practical for real-world financial decision-making.
+  </p>
+
+  <h3 class="subsection-title">The PMT Function<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/96e7b282-0db8-4540-92ca-71d021ac1824" target="_blank" rel="noopener" title="Lecture 25 · 30:56 — Excel Demonstration: Calculating Mortgage Payments (PMT Function) (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+
+  <p>
+    Spreadsheet programs like Microsoft Excel and Google Sheets include a built-in <strong>PMT</strong>
+    (Payment) function that calculates the fixed periodic payment for a fully amortizing loan.
+  </p>
+
+  <div class="callout key-term">
+    <div class="callout-label"><span class="icon">&#128273;</span> PMT FUNCTION SYNTAX</div>
+    <p style="font-family:'Courier New',monospace; font-size:0.88rem;">
+      <strong>=PMT(rate, nper, pv, [fv], [type])</strong>
+    </p>
+    <ul style="margin-top:0.5rem; padding-left:1.5rem; font-size:0.88rem;">
+      <li><strong>rate</strong> &mdash; Interest rate <em>per period</em> (annual rate &divide; 12 for monthly)</li>
+      <li><strong>nper</strong> &mdash; Total number of payment periods</li>
+      <li><strong>pv</strong> &mdash; Present value (loan amount; enter as negative for cash outflow)</li>
+      <li><strong>fv</strong> &mdash; Future value (usually 0 for a fully amortizing loan)</li>
+      <li><strong>type</strong> &mdash; When payments are due (0 = end of period, 1 = beginning)</li>
+    </ul>
+  </div>
+
   <div class="callout example">
-    <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Larkmont Beverage&rsquo;s Times-Interest-Earned Ratio</div>
+    <div class="callout-label"><span class="icon">&#128221;</span> EXAMPLE — Using PMT</div>
     <p>
-      The following amounts (in millions) are from Larkmont Beverage&rsquo;s income statement:
+      Suppose you have a <strong>$30,000 mortgage</strong> at <strong>4.8% annual interest</strong>,
+      paid over <strong>4 years with monthly payments</strong> (48 total payments).
     </p>
-
-    <table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.88rem;">
-      <thead>
-        <tr style="background:var(--primary);color:#fff;">
-          <th style="padding:0.6rem 1rem;text-align:left;"></th>
-          <th style="padding:0.6rem 1rem;text-align:right;">Year Ended Dec. 2026</th>
-          <th style="padding:0.6rem 1rem;text-align:right;">Year Ended Dec. 2025</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td style="padding:0.5rem 1rem;">Net Income</td>
-          <td style="padding:0.5rem 1rem;text-align:right;">$7,430</td>
-          <td style="padding:0.5rem 1rem;text-align:right;">$6,980</td>
-        </tr>
-        <tr style="background:var(--bg-light);">
-          <td style="padding:0.5rem 1rem;">Income Tax Expense</td>
-          <td style="padding:0.5rem 1rem;text-align:right;">$2,020</td>
-          <td style="padding:0.5rem 1rem;text-align:right;">$1,820</td>
-        </tr>
-        <tr>
-          <td style="padding:0.5rem 1rem;">Interest Expense</td>
-          <td style="padding:0.5rem 1rem;text-align:right;">$1,750</td>
-          <td style="padding:0.5rem 1rem;text-align:right;">$1,100</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <p><strong>Year ended December 2026:</strong></p>
-    <p>
-      \( \frac{\$7{,}430 + \$2{,}020 + \$1{,}750}{\$1{,}750} = \frac{\$11{,}200}{\$1{,}750} = 6.40 \)
+    <p style="margin-top:0.5rem; font-family:'Courier New',monospace; font-size:0.88rem;">
+      =PMT(4.8%/12, 48, -30000, 0) = <strong>$688.16</strong>
     </p>
-
-    <p><strong>Year ended December 2025:</strong></p>
-    <p>
-      \( \frac{\$6{,}980 + \$1{,}820 + \$1{,}100}{\$1{,}100} = \frac{\$9{,}900}{\$1{,}100} = 9.00 \)
+    <p style="margin-top:0.5rem;">
+      This tells you that a fixed monthly payment of <strong>$688.16</strong> will fully pay off the
+      $30,000 loan in exactly 48 months, including all interest.
     </p>
+  </div>
 
+  <h3 class="subsection-title">Building an Amortization Table<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/ac9504bd-31ee-49ad-b146-becfa6bc2590" target="_blank" rel="noopener" title="Lecture 25 · 34:31 — Excel Demonstration: Constructing the Amortization Schedule (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
+
+  <p>
+    Once you know the fixed payment, you can build the full amortization schedule by repeating
+    the same process we used for the mortgage example:
+  </p>
+
+  <ol>
+    <li>Start with the loan balance ($30,000).</li>
+    <li>Compute monthly interest: Beginning Balance &times; (Annual Rate &divide; 12).
+      <br>Period 1: \( \$30{,}000 \times \frac{4.8\%}{12} = \$120.00 \)</li>
+    <li>Compute principal reduction: Fixed Payment &minus; Interest.
+      <br>Period 1: \( \$688.16 - \$120.00 = \$568.16 \)</li>
+    <li>Compute new balance: Beginning Balance &minus; Principal Reduction.
+      <br>Period 1: \( \$30{,}000 - \$568.16 = \$29{,}431.84 \)</li>
+    <li>Repeat for all 48 periods. The balance reaches $0 at the end (the last payment absorbs a small rounding difference).</li>
+  </ol>
+
+  <div class="callout think">
+    <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT — Goal Seek</div>
     <p>
-      Both years show a ratio well above 1, meaning Larkmont Beverage generates far more income than needed to cover its
-      interest. However, the ratio decreased from 9.00 to 6.40, which could reflect increased borrowing or decreased
-      operating performance. Analysts would investigate the cause of the decline.
+      If you don&rsquo;t know the PMT function, you can use Excel&rsquo;s <strong>Goal Seek</strong> tool
+      (Data &rarr; What-If Analysis &rarr; Goal Seek). Set up the amortization table with a placeholder
+      payment amount, then tell Goal Seek to set the <em>final balance cell</em> to zero by changing the
+      <em>payment amount cell</em>. Excel will automatically calculate the correct payment of $688.16.
+    </p>
+  </div>
+
+
+  <!-- ============================================================ -->
+  <!-- SECTION 6: DEBT TO EQUITY RATIO                               -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="sec-ratio">6. Evaluating Performance: The Debt to Equity Ratio<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/e2d93446-ece6-4b2c-bc10-448d0dad27ee" target="_blank" rel="noopener" title="Lecture 25 · 28:51 — Evaluating Business Performance: The Debt to Equity Ratio (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h2>
+
+  <p>
+    When companies take on long-term debt, investors and creditors want to know how much of the
+    company&rsquo;s assets are financed by <strong>debt</strong> versus <strong>equity</strong>. The
+    <strong>debt to equity ratio</strong> provides this information.
+  </p>
+
+  <div class="ratio-card">
+    <h4>Debt to Equity Ratio</h4>
+    <div class="ratio-formula">
+      Total Liabilities &divide; Total Equity
+    </div>
+    <p>
+      This ratio measures <strong>financial leverage</strong>&mdash;the extent to which a company relies
+      on borrowed funds to finance its operations.
+    </p>
+    <p style="margin-top:0.5rem;">
+      &bull; <strong>Ratio &gt; 1</strong>: The company finances more of its assets with debt than equity
+      (higher leverage, higher risk).<br>
+      &bull; <strong>Ratio &lt; 1</strong>: The company relies more on equity than debt
+      (lower leverage, lower risk).
+    </p>
+  </div>
+
+  <h3 class="subsection-title">Example: Larkmont Beverage&rsquo;s Debt to Equity Ratio</h3>
+
+  <p>
+    Larkmont Beverage reported the following on its Fiscal 2026 Annual Report (in millions):
+  </p>
+
+  <table class="amort-table" style="max-width:500px;">
+    <thead>
+      <tr>
+        <th></th>
+        <th>Dec. 31, 2026</th>
+        <th>Dec. 31, 2025</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="text-align:left;">Total Liabilities</td>
+        <td>$70,200</td>
+        <td>$72,600</td>
+      </tr>
+      <tr>
+        <td style="text-align:left;">Total Equity</td>
+        <td>$15,600</td>
+        <td>$12,100</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    Computing the ratio for each year:
+  </p>
+
+  \[
+    2026\!: \quad \frac{\$70{,}200}{\$15{,}600} = 4.50 \qquad\qquad
+    2025\!: \quad \frac{\$72{,}600}{\$12{,}100} = 6.00
+  \]
+
+  <p>
+    Both years show ratios well above 1, indicating that Larkmont Beverage relies heavily on debt financing.
+    However, the ratio <strong>improved</strong> from 6.00 in 2025 to 4.50 in 2026, meaning Larkmont Beverage
+    reduced its reliance on debt relative to equity.
+  </p>
+
+  <div class="callout think">
+    <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+    <p>
+      A high debt to equity ratio is not necessarily &ldquo;bad.&rdquo; Many successful companies
+      intentionally use significant debt financing because the cost of debt (interest) is often lower
+      than the cost of equity, and interest expense is generally <strong>tax-deductible</strong>. However, higher
+      leverage means higher risk: if the company cannot generate enough cash flow to service its debt,
+      it could face financial distress. Analysts always evaluate this ratio <strong>in the context of
+      the industry</strong>&mdash;capital-intensive industries (utilities, real estate) naturally carry
+      higher ratios than technology companies.
     </p>
   </div>
 
   <figure class="figure">
-    <img src="images/ch11/fig11-5.png"
-         alt="Bar chart comparing Larkmont Beverage's times-interest-earned ratio across two years">
-    <figcaption class="figure-caption">Figure 11-5. Times-Interest-Earned Ratio Comparison</figcaption>
+    <img src="images/ch11/fig11-4.png"
+         alt="Infographic showing the debt to equity ratio formula and interpretation">
+    <figcaption class="figure-caption">Figure 11-4. The Debt to Equity Ratio</figcaption>
   </figure>
 
 
   <!-- ============================================================ -->
   <!-- CHAPTER SUMMARY                                               -->
   <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-summary">Chapter Summary</h2>
-
-  <div class="callout summary">
-    <div class="callout-label"><span class="icon">&#128218;</span> KEY TAKEAWAYS</div>
-    <ol>
-      <li>
-        <strong>Current liabilities of known amount</strong> include accounts payable, sales tax payable
-        (a liability, not an expense), income tax payable (a liability arising from income tax expense), unearned revenue (settled by providing
-        services), short-term notes payable (requiring interest calculation), and the current portion of long-term
-        debt.
-      </li>
-      <li>
-        <strong>Estimated liabilities</strong> arise when the existence of a liability is certain but the exact amount
-        is not. The company must estimate and record the amount. Examples: bonus plans (using the bonus formula),
-        vacation pay, and warranties (estimated at the time of sale based on historical data).
-      </li>
-      <li>
-        <strong>Contingent liabilities</strong> depend on a future event. They are accrued only when the outcome is
-        both <em>probable</em> and the amount can be <em>reasonably estimated</em>. Otherwise, they are either
-        disclosed in the notes or not reported at all.
-      </li>
-      <li>
-        The <strong>times-interest-earned ratio</strong> (EBIT &divide; Interest Expense) measures a company&rsquo;s
-        ability to pay its interest obligations. A higher ratio indicates greater financial safety.
-      </li>
-    </ol>
+  <div class="chapter-summary">
+    <h2>Chapter Summary</h2>
+    <ul>
+      <li><strong>Long-term liabilities</strong> are obligations that extend beyond one year or one operating
+        cycle and are reported in the long-term liability section of the balance sheet.</li>
+      <li><strong>Bonds payable</strong> allow companies to raise large sums of capital. The issuer receives
+        cash at issuance, makes periodic interest payments based on the coupon rate, and repays the full par
+        value at maturity.</li>
+      <li><strong>Long-term notes payable</strong> involve borrowing money with periodic installment payments.
+        An amortization schedule tracks each payment&rsquo;s allocation between principal and interest, with
+        interest computed on the beginning balance each period.</li>
+      <li><strong>Mortgages payable</strong> are secured by specific assets and require equal fixed payments.
+        As the outstanding balance decreases, the interest portion of each payment falls while the principal
+        portion rises.</li>
+      <li>The <strong>PMT function</strong> in Excel calculates the fixed payment needed to fully amortize a
+        loan over a specified number of periods at a given interest rate.</li>
+      <li>The <strong>debt to equity ratio</strong> (Total Liabilities &divide; Total Equity) measures financial
+        leverage and indicates the proportion of assets financed by debt versus equity.</li>
+    </ul>
   </div>
 
 
   <!-- ============================================================ -->
-  <!-- KEY TERMS GLOSSARY                                            -->
+  <!-- GLOSSARY                                                      -->
   <!-- ============================================================ -->
-  <h2 class="section-title" id="sec-glossary">Key Terms</h2>
-
-  <div class="callout glossary">
+  <div class="glossary">
+    <h2>Key Terms</h2>
     <dl>
-      <dt>Current Liability</dt>
-      <dd>An obligation that must be paid within one year or within the entity&rsquo;s operating cycle, whichever is longer.</dd>
+      <dt>Long-Term Liabilities</dt>
+      <dd>Obligations that do not need to be paid within one year or the entity&rsquo;s operating cycle,
+        whichever is longer. Reported below current liabilities on the balance sheet.</dd>
 
-      <dt>Long-Term Liability</dt>
-      <dd>An obligation that does not need to be paid within one year or the operating cycle. Also called non-current liability.</dd>
+      <dt>Bonds Payable</dt>
+      <dd>Long-term debt instruments issued to investors. The issuer promises to pay the par (face) value
+        at maturity and make periodic interest payments based on the coupon rate.</dd>
 
-      <dt>Accounts Payable</dt>
-      <dd>Amounts owed to suppliers for goods or services purchased on credit.</dd>
+      <dt>Par Value (Face Value)</dt>
+      <dd>The principal amount printed on a bond certificate that the issuer promises to repay at maturity.</dd>
 
-      <dt>Sales Tax Payable</dt>
-      <dd>Sales tax collected from customers that the company must remit to the government. It is a liability, not an expense.</dd>
+      <dt>Coupon Rate (Stated Rate)</dt>
+      <dd>The interest rate stated on a bond certificate, used to calculate periodic interest payments to
+        bondholders.</dd>
 
-      <dt>Income Tax Payable</dt>
-      <dd>The estimated amount of income tax owed to the government based on the company&rsquo;s taxable income.</dd>
+      <dt>Maturity Date</dt>
+      <dd>The date on which the principal of a bond or note must be repaid in full.</dd>
 
-      <dt>Unearned Revenue</dt>
-      <dd>Cash received in advance before goods or services are provided. Also called deferred revenue. Settled by providing the promised service.</dd>
+      <dt>Long-Term Notes Payable</dt>
+      <dd>A borrowing arrangement where the company signs a promissory note to repay the principal (in
+        installments or at maturity) plus interest over a period exceeding one year.</dd>
 
-      <dt>Promissory Note</dt>
-      <dd>A written agreement stating the principal, interest rate, maturity date, maker (borrower), and payee (lender).</dd>
+      <dt>Amortization Schedule</dt>
+      <dd>A table that details the allocation of each loan payment between principal and interest, tracking
+        the beginning and ending balance for each period.</dd>
 
-      <dt>Notes Payable</dt>
-      <dd>The liability recorded by the maker (issuer) of a promissory note, representing the promise to pay the principal plus interest.</dd>
+      <dt>Mortgage Payable</dt>
+      <dd>A long-term debt that is secured by a specific asset (e.g., a building). Typically requires
+        equal fixed periodic payments over an extended term (15&ndash;30 years).</dd>
 
-      <dt>Interest Payable</dt>
-      <dd>Accrued interest that has been incurred but not yet paid. Recorded separately from Notes Payable.</dd>
+      <dt>Installment Payment</dt>
+      <dd>A periodic payment that includes both principal and interest, gradually reducing the outstanding
+        balance of a loan over time.</dd>
 
-      <dt>Current Portion of Long-Term Debt</dt>
-      <dd>The part of a long-term liability that is due within the next year, reclassified as a current liability.</dd>
+      <dt>PMT Function</dt>
+      <dd>A spreadsheet function that calculates the fixed periodic payment required to fully amortize a
+        loan at a given interest rate over a specified number of periods.</dd>
 
-      <dt>Estimated Liability</dt>
-      <dd>A liability whose existence is known but whose exact amount must be estimated (e.g., warranties, bonus plans).</dd>
+      <dt>Debt to Equity Ratio</dt>
+      <dd>A financial leverage ratio computed as Total Liabilities divided by Total Equity. A ratio greater
+        than 1 indicates the company finances more assets with debt than with equity.</dd>
 
-      <dt>Warranty</dt>
-      <dd>A guarantee against product defects. The matching principle requires recording the estimated warranty expense in the same period as the related sales revenue.</dd>
-
-      <dt>Warranty Liability</dt>
-      <dd>The liability account that holds the estimated future cost of warranty claims. Reduced when actual claims are honored.</dd>
-
-      <dt>Contingent Liability</dt>
-      <dd>A potential liability whose outcome depends on a future event. Accrued only when probable and estimable.</dd>
-
-      <dt>Times-Interest-Earned Ratio</dt>
-      <dd>A ratio measuring a company&rsquo;s ability to pay interest expense: (Net Income + Income Tax Expense + Interest Expense) &divide; Interest Expense. Also called the interest-coverage ratio.</dd>
-
-      <dt>EBIT</dt>
-      <dd>Earnings Before Interest and Taxes. Equal to Net Income + Income Tax Expense + Interest Expense. Also referred to as Operating Income.</dd>
+      <dt>Financial Leverage</dt>
+      <dd>The use of borrowed funds to finance assets. Higher leverage can amplify returns but also
+        increases financial risk.</dd>
     </dl>
   </div>
 
 
   <!-- ===== CHAPTER NAVIGATION ===== -->
   <nav class="chapter-nav">
-    <a href="ch09.html">&larr; Chapter 9: Plant Assets</a>
-    <a href="ch12.html">Chapter 12: Long-Term Liabilities &rarr;</a>
+    <a href="ch10.html">&larr; Chapter 10: Current Liabilities</a>
+    <a href="ch12.html">Chapter 12: Stockholders&rsquo; Equity &rarr;</a>
   </nav>
 
 </div><!-- end chapter-container -->

@@ -1283,7 +1283,7 @@ window.SIM = {
 <script>window.SIM_SETS["ch5-8"]=window.SIM;</script>
 <script>
 // ============================================================
-//  DATA — Chapters 9, 11, 12 & 13
+//  DATA — Chapters 9–12
 //  Plant Assets · Current Liabilities & Payroll · Bonds · Stockholders' Equity
 //  Source: ACCT2101 textbook examples (Quillstone Learning & illustrations)
 //  Note: where an example reduces/uses a pre-existing balance, "beginning"
@@ -1291,7 +1291,7 @@ window.SIM = {
 //  represent prior net assets so the accounting equation stays balanced.
 // ============================================================
 window.SIM = {
-  title: "Accounting Cycle Simulator — Chapters 9, 11, 12 & 13",
+  title: "Accounting Cycle Simulator — Chapters 9–12",
   subtitle: "Plant Assets, Liabilities, Bonds & Stockholders' Equity",
 
   accounts: {
@@ -1492,7 +1492,7 @@ window.SIM = {
       ]
     },
     {
-      id: "Ch 11", title: "Current Liabilities & Payroll",
+      id: "Ch 10", title: "Current Liabilities & Payroll",
       examples: [
         {
           name: "Sales Tax Payable",
@@ -1654,7 +1654,7 @@ window.SIM = {
       ]
     },
     {
-      id: "Ch 12", title: "Long-Term Liabilities (Bonds)",
+      id: "Ch 11", title: "Long-Term Liabilities (Bonds)",
       examples: [
         {
           name: "Bonds at Face Value — Issue, Pay Interest, Repay",
@@ -1718,7 +1718,7 @@ window.SIM = {
       ]
     },
     {
-      id: "Ch 13", title: "Stockholders' Equity",
+      id: "Ch 12", title: "Stockholders' Equity",
       examples: [
         {
           name: "Issue Common Stock at Par",
@@ -1821,7 +1821,7 @@ window.SIM = {
 };
 
 </script>
-<script>window.SIM_SETS["ch9-13"]=window.SIM;</script>
+<script>window.SIM_SETS["ch9-12"]=window.SIM;</script>
 
 <script>
 // ============================================================
@@ -2369,7 +2369,7 @@ function loadSim(key){
   renderAll();
 }
 (function(){
-  var S=[['ch1-2','Ch 1\u20132'],['ch3-4','Ch 3\u20134'],['ch5-8','Ch 5\u20138'],['ch9-13','Ch 9\u201313']];
+  var S=[['ch1-2','Ch 1\u20132'],['ch3-4','Ch 3\u20134'],['ch5-8','Ch 5\u20138'],['ch9-12','Ch 9\u201312']];
   var h=''; for(var i=0;i<S.length;i++){ h+='<button class="rb suite-btn" data-k="'+S[i][0]+'" onclick="loadSim(\''+S[i][0]+'\')">'+S[i][1]+'</button>'; }
   document.getElementById('suite-sel').innerHTML=h;
 })();
