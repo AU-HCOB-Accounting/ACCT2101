@@ -63,7 +63,7 @@ Steps connected by arrows (left to right):
 
 (1) "Transaction Occurs" 
     - Small icon: receipt/invoice document
-    - Subtitle: "Source document generated"
+    - Subtitle: "Backed by a source document" (2026-12-13: was "Source document generated")
 
 → (2) "Analyze" 
     - Small icon: magnifying glass over A=L+SE
