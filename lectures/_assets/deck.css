@@ -282,6 +282,8 @@ ol.flow > li::after{
   border-left:16px solid var(--navy-3); border-top:11px solid transparent; border-bottom:11px solid transparent;
 }
 ol.flow > li:last-child::after{content:none}
+/* no arrow after this box: the next box is not prepared from it (ch01 slide 46: the cash flow statement) */
+ol.flow > li.noarrow::after{content:none}
 ol.flow > li b{display:block; color:var(--navy); margin-bottom:3px; font-size:20px}
 ol.flow > li.hi{background:var(--gold-l); border-top-color:var(--gold)}
 ol.flow > li.go{background:var(--grn-l); border-top-color:var(--grn)}
