@@ -23,11 +23,46 @@
    This script adds the "Show answer" button and, when data-min is set, the "Work time m:ss" button, then hides the
    answer. Without JavaScript the answer stays visible and there are no buttons; in print the answer is always shown
    (shared.css). A box whose markup is incomplete keeps its answer visible and reports the problem in the console.
+
+   Screen readers: each button's name is its visible text followed by the box's number, hidden from sight
+   ("Show answer (Quick Check 3)"), so a list of buttons tells the boxes apart and the name still starts with what
+   is on screen. A hidden role="status" line says "Time is up for Quick Check 3" when a countdown ends, and is
+   emptied when a countdown starts or is reset.
+
+   A mouse click takes the focus off the button (as in the lecture notes, deck.js), so a Space pressed afterwards
+   scrolls the page instead of resetting the timer or closing the answer. A key press keeps the focus.
 */
 (function () {
   'use strict';
 
   function fmt(x) { return Math.floor(x / 60) + ':' + ('0' + (x % 60)).slice(-2); }
+
+  function hidden(text, cls) {
+    var s = document.createElement('span');
+    s.className = 'qc-sr' + (cls ? ' ' + cls : '');
+    s.textContent = text;
+    return s;
+  }
+
+  function makeButton(cls, text, name) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = cls;
+    var shown = document.createElement('span');
+    shown.className = 'qc-btn-text';
+    shown.textContent = text;
+    b.appendChild(shown);
+    b.appendChild(hidden(' (' + name + ')'));
+    return b;
+  }
+
+  function say(b, text) { b.querySelector('.qc-btn-text').textContent = text; }
+
+  function boxName(q, n) {
+    var label = q.querySelector('.callout-label');
+    var m = label && /Quick Check\s*(\d+)/.exec(label.textContent);
+    return 'Quick Check ' + (m ? m[1] : n + 1);
+  }
 
   function problem(q) {
     var list = q.querySelector('ul.choices'), sol = q.querySelector('.sol');
@@ -41,7 +76,7 @@
     q.classList.toggle('revealed', on);
     var b = q.querySelector('.qc-controls .solbtn');
     b.setAttribute('aria-expanded', on ? 'true' : 'false');
-    b.textContent = on ? 'Hide answer' : 'Show answer';
+    say(b, on ? 'Hide answer' : 'Show answer');
   }
 
   function setup(q, n) {
@@ -53,41 +88,49 @@
     var sol = q.querySelector('.sol');
     if (!sol.id) sol.id = (q.id || 'quick-check-' + (n + 1)) + '-answer';
 
+    var name = boxName(q, n);
     var bar = document.createElement('div');
     bar.className = 'qc-controls';
-    var b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'solbtn';
-    b.textContent = 'Show answer';
+    var b = makeButton('solbtn', 'Show answer', name);
     b.setAttribute('aria-expanded', 'false');
     b.setAttribute('aria-controls', sol.id);
-    b.addEventListener('click', function () { setAnswer(q, !q.classList.contains('revealed')); });
+    b.addEventListener('click', function (e) {
+      setAnswer(q, !q.classList.contains('revealed'));
+      if (e.detail) b.blur();                             // mouse click: a later Space scrolls the page
+    });
     bar.appendChild(b);
 
     if (q.hasAttribute('data-min')) {
       var secs = Math.round(parseFloat(q.getAttribute('data-min')) * 60), left = secs, h = null;
-      var t = document.createElement('button');
-      t.type = 'button';
-      t.className = 'timer';
-      t.textContent = 'Work time ' + fmt(secs);
+      var t = makeButton('timer', 'Work time ' + fmt(secs), name);
       t.title = 'Start or reset a ' + fmt(secs) + ' countdown';
-      t.addEventListener('click', function () {
+      var status = hidden('', 'qc-status');
+      status.setAttribute('role', 'status');
+      t.addEventListener('click', function (e) {
+        status.textContent = '';
         if (h) {                                          // running: a second click resets it
           clearInterval(h); h = null;
-          t.textContent = 'Work time ' + fmt(secs);
+          say(t, 'Work time ' + fmt(secs));
           t.classList.remove('run', 'done');
-          return;
+        } else {
+          left = secs;
+          t.classList.add('run'); t.classList.remove('done');
+          say(t, fmt(left));
+          h = setInterval(function () {
+            left--;
+            say(t, left > 0 ? fmt(left) : 'Time');
+            if (left <= 0) {
+              clearInterval(h); h = null;
+              t.classList.remove('run'); t.classList.add('done');
+              // the timer is hidden while the answer is open: say nothing then (astra r2 P3)
+              if (!q.classList.contains('revealed')) status.textContent = 'Time is up for ' + name;
+            }
+          }, 1000);
         }
-        left = secs;
-        t.classList.add('run'); t.classList.remove('done');
-        t.textContent = fmt(left);
-        h = setInterval(function () {
-          left--;
-          t.textContent = left > 0 ? fmt(left) : 'Time';
-          if (left <= 0) { clearInterval(h); h = null; t.classList.remove('run'); t.classList.add('done'); }
-        }, 1000);
+        if (e.detail) t.blur();                           // mouse click: a later Space scrolls the page
       });
       bar.appendChild(t);
+      bar.appendChild(status);
     }
 
     sol.parentNode.insertBefore(bar, sol);

@@ -225,7 +225,21 @@ p {
 .quick-check .timer { color: var(--primary); background: var(--bg-white); border: 2px solid var(--border-light); font-variant-numeric: tabular-nums; }
 .quick-check .timer.run { color: #fff; background: #00796b; border-color: #00796b; }
 .quick-check .timer.done { color: #fff; background: var(--accent); border-color: var(--accent); }
-.quick-check .solbtn:focus-visible, .quick-check .timer:focus-visible { outline: 3px solid var(--accent-gold); outline-offset: 2px; }
+/* Focus ring: --primary on the box's #eef2f7 is 10.4:1 (gold was 1.97:1, under WCAG's 3:1; astra r1 P2). */
+.quick-check .solbtn:focus-visible, .quick-check .timer:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+/* Read by screen readers, not shown: the box number in each button's name, and the "Time is up" status line. */
+.quick-check .qc-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 .quick-check .sol {
   margin-top: .8rem;
   padding: .7rem 1rem;
