@@ -185,6 +185,93 @@ p {
 }
 .callout.formula .callout-label { color: var(--accent); justify-content: center; }
 
+/* Quick Check: a concept check after a section's explanation (quiz.js adds the buttons).
+   Works like the lecture notes' practice questions: answer alone, optional work-time countdown,
+   "Show answer" at any moment. Without JavaScript, and in print, the answer is shown. */
+.callout.quick-check {
+  background: #eef2f7;
+  border-left: 4px solid var(--primary);
+  break-inside: avoid;
+}
+.callout.quick-check .callout-label { color: var(--primary); }
+.quick-check p, .quick-check li { text-align: left; hyphens: manual; }
+.quick-check .qc-example { color: var(--text-secondary); margin-bottom: .6rem; }
+.quick-check .qc-q { margin-bottom: .6rem; }
+.quick-check ul.choices { list-style: none; padding: 0; margin: .4rem 0 .8rem; }
+.quick-check ul.choices li {
+  padding: .35rem .8rem;
+  margin: 0 0 .4rem;
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+  background: var(--bg-white);
+  line-height: 1.55;
+}
+.quick-check ul.choices li > b:first-child { display: inline-block; min-width: 1.7em; color: var(--primary); }
+.quick-check ul.choices.two { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.quick-check ul.choices.two li { margin: 0; }
+.quick-check .qc-controls { display: flex; flex-wrap: wrap; gap: .5rem; }
+.quick-check .solbtn, .quick-check .timer {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: .85rem;
+  font-weight: 700;
+  min-height: 2.6rem;
+  padding: .45rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.quick-check .solbtn { color: #fff; background: var(--primary); border: 2px solid var(--primary); }
+.quick-check .solbtn:hover { background: var(--primary-light); border-color: var(--primary-light); }
+.quick-check .solbtn[aria-expanded="true"] { color: var(--primary); background: var(--bg-white); }
+.quick-check .timer { color: var(--primary); background: var(--bg-white); border: 2px solid var(--border-light); font-variant-numeric: tabular-nums; }
+.quick-check .timer.run { color: #fff; background: #00796b; border-color: #00796b; }
+.quick-check .timer.done { color: #fff; background: var(--accent); border-color: var(--accent); }
+.quick-check .solbtn:focus-visible, .quick-check .timer:focus-visible { outline: 3px solid var(--accent-gold); outline-offset: 2px; }
+.quick-check .sol {
+  margin-top: .8rem;
+  padding: .7rem 1rem;
+  background: var(--bg-think);
+  border-left: 4px solid #4caf50;
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+.quick-check .sol .lbl {
+  display: block;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #2e7d32;
+}
+.quick-check .sol p { margin: .2rem 0 .4rem; }
+.quick-check .sol ul.why { margin: 0; padding-left: 1.2rem; }
+.quick-check .sol ul.why li { margin: .15rem 0; }
+.quick-check.qc-ready .sol { display: none; }
+.quick-check.qc-ready.revealed .sol { display: block; }
+.quick-check.revealed .timer { display: none; }
+.quick-check.revealed ul.choices li.correct { background: var(--bg-think); border-color: #4caf50; font-weight: 700; }
+.quick-check.revealed ul.choices li.correct::after {
+  content: "Answer";
+  margin-left: .6rem;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #fff;
+  background: #2e7d32;
+  padding: .1rem .45rem;
+  border-radius: 4px;
+  vertical-align: .1rem;
+}
+@media (max-width: 768px) {
+  .quick-check ul.choices.two { grid-template-columns: 1fr; }
+}
+@media print {
+  .quick-check .qc-controls { display: none !important; }
+  .quick-check .sol { display: block !important; }
+  .quick-check ul.choices li.correct { border-color: #4caf50; font-weight: 700; }
+}
+
 /* ===== Tables ===== */
 table {
   width: 100%;
