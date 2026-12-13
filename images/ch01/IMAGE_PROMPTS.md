@@ -23,7 +23,7 @@ Top level: "Useful Information" (rounded rectangle, navy blue)
 
 Split into two main branches:
 
-Branch 1 - "Primary Characteristics" (blue):
+Branch 1 - "Fundamental Characteristics" (blue):
   ├── "Relevance" (blue box)
   │     ├── Predictive Value
   │     ├── Confirmatory Value
@@ -37,7 +37,7 @@ Branch 2 - "Enhancing Characteristics" (teal/green):
   Four items in a horizontal row: Comparability, Verifiability, Timeliness, Understandability
 
 Use tree/hierarchy lines connecting each level. 
-Primary characteristics should be visually larger/more prominent than enhancing ones.
+Fundamental characteristics should be visually larger/more prominent than enhancing ones.
 Style: white background, navy blue and teal colors, clean sans-serif font.
 Size: 900×550px, landscape.
 ```
