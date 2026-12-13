@@ -59,10 +59,10 @@ Four columns, each representing one type:
 4. LLC - icon: shield with checkmark
 
 For each, show key attributes with icons:
-- Owners: 1 / 2+ / many / 1+
+- Owners: 1 / 2+ / 1+ / 1+
 - Liability: unlimited (red warning) / unlimited / limited (green shield) / limited (green shield)
 - Taxation: pass-through (single arrow) / pass-through / double (two arrows, highlighted in red) / pass-through
-- Life: terminates / terminates / indefinite (infinity symbol) / varies
+- Life: terminates / may dissolve / indefinite (infinity symbol) / varies
 
 Style: flat icons, white background, clean grid layout.
 Use red for "unlimited liability" and "double taxation" to highlight disadvantages.
