@@ -63,7 +63,7 @@ Steps connected by arrows (left to right):
 
 (1) "Transaction Occurs" 
     - Small icon: receipt/invoice document
-    - Subtitle: "Source document generated"
+    - Subtitle: "Backed by a source document" (2026-12-13: was "Source document generated")
 
 → (2) "Analyze" 
     - Small icon: magnifying glass over A=L+SE
@@ -99,6 +99,7 @@ Size: 1000×250px, wide landscape.
 
 ### Image 3: Journal Entry → Posting → Ledger Visual
 - **File**: `fig2-3.png` (journal-to-ledger-posting)
+- **2026-12-13**: v2 amounts follow v2 Example 1 ($50,000; Cash already holds $12,000 from April 1). Redrawn from the old figure by Codex image generation: `video/acct2101/textbook_v2/ch02fig/REQUEST_gen.md`.
 - **현재 상태**: HTML/CSS로 구현됨 (posting-flow). 교과서 스타일 이미지가 있으면 더 전문적.
 - **필요도**: ★★☆ (선택)
 
@@ -107,19 +108,19 @@ Create a diagram showing how a journal entry is posted to ledger T-accounts.
 
 Left side: "JOURNAL" (styled like a ruled notebook page)
   Date: Apr 2
-  Cash ............... Dr. 45,000
-      Notes Payable ...... Cr. 45,000
+  Cash ............... Dr. 50,000
+      Notes Payable ...... Cr. 50,000
   (Show Post Ref. column with "101" next to Cash and "201" next to Notes Payable)
 
 Center: Large arrow labeled "POST" pointing right
 
 Right side: "LEDGER" (two T-accounts side by side)
   T-Account 1: "Cash (Acct. 101)"
-    - Left (Dr.) side: 45,000
+    - Left (Dr.) side: 12,000 (from April 1), then 50,000 (the arrow ends at 50,000)
     - Post Ref: "J1"
   
   T-Account 2: "Notes Payable (Acct. 201)"
-    - Right (Cr.) side: 45,000
+    - Right (Cr.) side: 50,000
     - Post Ref: "J1"
 
 Show dotted lines or colored arrows connecting:
