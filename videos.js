@@ -255,7 +255,13 @@ window.ACCT2101_VIDEOS = {
   },
   "V08-C1": {
     "page": "ch08",
-    "title": "Receivables and the direct write-off method (and why GAAP rejects it)",
+    "title": "Receivables and credit sales",
+    "url": null,
+    "jumps": {}
+  },
+  "V08-C5": {
+    "page": "ch08",
+    "title": "Uncollectible accounts and the direct write-off method (and why GAAP rejects it when material)",
     "url": null,
     "jumps": {}
   },
