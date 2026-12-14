@@ -219,7 +219,13 @@ window.ACCT2101_VIDEOS = {
   },
   "V06-P3": {
     "page": "ch06",
-    "title": "Worked example: inventory turnover and days' sales; the periodic system",
+    "title": "Worked example: inventory turnover and days' sales in inventory (Practice 13)",
+    "url": null,
+    "jumps": {}
+  },
+  "V06-P5": {
+    "page": "ch06",
+    "title": "Worked example: the periodic inventory system and chapter review (Practice 14–16)",
     "url": null,
     "jumps": {}
   },
