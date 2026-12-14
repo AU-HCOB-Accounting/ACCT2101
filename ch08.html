@@ -193,6 +193,14 @@
       font-weight: 700;
       color: var(--accent);
     }
+    /* The result row: the adjustment found from the target and the unadjusted balance (rows: unadjusted, target, adjustment). */
+    .allowance-calc .ac-row.result {
+      font-weight: 700;
+      color: var(--accent);
+      border-top: 2px solid var(--primary);
+      margin-top: 0.3rem;
+      padding-top: 0.4rem;
+    }
 
     /* Aging schedule table */
     .aging-table th, .aging-table td {
@@ -1143,8 +1151,8 @@
     <div class="allowance-calc" style="margin-top:0.8rem;">
       <div class="ac-title">Allowance for Credit Losses</div>
       <div class="ac-row"><span>Unadjusted balance</span><span>$65 Cr</span></div>
-      <div class="ac-row expense"><span>+ Required credit adjustment</span><span>$220</span></div>
-      <div class="ac-row target"><span>= Target ending balance</span><span>$285 Cr</span></div>
+      <div class="ac-row"><span>Target ending balance</span><span>$285 Cr</span></div>
+      <div class="ac-row result"><span>Required credit adjustment</span><span>$220</span></div>
     </div>
     <div class="journal-entry" style="margin-top:0.8rem;">
       <div class="je-date">Dec. 31 &mdash; Adjusting entry:</div>
@@ -1170,8 +1178,8 @@
     <div class="allowance-calc" style="margin-top:0.8rem;">
       <div class="ac-title">Allowance for Credit Losses</div>
       <div class="ac-row"><span>Unadjusted balance</span><span>$65 Dr</span></div>
-      <div class="ac-row expense"><span>+ Required credit adjustment</span><span>$280</span></div>
-      <div class="ac-row target"><span>= Target ending balance</span><span>$215 Cr</span></div>
+      <div class="ac-row"><span>Target ending balance</span><span>$215 Cr</span></div>
+      <div class="ac-row result"><span>Required credit adjustment</span><span>$280</span></div>
     </div>
     <p style="margin-top:0.5rem; font-size:0.88rem;">
       To move from a $65 debit to a $215 credit requires a total credit adjustment of $280. This $280 is the
