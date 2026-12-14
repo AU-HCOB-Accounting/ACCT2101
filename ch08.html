@@ -1019,7 +1019,7 @@
 
   <div class="callout quick-check" id="qc-08-06" data-min="1">
     <div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 6</div>
-    <p class="qc-q">Suppose a $300 account that a company wrote off last year is unexpectedly paid in full this year. Before any year-end adjustment, what do the two recovery entries do to net income under each method?</p>
+    <p class="qc-q">Using the two-step recovery entries shown in this chapter and ignoring income taxes, suppose a $300 account that a company wrote off last year is unexpectedly paid in full this year. Before any year-end adjustment, what do the two recovery entries do to net income under each method?</p>
     <ul class="choices">
       <li><b>A.</b> Direct write-off method: no effect. Allowance method: no effect.</li>
       <li><b>B.</b> Direct write-off method: increases it by $300. Allowance method: increases it by $300.</li>
@@ -1044,39 +1044,48 @@
 
   <p>
     Under the allowance method, the key question is: <em>how much</em> should the Credit Loss Expense be? Companies
-    estimate this based on past experience, industry data, and economic conditions. There are three methods:
+    draw on past experience, industry data, current conditions, and reasonable and supportable forecasts. There are
+    three methods, in two approaches:
   </p>
 
   <figure class="figure">
     <img src="images/ch08/fig8-6.png"
-         alt="Overview diagram comparing the three estimation methods">
-    <figcaption class="figure-caption">Figure 8-6. Three Methods for Estimating Bad Debts</figcaption>
+         alt="Overview diagram of the three estimation methods: percent-of-sales estimates Credit Loss Expense directly; percent-of-receivables and aging-of-receivables find a target allowance balance and the required adjustment">
+    <figcaption class="figure-caption">Figure 8-6. Three Methods for Estimating Credit Losses</figcaption>
   </figure>
 
   <!-- 7A: Percent-of-Sales -->
   <h3 class="subsection-title">Method 1: Percent-of-Sales (Income Statement Approach)<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/0bce5819-1ee6-4533-9413-82f707fd5ca4" target="_blank" rel="noopener" title="Lecture 21 · 5:55 — The Percentage-of-Sales Method (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/61410db2-da41-4ebe-806c-e02a20270e55" target="_blank" rel="noopener" title="Lecture 22 · 16:10 — Estimating Bad Debts Expense: Percent-of-Sales Method (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
 
   <p>
-    The percent-of-sales method computes Credit Loss Expense <strong>directly</strong> as a percentage of
-    <strong>net credit sales</strong> for the period. It is called the <em>income statement approach</em> because
-    it focuses on an income statement item (revenue) to calculate another income statement item (expense).
+    The percent-of-sales method estimates Credit Loss Expense <strong>directly</strong> as a percentage of
+    <strong>net credit sales</strong> for the period. Net credit sales are gross credit sales less the returns,
+    allowances, and discounts related to those credit sales. It is called the <em>income statement approach</em>
+    because it uses sales revenue to estimate an expense.
   </p>
 
   <div class="callout formula">
     <div class="callout-label">FORMULA</div>
-    <p>\[\text{Credit Loss Expense} = \text{Net Credit Sales} \times \text{Estimated } \%\]</p>
+    <p>\[\begin{gathered}\text{Estimated Credit Loss Expense} \\ = \text{Net Credit Sales} \times \text{Estimated } \%\end{gathered}\]</p>
   </div>
 
   <div class="callout example">
     <div class="callout-label"><span class="icon">&#128220;</span> EXAMPLE</div>
     <p>
-      Quillstone Learning has net credit sales of $50,000. Past experience suggests 0.8% will be uncollectible.
+      Quillstone Learning has net credit sales of $50,000 for 2027. Past experience suggests that 0.8% will be
+      uncollectible.
     </p>
     <p style="margin-top:0.5rem;">
-      \(\text{Credit Loss Expense} = \$50{,}000 \times 0.008 = \$400\)
+      Estimated Credit Loss Expense = \(\$50{,}000 \times 0.008 = \$400\)
+    </p>
+    <p style="margin-top:0.5rem; font-size:0.88rem;">
+      <strong>Important:</strong> The percent-of-sales calculation uses net credit sales and the estimated loss rate.
+      The unadjusted allowance balance does not enter this calculation. Under ASC 326, the U.S. GAAP guidance on credit
+      losses, the $400 is a preliminary estimate: at the reporting date, the ending allowance must reflect expected
+      credit losses on the outstanding receivables. Assume Quillstone confirms that a $400 increase is appropriate.
     </p>
     <div class="journal-entry" style="margin-top:0.8rem;">
-      <div class="je-date">Dec. 31 &mdash; Adjusting entry:</div>
+      <div class="je-date">Dec. 31, 2027 &mdash; Adjusting entry:</div>
       <div class="je-line">
         <span class="je-acct">Credit Loss Expense</span>
         <span class="je-dr">400</span>
@@ -1088,12 +1097,6 @@
         <span class="je-cr">400</span>
       </div>
     </div>
-    <p style="margin-top:0.5rem; font-size:0.88rem;">
-      <strong>Important:</strong> Under the percent-of-sales method, any existing unadjusted balance in the
-      Allowance account does <em>not</em> affect the calculation of the current period&rsquo;s Credit Loss Expense.
-      The $400 is recorded regardless of the allowance balance. Under ASC 326, though, this is a preliminary estimate:
-      at the reporting date the allowance is adjusted to the credit losses expected on the receivables still held.
-    </p>
   </div>
 
   <!-- 7B: Percent-of-Receivables -->
@@ -1101,7 +1104,8 @@
 
   <p>
     The percent-of-receivables method first calculates the <strong>target ending balance</strong> of the Allowance
-    account, and then determines the Credit Loss Expense as the &ldquo;plug&rdquo; figure needed to reach that target.
+    account and then determines the adjustment needed to reach that target, often called the &ldquo;plug&rdquo;
+    figure.
     It is called the <em>balance sheet approach</em> because it focuses on a balance sheet item (A/R) to determine
     the proper balance of another balance sheet item (Allowance).
   </p>
@@ -1109,10 +1113,24 @@
   <ul class="method-steps">
     <li>Calculate the <strong>target ending balance</strong> of the Allowance account:<br>
       \(\text{Target Balance} = \text{Ending A/R} \times \text{Estimated Uncollectible } \%\)</li>
-    <li>Determine the Credit Loss Expense as the <strong>plug figure</strong>:<br>
+    <li>Determine the <strong>required adjustment</strong>, often called the plug figure:<br>
       Compare the target ending balance to the current <em>unadjusted</em> balance of the Allowance account.
       The difference is the required adjustment.</li>
   </ul>
+
+  <p>
+    The <em>unadjusted balance</em> is the balance in the Allowance before the year-end adjustment. For simplicity, the
+    examples here assume that only write-offs and recoveries affect the Allowance during the year before that
+    adjustment: start with the beginning credit balance, add recoveries, and subtract write-offs. The result can be a
+    credit balance, a debit balance, or zero.
+  </p>
+
+  <p>
+    When the adjustment increases the Allowance, it is recorded as Credit Loss Expense: debit Credit Loss Expense and
+    credit Allowance for Credit Losses. If the unadjusted credit balance exceeds the target, the company decreases the
+    Allowance: it debits Allowance for Credit Losses and credits Credit Loss Expense for the difference. If the balance
+    already equals the target, no adjustment is needed.
+  </p>
 
   <div class="callout example">
     <div class="callout-label"><span class="icon">&#128220;</span> EXAMPLE &mdash; Credit Unadjusted Balance</div>
@@ -1124,9 +1142,9 @@
     </p>
     <div class="allowance-calc" style="margin-top:0.8rem;">
       <div class="ac-title">Allowance for Credit Losses</div>
-      <div class="ac-row"><span>Unadjusted balance (credit)</span><span>$65</span></div>
-      <div class="ac-row expense"><span>+ Credit Loss Expense (plug)</span><span>$220</span></div>
-      <div class="ac-row target"><span>= Target ending balance</span><span>$285</span></div>
+      <div class="ac-row"><span>Unadjusted balance</span><span>$65 Cr</span></div>
+      <div class="ac-row expense"><span>+ Required credit adjustment</span><span>$220</span></div>
+      <div class="ac-row target"><span>= Target ending balance</span><span>$285 Cr</span></div>
     </div>
     <div class="journal-entry" style="margin-top:0.8rem;">
       <div class="je-date">Dec. 31 &mdash; Adjusting entry:</div>
@@ -1146,14 +1164,14 @@
   <div class="callout example">
     <div class="callout-label"><span class="icon">&#128220;</span> EXAMPLE &mdash; Debit Unadjusted Balance</div>
     <p>
-      What if write-offs during the period exceeded the beginning allowance balance, leaving a <strong>debit</strong>
-      unadjusted balance of $65? In this separate example, assume the target is a $215 credit.
+      In a separate example, write-offs exceeded the sum of the beginning allowance and recoveries by $65, leaving a
+      temporary <strong>debit</strong> unadjusted balance of $65. The target is a $215 credit.
     </p>
     <div class="allowance-calc" style="margin-top:0.8rem;">
       <div class="ac-title">Allowance for Credit Losses</div>
-      <div class="ac-row"><span>Unadjusted balance (debit)</span><span>($65)</span></div>
-      <div class="ac-row expense"><span>+ Credit Loss Expense (plug)</span><span>$280</span></div>
-      <div class="ac-row target"><span>= Target ending balance</span><span>$215</span></div>
+      <div class="ac-row"><span>Unadjusted balance</span><span>$65 Dr</span></div>
+      <div class="ac-row expense"><span>+ Required credit adjustment</span><span>$280</span></div>
+      <div class="ac-row target"><span>= Target ending balance</span><span>$215 Cr</span></div>
     </div>
     <p style="margin-top:0.5rem; font-size:0.88rem;">
       To move from a $65 debit to a $215 credit requires a total credit adjustment of $280. This $280 is the
@@ -1166,8 +1184,8 @@
     <p>
       Rather than memorizing formulas, <strong>draw the T-account</strong> for the Allowance account. Place your
       target ending balance where it belongs (credit side). Place your unadjusted balance where it currently sits.
-      The gap between them is your Credit Loss Expense. This visual approach works every time, regardless of whether
-      the unadjusted balance is a debit or a credit.
+      The gap between them shows the required adjustment, whether the unadjusted balance is a debit or a credit.
+      Credit the Allowance to increase it, and debit the Allowance to decrease it.
     </p>
   </div>
 
@@ -1177,9 +1195,9 @@
   <p>
     The aging-of-receivables method is similar to the percent-of-receivables method&mdash;both are balance sheet
     approaches. The difference is that instead of applying a single percentage to all receivables, the aging method
-    <strong>groups individual accounts</strong> by how long they have been outstanding and applies <strong>different
-    uncollectible percentages</strong> to each age category. The longer an account is past due, the higher the
-    estimated uncollectible rate.
+    <strong>groups receivables</strong> according to whether they are past due and, if so, by how many days, and
+    applies a <strong>different estimated uncollectible rate</strong> to each group. In this example, the estimated
+    rate rises as receivables become further past due.
   </p>
 
   <table class="aging-table">
@@ -1233,8 +1251,14 @@
 
   <p>
     The total of $530 becomes the <strong>target ending balance</strong> of the Allowance for Credit Losses. From there,
-    the process is identical to the percent-of-receivables method: compare the target to the unadjusted balance
-    and calculate the Credit Loss Expense as the plug figure.
+    the process is identical to the percent-of-receivables method: compare the target with the unadjusted balance
+    and determine the adjustment needed to reach the target.
+  </p>
+
+  <p>
+    Suppose the Allowance has an unadjusted credit balance of $130. The required increase is $530 minus $130, or $400.
+    Debit Credit Loss Expense and credit Allowance for Credit Losses for $400. The resulting net realizable value is
+    $7,200 minus $530, or $6,670.
   </p>
 
   <figure class="figure">
@@ -1263,7 +1287,7 @@
         <td>Balance Sheet</td>
       </tr>
       <tr>
-        <td><strong>Calculates Directly</strong></td>
+        <td><strong>Estimates Directly</strong></td>
         <td>Credit Loss Expense</td>
         <td>Target Allowance Balance</td>
         <td>Target Allowance Balance</td>
@@ -1271,28 +1295,32 @@
       <tr>
         <td><strong>Base for Calculation</strong></td>
         <td>Net Credit Sales</td>
-        <td>Ending A/R (single %)</td>
-        <td>Ending A/R (by age group)</td>
+        <td>Ending A/R</td>
+        <td>Ending A/R by age group</td>
       </tr>
       <tr>
         <td><strong>Unadjusted Allowance Balance</strong></td>
-        <td>Ignored in the estimate; then the allowance is adjusted to expected credit losses</td>
-        <td>Used to find the plug</td>
-        <td>Used to find the plug</td>
+        <td>Not used in the sales estimate</td>
+        <td>Used to find the adjustment</td>
+        <td>Used to find the adjustment</td>
       </tr>
       <tr>
-        <td><strong>Precision</strong></td>
-        <td>Moderate</td>
-        <td>Good</td>
-        <td>Best (most detailed)</td>
+        <td><strong>Use of Receivable Age</strong></td>
+        <td>Not used</td>
+        <td>One rate for all receivables</td>
+        <td>Separate rates by age group</td>
       </tr>
     </tbody>
   </table>
 
+  <p>
+    At the reporting date, the Allowance must reflect expected credit losses on outstanding receivables.
+  </p>
+
 
   <div class="callout quick-check" id="qc-08-07" data-min="2">
     <div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 7</div>
-    <p class="qc-q">Suppose the company whose aging schedule estimates $530 of its $7,200 of receivables to be uncollectible has a $90 debit balance in its Allowance for Credit Losses before adjustment. What are its Credit Loss Expense and its net realizable value after the adjusting entry?</p>
+    <p class="qc-q">Using the same aging schedule ($530 of $7,200 of receivables estimated to be uncollectible), suppose instead that the Allowance for Credit Losses has an unadjusted debit balance of $90. What are Credit Loss Expense and net realizable value after the adjusting entry?</p>
     <ul class="choices two">
       <li><b>A.</b> Expense $440; NRV $6,670</li>
       <li><b>B.</b> Expense $530; NRV $6,670</li>
@@ -1480,8 +1508,10 @@
         Losses. GAAP requires it when the difference between the two methods is material.</li>
       <li><strong>Net Realizable Value</strong> = Accounts Receivable &minus; Allowance for Credit Losses. An actual
         write-off under the allowance method does not change NRV.</li>
-      <li>Three methods estimate the allowance: <em>percent-of-sales</em> (income statement approach),
-        <em>percent-of-receivables</em>, and <em>aging-of-receivables</em> (both balance sheet approaches).</li>
+      <li>The <em>percent-of-sales</em> method (income statement approach) estimates Credit Loss Expense directly from
+        net credit sales. <em>Percent-of-receivables</em> and <em>aging-of-receivables</em> (both balance sheet
+        approaches) estimate the required ending allowance and use the unadjusted balance to determine the
+        adjustment.</li>
       <li><strong>Notes receivable</strong> are supported by a written promise to pay a specified amount. Unlike
         accounts receivable, they often bear interest and are evidenced by a formal written document.</li>
       <li>Key ratios: <strong>Acid-Test Ratio</strong>, <strong>A/R Turnover</strong>, and <strong>Days&rsquo; Sales
@@ -1518,13 +1548,13 @@
       <dd>The amount of cash a company expects to collect from its receivables: A/R minus Allowance for Credit Losses.</dd>
 
       <dt>Percent-of-Sales Method</dt>
-      <dd>An income statement approach that computes credit loss expense directly as a percentage of net credit sales.</dd>
+      <dd>An income statement approach that estimates credit loss expense directly as a percentage of net credit sales.</dd>
 
       <dt>Percent-of-Receivables Method</dt>
-      <dd>A balance sheet approach that calculates the target ending balance of the Allowance account as a percentage of ending A/R, then derives the expense as a plug figure.</dd>
+      <dd>A balance sheet approach that applies an estimated loss rate to ending A/R to find the target ending balance of the Allowance, then uses the unadjusted allowance balance to determine the required adjustment.</dd>
 
       <dt>Aging-of-Receivables Method</dt>
-      <dd>A balance sheet approach that groups receivables by how long they have been outstanding and applies different uncollectible percentages to each age category.</dd>
+      <dd>A balance sheet approach that groups receivables by age and applies an estimated loss rate to each group to determine the target ending balance of the Allowance.</dd>
 
       <dt>Maturity Value</dt>
       <dd>The total amount due at a note&rsquo;s maturity date: principal plus interest.</dd>

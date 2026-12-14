@@ -141,31 +141,34 @@ Style: Color-coded flows (red for direct method, blue/green for allowance). Clea
 ---
 
 ## 6. fig8-6.png (three-methods-overview)
-**Used in:** Section 7 — Estimating Bad Debts Expense (Figure 8-6)
+**Used in:** Section 7 — Estimating Credit Loss Expense: Three Methods (Figure 8-6, "Three Methods for Estimating Credit Losses")
+**Redrawn 2026-12-14** (V08-C3 astra r0): from the old PNG as the reference, with Codex's built-in image generation; only the texts
+changed. Request and answer: `video/acct2101/textbook_v2/ch08fig/REQUEST_gen.md`, `answer_gen.md`. The prompt below gives the texts
+now in the figure.
 **Purpose:** Overview diagram comparing the three estimation methods
 
 **Prompt:**
-Create a professional educational diagram for a university accounting textbook showing the three methods for estimating bad debts.
+Create a professional educational diagram for a university accounting textbook showing the three methods for estimating credit losses.
 
 Show a top-level box "Allowance Method" that branches into three methods:
 
 **Branch 1 — "Percent-of-Sales":**
 - Label: "Income Statement Approach"
 - Color: Orange/warm (#e65100)
-- Shows: Net Credit Sales × % → Bad Debts Expense (direct)
-- Arrow pointing to: "Existing allowance balance IGNORED"
+- Shows: Net Credit Sales × % → Estimated Credit Loss Expense
+- Arrow pointing to: "Unadjusted balance NOT USED in the calculation"; italic line "Expense is estimated directly."
 
 **Branch 2 — "Percent-of-Receivables":**
 - Label: "Balance Sheet Approach"
 - Color: Blue (#1976d2)
-- Shows: Ending A/R × % → Target Allowance Balance → Then calculate expense as PLUG
+- Shows: Ending A/R × % → Target Allowance Balance → Required Adjustment (PLUG)
 - Arrow: "Unadjusted balance MATTERS"
 
 **Branch 3 — "Aging-of-Receivables":**
 - Label: "Balance Sheet Approach"
 - Color: Dark blue (#1a3a5c)
-- Shows: A/R grouped by age × different %s → Target Allowance Balance → Then calculate expense as PLUG
-- Arrow: "Most precise method"
+- Shows: A/R grouped by days past due × different %s (Not yet due, 1–30 Days, 31–60 Days, 61–90 Days, Over 90 Days) → Target Allowance Balance → Required Adjustment (PLUG)
+- Arrow: "Most detail about age"
 
 Style: Clean hierarchical diagram. White background. Rounded boxes. Clear flow arrows. Sans-serif font. 860px wide, ~450px tall.
 
