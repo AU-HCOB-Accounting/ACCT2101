@@ -243,7 +243,13 @@ window.ACCT2101_VIDEOS = {
   },
   "V07-P1": {
     "page": "ch07",
-    "title": "Worked example: a full bank reconciliation and its journal entries",
+    "title": "Worked example: Brennick's bank reconciliation and its journal entries (Practice 6–12)",
+    "url": null,
+    "jumps": {}
+  },
+  "V07-P2": {
+    "page": "ch07",
+    "title": "Worked example: a full bank reconciliation, start to finish (Practice 5, 13–15)",
     "url": null,
     "jumps": {}
   },

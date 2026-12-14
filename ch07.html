@@ -647,7 +647,7 @@
         <span class="recon-amt">$10,862.55</span>
       </div>
       <div class="recon-line indent">
-        <span class="recon-label recon-add">+ Note receivable collected</span>
+        <span class="recon-label recon-add">+ Note receivable collected (net)</span>
         <span class="recon-amt recon-add">1,240.00</span>
       </div>
       <div class="recon-line indent">
@@ -707,9 +707,9 @@
 
   <div class="callout formula">
     <div class="callout-label"><span class="icon">&#9888;</span> CRITICAL RULE</div>
-    <strong>Only the Book side requires journal entries.</strong><br>
-    The Bank side adjustments (deposits in transit and outstanding checks) represent transactions the company has <em>already</em> recorded. No new journal entry is needed.<br>
-    The Book side adjustments represent transactions the company has either <em>not yet</em> recorded or recorded incorrectly. Simply writing them on the reconciliation form does not update the general ledger&mdash;formal journal entries are required.
+    <strong>Only Book side adjustments require journal entries in the company's books.</strong><br>
+    The company has <em>already</em> recorded deposits in transit and outstanding checks, and the bank corrects its own errors after the company reports them. None of these Bank side adjustments requires a new entry by the company.<br>
+    The Book side adjustments represent transactions the company has either <em>not yet</em> recorded or recorded incorrectly. Simply writing them on the reconciliation form does not update the general ledger&mdash;the company records journal entries, and posting them updates the ledger.
   </div>
 
   <div class="callout think">
@@ -831,20 +831,21 @@
       </tr>
     </thead>
     <tbody>
-      <tr><td>Beginning balance (unadjusted)</td><td style="text-align:right;">$10,862.55</td><td></td></tr>
+      <tr><td>April 30 balance before reconciliation adjustments</td><td style="text-align:right;">$10,862.55</td><td></td></tr>
       <tr><td>Note collection</td><td style="text-align:right;">1,240.00</td><td></td></tr>
       <tr><td>Error correction</td><td style="text-align:right;">45.00</td><td></td></tr>
       <tr><td>NSF check</td><td></td><td style="text-align:right;">$362.80</td></tr>
       <tr><td>Service charge</td><td></td><td style="text-align:right;">25.00</td></tr>
       <tr style="font-weight:700; border-top:2px solid var(--primary);">
-        <td>Ending balance (adjusted)</td>
-        <td style="text-align:right;" colspan="2">$11,759.75</td>
+        <td>Ending balance (adjusted), debit</td>
+        <td style="text-align:right;">$11,759.75</td>
+        <td></td>
       </tr>
     </tbody>
   </table>
 
   <p>
-    The adjusted Cash ledger balance of <strong>$11,759.75</strong> matches the adjusted bank balance. The company's records are now complete and accurate.
+    The adjusted Cash ledger balance of <strong>$11,759.75</strong> matches the adjusted bank balance. Brennick's Cash account now shows the reconciled cash balance.
   </p>
 
   <div class="callout quick-check" id="qc-07-07" data-min="2">
@@ -874,7 +875,7 @@
     <div class="callout-label"><span class="icon">&#128214;</span> REVIEW QUESTION</div>
     <strong>Which reconciling item in a bank reconciliation will result in an adjusting entry by the depositor?</strong><br><br>
     (a) Outstanding checks &nbsp;&nbsp; (b) Deposit in transit &nbsp;&nbsp; (c) A bank error &nbsp;&nbsp; (d) Bank service charges<br><br>
-    <strong>Answer: (d) Bank service charges.</strong> Items (a), (b), and (c) all appear on the Bank side of the reconciliation. The company's books already show these correctly&mdash;the bank has either not yet processed them (a, b) or made the mistake itself (c). Bank service charges, however, appear on the Book side because the company did not know about them until receiving the bank statement. Therefore, a journal entry is required to record the expense and reduce the Cash balance.
+    <strong>Answer: (d) Bank service charges.</strong> Outstanding checks and deposits in transit (a, b) are already recorded in the company's books, and a bank error (c) is corrected by the bank. An unrecorded bank service charge is a Book side item: the company records a journal entry that debits an expense and credits Cash.
   </div>
 
   <h3 class="subsection-title">Practice: Penlow Fabrics</h3>
@@ -915,7 +916,7 @@
   </table>
 
   <p>
-    Remember the key question: <em>which record is missing the transaction?</em> Items (1) and (2) are things the bank already processed but the company has not yet recorded&mdash;they go on the Book side and require journal entries. Items (3) and (4) are things the company has already recorded but the bank has not yet processed&mdash;they go on the Bank side and do <strong>not</strong> require journal entries.
+    Remember the key question: <em>which record is missing the transaction or shows it incorrectly?</em> Items (1) and (2) are things the bank already processed but the company has not yet recorded&mdash;they go on the Book side and require journal entries. Items (3) and (4) are things the company has already recorded but the bank has not yet processed&mdash;they go on the Bank side and do <strong>not</strong> require journal entries.
   </p>
 
   <!-- ===== Section 12: Why Bank Reconciliation Matters ===== -->
@@ -926,10 +927,10 @@
   </p>
 
   <ol>
-    <li><strong>Determines the true cash balance.</strong> Neither the book balance nor the bank balance is "correct" on its own. The reconciliation process identifies the adjustments needed on both sides to arrive at the true amount of cash the company actually has available.</li>
-    <li><strong>Detects errors.</strong> The process forces you to compare every transaction in the company's records against the bank statement, making it very difficult for errors to go unnoticed.</li>
-    <li><strong>Reveals unauthorized transactions.</strong> If someone forges a check or makes an unauthorized withdrawal, the reconciliation process is likely to uncover it.</li>
-    <li><strong>Ensures financial statement accuracy.</strong> The cash balance reported on the balance sheet should be the <em>adjusted</em> balance after reconciliation&mdash;not the raw book balance or the bank statement balance.</li>
+    <li><strong>Determines the correct cash balance.</strong> The bank reconciliation identifies any adjustments needed to determine the company's correct cash balance.</li>
+    <li><strong>Helps detect errors.</strong> Comparing the company's cash records with the bank statement can reveal errors in either record.</li>
+    <li><strong>Helps uncover unauthorized transactions.</strong> A forged check or an unauthorized withdrawal may come to light during the reconciliation.</li>
+    <li><strong>Supports financial statement accuracy.</strong> The cash balance reported on the balance sheet should be the <em>reconciled</em> balance.</li>
   </ol>
 
   <div class="callout think">
