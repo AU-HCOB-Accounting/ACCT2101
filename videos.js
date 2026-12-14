@@ -231,7 +231,13 @@ window.ACCT2101_VIDEOS = {
   },
   "V07-C1": {
     "page": "ch07",
-    "title": "Internal control and how a bank reconciliation works",
+    "title": "Internal control and separation of duties (Practice 1–4)",
+    "url": null,
+    "jumps": {}
+  },
+  "V07-C2": {
+    "page": "ch07",
+    "title": "Bank statements and how a bank reconciliation works",
     "url": null,
     "jumps": {}
   },
