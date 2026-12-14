@@ -201,7 +201,13 @@ window.ACCT2101_VIDEOS = {
   },
   "V06-P1": {
     "page": "ch06",
-    "title": "Worked example: perpetual inventory records under FIFO, LIFO, weighted average",
+    "title": "Worked example: perpetual inventory records under FIFO, LIFO, moving weighted average (Practice 2–6)",
+    "url": null,
+    "jumps": {}
+  },
+  "V06-P4": {
+    "page": "ch06",
+    "title": "Worked example: perpetual records practice and effects on the statements (Practice 7–10)",
     "url": null,
     "jumps": {}
   },
