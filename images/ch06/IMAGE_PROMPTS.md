@@ -32,7 +32,7 @@ Use a navy blue (#1a3a5c) and white color scheme with subtle accents. Sans-serif
 
 ### GPT Prompt:
 ```
-Create a clean educational infographic showing how FIFO and LIFO affect financial statements when costs are RISING. Use a professional textbook style with white background.
+Create a clean educational infographic showing how FIFO and LIFO affect financial statements when costs are RISING. Use a professional textbook style with white background. Directly under the title, one smaller, plain dark-gray line: "780-unit example · No beginning inventory · All purchases before the sales".
 
 Layout: Two-column comparison with "FIFO" on the left (blue theme, #1565c0) and "LIFO" on the right (red theme, #c62828).
 
@@ -44,9 +44,9 @@ BALANCE SHEET section (bottom half):
 - FIFO side: Show "Ending Inventory: Highest" with up arrow, small note "Reflects current market costs"
 - LIFO side: Show "Ending Inventory: Lowest" with down arrow, small note "Contains outdated old costs"
 
-Center column: Show "Weighted-Average" in gold/amber (#e65100) with text "Always in the Middle"
+Center column: Show "Weighted-Average" in gold/amber (#e65100) with text "In the Middle"
 
-Add a small note at the bottom: "The patterns reverse when costs are falling."
+Add a small note at the bottom, two lines in a gray band: "With falling purchase costs and the same transaction sequence, the rankings reverse." / "FIFO still leaves the newest costs in ending inventory."
 
 Use clean sans-serif typography, subtle shadows, and a modern flat design. No 3D effects.
 ```
