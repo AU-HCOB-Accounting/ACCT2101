@@ -542,6 +542,7 @@ body.doc .solbtn,body.doc .timer{display:none}
      th.pr / td.pr       optional Post Ref. column (account number after posting)
    .taccts > .tacct      T-accounts: p.tt title, div.tb body = div.ts (debit side) + div.ts (credit side), then optional
                          div.tsum.dr / div.tsum.cr (side totals) and div.tbal.dr or div.tbal.cr (ruled balance, normal side)
+                         or div.tbal.zero (a zero balance: no side, centred under both sides; V08-C2 astra r1 P1-2)
      .ts > .tsl          side label ("Debit" / "Credit"); .taccts.nolbl keeps it for screen readers only
      .te                 one posting: span.tl (date, letter or ref) + span (amount); .frag / data-step to post in step
      .taccts.sm          smaller T-accounts (a ledger of six or seven on one slide)
@@ -584,6 +585,7 @@ table.je.compact th.n,table.je.compact td.n{width:104px}
 .tacct .tsum.cr{grid-column:2; padding:2px 6px 1px 12px}
 .tacct .tbal{grid-column:1; display:flex; justify-content:space-between; align-items:baseline; gap:8px; border-top:2px solid var(--navy); margin-top:3px; padding:3px 12px 1px 6px; font-weight:800; color:var(--navy)}
 .tacct .tbal.cr{grid-column:2; padding:3px 6px 1px 12px}
+.tacct .tbal.zero{grid-column:1 / -1; justify-content:center; gap:14px; position:relative; z-index:1; background:var(--bg); padding:3px 6px 6px; margin-bottom:-5px}
 .taccts.nolbl .tsl{position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
 .taccts.sm{gap:12px 22px}
 .taccts.sm .tacct{flex:0 1 240px; min-width:150px; font-size:16px}

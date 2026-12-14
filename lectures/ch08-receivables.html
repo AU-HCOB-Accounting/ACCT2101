@@ -458,7 +458,7 @@
             <div class="tb">
               <div class="ts"><span class="tsl">Debit</span><div class="te"><span class="tl">Mar 3</span><span>180</span></div></div>
               <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Jun 9</span><span>180</span></div></div>
-              <div class="tbal"><span class="tl">Bal.</span><span>0<span class="sr-only"> balance</span></span></div>
+              <div class="tbal zero"><span class="tl">Bal.</span><span>0<span class="sr-only"> balance</span></span></div>
             </div>
           </div>
         </div>
@@ -626,7 +626,7 @@
             <div class="tb">
               <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="1"><span class="tl">Mar 3</span><span>180</span></div></div>
               <div class="ts"><span class="tsl">Credit</span><div class="te"><span class="tl">Dec 31</span><span>180</span></div></div>
-              <div class="tbal frag" data-step="3"><span class="tl">Bal.</span><span>0<span class="sr-only"> balance</span></span></div>
+              <div class="tbal zero frag" data-step="3"><span class="tl">Bal.</span><span>0<span class="sr-only"> balance</span></span></div>
             </div>
           </div>
         </div>
@@ -643,7 +643,7 @@
     <p class="sub">What if: same start (A/R $1,500, Allowance $180), but accounts totaling $250 are written off on Mar 3, 2027, instead of $180</p>
     <div class="cols">
       <div>
-        <p>The entry is the same: debit Allowance, credit A/R. The $250 of write-offs exceeds the original $180 estimate by $70, leaving a <b>temporary debit balance</b> of $70. Assume no other entries affect the Allowance before year-end.</p>
+        <p>The entry is the same: debit Allowance, credit A/R. The $250 of write-offs exceeds the original $180 estimate by $70, leaving a <b>temporary debit balance</b> of $70. Assume no other entries affect the Allowance before year-end. <span class="frag" data-step="2">Suppose the company expects to collect all remaining $1,250 and no recoveries on written-off accounts.</span></p>
         <table class="je compact">
           <caption>Write-off, then the Dec 31, 2027 adjustment</caption>
           <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
@@ -681,14 +681,14 @@
           <caption>Allowance balance</caption>
           <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
           <tbody>
-            <tr class="frag" data-step="2"><td>Credit 180 − debit 250: unadjusted <b>debit</b> balance</td><td class="n">70</td></tr>
+            <tr class="frag" data-step="2"><td>Debit 250 − credit 180 = unadjusted <b>debit</b> balance</td><td class="n">70</td></tr>
             <tr class="frag" data-step="3"><td>Adjusting entry, a credit (target ending balance zero)</td><td class="n">70</td></tr>
             <tr class="strong frag" data-step="4"><td>Ending balance</td><td class="n sum dbl">0</td></tr>
           </tbody>
         </table>
       </div>
     </div>
-    <p class="result frag" data-step="4">Suppose the company expects to collect all remaining $1,250 and no recoveries on written-off accounts: the target allowance is zero, so debit Credit Loss Expense $70, credit Allowance $70. Part 3 shows how to estimate the allowance.</p>
+    <p class="result frag" data-step="4">The $70 credit brings the allowance to zero. Part 3 shows how to estimate the allowance.</p>
   </section>
 
   <!-- 24: build - the two recovery entries post to A/R, the allowance and cash -->
