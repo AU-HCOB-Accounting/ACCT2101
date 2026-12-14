@@ -491,7 +491,7 @@
   <section class="slide" data-video="V08-C2">
     <p class="kicker">Part 2 · Allowance method</p>
     <h2>Back to the $1,500 example — the allowance method's estimate</h2>
-    <p class="sub">$1,500 of credit sales in 2026, none collected; Customer #1 owes $180; records say 12% will be uncollectible</p>
+    <p class="sub">2026 credit sales $1,500 · None collected · Customer #1 owes $180 · Estimated loss rate 12% · Unadjusted allowance $0</p>
     <div class="cols">
       <div>
         <p>Instead of waiting for an actual write-off, a company using the allowance method recognizes expected credit losses when it records receivables and updates the estimate at each reporting date. In this example, we show the estimate through a year-end <b>adjusting entry</b>. This matches the anticipated loss with the period's sales revenue, satisfying the matching principle.</p>
@@ -532,21 +532,21 @@
         </div>
       </div>
     </div>
-    <p class="result frag" data-step="4">The $180 expense sits in 2026, next to the $1,500 of sales. Accounts Receivable still shows $1,500: nobody knows yet which customer will not pay.</p>
+    <p class="result frag" data-step="4">The $180 expense sits in 2026, next to the $1,500 of sales. Accounts Receivable still shows $1,500: the company has not identified any specific balance to write off.</p>
   </section>
 
   <!-- 20 -->
   <section class="slide" data-video="V08-C2">
     <p class="kicker">Part 2 · Allowance method</p>
     <h2>A contra-asset account, and net realizable value</h2>
-    <p class="sub">The allowance reduces Accounts Receivable to the cash the company realistically expects to collect</p>
+    <p class="sub">On the balance sheet, the allowance is subtracted from Accounts Receivable to show the cash the company expects to collect</p>
     <div class="cols">
       <div>
-        <div class="box term"><span class="lbl">Term</span><b>Allowance for Credit Losses</b> (also called <em>Allowance for Doubtful Accounts</em>): a <b>contra-asset account</b>. Because it is a contra-asset, its normal balance is a <b>credit</b>, the opposite of an asset. It reduces Accounts Receivable to its net realizable value on the balance sheet.</div>
-        <p><b>Why not credit Accounts Receivable directly?</b> The A/R control account is made up of specific subsidiary customer accounts, and at the time of the estimate the company does not yet know which specific customer will default. The Allowance account is a holding place for this aggregate estimated reduction.</p>
+        <div class="box term"><span class="lbl">Term</span><b>Allowance for Credit Losses</b> (also called <em>Allowance for Doubtful Accounts</em>): a <b>contra-asset account</b>. Because it is a contra-asset, its normal balance is a <b>credit</b>, the opposite of an asset. On the balance sheet, it is subtracted from Accounts Receivable to show net realizable value.</div>
+        <p><b>Why not credit Accounts Receivable directly?</b> The A/R control account must equal the total of the individual customer accounts in the subsidiary ledger, and at the time of the estimate the company does not yet know which specific customer will default. The Allowance account is a holding place for this aggregate estimated reduction.</p>
       </div>
       <div>
-        <p><span class="term">Net realizable value</span> (NRV) is the amount of cash the company realistically expects to collect.</p>
+        <p><span class="term">Net realizable value</span> (NRV) is the amount of cash the company expects to collect from its receivables.</p>
         <div class="formula sm">NRV = Accounts Receivable − Allowance for Credit Losses</div>
         <table class="sm">
           <caption>Balance sheet presentation, Dec 31, 2026</caption>
@@ -640,10 +640,10 @@
   <section class="slide" data-video="V08-C2">
     <p class="kicker">Part 2 · Write-offs</p>
     <h2>What if the write-off is larger than the allowance?</h2>
-    <p class="sub">Same start (A/R $1,500, Allowance $180), but suppose accounts totaling $250 are written off on Mar 3, 2027</p>
+    <p class="sub">What if: same start (A/R $1,500, Allowance $180), but accounts totaling $250 are written off on Mar 3, 2027, instead of $180</p>
     <div class="cols">
       <div>
-        <p>The entry is the same: debit Allowance, credit A/R. It leaves a <b>temporary debit balance</b> of $70 in the Allowance, meaning the original estimate was too low. The next period-end adjusting entry corrects it.</p>
+        <p>The entry is the same: debit Allowance, credit A/R. The $250 of write-offs exceeds the original $180 estimate by $70, leaving a <b>temporary debit balance</b> of $70. Assume no other entries affect the Allowance before year-end.</p>
         <table class="je compact">
           <caption>Write-off, then the Dec 31, 2027 adjustment</caption>
           <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
@@ -655,7 +655,7 @@
             <tr class="frag" data-step="3"><td></td><td class="ind">Allowance for Credit Losses</td><td class="n"></td><td class="n">70</td></tr>
           </tbody>
         </table>
-        <div class="box warn"><span class="lbl">Watch out</span>The write-off entry <b>never</b> directly touches Credit Loss Expense under the allowance method.</div>
+        <div class="box warn"><span class="lbl">Watch out</span>The write-off entry <b>itself</b> records no Credit Loss Expense. Here, the additional $70 comes through a separate adjusting entry.</div>
       </div>
       <div>
         <div class="taccts">
@@ -688,14 +688,14 @@
         </table>
       </div>
     </div>
-    <p class="result frag" data-step="4">If the target ending balance is zero, the adjusting entry is debit Credit Loss Expense $70, credit Allowance $70. Part 3 shows how a company sets the target.</p>
+    <p class="result frag" data-step="4">Suppose the company expects to collect all remaining $1,250 and no recoveries on written-off accounts: the target allowance is zero, so debit Credit Loss Expense $70, credit Allowance $70. Part 3 shows how to estimate the allowance.</p>
   </section>
 
   <!-- 24: build - the two recovery entries post to A/R, the allowance and cash -->
   <section class="slide" data-video="V08-C2">
     <p class="kicker">Part 2 · Recoveries</p>
     <h2>Allowance method — the customer pays after all</h2>
-    <p class="sub">After the write-off: A/R $1,320, Allowance $0. Jun 9, 2027: Customer #1 unexpectedly pays the $180 in full</p>
+    <p class="sub">Back to the main example: after the $180 write-off, A/R $1,320, Allowance $0. Jun 9, 2027: Customer #1 unexpectedly pays the $180 in full</p>
     <div class="cols">
       <div>
         <p>Two steps, similar to the direct method, but using the <b>Allowance</b> account instead of Credit Loss Expense.</p>
@@ -740,7 +740,7 @@
         </div>
       </div>
     </div>
-    <p class="result frag" data-step="5">A/R, Allowance and Cash are all balance sheet accounts, so this recovery has no net effect on the income statement.</p>
+    <p class="result frag" data-step="5">These two recovery entries affect only balance sheet accounts (A/R, Allowance and Cash), so neither entry changes net income.</p>
   </section>
 
   <!-- 25 -->
@@ -752,11 +752,11 @@
       <caption>Entries under each method</caption>
       <thead><tr><th scope="col">Event</th><th scope="col">Direct write-off method</th><th scope="col">Allowance method</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Dec 31, 2026: end of Period 1</th><td>No entry</td><td><span class="dc dr">Dr</span> Credit Loss Expense 180<br><span class="dc cr">Cr</span> Allowance for Credit Losses 180</td></tr>
+        <tr><th scope="row">Dec 31, 2026: end of Period 1</th><td>No entry for the estimate</td><td><span class="dc dr">Dr</span> Credit Loss Expense 180<br><span class="dc cr">Cr</span> Allowance for Credit Losses 180</td></tr>
         <tr><th scope="row">Mar 3, 2027: write-off</th><td><span class="dc dr">Dr</span> Credit Loss Expense 180<br><span class="dc cr">Cr</span> Accounts Receivable—Customer #1 180</td><td><span class="dc dr">Dr</span> Allowance for Credit Losses 180<br><span class="dc cr">Cr</span> Accounts Receivable—Customer #1 180</td></tr>
         <tr><th scope="row">Jun 9, 2027: recovery, Step 1</th><td><span class="dc dr">Dr</span> Accounts Receivable—Customer #1 180<br><span class="dc cr">Cr</span> Credit Loss Expense 180</td><td><span class="dc dr">Dr</span> Accounts Receivable—Customer #1 180<br><span class="dc cr">Cr</span> Allowance for Credit Losses 180</td></tr>
         <tr><th scope="row">Jun 9, 2027: recovery, Step 2</th><td><span class="dc dr">Dr</span> Cash 180<br><span class="dc cr">Cr</span> Accounts Receivable—Customer #1 180</td><td><span class="dc dr">Dr</span> Cash 180<br><span class="dc cr">Cr</span> Accounts Receivable—Customer #1 180</td></tr>
-        <tr><th scope="row">When the expense is recorded</th><td>At the write-off (Period 2)</td><td>At the end of Period 1, with the sales</td></tr>
+        <tr><th scope="row">Expense first recorded, in this example</th><td>At the write-off (Period 2)</td><td>At the end of Period 1, with the sales</td></tr>
         <tr><th scope="row">Under GAAP</th><td>Acceptable only if the difference is immaterial</td><td>Required if the difference is material</td></tr>
       </tbody>
     </table>
@@ -1647,8 +1647,8 @@
     <ol class="steps">
       <li>A <b>receivable</b> is a right to receive money from another party. A sale on account debits Accounts Receivable and credits Sales Revenue for goods or Service Revenue for services. The subsidiary ledger tracks each customer's balance, and the control account holds the total.</li>
       <li>The <b>direct write-off method</b> records Credit Loss Expense when a specific account is written off. It can delay recognition of an expected loss and is acceptable only when the difference between the methods is immaterial to the financial statements.</li>
-      <li>Under the <b>allowance method</b>, a company recognizes expected credit losses when it records receivables and updates the estimate at each reporting date. To increase the allowance, debit Credit Loss Expense and credit Allowance for Credit Losses (a contra-asset). <b>NRV</b> = Accounts Receivable − Allowance.</li>
-      <li>Under the allowance method, a <b>write-off</b> (debit Allowance, credit A/R) changes neither NRV nor net income; a <b>recovery</b> reverses the write-off, then records the cash, with no income statement effect.</li>
+      <li>Under the <b>allowance method</b>, a company recognizes expected credit losses when it records receivables and updates the estimate at each reporting date. When an adjusting entry increases the allowance, debit Credit Loss Expense and credit Allowance for Credit Losses (a contra-asset). <b>NRV</b> = Accounts Receivable − Allowance.</li>
+      <li>Under the allowance method, a <b>write-off</b> (debit Allowance, credit A/R) changes neither NRV nor net income; the two <b>recovery</b> entries reverse the write-off, then record the cash, and neither changes net income.</li>
       <li><b>Percent-of-sales</b>: expense = net credit sales × %. <b>Percent-of-receivables</b> and <b>aging</b>: find the target allowance; the expense is the plug from the unadjusted balance. Draw the T-account.</li>
       <li><b>Notes</b>: interest = principal × rate × time; accrue it at year-end; collect the maturity value. <b>Ratios</b>: acid-test, A/R turnover, days' sales in receivables.</li>
     </ol>

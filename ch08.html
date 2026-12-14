@@ -788,8 +788,9 @@
   <h3 class="subsection-title">The Adjusting Entry<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/d44a59b3-2e64-49b6-ac87-e0b1b2a4b40c" target="_blank" rel="noopener" title="Lecture 20 · 25:35 — The Allowance Method and Adjusting Entries (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    Assume a company has $1,500 in credit sales and historical records indicate that 12% will be uncollectible.
-    At the end of the period, the company records:
+    Assume a company has $1,500 in credit sales, all still outstanding at year-end. Based on its records and current
+    conditions, it estimates that 12% of these sales will be uncollectible. The Allowance for Credit Losses has a zero
+    balance before adjustment. At the end of the period, the company records:
   </p>
 
   <div class="journal-entry">
@@ -814,13 +815,13 @@
     <p>
       <strong>Allowance for Credit Losses</strong> (also called <em>Allowance for Doubtful Accounts</em>) is a
       <strong>contra-asset account</strong>. Because it is a contra-asset, its normal balance is a
-      <strong>credit</strong>&mdash;the opposite of an asset. It reduces the Accounts Receivable balance to its
-      <em>net realizable value</em> on the balance sheet.
+      <strong>credit</strong>&mdash;the opposite of an asset. On the balance sheet, it is subtracted from Accounts
+      Receivable to show <em>net realizable value</em>, without changing the individual customer balances.
     </p>
     <p style="margin-top:0.5rem;">
-      Why not directly credit Accounts Receivable? Because the A/R control account is composed of specific
-      subsidiary customer accounts, and at the time of the estimate, the company does <em>not</em> yet know
-      which specific customer will default. The Allowance account serves as a holding place for this aggregate
+      Why not directly credit Accounts Receivable? Because the A/R control account must equal the total of the
+      individual customer accounts in the subsidiary ledger, and at the time of the estimate, the company does
+      <em>not</em> yet know which specific customer will default. The Allowance account serves as a holding place for this aggregate
       estimated reduction.
     </p>
   </div>
@@ -828,7 +829,7 @@
   <h3 class="subsection-title">Net Realizable Value (NRV)<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/f8de6994-8114-4069-9890-57b057a5fb9d" target="_blank" rel="noopener" title="Lecture 20 · 32:23 — Balance Sheet Presentation: Net Realizable Value (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    <strong>Net Realizable Value</strong> is the actual amount of cash the company realistically expects to collect.
+    <strong>Net Realizable Value</strong> is the amount of cash the company expects to collect from its receivables.
     It is calculated as:
   </p>
 
@@ -938,12 +939,15 @@
   <h3 class="subsection-title">What If the Write-off Exceeds the Allowance?<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/9949cd47-bfbd-472c-96cf-9ed114970e46" target="_blank" rel="noopener" title="Lecture 20 · 52:12 — What If the Write-off Exceeds the Allowance? (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    If the actual write-off is greater than the allowance balance (e.g., write-off $250 but allowance is only $180),
-    the entry is the same&mdash;debit Allowance, credit A/R. This creates a <strong>temporary debit balance</strong>
-    of $70 in the Allowance account, meaning the original estimate was too low. This debit balance is corrected at
-    the next period-end adjusting entry. For instance, if the target ending balance is zero, the adjusting entry
-    would be: debit Credit Loss Expense $70, credit Allowance $70. The write-off entry <em>never</em> directly
-    touches Credit Loss Expense under the allowance method.
+    If the actual write-offs are greater than the allowance balance (e.g., write-offs of $250 when the allowance is
+    only $180), the entry is the same&mdash;debit Allowance, credit A/R. The $250 of write-offs exceeds the original
+    $180 estimate by $70, which leaves a <strong>temporary debit balance</strong> of $70 in the Allowance account.
+    Assume there are no further entries affecting the allowance before year-end. Suppose new information supports an
+    estimate of full collection of the remaining $1,250 and no recoveries on the accounts written off. The target
+    ending allowance is therefore zero. To eliminate the $70 debit balance, the company debits Credit Loss Expense
+    $70 and credits Allowance for Credit Losses $70. The write-off entry <em>itself</em> records no Credit Loss
+    Expense under the allowance method; in this example, the additional expense comes through the separate adjusting
+    entry.
   </p>
 
   <div class="callout quick-check" id="qc-08-05" data-min="1">
@@ -1002,8 +1006,8 @@
   </div>
 
   <p>
-    Because all accounts involved are balance sheet accounts (A/R, Allowance, Cash), this recovery has
-    <strong>no net effect on the income statement</strong>.
+    These two recovery entries affect only balance sheet accounts (A/R, Allowance, Cash), so
+    <strong>neither entry changes net income</strong>.
   </p>
 
   <figure class="figure">
@@ -1511,7 +1515,7 @@
       <dd>A contra-asset account (also called Allowance for Doubtful Accounts) that reduces Accounts Receivable to its net realizable value. Normal balance is credit.</dd>
 
       <dt>Net Realizable Value</dt>
-      <dd>The amount of cash a company realistically expects to collect: A/R minus Allowance for Credit Losses.</dd>
+      <dd>The amount of cash a company expects to collect from its receivables: A/R minus Allowance for Credit Losses.</dd>
 
       <dt>Percent-of-Sales Method</dt>
       <dd>An income statement approach that computes credit loss expense directly as a percentage of net credit sales.</dd>
