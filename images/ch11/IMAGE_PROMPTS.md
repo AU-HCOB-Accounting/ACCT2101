@@ -15,7 +15,7 @@ Create a clean, professional educational infographic for a university accounting
   - "Par (face) value + coupon rate"
   - "Periodic interest payments"
   - "Principal repaid at maturity"
-  - "Used to raise large capital"
+  - "Used to raise a large total amount"
 
 **Card 2 — Long-Term Notes Payable:**
 - Icon: a promissory note/document with pen icon
@@ -24,18 +24,18 @@ Create a clean, professional educational infographic for a university accounting
   - "Direct borrowing from lender"
   - "Usually one creditor (e.g., bank)"
   - "Installment or lump-sum repayment"
-  - "Generally unsecured"
+  - "May be secured or unsecured"
 
 **Card 3 — Mortgages Payable:**
 - Icon: a house/building with key icon
 - Color: Gold/amber (#d4a84b) header
 - Bullet points:
-  - "Secured by specific property"
-  - "Fixed periodic payments"
-  - "Long terms (15–30 years)"
-  - "Lender can seize property if default"
+  - "Secured by real property"
+  - "Often repaid in fixed monthly installments"
+  - "Often 15–30 years"
+  - "The lender may foreclose if the borrower defaults"
 
-Bottom label: "All reported in the Long-Term Liability section of the Balance Sheet"
+Bottom label: "Report the current portion under current liabilities and the remainder under long-term liabilities."
 
 Style: White background, clean sans-serif font (like Helvetica), subtle drop shadows on cards, no decorative elements. Professional textbook quality. 860px wide, ~380px tall.
 
@@ -45,24 +45,10 @@ Style: White background, clean sans-serif font (like Helvetica), subtle drop sha
 **Used in:** Section 3 — Long-Term Notes Payable (Figure 11-2)
 **Purpose:** Visual showing how each notes payable payment is allocated between principal and interest
 
-**Prompt:**
-Create a professional educational stacked bar chart for a university accounting textbook showing how each notes payable payment is allocated between principal and interest.
-
-Show 4 vertical stacked bars (one per year: 2027, 2028, 2029, 2030), each representing a total annual payment:
-- **Blue portion** (#1a3a5c): Principal payment ($5,000 each year — constant)
-- **Red/coral portion** (#e57373): Interest expense (decreasing: $1,200, $900, $600, $300)
-
-Above each bar, show the total payment amount: $6,200, $5,900, $5,600, $5,300.
-
-X-axis: Year labels (Dec. 31, 2027 through Dec. 31, 2030)
-Y-axis: Dollar amount ($0 to $7,000)
-
-Add a legend: Blue = Principal ($5,000 constant), Red = Interest (decreasing)
-Add an annotation arrow pointing to the decreasing red portions with text: "Interest decreases as balance shrinks"
-
-Below the chart, show the outstanding balance at each point: $20,000 → $15,000 → $10,000 → $5,000 → $0
-
-Style: Clean chart on white background, sans-serif font, navy blue and coral red color scheme. 860px wide, ~450px tall.
+**Drawn by code, not by an image tool:** `video/acct2101/textbook_v2/ch11fig/draw_charts.py` (a chart's numbers must be exact). It computes every number from the chapter's facts, checks it against the page, and shows:
+- Four stacked bars, December 31 of 2028 to 2031: principal $6,000 each (blue), interest $1,920, $1,440, $960, $480 (orange), totals $7,920, $7,440, $6,960, $6,480
+- The balance after each payment: $18,000, $12,000, $6,000, $0
+- A band: "Interest is 8% of the beginning balance, so it falls as the balance falls."
 
 ---
 
@@ -70,54 +56,22 @@ Style: Clean chart on white background, sans-serif font, navy blue and coral red
 **Used in:** Section 4 — Mortgages Payable (Figure 11-3)
 **Purpose:** Area chart or stacked visualization showing how fixed mortgage payments shift from interest-heavy to principal-heavy
 
-**Prompt:**
-Create a professional educational area chart for a university accounting textbook showing how fixed mortgage payments shift from interest-heavy to principal-heavy over 30 years.
-
-Show a stacked area chart spanning 360 months (x-axis) where the total height remains constant at $599.98 (the fixed monthly payment):
-- **Bottom area (red/coral #e57373)**: Interest portion — starts very large (~$500) and gradually decreases to near $0
-- **Top area (green #4caf50)**: Principal portion — starts very small (~$100) and gradually increases to ~$600
-
-Key visual features:
-- The crossover point (where interest = principal) should be clearly marked at approximately month 180 with a dashed vertical line and label "Crossover Point"
-- Left side label: "Early payments: mostly interest"
-- Right side label: "Later payments: mostly principal"
-
-X-axis: Month (0, 60, 120, 180, 240, 300, 360)
-Y-axis: Dollar amount ($0 to $600)
-Fixed line at $599.98 across the top
-
-Legend: Red = Interest, Green = Principal
-
-Style: Clean chart on white background, sans-serif font. Professional textbook quality. 860px wide, ~400px tall.
+**Drawn by code, not by an image tool:** `video/acct2101/textbook_v2/ch11fig/draw_charts.py` (a chart's numbers must be exact). It computes every number from the chapter's facts, checks it against the page, and shows:
+- The 360 payments of Quillstone Learning's mortgage, interest (orange) below principal (blue); regular monthly payment $839.06
+- A mark at payment 250, where principal first exceeds interest ($418.87 and $420.19)
+- A band: the first payment ($750.00 and $89.06) and the final payment ($835.48: $5.19 and $830.29)
 
 ---
 
 ## 4. fig11-4.png (debt-equity-ratio)
 **Used in:** Section 6 — Debt to Equity Ratio (Figure 11-4)
-**Purpose:** Infographic showing the debt to equity ratio formula and interpretation
+**Purpose:** The debt to equity ratio: formula, how to read it, and Larkmont Beverage's two years
 
-**Prompt:**
-Create a professional educational infographic for a university accounting textbook showing the debt to equity ratio formula, interpretation, and example.
-
-**Top section — Formula:**
-- Large formula display: "Total Liabilities ÷ Total Equity"
-- Subtitle: "Measures Financial Leverage"
-
-**Middle section — Interpretation Scale:**
-- A horizontal scale/gauge from 0 to 5+
-- Below 1.0 marked in green: "More equity than debt (lower risk)"
-- At 1.0 marked with a bold line: "Equal debt and equity"
-- Above 1.0 marked in orange→red gradient: "More debt than equity (higher leverage)"
-
-**Bottom section — PepsiCo Example (two side-by-side boxes):**
-- Box 1 (2021): Total Liabilities $76,226M ÷ Total Equity $16,151M = **4.72**
-- Box 2 (2020): Total Liabilities $79,366M ÷ Total Equity $13,552M = **5.86**
-- Arrow between them with text: "Improved — less reliance on debt"
-
-**Side note callout:**
-"A high ratio is common in capital-intensive industries. Always compare within the same industry."
-
-Style: Navy blue (#1a3a5c) primary color, white background, clean sans-serif font, subtle shadows. 860px wide, ~500px tall.
+**Drawn by code, not by an image tool:** `video/acct2101/textbook_v2/ch11fig/draw_charts.py` (a chart's numbers must be exact). It computes every number from the chapter's facts, checks it against the page, and shows:
+- The formula, Total Liabilities ÷ Total Equity: "How many dollars of liabilities a company has for each dollar of equity"
+- Three readings for companies with positive equity: below 1, equal to 1, above 1
+- Larkmont Beverage (dollars in millions): December 31, 2025, $72,600 ÷ $12,100 = 6.00; December 31, 2026, $70,200 ÷ $15,600 = 4.50; "The ratio fell from 6.00 to 4.50"
+- A band: "Debt levels differ across industries, so compare a company with similar businesses."
 
 ---
 
@@ -125,38 +79,6 @@ Style: Navy blue (#1a3a5c) primary color, white background, clean sans-serif fon
 **Used in:** Section 2 — Visualizing the Bond's Life (Figure 11-5)
 **Purpose:** Timeline showing cash flows over a bond's life from issuance through periodic interest payments to maturity
 
-**Prompt:**
-Create a clean, professional educational timeline diagram for a university accounting textbook showing the cash flows over a bond's life.
-
-Show a horizontal timeline with 5 labeled points connected by a thick navy line:
-
-**Point 1 — "Issuance" (left end, large red dot):**
-- Label above: "Issuance"
-- Label below: "Receive $10M"
-- Arrow pointing DOWN into the timeline (cash inflow)
-
-**Point 2 — "Period 1" (small navy dot):**
-- Label above: "Period 1"
-- Label below: "Pay $600K"
-- Arrow pointing UP from the timeline (cash outflow)
-
-**Point 3 — "Period 2" (small navy dot):**
-- Label above: "Period 2"
-- Label below: "Pay $600K"
-- Arrow pointing UP
-
-**Point 4 — "…" (small navy dot):**
-- Label above: "…"
-- Label below: "Pay $600K"
-- Arrow pointing UP
-
-**Point 5 — "Maturity" (right end, large red dot):**
-- Label above: "Maturity"
-- Label below: "Pay $10.6M" with sub-label "(Principal $10M + Final Interest $600K)"
-- Arrow pointing UP (largest arrow)
-
-Color-code the cash flows:
-- Green arrow for inflow (issuance)
-- Red arrows for outflows (interest + maturity)
-
-Style: White background, clean sans-serif font (Helvetica), navy blue (#1a3a5c) timeline, generous spacing between nodes so labels don't overlap. Professional textbook quality. 860px wide, ~300px tall.
+**Drawn by code, not by an image tool:** `video/acct2101/textbook_v2/ch11fig/draw_charts.py` (a chart's numbers must be exact). It computes every number from the chapter's facts, checks it against the page, and shows:
+- The issuer's cash flows on $8,000,000 of five-year, 5% bonds issued at par: + $8,000,000 at issuance, − $400,000 at the end of years 1 to 4, − $8,400,000 at maturity
+- A band: "Paid at maturity: $8,000,000 principal + $400,000 final interest = $8,400,000"

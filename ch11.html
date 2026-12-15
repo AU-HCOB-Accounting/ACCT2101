@@ -156,7 +156,7 @@
       margin-bottom: 0.5rem;
     }
     .payment-bar .bar-interest {
-      background: #e57373;
+      background: #eb6834;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -166,7 +166,7 @@
       font-family: 'Helvetica Neue', Arial, sans-serif;
     }
     .payment-bar .bar-principal {
-      background: #4caf50;
+      background: #1f5fa8;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -302,9 +302,8 @@
 
   <p>
     In <a href="ch10.html">Chapter 10</a>, we examined <strong>current liabilities</strong>&mdash;obligations due
-    within one year or one operating cycle, whichever is longer. Now we turn to the other side of the balance sheet:
-    <strong>long-term liabilities</strong>. These are obligations that extend <em>beyond</em> one year (or one operating
-    cycle) and are reported in the <strong>long-term liability section</strong> of the balance sheet.
+    within one year or one operating cycle, whichever is longer. We now turn to <strong>long-term liabilities</strong>, which are due <em>beyond</em> that
+    period and are reported in the <strong>long-term liability section</strong> of the balance sheet.
   </p>
 
   <div class="callout key-term">
@@ -340,10 +339,10 @@
   <h2 class="section-title" id="sec-bonds">2. Bonds Payable: An Overview<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/90f67897-f709-4854-a8af-294824a21f76" target="_blank" rel="noopener" title="Lecture 25 · 1:10 — The Concept of Bonds Payable (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
 
   <p>
-    When a company needs to raise a very large amount of capital, it may issue <strong>bonds</strong>. A bond
-    functions similarly to a promissory note: the issuing company borrows money from investors (bondholders)
-    and promises to repay the principal at a specified <strong>maturity date</strong>, while making periodic
-    <strong>interest payments</strong> along the way.
+    A company can raise a large total amount by selling <strong>bonds</strong> to many investors. Each bond
+    represents part of the total amount borrowed, and it functions similarly to a promissory note: the issuing
+    company borrows money from investors (bondholders) and promises to repay the principal at a specified
+    <strong>maturity date</strong>, while making periodic <strong>interest payments</strong> along the way.
   </p>
 
   <div class="callout key-term">
@@ -353,8 +352,8 @@
       This is the principal amount the issuer promises to repay at maturity.
     </p>
     <p style="margin-top:0.5rem;">
-      <strong>Coupon Rate (Stated Rate)</strong> &mdash; The interest rate printed on the bond certificate.
-      It determines the amount of interest the issuer will pay to bondholders each period.
+      <strong>Coupon Rate (Stated Rate)</strong> &mdash; The annual interest rate printed on the bond certificate.
+      It is used to calculate the bond&rsquo;s cash interest payments.
     </p>
     <p style="margin-top:0.5rem;">
       <strong>Maturity Date</strong> &mdash; The date on which the bond issuer must repay the full par value
@@ -365,8 +364,8 @@
   <h3 class="subsection-title">How Bond Issuance Works</h3>
 
   <p>
-    Consider a company that issues a bond with a <strong>par value of $8,000,000</strong> and a
-    <strong>coupon rate of 5%</strong>. At the time of issuance, the company receives $8,000,000 in cash
+    Consider a company that issues five-year bonds with a <strong>total par value of $8,000,000</strong> and an
+    <strong>annual coupon rate of 5%</strong>. At the time of issuance, the company receives $8,000,000 in cash
     from investors. The journal entry is straightforward:
   </p>
 
@@ -393,16 +392,15 @@
   </p>
 
   \[
-    \text{Annual Interest} = \text{Par Value} \times \text{Coupon Rate}
+    \text{Annual Cash Interest} = \text{Par Value} \times \text{Annual Coupon Rate}
   \]
 
   <p>
-    In our example: \( \$8{,}000{,}000 \times 5\% = \$400{,}000 \) per year (the bond pays interest annually). Each time the company makes
-    an interest payment, it records:
+    In our example: \( \$8{,}000{,}000 \times 5\% = \$400{,}000 \) per year (the bonds pay interest once a year). At the end of each of the first four years, the company records:
   </p>
 
   <div class="journal-entry">
-    <div class="je-date">Each Interest Payment Date</div>
+    <div class="je-date">End of Years 1&ndash;4</div>
     <div class="je-line">
       <span class="je-acct">Interest Expense</span>
       <span class="je-dr">400,000</span>
@@ -419,13 +417,14 @@
   <h3 class="subsection-title">Visualizing the Bond&rsquo;s Life</h3>
 
   <p>
-    The timeline below illustrates the cash flows over a bond&rsquo;s life. The issuer receives cash at
-    issuance, pays interest each period, and repays the principal plus the final interest payment at maturity.
+    The timeline below illustrates the issuer&rsquo;s cash flows over the bonds&rsquo; life. The issuer receives cash at
+    issuance, pays interest at the end of each of the first four years, and pays the principal plus the fifth and
+    final interest payment at maturity.
   </p>
 
   <figure class="figure">
     <img src="images/ch11/fig11-5.png"
-         alt="Timeline showing bond cash flows: Receive $8M at issuance, pay $400K interest each period, pay $8.4M at maturity">
+         alt="Timeline of the issuer's cash flows: receive $8,000,000 at issuance, pay $400,000 in each of years 1 to 4, pay $8,400,000 in year 5 ($8,000,000 principal plus $400,000 final interest)">
     <figcaption class="figure-caption">Figure 11-5. Cash Flows Over a Bond&rsquo;s Life</figcaption>
   </figure>
 
@@ -433,7 +432,7 @@
 
   <p>
     At the maturity date, the company must repay the full face value of the bond <em>plus</em> the final
-    interest installment. The journal entry at maturity:
+    interest payment. The fifth interest payment is included in the $8,400,000 paid at maturity:
   </p>
 
   <div class="journal-entry">
@@ -459,11 +458,12 @@
   <div class="callout think">
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
-      In this introductory example, we assumed the <strong>coupon rate equals the market interest rate</strong>,
-      so the bond was issued at <em>exactly</em> par value. In practice, if the market rate differs from the
-      coupon rate, the bond may be issued at a <strong>premium</strong> (above par) or a <strong>discount</strong>
-      (below par). These more complex scenarios&mdash;including premium/discount amortization&mdash;are covered
-      in depth in upper-level accounting courses.
+      The <strong>market interest rate</strong> is the rate investors can earn on bonds with similar risk and maturity.
+      In this introductory example, we assumed that the coupon rate equals the market rate at issuance,
+      so the bonds sold at <em>exactly</em> par value. If the market rate is higher than the coupon rate, the bonds
+      sell at a <strong>discount</strong> (below par); if it is lower, they sell at a <strong>premium</strong> (above par).
+      In all three cases, annual cash interest is $400,000, and the issuer repays $8,000,000 at maturity. The issue
+      price affects interest expense; upper-level accounting courses cover that calculation.
     </p>
     <p style="margin-top:0.5rem;">
       For now, focus on the core concept: companies issue bonds to raise large sums of capital, record
@@ -475,7 +475,7 @@
 
   <div class="callout quick-check" id="qc-11-01" data-min="1">
     <div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 1</div>
-    <p class="qc-q">Suppose the $8,000,000, 5% bond in this section matures 5 years after it is issued. Right after the company makes its third annual interest payment, what is the balance of Bonds Payable?</p>
+    <p class="qc-q">The company in this section issued $8,000,000 of five-year, 5% bonds at par. Right after it makes its third annual interest payment, what is the balance of Bonds Payable?</p>
     <ul class="choices two">
       <li><b>A.</b> $6,800,000</li>
       <li class="correct"><b>B.</b> $8,000,000</li>
@@ -500,8 +500,8 @@
 
   <p>
     A <strong>long-term note payable</strong> functions similarly to a bond: the company borrows money and
-    pays interest. The key difference is in size and structure. While bonds are typically issued in large
-    denominations to many investors, notes payable represent a direct borrowing arrangement, usually with
+    pays interest. The key difference is in size and structure. With bonds, a company can raise a large total
+    amount from many investors, while notes payable represent a direct borrowing arrangement, usually with
     a single lender such as a bank.
   </p>
 
@@ -523,8 +523,8 @@
   <h3 class="subsection-title">Issuance of a Long-Term Note<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/a583f5ab-bc42-480e-a387-f37dc3f09bd2" target="_blank" rel="noopener" title="Lecture 25 · 12:57 — PowerPoint Example: Journalizing Long-Term Notes Payable (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
 
   <p>
-    At the date of issuance, the journal entry is identical to that of a bond: the borrower receives cash
-    and records the liability.
+    When a company borrows cash by signing a note for the amount received, it debits Cash and credits Notes
+    Payable. This follows the same pattern as issuing bonds at par.
   </p>
 
   <div class="callout example">
@@ -532,7 +532,8 @@
     <p>
       On <strong>December 31, 2027</strong>, Quillstone Learning signs a <strong>$24,000 note payable</strong>.
       The note is due in <strong>four annual installments of $6,000</strong>, plus <strong>8% interest</strong>
-      on the unpaid balance, to be paid each December 31.
+      on the unpaid balance, to be paid each December 31. Earlier that day, Quillstone issued common stock for
+      $10,000 cash, so it has $34,000 available for the four payments.
     </p>
   </div>
 
@@ -562,14 +563,13 @@
   <div class="callout key-term">
     <div class="callout-label"><span class="icon">&#128273;</span> KEY FORMULA</div>
     <p>
-      Interest is always computed on the <strong>beginning balance</strong> of the period:
+      When principal is paid at the end of each period and the balance does not otherwise change during the
+      period, interest is computed on the <strong>beginning balance</strong>:
     </p>
-    \[
-      \text{Interest Expense} = \text{Beginning Balance} \times \text{Interest Rate} \times \text{Time}
-    \]
+    \[\begin{gathered}\text{Interest Expense} = \text{Beginning Balance} \\ \times \text{ Annual Interest Rate} \times \text{Time in Years}\end{gathered}\]
     <p style="margin-top:0.5rem;">
-      For an annual note with annual payments, <em>Time</em> = 1 year, so the formula simplifies to
-      Beginning Balance &times; Interest Rate.
+      For a note with annual payments, <em>Time</em> = 1 year, so the formula simplifies to
+      Beginning Balance &times; Annual Interest Rate.
     </p>
   </div>
 
@@ -578,6 +578,7 @@
     $6,000 of principal each year, plus interest computed on the beginning balance at 8%.
   </p>
 
+  <div style="overflow-x: auto;">
   <table class="amort-table">
     <thead>
       <tr>
@@ -592,7 +593,10 @@
     <tbody>
       <tr>
         <td>Dec. 31, 2027</td>
-        <td colspan="4" style="text-align:center; color:var(--text-light); font-style:italic;">Note issued</td>
+        <td style="color:var(--text-light); font-style:italic;">Note issued</td>
+        <td></td>
+        <td></td>
+        <td></td>
         <td>$24,000</td>
       </tr>
       <tr class="row-highlight">
@@ -629,6 +633,7 @@
       </tr>
     </tbody>
   </table>
+  </div>
 
   <div class="callout think">
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
@@ -722,8 +727,8 @@
 
   <figure class="figure">
     <img src="images/ch11/fig11-2.png"
-         alt="Illustration of notes payable amortization showing declining interest and constant principal payments">
-    <figcaption class="figure-caption">Figure 11-2. Notes Payable: How Each Payment Is Allocated</figcaption>
+         alt="Stacked bars of Quillstone Learning's four note payments, 2028 to 2031: $6,000 of principal each year, and interest of $1,920, $1,440, $960 and $480">
+         <figcaption class="figure-caption">Figure 11-2. Quillstone Learning&rsquo;s Note: How Each Payment Is Allocated</figcaption>
   </figure>
 
 
@@ -753,25 +758,25 @@
   <h2 class="section-title" id="sec-mortgage">4. Mortgages Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/04cecae7-cae8-40d5-b5ba-998087f50e18" target="_blank" rel="noopener" title="Lecture 25 · 10:13 — Mortgages Payable (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/0398fed5-19e4-4103-9628-2c3c296e8956" target="_blank" rel="noopener" title="Lecture 25 · 20:56 — Mortgages Payable: Characteristics and Journal Entries (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h2>
 
   <p>
-    A <strong>mortgage payable</strong> is a specific type of long-term debt that is
-    <strong>secured by a specific asset</strong>&mdash;typically real property such as land or a building.
-    Mortgages are fundamentally similar to notes payable, but they differ in two important ways:
+    A <strong>mortgage payable</strong> is a long-term debt that is
+    <strong>secured by real property</strong>, such as land or a building.
+    A mortgage is a type of note, but two features are typical of mortgages:
   </p>
 
   <div class="compare-cols">
     <div class="compare-col">
       <h4 style="color:var(--primary);">Long-Term Notes Payable</h4>
       <ul style="font-size:0.88rem; padding-left:1.2rem;">
-        <li>Generally <strong>unsecured</strong> (not backed by a specific asset)</li>
-        <li>Payment amounts may <strong>vary</strong> from period to period</li>
+        <li>May be <strong>secured or unsecured</strong></li>
+        <li>Payments may be equal or may <strong>vary</strong> from period to period</li>
         <li>Typically shorter terms (2&ndash;10 years)</li>
       </ul>
     </div>
     <div class="compare-col">
       <h4 style="color:var(--accent);">Mortgages Payable</h4>
       <ul style="font-size:0.88rem; padding-left:1.2rem;">
-        <li><strong>Secured</strong> by a specific asset (building, land, etc.)</li>
-        <li><strong>Fixed payment amount</strong> each period</li>
+        <li><strong>Secured</strong> by specific real property, such as land or a building</li>
+        <li>Often repaid through <strong>equal monthly payments</strong> of principal and interest</li>
         <li>Longer terms (15&ndash;30 years typical)</li>
       </ul>
     </div>
@@ -781,8 +786,8 @@
     <div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
     <p>
       <strong>Mortgage Payable</strong> &mdash; A long-term debt obligation that is secured by a
-      <em>security interest</em> in specific property. The borrower makes equal periodic payments (typically
-      monthly) over an extended term. If the borrower defaults, the lender can seize the pledged property.
+      <em>security interest</em> in specific real property. The borrower often makes equal monthly payments of
+      principal and interest over an extended term. If the borrower defaults, the lender may foreclose on the property.
     </p>
   </div>
 
@@ -794,9 +799,10 @@
       On <strong>December 31, 2027</strong>, Quillstone Learning purchases a building for
       <strong>$160,000</strong>. They pay <strong>$40,000 in cash</strong> and sign a <strong>30-year
       mortgage</strong> for the remaining <strong>$120,000</strong> at <strong>7.5% annual interest</strong>,
-      payable in <strong>360 monthly payments</strong> (30 &times; 12) of <strong>$839.06</strong> each
-      (the last one is $835.48, to absorb rounding),
-      beginning January 31, 2028.
+      payable in <strong>360 monthly payments</strong> (30 &times; 12) beginning January 31, 2028. The first 359
+      payments are <strong>$839.06</strong> each, and the final payment is $835.48 after rounding adjustments.
+      Earlier that day, Quillstone raised $52,000 in cash by issuing common stock for this purchase. That covers the
+      down payment and the first year&rsquo;s mortgage payments; later payments come from operations.
     </p>
   </div>
 
@@ -828,19 +834,21 @@
   <h3 class="subsection-title">The Mortgage Amortization Schedule<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/16600a1b-9781-46ee-aa0a-6e66b912dd37" target="_blank" rel="noopener" title="Lecture 25 · 22:39 — Reading the Mortgage Amortization Schedule (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
 
   <p>
-    A mortgage amortization schedule works exactly like the notes payable schedule, except the
-    <strong>total payment is fixed</strong> each period. Because the total payment remains constant while
-    the outstanding balance decreases, the allocation between interest and principal shifts over time:
+    Quillstone&rsquo;s mortgage has a fixed interest rate and is <strong>fully amortizing</strong>: the scheduled
+    payments reduce the loan balance to zero by the end of the term. In a fully amortizing, fixed-rate mortgage
+    with level payments, the regular payment of principal and interest <strong>stays the same</strong>. As the
+    balance falls, the allocation between interest and principal shifts over time:
   </p>
 
   <ul>
     <li><strong>Interest portion decreases</strong> as the outstanding balance gets smaller.</li>
-    <li><strong>Principal portion increases</strong> because more of each fixed payment goes toward
-      reducing the debt.</li>
+    <li><strong>Principal portion increases</strong> because more of each regular payment goes toward
+    reducing the debt.</li>
   </ul>
 
   <p>
-    The interest for each month is computed using the <strong>monthly interest rate</strong>:
+    Quillstone pays at the end of each month, so the interest for each month is the beginning balance times the
+    <strong>monthly interest rate</strong>:
   </p>
 
   \[
@@ -851,12 +859,13 @@
     Let&rsquo;s examine the first few payments of Quillstone Learning&rsquo;s mortgage:
   </p>
 
+  <div style="overflow-x: auto;">
   <table class="amort-table">
     <thead>
       <tr>
         <th>Payment<br>Date</th>
         <th>Beginning<br>Balance</th>
-        <th>Fixed Monthly<br>Payment</th>
+        <th>Monthly<br>Payment</th>
         <th>Interest<br>Expense</th>
         <th>Principal<br>Reduction</th>
         <th>Ending<br>Balance</th>
@@ -905,6 +914,7 @@
       </tr>
     </tbody>
   </table>
+  </div>
 
   <div class="callout quick-check" id="qc-11-04" data-min="2">
     <div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 4</div>
@@ -957,12 +967,11 @@
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
       In the early years of a mortgage, the <strong>vast majority</strong> of each payment goes toward
-      interest, not principal. In our example, only $89.06 out of the $839.06 first payment actually
-      reduces the debt&mdash;that&rsquo;s less than 11%! This is why it takes so long to build equity
-      in a home during the early years of a mortgage.
+      interest, not principal. In our example, only $89.06 of the first $839.06 payment reduces the
+      debt&mdash;that&rsquo;s less than 11%! The mortgage balance falls slowly at first and much faster near the end.
     </p>
     <p style="margin-top:0.5rem;">
-      As the loan matures, this relationship gradually reverses: interest and principal are about equal around payment 250
+      As the loan matures, this relationship gradually reverses: principal first exceeds interest in payment 250
       (about 20.8 years in), and by the final payment, almost the
       entire amount goes to principal.
     </p>
@@ -997,8 +1006,8 @@
 
   <figure class="figure">
     <img src="images/ch11/fig11-3.png"
-         alt="Chart showing how mortgage payments shift from interest-heavy to principal-heavy over time">
-    <figcaption class="figure-caption">Figure 11-3. How a Fixed Mortgage Payment Is Allocated Over Time</figcaption>
+         alt="Chart of Quillstone Learning's 360 mortgage payments of $839.06: interest falls and principal rises, principal first exceeds interest in payment 250, and the final payment is $835.48">
+    <figcaption class="figure-caption">Figure 11-3. How Each Mortgage Payment Is Allocated Over Time</figcaption>
   </figure>
 
 
@@ -1026,8 +1035,8 @@
   <h2 class="section-title" id="sec-excel">5. Practical Application: Calculating Mortgage Payments</h2>
 
   <p>
-    While you may not need to calculate mortgage payments by hand on an exam, understanding how they
-    are computed is highly practical for real-world financial decision-making.
+    You can use a spreadsheet to calculate a mortgage payment. Understanding the calculation helps you compare
+    loans and see how each payment reduces the balance.
   </p>
 
   <h3 class="subsection-title">The PMT Function<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/96e7b282-0db8-4540-92ca-71d021ac1824" target="_blank" rel="noopener" title="Lecture 25 · 30:56 — Excel Demonstration: Calculating Mortgage Payments (PMT Function) (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
@@ -1045,7 +1054,7 @@
     <ul style="margin-top:0.5rem; padding-left:1.5rem; font-size:0.88rem;">
       <li><strong>rate</strong> &mdash; Interest rate <em>per period</em> (annual rate &divide; 12 for monthly)</li>
       <li><strong>nper</strong> &mdash; Total number of payment periods</li>
-      <li><strong>pv</strong> &mdash; Present value (loan amount; enter as negative for cash outflow)</li>
+      <li><strong>pv</strong> &mdash; The loan amount. Enter it as a negative number here so that PMT returns a positive payment amount.</li>
       <li><strong>fv</strong> &mdash; Future value (usually 0 for a fully amortizing loan)</li>
       <li><strong>type</strong> &mdash; When payments are due (0 = end of period, 1 = beginning)</li>
     </ul>
@@ -1054,15 +1063,15 @@
   <div class="callout example">
     <div class="callout-label"><span class="icon">&#128221;</span> EXAMPLE — Using PMT</div>
     <p>
-      Suppose you have a <strong>$30,000 mortgage</strong> at <strong>4.8% annual interest</strong>,
+      Suppose you have a <strong>$30,000 loan</strong> at <strong>4.8% annual interest</strong>,
       paid over <strong>4 years with monthly payments</strong> (48 total payments).
     </p>
     <p style="margin-top:0.5rem; font-family:'Courier New',monospace; font-size:0.88rem;">
       =PMT(4.8%/12, 48, -30000, 0) = <strong>$688.16</strong>
     </p>
     <p style="margin-top:0.5rem;">
-      This tells you that a fixed monthly payment of <strong>$688.16</strong> will fully pay off the
-      $30,000 loan in exactly 48 months, including all interest.
+      PMT gives a regular monthly payment of <strong>$688.16</strong> when rounded to cents. With monthly interest
+      rounded to cents, the first 47 payments are $688.16 and the final payment is $688.37.
     </p>
   </div>
 
@@ -1099,16 +1108,17 @@
       <br>Period 1: \( \$688.16 - \$120.00 = \$568.16 \)</li>
     <li>Compute new balance: Beginning Balance &minus; Principal Reduction.
       <br>Period 1: \( \$30{,}000 - \$568.16 = \$29{,}431.84 \)</li>
-    <li>Repeat for all 48 periods. The balance reaches $0 at the end (the last payment absorbs a small rounding difference).</li>
+    <li>Repeat for all 48 periods. In period 48, the remaining principal is $685.63 and interest is $2.74, so the final payment is $688.37 and the balance reaches $0.</li>
   </ol>
 
   <div class="callout think">
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT — Goal Seek</div>
     <p>
       If you don&rsquo;t know the PMT function, you can use Excel&rsquo;s <strong>Goal Seek</strong> tool
-      (Data &rarr; What-If Analysis &rarr; Goal Seek). Set up the amortization table with a placeholder
-      payment amount, then tell Goal Seek to set the <em>final balance cell</em> to zero by changing the
-      <em>payment amount cell</em>. Excel will automatically calculate the correct payment of $688.16.
+      (Data &rarr; What-If Analysis &rarr; Goal Seek). Build the schedule with one payment amount linked to every
+      row, including the last row, and keep full precision in the calculations. Then set the <em>final balance cell</em>
+      to zero by changing the <em>payment amount cell</em>. The result rounds to $688.16. When payments and interest
+      are rounded to cents, adjust the last payment to clear the remaining balance.
     </p>
   </div>
 
@@ -1119,9 +1129,9 @@
   <h2 class="section-title" id="sec-ratio">6. Evaluating Performance: The Debt to Equity Ratio<span class="vlinks"><a class="vlink vlink-ppt" href="https://echo360.org/public/media/e2d93446-ece6-4b2c-bc10-448d0dad27ee" target="_blank" rel="noopener" title="Lecture 25 · 28:51 — Evaluating Business Performance: The Debt to Equity Ratio (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h2>
 
   <p>
-    When companies take on long-term debt, investors and creditors want to know how much of the
-    company&rsquo;s assets are financed by <strong>debt</strong> versus <strong>equity</strong>. The
-    <strong>debt to equity ratio</strong> provides this information.
+    When companies take on long-term debt, investors and creditors want to know how heavily the company relies on
+    creditors. The <strong>debt to equity ratio</strong> shows how many dollars of liabilities a company has for each
+    dollar of equity.
   </p>
 
   <div class="ratio-card">
@@ -1130,14 +1140,15 @@
       Total Liabilities &divide; Total Equity
     </div>
     <p>
-      This ratio measures <strong>financial leverage</strong>&mdash;the extent to which a company relies
-      on borrowed funds to finance its operations.
+      This ratio measures <strong>financial leverage</strong>&mdash;the extent to which a company relies on
+      creditors. Here, total liabilities include both current and long-term liabilities. The debt ratio from
+      <a href="ch02.html">Chapter 2</a> divides total liabilities by total <em>assets</em> instead.
     </p>
     <p style="margin-top:0.5rem;">
-      &bull; <strong>Ratio &gt; 1</strong>: The company finances more of its assets with debt than equity
-      (higher leverage, higher risk).<br>
-      &bull; <strong>Ratio &lt; 1</strong>: The company relies more on equity than debt
-      (lower leverage, lower risk).
+      For companies with positive equity:<br>
+      &bull; <strong>Ratio &gt; 1</strong>: Liabilities exceed equity.<br>
+      &bull; <strong>Ratio = 1</strong>: Liabilities and equity are equal.<br>
+      &bull; <strong>Ratio &lt; 1</strong>: Equity exceeds liabilities.
     </p>
   </div>
 
@@ -1179,27 +1190,27 @@
   \]
 
   <p>
-    Both years show ratios well above 1, indicating that Larkmont Beverage relies heavily on debt financing.
-    However, the ratio <strong>improved</strong> from 6.00 in 2025 to 4.50 in 2026, meaning Larkmont Beverage
-    reduced its reliance on debt relative to equity.
+    Both years show ratios well above 1, so Larkmont Beverage relies heavily on its creditors.
+    Its debt to equity ratio <strong>fell</strong> from 6.00 in 2025 to 4.50 in 2026: total liabilities
+    decreased, and total equity increased.
   </p>
 
   <div class="callout think">
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
       A high debt to equity ratio is not necessarily &ldquo;bad.&rdquo; Many successful companies
-      intentionally use significant debt financing because the cost of debt (interest) is often lower
-      than the cost of equity, and interest expense is generally <strong>tax-deductible</strong>. However, higher
-      leverage means higher risk: if the company cannot generate enough cash flow to service its debt,
-      it could face financial distress. Analysts always evaluate this ratio <strong>in the context of
-      the industry</strong>&mdash;capital-intensive industries (utilities, real estate) naturally carry
-      higher ratios than technology companies.
+      intentionally use significant debt financing. Borrowing often costs less than raising equity. Business interest
+      expense is generally <strong>tax-deductible</strong>, although tax rules can limit the deduction. However, other
+      things equal, more borrowing increases financial risk, because scheduled principal and interest payments still
+      come due when business is slow. Debt levels can also differ substantially <strong>across industries</strong>:
+      utilities and real estate companies often carry higher ratios than technology companies. Compare a company with
+      similar businesses, and examine its cash flows as well.
     </p>
   </div>
 
   <figure class="figure">
     <img src="images/ch11/fig11-4.png"
-         alt="Infographic showing the debt to equity ratio formula and interpretation">
+         alt="The debt to equity ratio, total liabilities divided by total equity, with Larkmont Beverage in millions of dollars: 72,600 divided by 12,100 is 6.00 in 2025, and 70,200 divided by 15,600 is 4.50 in 2026">
     <figcaption class="figure-caption">Figure 11-4. The Debt to Equity Ratio</figcaption>
   </figure>
 
@@ -1228,21 +1239,21 @@
   <div class="chapter-summary">
     <h2>Chapter Summary</h2>
     <ul>
-      <li><strong>Long-term liabilities</strong> are obligations that extend beyond one year or one operating
-        cycle and are reported in the long-term liability section of the balance sheet.</li>
-      <li><strong>Bonds payable</strong> allow companies to raise large sums of capital. The issuer receives
-        cash at issuance, makes periodic interest payments based on the coupon rate, and repays the full par
-        value at maturity.</li>
-      <li><strong>Long-term notes payable</strong> involve borrowing money with periodic installment payments.
-        An amortization schedule tracks each payment&rsquo;s allocation between principal and interest, with
-        interest computed on the beginning balance each period.</li>
-      <li><strong>Mortgages payable</strong> are secured by specific assets and require equal fixed payments.
-        As the outstanding balance decreases, the interest portion of each payment falls while the principal
-        portion rises.</li>
+      <li><strong>Long-term liabilities</strong> are obligations due beyond one year or one operating
+      cycle, whichever is longer. They are reported in the long-term liability section of the balance sheet.</li>
+      <li><strong>Bonds payable</strong> allow a company to raise a large total amount from many investors. The issuer
+      receives cash at issuance, makes periodic cash interest payments based on the annual coupon rate, and repays the
+      full par value at maturity.</li>
+      <li><strong>Long-term notes payable</strong> may require a lump-sum principal payment at maturity or a series of
+      installments. An amortization schedule splits each installment between principal and interest. For end-of-period
+      payments, interest is the beginning balance times the rate for the period.</li>
+      <li><strong>Mortgages payable</strong> are secured by real property. In a fully amortizing, fixed-rate mortgage
+      with level payments, the regular principal-and-interest payment stays the same. As the balance falls, the
+      interest portion decreases and the principal portion increases.</li>
       <li>The <strong>PMT function</strong> in Excel calculates the fixed payment needed to fully amortize a
         loan over a specified number of periods at a given interest rate.</li>
       <li>The <strong>debt to equity ratio</strong> (Total Liabilities &divide; Total Equity) measures financial
-        leverage and indicates the proportion of assets financed by debt versus equity.</li>
+      leverage: it shows how many dollars of liabilities a company has for each dollar of equity.</li>
     </ul>
   </div>
 
@@ -1265,23 +1276,24 @@
       <dd>The principal amount printed on a bond certificate that the issuer promises to repay at maturity.</dd>
 
       <dt>Coupon Rate (Stated Rate)</dt>
-      <dd>The interest rate stated on a bond certificate, used to calculate periodic interest payments to
-        bondholders.</dd>
+      <dd>The annual interest rate stated on a bond certificate, used to calculate the cash interest payments to
+      bondholders.</dd>
 
       <dt>Maturity Date</dt>
       <dd>The date on which the principal of a bond or note must be repaid in full.</dd>
 
       <dt>Long-Term Notes Payable</dt>
       <dd>A borrowing arrangement where the company signs a promissory note to repay the principal (in
-        installments or at maturity) plus interest over a period exceeding one year.</dd>
+      installments or at maturity) plus interest, with principal due beyond one year or one operating cycle, whichever
+      is longer.</dd>
 
       <dt>Amortization Schedule</dt>
       <dd>A table that details the allocation of each loan payment between principal and interest, tracking
         the beginning and ending balance for each period.</dd>
 
       <dt>Mortgage Payable</dt>
-      <dd>A long-term debt that is secured by a specific asset (e.g., a building). Typically requires
-        equal fixed periodic payments over an extended term (15&ndash;30 years).</dd>
+      <dd>A long-term debt that is secured by real property, such as land or a building. Often repaid through
+      equal monthly payments of principal and interest over 15&ndash;30 years.</dd>
 
       <dt>Installment Payment</dt>
       <dd>A periodic payment that includes both principal and interest, gradually reducing the outstanding
@@ -1292,12 +1304,12 @@
         loan at a given interest rate over a specified number of periods.</dd>
 
       <dt>Debt to Equity Ratio</dt>
-      <dd>A financial leverage ratio computed as Total Liabilities divided by Total Equity. A ratio greater
-        than 1 indicates the company finances more assets with debt than with equity.</dd>
+      <dd>A financial leverage ratio computed as Total Liabilities divided by Total Equity. For a company with
+      positive equity, a ratio greater than 1 means that liabilities exceed equity.</dd>
 
       <dt>Financial Leverage</dt>
-      <dd>The use of borrowed funds to finance assets. Higher leverage can amplify returns but also
-        increases financial risk.</dd>
+      <dd>The extent to which a company relies on creditors rather than owners. Higher leverage can amplify returns
+      but also increases financial risk.</dd>
     </dl>
   </div>
 

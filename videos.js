@@ -375,19 +375,25 @@ window.ACCT2101_VIDEOS = {
   },
   "V11-C1": {
     "page": "ch11",
-    "title": "Long-term liabilities: bonds, long-term notes, mortgages",
+    "title": "Long-term liabilities and bonds payable (Practice 1–5)",
     "url": null,
     "jumps": {}
   },
   "V11-P1": {
     "page": "ch11",
-    "title": "Worked example: reading an amortization schedule and journalizing the payments",
+    "title": "Long-term notes and the amortization schedule (Practice 6–9, 15)",
+    "url": null,
+    "jumps": {}
+  },
+  "V11-C2": {
+    "page": "ch11",
+    "title": "Mortgages payable and the PMT function (Practice 10–12)",
     "url": null,
     "jumps": {}
   },
   "V11-P2": {
     "page": "ch11",
-    "title": "Building an amortization table with PMT; the debt-to-equity ratio",
+    "title": "The debt to equity ratio (Practice 13–14, 16)",
     "url": null,
     "jumps": {}
   },
