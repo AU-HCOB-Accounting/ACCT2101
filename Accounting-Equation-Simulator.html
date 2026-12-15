@@ -914,7 +914,7 @@ window.SIM = {
           ]
         },
         {
-          name: "Sales Discount — Customer Pays Late (Gross)",
+          name: "Sales Discount — Customer Pays After the Discount Period (Gross)",
           company: "Quillstone Learning", linked: true,
           linkNote: "Same June 21 sale, but the customer pays after the discount period, so the full amount is collected.",
           openingBalances: { "Merchandise Inventory": 2100, "Retained Earnings": 2100 },
@@ -952,8 +952,8 @@ window.SIM = {
               journalEntries:[ {account:"Cost of Goods Sold",debit:2100,credit:0}, {account:"Merchandise Inventory",debit:0,credit:2100} ],
               explanation:"Merchandise Inventory (asset) decreases $2,100; COGS (expense) decreases SE $2,100.",
               continuesFrom:0 },
-            { date:"Late", title:"Collect After Period (Forfeited Discount)", category:"Operating",
-              description:"Customer paid the full $3,100 after the discount period; the $62 not taken is now extra revenue.",
+            { date:"After discount period", title:"Collect After Period (Forfeited Discount)", category:"Operating",
+              description:"Customer paid the full $3,100 after the discount period; the $62 not taken is recorded as Sales Discounts Forfeited, part of net sales revenue.",
               journalEntries:[ {account:"Cash",debit:3100,credit:0}, {account:"Accounts Receivable",debit:0,credit:3038}, {account:"Sales Discounts Forfeited",debit:0,credit:62} ],
               explanation:"Cash increases $3,100; Accounts Receivable is cleared at $3,038; Sales Discounts Forfeited (revenue) increases SE $62.",
               continuesFrom:0 }
