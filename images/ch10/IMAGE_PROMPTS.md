@@ -2,7 +2,7 @@
 
 ## 1. fig10-1.png (liability-categories)
 **Used in:** Section 1 — Big Picture: Categories of Liabilities (Figure 10-1)
-**Purpose:** Visual overview showing how liabilities are categorized into current vs. long-term, and current liabilities further divided into known, estimated, and contingent
+**Purpose:** Visual overview showing how liabilities are categorized into current vs. long-term, with contingent liabilities shown apart as potential obligations
 
 **Prompt:**
 Create a clean, professional educational infographic for a university accounting textbook showing how liabilities are categorized. Use a hierarchical layout.
@@ -12,7 +12,7 @@ Create a clean, professional educational infographic for a university accounting
 
 **Left Branch — "Current Liabilities":**
 - Color: Navy blue (#1a3a5c) header
-- Further divides into three sub-categories shown as rounded-rectangle cards:
+- Covers two cards (Known Amount, Estimated Amount), shown as rounded rectangles:
 
   **Card 1 — "Known Amount" (blue border #1976d2):**
   - Accounts Payable (from purchases)
@@ -28,10 +28,10 @@ Create a clean, professional educational infographic for a university accounting
   - Health & Pension Benefits
   - Warranties
 
-  **Card 3 — "Contingent" (purple border #7b1fa2):**
+  **Card 3 — "Contingent" (dashed purple border #7b1fa2), apart from the tree under its own purple banner "Potential Obligations", no arrow from "Liabilities":**
   - Lawsuits
-  - Depends on future event
-  - May or may not become actual liability
+  - Depends on a future event
+  - Recorded only if the loss is probable and can be reasonably estimated
 
 **Right Branch — "Long-Term (Non-Current) Liabilities":**
 - Color: Gray (#607d8b) header
@@ -39,7 +39,7 @@ Create a clean, professional educational infographic for a university accounting
 - Label: "Covered in Chapter 11"
 
 Below the cards, show three key questions:
-1. How do we pay or settle?
+1. How will the business settle it?
 2. How do we calculate interest?
 3. How and when do we record?
 
@@ -54,26 +54,26 @@ Style: White background, clean sans-serif font (Helvetica), subtle drop shadows 
 **Prompt:**
 Create a professional educational timeline diagram for a university accounting textbook showing a note payable that spans two accounting periods with interest accrual at year-end.
 
-Show a horizontal timeline from November 2026 to April 2027:
+Show a horizontal timeline from November 2027 to April 2028:
 
-**Point 1 — "Nov. 1, 2026" (left):**
-- Label: "Borrow $10,000 at 6% for 5 months"
-- Entry box: "Dr. Cash 10,000 / Cr. Notes Payable 10,000"
+**Point 1 — "Nov. 1, 2027" (left):**
+- Label: "Borrow $12,000 at 9% for 5 months"
+- Entry box: "Dr. Cash 12,000 / Cr. Notes Payable 12,000"
 
-**Point 2 — "Dec. 31, 2026" (middle, highlighted with dashed vertical line):**
+**Point 2 — "Dec. 31, 2027" (middle, highlighted with dashed vertical line):**
 - Label: "YEAR-END: Accrue 2 months interest"
-- Calculation: "$10,000 × 6% × 2/12 = $100"
-- Entry box: "Dr. Interest Expense 100 / Cr. Interest Payable 100"
+- Calculation: "$12,000 × 9% × 2/12 = $180"
+- Entry box: "Dr. Interest Expense 180 / Cr. Interest Payable 180"
 - Visual emphasis on the period boundary
 
-**Point 3 — "Apr. 1, 2027" (right):**
-- Label: "MATURITY: Pay note + total interest $250"
-- Show split: "$100 (2026) + $150 (2027) = $250 total interest"
-- Entry box showing four lines: "Dr. Notes Payable 10,000 / Dr. Interest Payable 100 / Dr. Interest Expense 150 / Cr. Cash 10,250"
+**Point 3 — "Apr. 1, 2028" (right):**
+- Label: "MATURITY: Pay note + total interest $450"
+- Show split: "$180 (2027) + $270 (2028) = $450 total interest"
+- Entry box showing four lines: "Dr. Notes Payable 12,000 / Dr. Interest Payable 180 / Dr. Interest Expense 270 / Cr. Cash 12,450"
 
 Color-code the two accounting periods:
-- 2026 portion (Nov-Dec): Light blue shading
-- 2027 portion (Jan-Mar): Light green shading
+- 2027 portion (Nov-Dec): Light blue shading
+- 2028 portion (Jan-Mar): Light green shading
 
 Style: Navy blue (#1a3a5c) primary color, white background, clean sans-serif font. Timeline line should be prominent. 900×400px landscape.
 
@@ -81,31 +81,31 @@ Style: Navy blue (#1a3a5c) primary color, white background, clean sans-serif fon
 
 ## 3. fig10-3.png (warranty-process)
 **Used in:** Section 3.3 — Warranties (Figure 10-3)
-**Purpose:** Flowchart showing the two stages of warranty accounting: estimation at sale time and fulfillment at claim time
+**Purpose:** Flowchart showing the two stages of warranty accounting: the estimate in the period of the sale and the claim honored later
 
 **Prompt:**
 Create a professional educational flowchart for a university accounting textbook showing the two stages of warranty accounting. Show two stages connected by a timeline arrow.
 
-**Stage 1 — "At the Time of Sale" (left side, blue #1976d2):**
+**Stage 1 — "In the Period of the Sale" (left side, blue #1976d2):**
 - Icon: Sales/receipt icon
 - Label: "Estimate & Record"
-- Journal entry box: "Dr. Warranty Expense 1,500 / Cr. Estimated Warranty Payable 1,500"
-- Annotation: "Based on historical data (3% × $50,000 sales)"
+- Journal entry box: "Dr. Warranty Expense 1,600 / Cr. Warranty Liability 1,600"
+- Annotation: "Based on past data (4% × $40,000 sales)"
 - Callout: "MATCHING PRINCIPLE — expense matches the period of revenue"
 
 **Arrow connecting stages:**
 - Label: "Time passes... customer discovers defect"
 
-**Stage 2 — "When Claims Are Made" (right side, orange #e65100):**
+**Stage 2 — "When Claims Are Honored" (right side, orange #e65100):**
 - Icon: Return/exchange icon
 - Label: "Reduce Liability"
-- Journal entry box: "Dr. Estimated Warranty Payable 800 / Cr. Merchandise Inventory 800"
-- Annotation: "Replace defective goods"
-- Callout: "NO NEW EXPENSE — already recorded at Stage 1"
+- Journal entry box: "Dr. Warranty Liability 850 / Cr. Merchandise Inventory 850"
+- Annotation: "Replacement goods that cost $850"
+- Callout: "NO NEW EXPENSE — the estimate already covers it"
 
 Below both stages, show a comparison:
 - Stage 1: "Income Statement affected (expense recorded)"
-- Stage 2: "Income Statement NOT affected (only balance sheet changes)"
+- Stage 2: "Income Statement NOT affected / Warranty Liability left: $1,600 − $850 = $750"
 
 Style: Navy blue (#1a3a5c) primary, white background, clean sans-serif font, rounded boxes with subtle shadows. 900×450px landscape.
 
@@ -121,24 +121,24 @@ Create a professional educational decision flowchart for a university accounting
 **Start box (top center):**
 - "Contingent Liability Exists"
 
-**Decision 1 — "What is the likelihood?"**
+**Decision 1 — "How likely is the loss?"**
 - Three branches:
 
 **Branch 1 — "Remote" (green #4caf50):**
-- Result: "Do Nothing"
-- No accrual, no disclosure
+- Result: "Generally, No Action"
+- Generally, no entry or disclosure is needed
 
 **Branch 2 — "Reasonably Possible" (orange #ff9800):**
 - Result: "Disclose in Notes Only"
-- Describe situation in notes to financial statements
-- Do not record a journal entry
+- Describe the contingency, and give an estimate of the possible loss or say why it cannot be estimated
+- No journal entry
 
 **Branch 3 — "Probable" (red #e53935):**
-- Leads to Decision 2: "Can the amount be estimated?"
-  - **No:** "Disclose in Notes Only" (describe in notes, no accrual)
-  - **Yes:** "ACCRUE: Record Journal Entry AND Disclose in Notes"
+- Leads to Decision 2: "Can the amount be reasonably estimated?"
+  - **No:** "Disclose in Notes Only" (describe the contingency, and say why the amount cannot be estimated; no journal entry)
+  - **Yes:** "RECORD the Loss and the Liability"
     - Show entry: "Dr. Loss / Cr. Liability"
-    - This is the only scenario requiring a journal entry
+    - Disclose the accrual when needed to explain the financial statements
     - Highlight this outcome with a bold border
 
 Style: Navy blue (#1a3a5c) primary, white background. Use traffic-light colors (green/orange/red) for the three likelihood levels. Clean diamond shapes for decisions, rounded rectangles for outcomes. Sans-serif font. 900×500px landscape.
@@ -147,30 +147,9 @@ Style: Navy blue (#1a3a5c) primary, white background. Use traffic-light colors (
 
 ## 5. fig10-5.png (times-interest-earned)
 **Used in:** Section 5 — Times-Interest-Earned Ratio (Figure 10-5)
-**Purpose:** Bar chart comparing PepsiCo's times-interest-earned ratio across two years
+**Purpose:** Bar chart comparing Larkmont Beverage's times-interest-earned ratio across two years
 
-**Prompt:**
-Create a professional educational bar chart for a university accounting textbook comparing PepsiCo's times-interest-earned ratio across two years.
-
-**Chart layout:**
-- Two grouped vertical bars side by side
-- X-axis: "Year Ended Dec. 2025" and "Year Ended Dec. 2026"
-- Y-axis: Ratio value (0 to 10)
-- Bar values: 8.99 (2025) and 6.24 (2026)
-- Display exact values above each bar
-
-**Color coding:**
-- 2025 bar: Medium blue (#2b579a)
-- 2026 bar: Navy (#1a3a5c)
-
-**Reference line:**
-- Horizontal dashed line at ratio = 1.0, labeled "Danger Zone (below 1.0)"
-- Area below the line subtly shaded in light red
-
-**Annotation:**
-- Arrow pointing down between the two bars with label: "Ratio declined but still well above 1.0"
-
-**Formula reminder box (small, bottom right):**
-- "TIE = (NI + Tax Exp + Int Exp) ÷ Int Exp"
-
-Style: White background, clean sans-serif font (Helvetica), subtle grid lines. Professional textbook quality. 700×400px landscape.
+**Drawn by code, not by an image tool:** `video/acct2101/textbook_v2/ch10fig/draw_chart.py` (a chart's numbers must be exact). It reads net income, income tax expense and interest expense from this chapter's table and shows:
+- Two bars: 9.00 times (2025) and 6.40 times (2026); a dashed line at 1.00: "Below this line, EBIT is less than interest expense"
+- A small table: EBIT $9,900 → $11,200 (+13%); interest expense $1,100 → $1,750 (+59%); "Interest expense grew faster than EBIT"
+- A band: "EBIT = net income + income tax expense + interest expense"

@@ -345,19 +345,31 @@ window.ACCT2101_VIDEOS = {
   },
   "V10-C1": {
     "page": "ch10",
-    "title": "Current liabilities of known amount",
-    "url": null,
-    "jumps": {}
-  },
-  "V10-C2": {
-    "page": "ch10",
-    "title": "Estimated and contingent liabilities; times-interest-earned",
+    "title": "Current liabilities of known amount (Practice 1–3)",
     "url": null,
     "jumps": {}
   },
   "V10-P1": {
     "page": "ch10",
-    "title": "Worked example: sales tax, short-term notes, bonuses, warranties",
+    "title": "Notes payable and the current portion of long-term debt (Practice 4–8)",
+    "url": null,
+    "jumps": {}
+  },
+  "V10-C3": {
+    "page": "ch10",
+    "title": "Payroll liabilities and payroll taxes (Practice 9)",
+    "url": null,
+    "jumps": {}
+  },
+  "V10-C2": {
+    "page": "ch10",
+    "title": "Estimated liabilities: bonuses, benefits, and warranties (Practice 10–11)",
+    "url": null,
+    "jumps": {}
+  },
+  "V10-C4": {
+    "page": "ch10",
+    "title": "Contingent liabilities and the times-interest-earned ratio (Practice 12–16)",
     "url": null,
     "jumps": {}
   },

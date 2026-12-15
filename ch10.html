@@ -267,6 +267,8 @@
     }
 
     @media (max-width: 768px) {
+      .contingency-table { font-size: 0.8rem; }
+      .contingency-table th, .contingency-table td { padding: 0.5rem 0.4rem; }
       .liability-cards { grid-template-columns: 1fr; }
       .compare-cols { grid-template-columns: 1fr; }
     }
@@ -291,8 +293,8 @@
     <ol>
       <li>Account for current liabilities of known amount, including accounts payable, sales tax payable, unearned revenue, and short-term notes payable.</li>
       <li>Account for current liabilities that must be estimated, including bonus plans, vacation pay, and warranties.</li>
-      <li>Account for contingent liabilities and determine the appropriate reporting treatment based on likelihood.</li>
-      <li>Use the times-interest-earned ratio to evaluate a business&rsquo;s ability to pay interest expense.</li>
+      <li>Account for contingent liabilities and determine the appropriate reporting treatment based on likelihood and on whether the amount can be reasonably estimated.</li>
+      <li>Use the times-interest-earned ratio to evaluate how well a business&rsquo;s earnings cover its interest expense.</li>
     </ol>
   </div>
 
@@ -303,9 +305,9 @@
     <p>
       Imagine you own a small business. You sold products last month, so you owe sales tax to the state. You purchased
       inventory on a 90-day promissory note. Your employees have earned vacation time you haven&rsquo;t paid yet. And
-      a customer just threatened a lawsuit over a defective product. Each of these situations creates a different type
-      of <strong>current liability</strong>&mdash;some with amounts you know exactly, some you must estimate, and some
-      that may or may not become real obligations. In this chapter, we will learn how to identify, measure, and record
+      a customer just threatened a lawsuit over a defective product. These situations raise different
+      accounting questions: some create <strong>current liabilities</strong> with known amounts, some require estimates, and
+      some may require only a disclosure. In this chapter, we will learn how to identify, measure, and record
       each category so the balance sheet faithfully represents what the business owes.
     </p>
   </div>
@@ -371,18 +373,20 @@
   <h2 class="section-title" id="sec-overview">1. Big Picture: Categories of Liabilities<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/3cbf6b6f-4902-4d81-b907-bb5baa59ca15" target="_blank" rel="noopener" title="Lecture 24 · 1:24 — Big Picture Overview: Categories of Liabilities (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/293543db-def7-406f-929e-f371662febcc" target="_blank" rel="noopener" title="Lecture 24 · 11:00 — Learning Objective 1: Liabilities of Known Amount (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h2>
 
   <p>
-    Before diving into the details, it helps to see the full landscape. <strong>Liabilities</strong> are debts owed
-    to creditors. They have three defining characteristics:
-  </p>
-  <ol>
-    <li>They arise from a <strong>past transaction or event</strong>.</li>
-    <li>They create a <strong>present obligation</strong> for future payment of cash or services.</li>
-    <li>They are an <strong>unavoidable obligation</strong>.</li>
-  </ol>
+    Before diving into the details, it helps to see the full landscape. A <strong>liability</strong> is a
+    present obligation of a business to give something of value, such as cash, goods, or services, to someone else. Three
+    ideas help us recognize one:
+    </p>
+    <ol>
+    <li>It comes from a <strong>past transaction or event</strong>.</li>
+    <li>It is a <strong>present obligation</strong>: the business owes it today, even if it will settle it later.</li>
+    <li>It <strong>cannot be canceled by the business alone</strong>: the business cannot simply decide that the obligation no longer exists.</li>
+    </ol>
 
   <p>
-    To settle a liability, a company can either <strong>pay cash</strong> or <strong>provide services</strong>. For
-    example, most payables are settled with cash, but unearned revenue is settled by performing the promised work.
+    A business commonly settles a liability by <strong>paying cash</strong>, <strong>delivering goods</strong>, or
+    <strong>providing services</strong>. For example, accounts payable are normally settled with cash, while unearned revenue
+    is normally settled by keeping the promise to the customer.
   </p>
 
   <p>
@@ -404,7 +408,7 @@
   </div>
 
   <p>
-    Within current liabilities, there are further distinctions based on <em>how certain</em> the amount is:
+    This chapter sorts current liabilities and potential obligations into three groups, based on <em>how certain</em> they are:
   </p>
 
   <div class="liability-cards">
@@ -434,22 +438,22 @@
         <li>Lawsuits</li>
         <li>Product recalls</li>
         <li>Environmental obligations</li>
-        <li>Depends on a future event</li>
+        <li>Uncertain whether there is a loss at all</li>
       </ul>
     </div>
   </div>
 
   <figure class="figure">
     <img src="images/ch10/fig10-1.png"
-         alt="Diagram showing Current Liabilities categorized into Known Amount, Estimated, and Contingent">
-    <figcaption class="figure-caption">Figure 10-1. Categories of Current Liabilities</figcaption>
+         alt="Diagram with two boxes of current liabilities, Known Amount and Estimated Amount, and a separate box for contingent liabilities, which may or may not be recorded">
+         <figcaption class="figure-caption">Figure 10-1. Current Liabilities and Potential Obligations</figcaption>
   </figure>
 
   <p>
-    For every type of current liability, three questions guide our accounting:
+    For each of them, three questions guide our accounting:
   </p>
   <ol>
-    <li><strong>How do we pay or settle the liability?</strong> (Cash or services?)</li>
+    <li><strong>How will the business settle the liability?</strong> (Will it pay cash, deliver goods, or provide services?)</li>
     <li><strong>How do we calculate the interest?</strong> (If applicable&mdash;especially for notes payable.)</li>
     <li><strong>How and when do we record the liability?</strong> (At what point does the obligation get recognized?)</li>
   </ol>
@@ -482,17 +486,17 @@
   <h2 class="section-title" id="sec-known">2. Current Liabilities of Known Amount<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/2bec7142-011e-4830-aff7-6250ef630b43" target="_blank" rel="noopener" title="Lecture 24 · 5:32 — Known vs. Unknown Liability Amounts (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h2>
 
   <p>
-    A liability of known amount is one whose existence <em>and</em> dollar amount are certain. The company knows
-    exactly how much it owes and to whom. These are the most straightforward current liabilities to account for.
+    For the liabilities in this section, the company knows that it owes something, and the amount is given or can be
+    calculated from the available information. These are the most straightforward current liabilities to account for.
   </p>
 
   <!-- ---- 2.1 Accounts Payable ---- -->
   <h3 class="subsection-title">2.1 Accounts Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/7810eda3-8baf-426a-ac73-5b60495bf323" target="_blank" rel="noopener" title="Lecture 24 · 3:00 — Types of Current Liabilities (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    <strong>Accounts payable</strong> arise from purchases of goods or services on credit. When a company buys
-    merchandise inventory, supplies, or services and agrees to pay later, it records an accounts payable. This is the
-    most common current liability for most businesses. The entry to record a credit purchase of inventory under the
+    <strong>Accounts payable</strong> is a common current liability. It represents the amounts a company owes suppliers for
+    goods or services purchased on credit. When a company buys merchandise inventory, supplies, or services and agrees to pay
+    later, it increases Accounts Payable. The entry to record a credit purchase of inventory under the
     perpetual system is a debit to Merchandise Inventory and a credit to Accounts Payable.
   </p>
 
@@ -509,7 +513,8 @@
   <div class="callout example">
     <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Recording Sales Tax</div>
     <p>
-      December&rsquo;s taxable sales for Quillstone Learning total $14,000. The company collects an additional 7%
+      Assume that Quillstone Learning has no beginning balance in Sales Tax Payable. December&rsquo;s taxable sales
+      for Quillstone Learning total $14,000. The company collects an additional 7%
       sales tax, which equals $980 ($14,000 &times; 0.07). The customer pays a total of $14,980.
     </p>
     <div class="journal-entry">
@@ -537,8 +542,8 @@
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
       When you shop at a store, the price on the tag is <em>not</em> the total you pay&mdash;you also pay sales tax.
-      The seller keeps only the tagged price as revenue. The tax portion is a debt the seller owes to the government.
-      <strong>Sales tax is never an expense for the business</strong>&mdash;it is strictly a current liability.
+      The seller records only the tagged price as revenue. The tax it <strong>collects on behalf of the government</strong> is a
+      liability until it is sent to the government: it is neither revenue nor an expense of the seller.
     </p>
   </div>
 
@@ -582,15 +587,17 @@
   <h3 class="subsection-title">2.3 Income Tax Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/ac8a68b9-4b12-4b62-80e5-b7e14fc9d0bd" target="_blank" rel="noopener" title="Lecture 24 · 17:28 — Example: Income Tax Payable (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    When a business earns income, it is subject to federal and state income taxes. Income is typically determined at
-    the end of the year, at which point the company estimates its tax liability. Unlike sales tax, income tax is a
-    <strong>true expense</strong> for the company&mdash;it reduces the company&rsquo;s net income.
+    A C corporation generally pays federal income tax on its taxable income, and it may also owe state income tax. Unlike
+    the sales tax it collects, the corporation&rsquo;s own income tax is a <strong>true expense</strong>&mdash;it reduces net
+    income. We treat the amount as known in the example below. In practice, a company may need to estimate its income tax
+    before the final amount is available.
   </p>
 
   <div class="callout example">
     <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Income Tax Payable</div>
     <p>
-      Quillstone Learning incurs an estimated federal income tax payable of $4,260 based on its income for the period.
+      At year-end, Quillstone Learning, a C corporation, has calculated its federal income tax for the year at $4,260. The entire
+      amount remains unpaid.
     </p>
     <div class="journal-entry">
       <div class="je-date">Recording Income Tax at Year-End</div>
@@ -622,9 +629,9 @@
   <div class="callout think-about-it">
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
-      Notice the difference: <strong>sales tax</strong> is collected from customers and forwarded to the
-      government&mdash;it is <em>not</em> an expense. <strong>Income tax</strong>, on the other hand, <em>is</em> an
-      expense because it is levied on the company&rsquo;s own income.
+      Notice the difference: <strong>sales tax</strong> collected on behalf of the government creates a liability&mdash;it is
+      <em>not</em> an expense. A corporation&rsquo;s own <strong>income tax</strong>, on the other hand, <em>is</em> an
+      expense, and it reduces net income.
     </p>
   </div>
 
@@ -635,8 +642,8 @@
   <p>
     <strong>Unearned revenue</strong> (also called <em>deferred revenue</em>) arises when a business receives cash
     <em>before</em> providing goods or performing services. Because the company has not yet fulfilled its obligation,
-    the advance payment is recorded as a liability. This liability can only be settled by <strong>providing the
-    promised services</strong>&mdash;not by paying cash back (under normal circumstances).
+    the advance payment is recorded as a liability. This liability is <strong>normally settled by
+    delivering the promised goods or providing the promised services</strong>, not by paying cash.
   </p>
 
   <div class="callout example">
@@ -656,8 +663,8 @@
       </div>
     </div>
     <p>
-      During May, Quillstone Learning delivers one-third of the work, earning $400 ($1,200 &times; 1/3) of the
-      revenue. Revenue is recognized only when the performance obligation is satisfied.
+      By May 31, Quillstone Learning has performed one-third of the promised work, so it recognizes $400 ($1,200 &times; 1/3) of
+      service revenue. It still owes the customer the other two-thirds of the work, and $800 stays in Unearned Revenue.
     </p>
     <div class="journal-entry">
       <div class="je-date">May 31 &mdash; Recognizing Earned Revenue</div>
@@ -698,23 +705,23 @@
   <h3 class="subsection-title">2.5 Short-Term Notes Payable<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/15f18b08-3d8b-42ca-bc41-53f455c36175" target="_blank" rel="noopener" title="Lecture 24 · 25:27 — Example: Short-Term Notes Payable for Inventory (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/5202b006-1a55-414e-b752-28a7b115a368" target="_blank" rel="noopener" title="Lecture 24 · 29:49 — Calculating the Time Fraction: Months vs. Days (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
 
   <p>
-    A <strong>short-term note payable</strong> is a written promise by a business to pay a debt, usually involving
-    <strong>interest</strong>, within one year or less. Notes payable differ from accounts payable in two key ways:
+    A <strong>short-term note payable</strong> is a written promise by a business to pay within one year, usually with
+    <strong>interest</strong>. Notes payable differ from accounts payable in two key ways:
     they involve a formal written document (a promissory note), and they typically bear interest.
   </p>
 
   <div class="callout key-term">
     <div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
     <p>
-      <strong>Promissory Note</strong> &mdash; A written agreement containing the principal amount, the maker (borrower),
-      the payee (lender), the interest rate, and the maturity date.
+      <strong>Promissory Note</strong> &mdash; A written promise to pay that names the principal (the amount owed before
+      interest), the maker, the payee, the interest rate, and the maturity date.
     </p>
     <p style="margin-top:0.8rem;">
-      <strong>Maker (Issuer)</strong> &mdash; The party who borrows money and promises to pay. The maker records
+      <strong>Maker (Issuer)</strong> &mdash; The party who signs the note and promises to pay. The maker records
       <strong>Notes Payable</strong> (a liability).
     </p>
     <p style="margin-top:0.8rem;">
-      <strong>Payee</strong> &mdash; The party who lends money and will receive payment. The payee records
+      <strong>Payee</strong> &mdash; The party named in the note to receive the payment. The payee records
       <strong>Notes Receivable</strong> (an asset).
     </p>
   </div>
@@ -741,7 +748,7 @@
     </p>
     <ul style="margin-top:0.6rem;">
       <li>If the term is in <strong>months</strong>: Time = Number of months &divide; 12</li>
-      <li>If the term is in <strong>days</strong>: Time = Number of days &divide; 365</li>
+      <li>If the term is in <strong>days</strong>: Time = Number of days &divide; 365 (for the notes in this chapter)</li>
     </ul>
   </div>
 
@@ -782,8 +789,8 @@
       <div class="ic-title">Interest Calculation</div>
       <div class="ic-row"><span>Principal</span><span>$9,000</span></div>
       <div class="ic-row"><span>&times; Annual Rate</span><span>7%</span></div>
-      <div class="ic-row"><span>&times; Time (90/365)</span><span>0.2466</span></div>
-      <div class="ic-row total"><span>Interest</span><span>$155</span></div>
+      <div class="ic-row"><span>&times; Time (90/365)</span><span>&asymp; 0.2466</span></div>
+      <div class="ic-row total"><span>Interest (with the full fraction: $155.34, rounded)</span><span>$155</span></div>
     </div>
 
     <div class="journal-entry">
@@ -804,8 +811,8 @@
     </div>
 
     <p>
-      The company pays a total of $9,155&mdash;the $9,000 face value plus $155 in interest. The Notes Payable account
-      is always recorded and removed at its <strong>face value</strong>.
+      The company pays a total of $9,155&mdash;the $9,000 <strong>face value</strong> (the principal written on the note) plus $155
+      in interest. For the notes in these examples, the principal stays in Notes Payable until it is repaid.
     </p>
   </div>
 
@@ -899,7 +906,7 @@
 
   <figure class="figure">
     <img src="images/ch10/fig10-2.png"
-         alt="Timeline showing a note payable spanning two accounting periods with interest accrual">
+         alt="Timeline of a $12,000, 9% note: borrowed November 1, 2027; $180 of interest accrued December 31, 2027; $12,450 paid April 1, 2028">
     <figcaption class="figure-caption">Figure 10-2. Notes Payable Across Two Accounting Periods</figcaption>
   </figure>
 
@@ -929,17 +936,17 @@
 
   <p>
     Long-term notes payable are typically reported in the long-term liability section of the balance sheet. However,
-    when a long-term debt is paid in <strong>installments</strong>, the company must report the portion due within the
-    <em>upcoming year</em> as a <strong>current liability</strong>. The remainder continues to be classified as a
-    long-term liability.
+    when a long-term debt is paid in <strong>installments</strong>, the principal due within <em>one year of the balance sheet
+    date or the operating cycle, whichever is longer</em>, is reported as a <strong>current liability</strong>. The remaining
+    principal is reported as long-term debt.
   </p>
 
   <div class="callout example">
     <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Current vs. Long-Term Portion</div>
     <p>
-      Suppose a company issues a note with a maturity date four years from now, and installment payments are made at
-      the end of each year. At the end of the first year, one payment is made. At this point, the very next
-      payment&mdash;which is due within the upcoming year&mdash;is reclassified as the <strong>current portion of
+      Suppose a company whose operating cycle is no longer than one year issues a note with a maturity date four years from
+      now, and installment payments are made at the end of each year. At the end of the first year, one payment is made. At this point, the very next
+      payment&mdash;which is due within one year of the balance sheet date&mdash;is reclassified as the <strong>current portion of
       long-term debt</strong>. The remaining payments due in later years stay in long-term liabilities.
     </p>
   </div>
@@ -947,8 +954,9 @@
   <div class="callout key-term">
     <div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
     <p>
-      <strong>Current Portion of Long-Term Debt</strong> &mdash; The amount of a long-term liability that is due
-      within the next year. This portion must be reclassified and reported as a current liability on the balance sheet.
+      <strong>Current Portion of Long-Term Debt</strong> &mdash; The principal of a long-term debt that is due
+      within one year of the balance sheet date or the operating cycle, whichever is longer. It is reported as a current
+      liability on the balance sheet.
     </p>
   </div>
 
@@ -976,8 +984,8 @@
   <div class="callout example">
     <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Calculating Bonus Payable</div>
     <p>
-      Quillstone Learning estimates that it will pay a 4% bonus on its annual net income <em>after</em> deducting the
-      bonus. The company reports net income of $338,000 <strong>before</strong> the calculation of the bonus.
+      Quillstone Learning promises its employees a bonus equal to 4% of annual net income <em>after</em> deducting the bonus. Net
+      income <strong>before</strong> the bonus is $338,000. Ignore income taxes in this example.
     </p>
     <p>
       The key phrase is &ldquo;4% of net income <em>after</em> the bonus.&rdquo; This means the base for our 4%
@@ -1007,16 +1015,16 @@
       <div class="je-narration">To record estimated bonus payable to employees.</div>
     </div>
     <p>
-      This liability remains on the balance sheet until the bonus is actually paid to employees in the following year.
-      Remember: here the liability increases with no asset received, so stockholders&rsquo; equity decreases&mdash;which is why an expense must be
-      recognized.
+      The employees earned the bonus by working during the year, so Quillstone records the expense in that year. The expense
+      reduces net income and stockholders&rsquo; equity, and the unpaid bonus is a liability. The liability remains on the balance sheet
+      until the bonus is paid to employees in the following year.
     </p>
   </div>
 
 
   <div class="callout quick-check" id="qc-10-05" data-min="2">
     <div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 5</div>
-    <p class="qc-q">Suppose Quillstone Learning&rsquo;s plan paid a 4% bonus on net income <em>before</em> deducting the bonus, instead of after. With the same $338,000 of net income before the bonus, what are the bonus and the net income after the bonus?</p>
+    <p class="qc-q">Suppose Quillstone Learning&rsquo;s plan paid a 4% bonus on net income <em>before</em> deducting the bonus, instead of after. With the same $338,000 of net income before the bonus, what are the bonus and the net income after the bonus? Ignore income taxes.</p>
     <ul class="choices two">
       <li><b>A.</b> Bonus $13,000; net income after the bonus $325,000</li>
       <li><b>B.</b> Bonus $13,520; net income after the bonus $338,000</li>
@@ -1036,15 +1044,15 @@
   <h3 class="subsection-title">3.2 Vacation, Health, and Pension Benefits<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/9becc7a5-5592-4fe9-885c-e91cf00220a7" target="_blank" rel="noopener" title="Lecture 24 · 52:00 — Vacation, Health, and Pension Benefits (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a></span></h3>
 
   <p>
-    Businesses typically offer vacation, health, and pension benefits to employees. A <strong>pension plan</strong>
-    provides benefits to retired employees. As employees work and earn these benefits, the company must accrue the
-    related expense and the corresponding liability&mdash;just like standard wages and salaries.
+    Many businesses offer vacation, health, and pension benefits to employees. A <strong>pension plan</strong> provides benefits
+    to retired employees. A company records the cost of these benefits as employees earn them under its plan, not when it pays them.
   </p>
 
   <div class="callout example">
     <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Vacation Benefits</div>
     <p>
-      Quillstone Learning estimates the cost of providing vacation benefits is $1,400 per month.
+      Quillstone Learning&rsquo;s employees earn paid vacation that carries forward, and the company can reasonably estimate its
+      cost: $1,400 per month.
     </p>
     <div class="journal-entry">
       <div class="je-date">Monthly Accrual</div>
@@ -1082,21 +1090,23 @@
   <h3 class="subsection-title">3.3 Warranties<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/1b86d27c-8057-4691-b3af-29347fa56be9" target="_blank" rel="noopener" title="Lecture 24 · 53:26 — Warranties and the Matching Principle (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/c95ee70e-a5ff-447f-b281-a6d0f8577bb6" target="_blank" rel="noopener" title="Lecture 24 · 54:24 — Example: Estimating Warranty Expense (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h3>
 
   <p>
-    Many corporations guarantee their products against defects under <strong>warranty agreements</strong>. The matching
+    A <strong>warranty</strong> is a promise to repair or replace a defective product. Here we consider basic warranties: they are
+    included in the selling price, and they guarantee that the product works as promised. Service plans sold separately are outside
+    this section. The matching
     principle requires a business to record warranty expense in the <em>same period</em> that the company records the
     related sales revenue&mdash;not in the future period when a customer actually makes a claim.
   </p>
 
   <p>
-    This concept is similar to the relationship between Accounts Receivable, the Allowance for Credit Losses, and Credit
-    Loss Expense from Chapter 8. Just as a company estimates bad debts at the time of sale, it must also estimate
-    warranty costs at the time of sale.
+    Chapter 8 used a similar idea. There, a company recorded its estimated credit losses in the same period as the related
+    credit sales. Here, it records its estimated warranty costs in the same period as the related sales revenue.
   </p>
 
   <div class="callout example">
     <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Estimating and Recording Warranty Expense</div>
     <p>
-      On June 10, 2027, Quillstone Learning makes sales on account totaling $40,000 (cost of merchandise inventory
+      Assume that Quillstone Learning has no beginning balance in Warranty Liability and has enough merchandise inventory for the
+      sale and any replacements. On June 10, 2027, Quillstone Learning makes sales on account totaling $40,000 (cost of merchandise inventory
       sold: $26,000). Based on past data, the company estimates that warranty costs will be 4% of sales.
     </p>
 
@@ -1145,15 +1155,14 @@
   <h4>Honoring a Warranty Claim</h4>
 
   <p>
-    When a customer actually makes a claim, the company does <em>not</em> recognize another expense&mdash;it was
-    already estimated and recorded at the time of the original sale. Instead, the company simply reduces the
-    previously created liability.
+    When the company honors a claim, it does <em>not</em> recognize another expense for a cost that the estimate already
+    covers&mdash;the expense was recorded in the period of the sale. Instead, the company reduces Warranty Liability.
   </p>
 
   <div class="callout example">
     <div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Honoring a Warranty Claim</div>
     <p>
-      On June 27, 2027, customers make claims totaling $850. Quillstone Learning replaces the defective goods.
+      On June 27, 2027, Quillstone Learning honors warranty claims by providing replacement goods that cost $850.
     </p>
     <div class="journal-entry">
       <div class="je-date">Jun. 27, 2027 &mdash; Replacing Defective Goods</div>
@@ -1168,8 +1177,9 @@
       <div class="je-narration">To record warranty claim honored with replacement goods.</div>
     </div>
     <p>
-      Notice that <em>no expense</em> is recorded here. The expense was already recognized on June 10 when the sale
-      occurred. This entry simply clears out the liability and reduces inventory for the replacement goods.
+      Notice that <em>no expense</em> is recorded here. Quillstone already recorded the estimated warranty expense on
+      June 10. This entry reduces both Warranty Liability and Merchandise Inventory by $850. A $750 credit balance ($1,600 &minus;
+      $850) remains in Warranty Liability for the remaining claims.
     </p>
   </div>
 
@@ -1179,18 +1189,18 @@
       The warranty accounting process has two stages:
     </p>
     <ol>
-      <li><strong>At the time of sale:</strong> Estimate and record the warranty expense and liability.</li>
-      <li><strong>When claims are made:</strong> Reduce the liability (no additional expense).</li>
+      <li><strong>In the period of the sale:</strong> Estimate and record Warranty Expense and Warranty Liability.</li>
+      <li><strong>When claims are honored:</strong> Charge the cost against Warranty Liability (no additional expense for costs already covered by the estimate).</li>
     </ol>
     <p>
-      This two-step process ensures that the expense is matched to the period of the sale, satisfying the matching
-      principle.
+      This two-step process matches the expense to the period of the sale. If new information changes the expected cost of the
+      remaining claims, the company updates its estimate and adjusts Warranty Expense and Warranty Liability.
     </p>
   </div>
 
   <figure class="figure">
     <img src="images/ch10/fig10-3.png"
-         alt="Flowchart showing two stages of warranty accounting: estimation at sale and fulfillment at claim">
+         alt="Two stages of warranty accounting: a $1,600 estimate recorded in the period of the sale, then an $850 claim honored, which leaves $750 in Warranty Liability">
     <figcaption class="figure-caption">Figure 10-3. Two Stages of Warranty Accounting</figcaption>
   </figure>
 
@@ -1221,22 +1231,23 @@
   <h2 class="section-title" id="sec-contingent">4. Contingent Liabilities<span class="vlinks"><a class="vlink vlink-concept" href="https://echo360.org/public/media/0d3316c6-bbe1-4443-871f-66798bf00757" target="_blank" rel="noopener" title="Lecture 24 · 1:01:02 — Learning Objective 4: Contingent Liabilities (the lecture explaining this) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Watch this topic</a><a class="vlink vlink-ppt" href="https://echo360.org/public/media/3394a8ca-002b-43d9-9217-ac95b5906e12" target="_blank" rel="noopener" title="Lecture 24 · 1:05:21 — Accounting for Contingencies Based on Likelihood (the slide walkthrough / worked example) · Timestamps are approximate — a topic may begin a few seconds before or after the mark, so step back a little if you land mid-sentence.">&#9654; Slides &amp; example</a></span></h2>
 
   <p>
-    A <strong>contingent liability</strong> is a <em>potential</em> liability that depends on a future event. For the
-    liability to be paid or settled, some specific event must occur in the future. How a business accounts for a
-    contingent liability depends entirely on the <strong>likelihood</strong> of that future event occurring.
+    A <strong>contingent liability</strong> is a <em>potential</em> liability whose outcome depends on a future event. The company
+    may need to record the loss before that event happens&mdash;for example, before a court reaches a decision. How a company
+    reports a loss contingency depends on <strong>how likely the loss is</strong> and <strong>whether the amount can be reasonably
+    estimated</strong>.
   </p>
 
   <div class="callout key-term">
     <div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
     <p>
       <strong>Contingent Liability</strong> &mdash; A potential obligation that may or may not become an actual
-      liability, depending on the outcome of a future event beyond the company&rsquo;s control. The most common
-      example is a pending lawsuit.
+      liability, depending on the outcome of a future event beyond the company&rsquo;s control. A pending
+      lawsuit is a common example.
     </p>
   </div>
 
   <p>
-    The likelihood of the future event is categorized into three levels, each with different reporting requirements:
+    The likelihood of a loss falls into three levels. For a probable loss, a second question follows: can the amount be reasonably estimated?
   </p>
 
   <table class="contingency-table">
@@ -1252,42 +1263,42 @@
       <tr>
         <td><span class="badge badge-remote">Remote</span></td>
         <td>No</td>
-        <td>No</td>
-        <td>Do nothing.</td>
+        <td>Generally no</td>
+        <td>Generally, no entry or disclosure is needed.</td>
       </tr>
       <tr>
         <td><span class="badge badge-possible">Reasonably Possible</span></td>
         <td>No</td>
         <td>Yes</td>
-        <td>Describe the situation in a note to the financial statements.</td>
+        <td>Describe the contingency in the notes, and give an estimate of the possible loss or say why it cannot be estimated.</td>
       </tr>
       <tr>
-        <td><span class="badge badge-probable">Probable</span> (amount <em>cannot</em> be estimated)</td>
+        <td><span class="badge badge-probable">Probable</span> (amount <em>cannot</em> be reasonably estimated)</td>
         <td>No</td>
         <td>Yes</td>
-        <td>Describe the situation in a note to the financial statements.</td>
+        <td>Describe the contingency in the notes, and say why the amount cannot be estimated.</td>
       </tr>
       <tr>
-        <td><span class="badge badge-probable">Probable</span> (amount <em>can</em> be estimated)</td>
+        <td><span class="badge badge-probable">Probable</span> (amount <em>can</em> be reasonably estimated)</td>
         <td><strong>Yes</strong></td>
-        <td><strong>Yes</strong></td>
-        <td>Record the expense and liability. Also describe in notes.</td>
+        <td>As needed</td>
+        <td>Record the loss and the liability. Disclose the accrual when needed to explain the financial statements.</td>
       </tr>
     </tbody>
   </table>
 
   <figure class="figure">
     <img src="images/ch10/fig10-4.png"
-         alt="Decision flowchart for contingent liability reporting based on likelihood and estimability">
+         alt="Decision flowchart: a remote loss generally needs no action; a reasonably possible loss is disclosed; a probable loss is recorded if it can be reasonably estimated and disclosed if it cannot">
     <figcaption class="figure-caption">Figure 10-4. Contingent Liability Decision Framework</figcaption>
   </figure>
 
   <div class="callout think-about-it">
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
-      Only when a contingent liability is <strong>both probable and estimable</strong> does the company make an actual
-      journal entry. In all other cases, the liability is either disclosed in the notes or ignored entirely. Think of
-      it as a two-part test: Is it likely to happen? And can we put a dollar figure on it?
+      Two conditions are required for a journal entry: the loss must be <strong>probable</strong>, and the amount must be
+      <strong>reasonably estimable</strong>. If either one is missing, there is no journal entry, and the company decides whether the
+      notes must describe the situation.
     </p>
   </div>
 
@@ -1311,14 +1322,15 @@
       <div class="je-narration">To accrue estimated loss from probable lawsuit.</div>
     </div>
     <p>
-      This entry decreases stockholders&rsquo; equity (through the loss) and increases liabilities.
+      This entry decreases stockholders&rsquo; equity (through the loss) and increases liabilities. In this example, Vantrell also
+      describes the lawsuit and the recorded loss in the notes.
     </p>
 
     <p style="margin-top:1rem;"><strong>Situation B:</strong> Assume it is <strong>not probable</strong> that Vantrell
     will be liable for any payment.</p>
     <p>
-      No journal entry is necessary. If the likelihood is &ldquo;reasonably possible,&rdquo; the company must still
-      describe the lawsuit in the notes to the financial statements.
+      No journal entry is necessary. If a loss is reasonably possible, Vantrell describes the lawsuit in the notes to the
+      financial statements. If a loss is remote, Vantrell generally makes no entry and provides no disclosure.
     </p>
   </div>
 
@@ -1336,7 +1348,7 @@
       <p><b>C. Describe the lawsuit in the notes, stating that the loss cannot be reasonably estimated, and make no journal entry.</b> A journal entry needs both parts of the test, probable and estimable; a probable loss whose amount cannot be estimated is not recorded, but the notes describe the lawsuit and say that the loss cannot be estimated.</p>
       <ul class="why">
         <li><b>A.</b> Probable is only the first part of the test; without a reasonable estimate of the amount, no loss or liability is recorded.</li>
-        <li><b>B.</b> Doing nothing is the treatment for a remote loss; a probable loss must at least be described in the notes.</li>
+        <li><b>B.</b> Doing nothing is generally the treatment for a remote loss; a probable loss must at least be described in the notes.</li>
       </ul>
     </div>
   </div>
@@ -1348,13 +1360,14 @@
 
   <p>
     The <strong>times-interest-earned ratio</strong> (also called the <strong>interest-coverage ratio</strong>)
-    measures a company&rsquo;s ability to pay its interest expense from operating income. Investors and creditors use
-    this ratio to assess the risk of lending to a company.
+    compares earnings before interest and taxes with interest expense: it shows how many times those earnings cover the
+    period&rsquo;s interest expense. Investors and creditors use this ratio to assess the risk of lending to a company.
   </p>
 
   <ul>
-    <li>A <strong>high ratio</strong> indicates the company easily covers its interest payments.</li>
-    <li>A <strong>low ratio</strong> (especially below 1) means the company does not generate enough operating income to cover its interest, which signals financial distress.</li>
+    <li>A <strong>higher ratio</strong> means greater interest coverage.</li>
+    <li>A <strong>ratio below 1</strong> is a warning sign: EBIT for the period is less than interest expense.</li>
+    <li>The ratio measures earnings, so it does not tell us how much cash the company has on hand.</li>
   </ul>
 
   <div class="formula-box">
@@ -1367,10 +1380,9 @@
   <div class="callout think-about-it">
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
-      Why do we add taxes and interest <em>back</em> to net income in the numerator? Because we need to find the total
-      earnings available to pay interest&mdash;<em>before</em> interest and taxes were deducted. The numerator is
-      essentially <strong>EBIT</strong> (Earnings Before Interest and Taxes), also called <strong>Operating
-      Income</strong>.
+      Why do we add taxes and interest <em>back</em> to net income in the numerator? Because we need the
+      earnings <em>before</em> interest and taxes were deducted. The numerator is <strong>EBIT</strong> (earnings before interest
+      and taxes). EBIT can differ from operating income when the company has other income or expenses (Chapter 5).
     </p>
     <p style="margin-top:0.6rem;">
       Think of it this way: Start with net income (what&rsquo;s left after everything). Add back interest expense
@@ -1424,15 +1436,15 @@
     </p>
 
     <p>
-      Both years show a ratio well above 1, meaning Larkmont Beverage generates far more income than needed to cover its
-      interest. However, the ratio decreased from 9.00 to 6.40, which could reflect increased borrowing or decreased
-      operating performance. Analysts would investigate the cause of the decline.
+      EBIT covered interest expense in both years. However, the ratio fell from 9.00 times in 2025 to 6.40 times in 2026. EBIT
+      increased by about 13%, while interest expense increased by about 59%: interest expense grew faster than EBIT. An analyst
+      would investigate what caused the increase in interest expense.
     </p>
   </div>
 
   <figure class="figure">
     <img src="images/ch10/fig10-5.png"
-         alt="Bar chart comparing Larkmont Beverage's times-interest-earned ratio across two years">
+         alt="Bar chart of Larkmont Beverage's times-interest-earned ratio: 9.00 times in 2025 and 6.40 times in 2026, with EBIT up 13% and interest expense up 59%">
     <figcaption class="figure-caption">Figure 10-5. Times-Interest-Earned Ratio Comparison</figcaption>
   </figure>
 
@@ -1450,7 +1462,7 @@
       <p><b>B. The ratio fell from 6.40 to 5.00: earnings before interest and taxes still cover the interest five times, but interest now takes a larger share of those earnings.</b> ($7,700 + $2,100 + $2,450) &divide; $2,450 = $12,250 &divide; $2,450 = 5.00, down from 6.40 for 2026: still well above 1, but the interest takes a larger share of the earnings available to pay it.</p>
       <ul class="why">
         <li><b>A.</b> Net income leaves out how much interest must be covered: interest expense rose from $1,750 to $2,450, faster than the earnings available to pay it, so the ratio fell.</li>
-        <li><b>C.</b> Only a ratio below 1 means operating income does not cover the interest; at 5.00, the earnings cover it five times.</li>
+        <li><b>C.</b> EBIT falls short of interest expense only when the ratio is below 1; at 5.00, EBIT covers interest expense five times.</li>
       </ul>
     </div>
   </div>
@@ -1465,23 +1477,23 @@
     <ol>
       <li>
         <strong>Current liabilities of known amount</strong> include accounts payable, sales tax payable
-        (a liability, not an expense), income tax payable (a liability arising from income tax expense), unearned revenue (settled by providing
-        services), short-term notes payable (requiring interest calculation), and the current portion of long-term
+        (tax collected on behalf of the government), income tax payable (a corporation&rsquo;s own income tax, which is also an expense),
+        unearned revenue (normally settled by delivering goods or providing services), short-term notes payable (requiring interest calculation), and the current portion of long-term
         debt.
       </li>
       <li>
         <strong>Estimated liabilities</strong> arise when the existence of a liability is certain but the exact amount
         is not. The company must estimate and record the amount. Examples: bonus plans (using the bonus formula),
-        vacation pay, and warranties (estimated at the time of sale based on historical data).
+        vacation pay, and warranties (estimated in the period of the sale, and reduced as claims are honored).
       </li>
       <li>
-        <strong>Contingent liabilities</strong> depend on a future event. They are accrued only when the outcome is
-        both <em>probable</em> and the amount can be <em>reasonably estimated</em>. Otherwise, they are either
-        disclosed in the notes or not reported at all.
+        <strong>Contingent liabilities</strong> depend on a future event. A loss is recorded only when it is
+        <em>probable</em> and its amount can be <em>reasonably estimated</em>. A reasonably possible loss, and a probable loss that
+        cannot be estimated, are described in the notes; a remote loss generally needs neither.
       </li>
       <li>
-        The <strong>times-interest-earned ratio</strong> (EBIT &divide; Interest Expense) measures a company&rsquo;s
-        ability to pay its interest obligations. A higher ratio indicates greater financial safety.
+        The <strong>times-interest-earned ratio</strong> (EBIT &divide; Interest Expense) shows how many times
+        earnings before interest and taxes cover interest expense. A higher ratio means more earnings relative to interest expense.
       </li>
     </ol>
   </div>
@@ -1504,43 +1516,43 @@
       <dd>Amounts owed to suppliers for goods or services purchased on credit.</dd>
 
       <dt>Sales Tax Payable</dt>
-      <dd>Sales tax collected from customers that the company must remit to the government. It is a liability, not an expense.</dd>
+      <dd>Sales tax collected from customers on behalf of the government and not yet remitted. The tax collected is a liability, not revenue or an expense of the seller.</dd>
 
       <dt>Income Tax Payable</dt>
-      <dd>The estimated amount of income tax owed to the government based on the company&rsquo;s taxable income.</dd>
+      <dd>The amount of income tax the company owes and has not yet paid.</dd>
 
       <dt>Unearned Revenue</dt>
-      <dd>Cash received in advance before goods or services are provided. Also called deferred revenue. Settled by providing the promised service.</dd>
+      <dd>Cash received in advance before goods or services are provided. Also called deferred revenue. Normally settled by delivering the promised goods or providing the promised services.</dd>
 
       <dt>Promissory Note</dt>
-      <dd>A written agreement stating the principal, interest rate, maturity date, maker (borrower), and payee (lender).</dd>
+      <dd>A written promise to pay that states the principal, the interest rate, the maturity date, the maker (who signs and promises to pay), and the payee (who receives the payment).</dd>
 
       <dt>Notes Payable</dt>
-      <dd>The liability recorded by the maker (issuer) of a promissory note, representing the promise to pay the principal plus interest.</dd>
+      <dd>The liability recorded by the maker of a promissory note for the principal it promises to repay. Accrued interest is recorded separately in Interest Payable.</dd>
 
       <dt>Interest Payable</dt>
       <dd>Accrued interest that has been incurred but not yet paid. Recorded separately from Notes Payable.</dd>
 
       <dt>Current Portion of Long-Term Debt</dt>
-      <dd>The part of a long-term liability that is due within the next year, reclassified as a current liability.</dd>
+      <dd>The principal of a long-term debt that is due within one year of the balance sheet date or the operating cycle, whichever is longer, reported as a current liability.</dd>
 
       <dt>Estimated Liability</dt>
       <dd>A liability whose existence is known but whose exact amount must be estimated (e.g., warranties, bonus plans).</dd>
 
       <dt>Warranty</dt>
-      <dd>A guarantee against product defects. The matching principle requires recording the estimated warranty expense in the same period as the related sales revenue.</dd>
+      <dd>A promise to repair or replace a defective product. For a basic warranty included in the selling price, the matching principle requires recording the estimated warranty expense in the same period as the related sales revenue.</dd>
 
       <dt>Warranty Liability</dt>
       <dd>The liability account that holds the estimated future cost of warranty claims. Reduced when actual claims are honored.</dd>
 
       <dt>Contingent Liability</dt>
-      <dd>A potential liability whose outcome depends on a future event. Accrued only when probable and estimable.</dd>
+      <dd>A potential liability whose outcome depends on a future event. Recorded only when the loss is probable and can be reasonably estimated.</dd>
 
       <dt>Times-Interest-Earned Ratio</dt>
-      <dd>A ratio measuring a company&rsquo;s ability to pay interest expense: (Net Income + Income Tax Expense + Interest Expense) &divide; Interest Expense. Also called the interest-coverage ratio.</dd>
+      <dd>A ratio showing how many times earnings before interest and taxes cover interest expense: (Net Income + Income Tax Expense + Interest Expense) &divide; Interest Expense. Also called the interest-coverage ratio.</dd>
 
       <dt>EBIT</dt>
-      <dd>Earnings Before Interest and Taxes. Equal to Net Income + Income Tax Expense + Interest Expense. Also referred to as Operating Income.</dd>
+      <dd>Earnings Before Interest and Taxes. In this chapter, it equals Net Income + Income Tax Expense + Interest Expense. It can differ from operating income when the company has other income or expenses.</dd>
     </dl>
   </div>
 
