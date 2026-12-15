@@ -364,9 +364,10 @@
   <h3 class="subsection-title">How Bond Issuance Works</h3>
 
   <p>
-    Consider a company that issues five-year bonds with a <strong>total par value of $8,000,000</strong> and an
-    <strong>annual coupon rate of 5%</strong>. At the time of issuance, the company receives $8,000,000 in cash
-    from investors. The journal entry is straightforward:
+    Consider a company that has already raised $2,500,000 in cash by issuing common stock. It now issues five-year
+    bonds with a <strong>total par value of $8,000,000</strong> and an <strong>annual coupon rate of 5%</strong>. At
+    the time of issuance, the company receives $8,000,000 in cash from investors. For this example, it keeps that cash
+    available to repay the principal. The journal entry at issuance is straightforward:
   </p>
 
   <div class="journal-entry">
@@ -462,8 +463,9 @@
       In this introductory example, we assumed that the coupon rate equals the market rate at issuance,
       so the bonds sold at <em>exactly</em> par value. If the market rate is higher than the coupon rate, the bonds
       sell at a <strong>discount</strong> (below par); if it is lower, they sell at a <strong>premium</strong> (above par).
-      In all three cases, annual cash interest is $400,000, and the issuer repays $8,000,000 at maturity. The issue
-      price affects interest expense; upper-level accounting courses cover that calculation.
+      In all three cases, annual cash interest is $400,000. At maturity, the issuer pays $8,000,000 of principal plus the
+      final $400,000 of interest. The issue price affects interest expense; upper-level accounting courses cover that
+      calculation.
     </p>
     <p style="margin-top:0.5rem;">
       For now, focus on the core concept: companies issue bonds to raise large sums of capital, record
@@ -760,7 +762,7 @@
   <p>
     A <strong>mortgage payable</strong> is a long-term debt that is
     <strong>secured by real property</strong>, such as land or a building.
-    A mortgage is a type of note, but two features are typical of mortgages:
+    A mortgage is a type of note. Notes can differ in their security, repayment terms, and length:
   </p>
 
   <div class="compare-cols">
@@ -956,9 +958,9 @@
       <div class="bar-principal" style="width:32.4%;">Principal ≈ $272 (32%)</div>
     </div>
 
-    <div class="payment-bar-label">Payment 360 (Final) &mdash; $835.48 total</div>
+    <div class="payment-bar-label">Payment 360 (Final) &mdash; $835.48 total: $5.19 interest + $830.29 principal</div>
     <div class="payment-bar">
-      <div class="bar-interest" style="width:0.6%;">≈$5</div>
+      <div class="bar-interest" style="width:0.6%;"></div>
       <div class="bar-principal" style="width:99.4%;">Principal ≈ $830 (99%+)</div>
     </div>
   </div>
@@ -966,8 +968,8 @@
   <div class="callout think">
     <div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
     <p>
-      In the early years of a mortgage, the <strong>vast majority</strong> of each payment goes toward
-      interest, not principal. In our example, only $89.06 of the first $839.06 payment reduces the
+      In the early years of Quillstone&rsquo;s mortgage, <strong>most of each payment</strong> goes toward
+      interest, not principal. Only $89.06 of the first $839.06 payment reduces the
       debt&mdash;that&rsquo;s less than 11%! The mortgage balance falls slowly at first and much faster near the end.
     </p>
     <p style="margin-top:0.5rem;">
@@ -1006,7 +1008,7 @@
 
   <figure class="figure">
     <img src="images/ch11/fig11-3.png"
-         alt="Chart of Quillstone Learning's 360 mortgage payments of $839.06: interest falls and principal rises, principal first exceeds interest in payment 250, and the final payment is $835.48">
+         alt="Quillstone makes 359 payments of $839.06 and a final payment of $835.48. Interest falls and principal rises. Principal first exceeds interest in payment 250.">
     <figcaption class="figure-caption">Figure 11-3. How Each Mortgage Payment Is Allocated Over Time</figcaption>
   </figure>
 
@@ -1067,7 +1069,7 @@
       paid over <strong>4 years with monthly payments</strong> (48 total payments).
     </p>
     <p style="margin-top:0.5rem; font-family:'Courier New',monospace; font-size:0.88rem;">
-      =PMT(4.8%/12, 48, -30000, 0) = <strong>$688.16</strong>
+      =PMT(4.8%/12, 48, -30000, 0) &asymp; <strong>$688.16</strong>
     </p>
     <p style="margin-top:0.5rem;">
       PMT gives a regular monthly payment of <strong>$688.16</strong> when rounded to cents. With monthly interest
@@ -1245,8 +1247,8 @@
       receives cash at issuance, makes periodic cash interest payments based on the annual coupon rate, and repays the
       full par value at maturity.</li>
       <li><strong>Long-term notes payable</strong> may require a lump-sum principal payment at maturity or a series of
-      installments. An amortization schedule splits each installment between principal and interest. For end-of-period
-      payments, interest is the beginning balance times the rate for the period.</li>
+      installments. An amortization schedule splits each installment between principal and interest. When the balance
+      stays unchanged during the period, interest equals the beginning balance times the rate for the period.</li>
       <li><strong>Mortgages payable</strong> are secured by real property. In a fully amortizing, fixed-rate mortgage
       with level payments, the regular principal-and-interest payment stays the same. As the balance falls, the
       interest portion decreases and the principal portion increases.</li>
@@ -1308,8 +1310,8 @@
       positive equity, a ratio greater than 1 means that liabilities exceed equity.</dd>
 
       <dt>Financial Leverage</dt>
-      <dd>The extent to which a company relies on creditors rather than owners. Higher leverage can amplify returns
-      but also increases financial risk.</dd>
+      <dd>The extent to which a company relies on creditors rather than owners. Greater leverage can amplify returns.
+      Other things equal, more borrowing increases financial risk.</dd>
     </dl>
   </div>
 
