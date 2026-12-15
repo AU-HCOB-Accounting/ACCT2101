@@ -51,31 +51,10 @@ Style: White background, clean sans-serif font (Helvetica), subtle drop shadows 
 **Used in:** Section 2.5 — Short-Term Notes Payable, Example 2 (Figure 10-2)
 **Purpose:** Timeline showing a note payable that spans two accounting periods with interest accrual at year-end
 
-**Prompt:**
-Create a professional educational timeline diagram for a university accounting textbook showing a note payable that spans two accounting periods with interest accrual at year-end.
-
-Show a horizontal timeline from November 2027 to April 2028:
-
-**Point 1 — "Nov. 1, 2027" (left):**
-- Label: "Borrow $12,000 at 9% for 5 months"
-- Entry box: "Dr. Cash 12,000 / Cr. Notes Payable 12,000"
-
-**Point 2 — "Dec. 31, 2027" (middle, highlighted with dashed vertical line):**
-- Label: "YEAR-END: Accrue 2 months interest"
-- Calculation: "$12,000 × 9% × 2/12 = $180"
-- Entry box: "Dr. Interest Expense 180 / Cr. Interest Payable 180"
-- Visual emphasis on the period boundary
-
-**Point 3 — "Apr. 1, 2028" (right):**
-- Label: "MATURITY: Pay note + total interest $450"
-- Show split: "$180 (2027) + $270 (2028) = $450 total interest"
-- Entry box showing four lines: "Dr. Notes Payable 12,000 / Dr. Interest Payable 180 / Dr. Interest Expense 270 / Cr. Cash 12,450"
-
-Color-code the two accounting periods:
-- 2027 portion (Nov-Dec): Light blue shading
-- 2028 portion (Jan-Mar): Light green shading
-
-Style: Navy blue (#1a3a5c) primary color, white background, clean sans-serif font. Timeline line should be prominent. 900×400px landscape.
+**Drawn by code, not by an image tool:** `video/acct2101/textbook_v2/ch10fig/draw_chart.py` (a time scale and its numbers must be exact). Every month has the same width, and the amounts are compared with the entries in this chapter. It shows:
+- Two bands above the line: "Interest attributable to 2027 / November–December 2027 · 2 months / $180" and "Interest attributable to 2028 / January–March 2028 · 3 months / $270", with widths 2 : 3 and a dashed line at the year-end
+- Three dates with their entries: Nov. 1, 2027 (note issued, $12,000), Dec. 31, 2027 (two months of interest accrued, $180) and Apr. 1, 2028 (the note and the interest paid, $12,450)
+- A band: "Total interest for 5 months: $12,000 × 9% × 5/12 = $450"
 
 ---
 

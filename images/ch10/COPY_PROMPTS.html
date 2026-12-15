@@ -72,30 +72,10 @@ Style: White background, clean sans-serif font (Helvetica), subtle drop shadows 
     <button class="copy-btn" onclick="copyPrompt(this, 'prompt-1')">Copy</button>
   </div>
   <div class="meta">Used in: Section 2.5 — Short-Term Notes Payable, Example 2 (Figure 10-2) | Purpose: Timeline showing a note payable that spans two accounting periods with interest accrual at year-end</div>
-  <div class="prompt-text" id="prompt-1">Create a professional educational timeline diagram for a university accounting textbook showing a note payable that spans two accounting periods with interest accrual at year-end.
-
-Show a horizontal timeline from November 2027 to April 2028:
-
-**Point 1 — &quot;Nov. 1, 2027&quot; (left):**
-- Label: &quot;Borrow $12,000 at 9% for 5 months&quot;
-- Entry box: &quot;Dr. Cash 12,000 / Cr. Notes Payable 12,000&quot;
-
-**Point 2 — &quot;Dec. 31, 2027&quot; (middle, highlighted with dashed vertical line):**
-- Label: &quot;YEAR-END: Accrue 2 months interest&quot;
-- Calculation: &quot;$12,000 × 9% × 2/12 = $180&quot;
-- Entry box: &quot;Dr. Interest Expense 180 / Cr. Interest Payable 180&quot;
-- Visual emphasis on the period boundary
-
-**Point 3 — &quot;Apr. 1, 2028&quot; (right):**
-- Label: &quot;MATURITY: Pay note + total interest $450&quot;
-- Show split: &quot;$180 (2027) + $270 (2028) = $450 total interest&quot;
-- Entry box showing four lines: &quot;Dr. Notes Payable 12,000 / Dr. Interest Payable 180 / Dr. Interest Expense 270 / Cr. Cash 12,450&quot;
-
-Color-code the two accounting periods:
-- 2027 portion (Nov-Dec): Light blue shading
-- 2028 portion (Jan-Mar): Light green shading
-
-Style: Navy blue (#1a3a5c) primary color, white background, clean sans-serif font. Timeline line should be prominent. 900×400px landscape.</div>
+  <div class="prompt-text" id="prompt-1">**Drawn by code, not by an image tool:** `video/acct2101/textbook_v2/ch10fig/draw_chart.py` (a time scale and its numbers must be exact). Every month has the same width, and the amounts are compared with the entries in this chapter. It shows:
+- Two bands above the line: &quot;Interest attributable to 2027 / November–December 2027 · 2 months / $180&quot; and &quot;Interest attributable to 2028 / January–March 2028 · 3 months / $270&quot;, with widths 2 : 3 and a dashed line at the year-end
+- Three dates with their entries: Nov. 1, 2027 (note issued, $12,000), Dec. 31, 2027 (two months of interest accrued, $180) and Apr. 1, 2028 (the note and the interest paid, $12,450)
+- A band: &quot;Total interest for 5 months: $12,000 × 9% × 5/12 = $450&quot;</div>
 </div>
 <div class="card">
   <div class="card-header">
