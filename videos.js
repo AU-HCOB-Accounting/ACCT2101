@@ -303,19 +303,43 @@ window.ACCT2101_VIDEOS = {
   },
   "V09-C1": {
     "page": "ch09",
-    "title": "What goes into the cost of a plant asset",
+    "title": "The cost of a plant asset (Practice 1–2)",
+    "url": null,
+    "jumps": {}
+  },
+  "V09-C3": {
+    "page": "ch09",
+    "title": "Basket purchases and later spending (Practice 3–5)",
     "url": null,
     "jumps": {}
   },
   "V09-P1": {
     "page": "ch09",
-    "title": "Worked example: straight-line, units-of-production, double-declining-balance, partial years",
+    "title": "Depreciation and the straight-line method (Practice 6)",
+    "url": null,
+    "jumps": {}
+  },
+  "V09-P2": {
+    "page": "ch09",
+    "title": "Units-of-production and double-declining-balance (Practice 7–9)",
+    "url": null,
+    "jumps": {}
+  },
+  "V09-P3": {
+    "page": "ch09",
+    "title": "Partial years and new estimates (Practice 10–11, 15–16)",
     "url": null,
     "jumps": {}
   },
   "V09-C2": {
     "page": "ch09",
-    "title": "Reporting plant assets, asset turnover, disposal",
+    "title": "Reporting plant assets and asset turnover (Practice 12)",
+    "url": null,
+    "jumps": {}
+  },
+  "V09-C4": {
+    "page": "ch09",
+    "title": "Disposal of plant assets (Practice 13–14)",
     "url": null,
     "jumps": {}
   },

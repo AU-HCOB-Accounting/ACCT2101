@@ -12,7 +12,7 @@ Create a clean, professional educational infographic for a university accounting
 - Color: Green (#2e7d32) header
 - Bullet points:
   - "Determine and record cost"
-  - "Cost Principle: purchase price + all costs to ready for intended use"
+  - "Cost Principle: net purchase price + all costs necessary to get it ready for its intended use"
   - "Capitalize the cost (debit Asset)"
 
 **Card 2 — "2. Usage":**
@@ -45,7 +45,7 @@ Create a professional educational comparison diagram for a university accounting
 **Left Column — "Land":**
 - Header: Dark green (#2e7d32) background with white text
 - Icon: A terrain/mountain icon
-- Key label: "NEVER Depreciated (infinite life)"
+- Key label (two lines): "Useful life generally unlimited:" / "normally NOT depreciated"
 - Bullet list of costs:
   - "Purchase price"
   - "Brokerage commissions"
@@ -64,7 +64,7 @@ Create a professional educational comparison diagram for a university accounting
   - "Sprinkler systems"
   - "Lighting"
   - "Signs"
-  - "Landscaping"
+  - "Landscaping with a limited useful life"
 
 Bottom callout banner: "These are TWO SEPARATE asset accounts on the balance sheet"
 
@@ -76,24 +76,8 @@ Style: White background, clean layout, color-coded sides (green for land, navy f
 **Used in:** Section 9 — Comparing Depreciation Methods (Figure 9-3)
 **Purpose:** Graph comparing the three depreciation methods' expense patterns over 5 years
 
-**Prompt:**
-Create a professional educational line graph for a university accounting textbook comparing three depreciation methods' expense patterns over 5 years. Show a single graph with three lines plotted over 5 years (X-axis: Year 1-5, Y-axis: Depreciation Expense in dollars from $0 to $18,000).
-
-**Line 1 — Straight-Line (Blue, solid line):**
-- Flat horizontal line at $8,000 for all 5 years
-- Labeled "Straight-Line"
-
-**Line 2 — Units-of-Production (Green, dashed line):**
-- Points: Year 1: $8,000, Year 2: $12,000, Year 3: $10,000, Year 4: $6,000, Year 5: $4,000
-- Labeled "Units-of-Production"
-
-**Line 3 — Double-Declining-Balance (Red/Orange, dotted line):**
-- Points: Year 1: $16,400, Year 2: $9,840, Year 3: $5,904, Year 4: $3,542, Year 5: $4,314
-- Labeled "Double-Declining-Balance"
-
-Below the graph, add a small callout: "Total depreciation = $40,000 for ALL three methods"
-
-Style: White background, grid lines, clean axis labels, legend box in upper right. Navy axis lines. Sans-serif font. 860×500px.
+**Drawn by code, not by an image model** (a data chart; 2026-12-15): `video/acct2101/textbook_v2/ch09fig/draw_charts.py`.
+It computes the three series from the Quillstone truck's facts and compares them with the tables of the page.
 
 ---
 
@@ -112,7 +96,7 @@ Create a professional educational diagram for a university accounting textbook c
   - "Transmission rebuild"
   - "Modification for new use"
   - "Addition to storage capacity"
-- Bottom label: "Effect: Extends life or increases capacity → Balance Sheet"
+- Bottom label: "Effect: Increases capacity or efficiency, or extends useful life → Balance Sheet"
 
 **Right Panel — "Revenue Expenditures" (orange border):**
 - Header: Orange (#e65100) background
@@ -135,21 +119,21 @@ Style: White background, clean cards with subtle shadows. Color-coded panels. Sa
 **Prompt:**
 Create a professional educational diagram for a university accounting textbook showing the relationship between cost, depreciable cost, book value, and residual value.
 
-Show a tall vertical bar representing an asset's total cost ($100,000). The bar is divided into two sections:
+Show a tall vertical bar representing an asset's total cost ($110,000). The bar is divided into two sections:
 
 **Top section (large, blue shading):**
-- Labeled: "Depreciable Cost = $80,000"
-- Subtitle: "This is the total amount that will be depreciated over the asset's useful life"
-- Arrow pointing to: "At the END of useful life → becomes Accumulated Depreciation"
+- Labeled: "Depreciable Cost = $88,000"
+- Subtitle: "This is the total amount expected to be depreciated over the asset's useful life"
+- Arrow pointing to: "At the END of useful life: equals Accumulated Depreciation"
 
 **Bottom section (small, green shading):**
-- Labeled: "Residual Value = $20,000"
-- Subtitle: "This portion is NEVER depreciated"
-- Arrow pointing to: "At the END of useful life → becomes Book Value"
+- Labeled: "Residual Value = $22,000"
+- Subtitle: "The asset is not depreciated below this amount"
+- Arrow pointing to: "At the END of useful life: equals Book Value"
 
 To the right of the bar, show two formula boxes:
-- Box 1: "Depreciable Cost = Cost − Residual Value = $100,000 − $20,000 = $80,000"
-- Box 2: "Book Value = Cost − Accumulated Depreciation (changes each year)"
+- Box 1: "Depreciable Cost = Cost − Residual Value = $110,000 − $22,000 = $88,000"
+- Box 2: "Book Value = Cost − Accumulated Depreciation (decreases as depreciation accumulates)"
 
 A callout at the bottom: "At the end of useful life: Book Value = Residual Value"
 
@@ -161,27 +145,4 @@ Style: White background, clean layout, blue (#1a3a5c) and green (#2e7d32) color 
 **Used in:** Section 8 — The Final-Year "Plug" Number (Figure 9-6)
 **Purpose:** Visual showing why the DDB method needs a plug number in the final year
 
-**Prompt:**
-Create a professional educational diagram for a university accounting textbook showing why the DDB method needs a plug number in the final year.
-
-Show a declining staircase/bar chart of book values over 5 years:
-- Year 0 (start): $41,000 (full bar)
-- End Year 1: $24,600 (after $16,400 depreciation)
-- End Year 2: $14,760 (after $9,840)
-- End Year 3: $8,856 (after $5,904)
-- End Year 4: $5,314 (after $3,542)
-
-At Year 5, show TWO paths branching from $5,314:
-**Path A (crossed out with red X):**
-- "Formula: $5,314 × 40% = $2,125.60"
-- "Book Value would be $3,188.40"
-- Red warning: "Above residual value — but overshoots in some scenarios"
-
-**Path B (green checkmark):**
-- "Plug: $5,314 − $1,000 = $4,314"
-- "Book Value = $1,000 = Residual Value ✓"
-- Green label: "CORRECT — use the plug number"
-
-A dashed horizontal line at $1,000 labeled "Residual Value Floor — never depreciate below this"
-
-Style: White background, staircase chart in navy blue, red/green for the two paths. Sans-serif font. 900×500px.
+**Drawn by code, not by an image model** (a data chart; 2026-12-15): `video/acct2101/textbook_v2/ch09fig/draw_charts.py`.
