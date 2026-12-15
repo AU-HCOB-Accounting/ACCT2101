@@ -100,6 +100,128 @@
   .syl .grade-table td:last-child{text-align:right;font-weight:700;white-space:nowrap;}
   .info-line{margin:.2rem 0;}
 
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  .semnav a:focus-visible{outline:2px solid #ffd966;outline-offset:1px;}
+
+  /* hero */
+  .sp-hero{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);color:#fff;
+    border-radius:14px;padding:1.9rem 2rem 1.6rem;margin:0 0 1.4rem;box-shadow:var(--shadow-md);
+    font-family:'Helvetica Neue',Arial,sans-serif;}
+  .sp-hero-label{font-size:.74rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;opacity:.9;}
+  .sp-hero-title{font-size:2.3rem;line-height:1.15;margin:.3rem 0 .25rem;color:#fff;border:none;padding:0;}
+  .sp-hero-sub{margin:0 0 1.15rem;font-size:1rem;opacity:.95;text-align:left;}
+  .sp-actions{display:flex;flex-wrap:wrap;gap:.6rem;}
+  .sp-btn{display:inline-block;background:#fff;color:var(--primary);font-family:'Helvetica Neue',Arial,sans-serif;
+    font-weight:700;font-size:.92rem;text-decoration:none;border-radius:999px;padding:.55rem 1.15rem;
+    box-shadow:0 1px 2px rgba(0,0,0,.15);}
+  .sp-btn:hover{background:#ffe9a8;}
+  .sp-btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5);box-shadow:none;}
+  .sp-btn.ghost:hover{background:rgba(255,255,255,.24);}
+  .sp-btn.solid{background:var(--primary);color:#fff;font-size:1rem;padding:.7rem 1.4rem;}
+  .sp-btn.solid:hover{background:var(--primary-light);}
+  .sp-btn:focus-visible{outline:3px solid #ffd966;outline-offset:2px;}
+  .sp-btn.solid:focus-visible,.sp-tile:focus-visible,.sp-jump a:focus-visible,.tw a:focus-visible,
+  .sp-links a:focus-visible{outline:3px solid var(--primary);outline-offset:2px;}
+
+  /* This Week */
+  .tw{background:var(--bg-white);border:1px solid var(--border-light);border-top:5px solid var(--primary-light);
+    border-radius:12px;padding:1.2rem 1.5rem 1rem;margin:0 0 1.6rem;box-shadow:var(--shadow-md);}
+  .tw.tw-before{border-top-color:var(--accent-gold);}
+  .tw.tw-break{border-top-color:#6a4fb3;}
+  .tw.tw-final{border-top-color:var(--accent);}
+  .tw.tw-after{border-top-color:var(--text-secondary);}
+  .tw-kicker{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.72rem;font-weight:700;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--primary-light);}
+  .tw h2{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.45rem;color:var(--primary);margin:.15rem 0 .7rem;
+    border:none;padding:0;}
+  .tw-range{font-size:.95rem;font-weight:600;color:var(--text-secondary);margin-left:.35rem;white-space:nowrap;}
+  .tw-sub{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.85rem;font-weight:700;color:var(--text-secondary);
+    margin:.9rem 0 .2rem;}
+  .tw-lead,.tw-none{font-size:.95rem;margin:0 0 .6rem;text-align:left;}
+  .tw-exams{margin:.3rem 0 .4rem;padding-left:1.2rem;font-size:.92rem;}
+  .tw-foot{border-top:1px solid var(--border-light);margin-top:.7rem;padding-top:.7rem;font-size:.9rem;
+    color:var(--text-secondary);display:flex;flex-direction:column;gap:.3rem;}
+  .tw-foot a{font-weight:700;color:var(--primary-light);}
+
+  /* dated items: shared by the hub's This Week and the Study Plan */
+  .sp-items{list-style:none;margin:0;padding:0;}
+  .sp-item{display:grid;grid-template-columns:7.4rem 1fr;gap:.15rem 1rem;padding:.6rem .3rem;
+    border-bottom:1px solid var(--border-light);}
+  .sp-item:last-child{border-bottom:none;}
+  .sp-date{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--primary);font-size:.9rem;}
+  .sp-what{font-size:.95rem;}
+  .sp-meta{font-size:.83rem;color:var(--text-secondary);margin-top:.15rem;}
+  .sp-links{margin-top:.25rem;display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.85rem;}
+  .sp-links a{color:var(--primary-light);font-weight:600;}
+  .sp-item.sp-past .sp-date,.sp-item.sp-past .sp-what{color:var(--text-secondary);}
+  .sp-item.sp-today{background:#fff8e1;border-radius:8px;}
+  .sp-today-badge,.sp-now-badge{display:inline-block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.66rem;
+    font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:999px;padding:.1rem .5rem;
+    vertical-align:middle;}
+  .sp-today-badge{background:#7a5600;color:#fff;}
+  .sp-now-badge{background:var(--primary-light);color:#fff;}
+  .mode-pill.m-due{background:#fdf0c4;color:#6b4c00;}
+  .mode-pill.m-off{background:#e9e4f5;color:#4a3590;}
+  .mode-pill.m-info{background:#eceff1;color:#37474f;}
+
+  /* key dates */
+  .sp-dates{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.6rem;}
+  .sp-dates li{background:var(--bg-light);border-radius:10px;padding:.6rem .8rem;}
+  .sp-dates .l{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.68rem;font-weight:700;
+    letter-spacing:1px;text-transform:uppercase;color:var(--primary-light);margin-bottom:.15rem;}
+  .sp-dates .v{display:block;font-weight:700;font-size:.92rem;color:var(--text-primary);}
+
+  .sp-note p{text-align:left;}
+
+  /* link tiles */
+  .sp-sec-h{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--text-secondary);margin:1.8rem 0 .6rem;border:none;padding:0;}
+  .sp-sec-note{font-size:.9rem;color:var(--text-secondary);margin:-.2rem 0 .7rem;text-align:left;}
+  .sp-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:.8rem;}
+  .sp-tile{display:flex;gap:.8rem;align-items:flex-start;text-decoration:none;color:inherit;background:var(--bg-white);
+    border:1px solid var(--border-light);border-radius:12px;padding:.9rem 1rem;box-shadow:var(--shadow-sm);
+    transition:transform .12s,box-shadow .12s;}
+  .sp-tile:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);}
+  .sp-tile .ic{font-size:1.4rem;line-height:1.2;}
+  .sp-tile .t{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--primary);font-size:.98rem;}
+  .sp-tile .d{display:block;font-size:.83rem;color:var(--text-secondary);line-height:1.45;margin-top:.15rem;}
+  .sp-tile.due{border-color:#e6cf7a;background:#fffbea;}
+  .sp-tile.ext .t::after{content:" \2197";font-weight:400;}
+
+  /* Study Plan */
+  .sp-official{background:var(--bg-key);border-left:4px solid var(--accent-gold);border-radius:var(--radius);
+    padding:.9rem 1.2rem;font-size:.93rem;margin:0 0 1rem;text-align:left;}
+  .sp-rules{font-size:.9rem;color:var(--text-secondary);margin:0 0 1rem;text-align:left;}
+  .sp-jump{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 1.5rem;}
+  .sp-jump a{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.78rem;font-weight:600;text-decoration:none;
+    color:var(--primary);background:var(--bg-light);border:1px solid var(--border-section);border-radius:999px;
+    padding:.25rem .65rem;}
+  .sp-week{background:var(--bg-white);border:1px solid var(--border-light);border-radius:12px;
+    padding:.9rem 1.3rem .5rem;margin:0 0 1rem;scroll-margin-top:4rem;}
+  .sp-week h2{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.12rem;color:var(--primary);margin:0 0 .3rem;
+    border:none;padding:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem;}
+  .sp-range{font-size:.85rem;color:var(--text-secondary);font-weight:600;}
+  .sp-week.sp-break{background:#f6f4fb;}
+  .sp-week.sp-final{border-color:#f0b6b0;}
+  .sp-week.sp-now{border:2px solid var(--primary-light);box-shadow:var(--shadow-md);}
+
+  /* pointer pages */
+  .ss-pointer{background:var(--bg-white);border:1px solid var(--border-light);border-radius:12px;
+    padding:1.4rem 1.6rem;box-shadow:var(--shadow-sm);}
+  .ss-pointer p{text-align:left;}
+  .ss-lead{font-size:1.05rem;}
+  .ss-note{font-size:.85rem;color:var(--text-secondary);}
+
+  @media(max-width:600px){
+    .sp-hero{padding:1.4rem 1.2rem 1.2rem;}
+    .sp-hero-title{font-size:1.9rem;}
+    .sp-item{grid-template-columns:1fr;}
+    .tw,.sp-week,.ss-pointer{padding-left:1rem;padding-right:1rem;}
+  }
+  @media(prefers-reduced-motion:reduce){.sp-tile{transition:none;}.sp-tile:hover{transform:none;}}
+
   .review-banner{background:linear-gradient(135deg,var(--primary),var(--primary-light));
     color:#fff;border-radius:var(--radius);padding:1.5rem 1.8rem;margin-bottom:1.5rem;
     box-shadow:var(--shadow-md);font-family:'Helvetica Neue',Arial,sans-serif;}
@@ -161,7 +283,7 @@
 </style>
 </head>
 <body>
-<nav class="semnav"><span class="semnav-term">Spring 2027</span><a href="index.html" class="home">Hub</a><a href="syllabus.html" class="">Syllabus</a><a href="course-schedule.html" class="">Schedule</a><a href="instructional-method.html" class="">Instructional Method</a><span class="spacer"></span><a href="../intro.html" class="home">📖 Textbook</a></nav>
+<nav class="semnav" aria-label="Course pages"><span class="semnav-term">Spring 2027</span><a href="../index.html" class="home">Home</a><a href="https://augusta.simplesyllabus.com/en-US/doc/1baujc7mz" class="" target="_blank" rel="noopener">Syllabus &amp; Schedule<span aria-hidden="true"> ↗</span><span class="sr-only"> (Simple Syllabus, opens in a new tab)</span></a><a href="study-plan.html" class="">Study Plan</a><a href="instructional-method.html" class="">Instructional Method</a><span class="spacer"></span><a href="../intro.html" class="home">📖 Textbook</a></nav>
 <div class="chapter-container" id="top">
   <header class="chapter-header">
     <div class="chapter-label">Spring 2027 · 1st Exam Review</div>
@@ -174,16 +296,16 @@
     <h2>Deadlines &amp; Exam</h2>
     <div class="rb-grid">
       <div class="rb-card rb-due">
-        <div class="rb-label">Assignments &amp; Quizzes Due</div>
+        <div class="rb-label">Graded Assignments Due</div>
         <div class="rb-date">Before the exam</div>
-        <ul><li>▸ Ch 1 — Graded Assignment &amp; Quiz #1 <span style="opacity:.85">(due January 24)</span></li><li>▸ Ch 2 — Graded Assignment &amp; Quiz #2 <span style="opacity:.85">(due February 9)</span></li></ul>
-        <div style="font-size:0.78rem;opacity:0.8;margin-top:0.5rem;">Quizzes &rarr; D2L &nbsp;|&nbsp; Assignments &rarr; MyAccountingLab. Late work is not accepted.</div>
+        <ul><li>▸ Ch 1 — Graded Assignment <span style="opacity:.85">(due January 24)</span></li><li>▸ Ch 2 — Graded Assignment <span style="opacity:.85">(due February 9)</span></li><li>▸ <a href="../ch1-2-practice.html" style="color:inherit">Ch 1–2 Practice</a> and <a href="../ch1-2-test.html" style="color:inherit">Ch 1–2 Test</a> — 100 + 100 points, each code in its own D2L folder <span style="opacity:.85">(due February 9)</span></li></ul>
+        <div style="font-size:0.78rem;opacity:0.8;margin-top:0.5rem;">Chapter assignments are in MyAccountingLab; the Practice and Test codes go to D2L. Everything is due by 11:59 p.m. Eastern. Late work is not accepted.</div>
       </div>
       <div class="rb-card rb-exam">
         <div class="rb-label">Exam</div>
         <div class="rb-date">Wednesday, February 10</div>
         <ul><li>1st Exam — Ch 1 &amp; 2</li></ul>
-        <div style="font-size:0.78rem;opacity:0.8;margin-top:0.5rem;">Based on Video Lectures 1–8.</div>
+        <div style="font-size:0.78rem;opacity:0.8;margin-top:0.5rem;">Online. The platform, the opening time and the time limit are announced on D2L. Based on textbook Chapters 1 and 2 and their videos.</div>
       </div>
     </div>
   </div>
@@ -193,15 +315,14 @@
   <div class="sim-box"><div class="sim-box-title">🧮 Practice Tool — Step Through It Yourself</div><p>Walk through the textbook examples interactively and watch how each transaction affects the accounting equation and the journal entries, one step at a time.</p><ul><li><a href="../Accounting-Equation-Simulator.html" target="_blank" rel="noopener">Accounting Equation Simulator</a> &mdash; use the selector at the top to choose <strong>Ch 1–2</strong>, pick an example, then click through each step.</li><li><a href="../Accounting-Cycle-Simulator-Ch1-4.html" target="_blank" rel="noopener">Accounting Cycle Simulator (Ch 1–4)</a> &mdash; follow one company through a full accounting cycle, including adjusting and closing entries (toggle Service / Merchandiser).</li></ul></div>
 
   <p style="font-size:0.93rem;color:var(--text-secondary);">
-    This is a <strong>review summary built directly from the video lectures</strong> &mdash;
-    it highlights the concepts, formulas, journal entries, common mistakes, and exam checkpoints emphasized in class.
-    It is a quick-reference companion to the lectures and the full
-    <a href="../intro.html">Interactive Study Guide</a>, not a replacement for the Pearson textbook.
+    This is a <strong>review summary</strong> of the concepts, formulas, journal entries, common mistakes and exam
+    checkpoints of these chapters. It is for a last look before the exam. To learn a topic, read it and watch its video
+    in the <a href="../intro.html">Interactive Textbook</a>.
   </p>
 
   <div class="chapter-pills"><a href="#ch1">Ch 1</a><a href="#ch2">Ch 2</a></div>
 
-  <section class="review-chapter review-body"><h2 id="ch1">Chapter 1 — Accounting &amp; the Business Environment</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch01.html">Study Guide — Chapter 1</a>.</p>
+  <section class="review-chapter review-body"><h2 id="ch1">Chapter 1 — Accounting &amp; the Business Environment</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch01.html">Interactive Textbook, Chapter 1</a>.</p>
 <h3>Key Ideas</h3>
 <ul>
 <li>Accounting = the "language of business": an information system that measures, processes, and communicates business activity to decision-makers.</li>
@@ -209,10 +330,10 @@
 <li>Creditors lend money (want interest + repayment of principal); investors buy ownership (want stock gains and/or dividends). Both finance the firm, for different reasons.</li>
 <li>"Useful" information rests on two <strong>fundamental</strong> qualities — <strong>Relevance</strong> (predictive + confirmatory value; tied to <strong>Materiality</strong>) and <strong>Faithful Representation</strong> (complete, neutral, free from error) — plus four <strong>enhancing</strong> ones: <strong>Comparability, Verifiability, Timeliness, Understandability</strong>.</li>
 <li>Standard-setting flow: <strong>SEC → delegates → FASB → creates → GAAP</strong> (U.S.); internationally, <strong>IASB → IFRS</strong>. Comparability is <em>why</em> GAAP exists.</li>
-<li><strong>SOX (2002)</strong>, triggered by <strong>Enron</strong>, created the <strong>PCAOB</strong>, strengthened auditor independence, and restricted firms from auditing + consulting the same client (Arthur Andersen conflict of interest).</li>
+<li><strong>SOX (2002)</strong>, triggered by <strong>Enron</strong>, created the <strong>PCAOB</strong>, strengthened auditor independence, and barred audit firms from many kinds of consulting for the companies they audit (Arthur Andersen's conflict of interest).</li>
 <li>Four reporting assumptions: <strong>Monetary Unit</strong> (only money-measurable items), <strong>Economic Entity</strong> (business separate from owners), <strong>Periodicity</strong> (life split into periods), <strong>Going Concern</strong> (firm continues operating).</li>
-<li>Four business forms differ on liability and tax: sole proprietorship &amp; partnership = <strong>unlimited</strong> liability, pass-through tax; corporation = <strong>limited</strong> liability, <strong>double taxation</strong>, indefinite life; <strong>LLC</strong> = hybrid (limited liability + pass-through). Ownership flow: stockholders vote → Board of Directors → appoints CEO/CFO.</li>
-<li>Three business activities seen on the balance sheet: <strong>operating</strong> (day-to-day), <strong>investing</strong> (long-term assets), <strong>financing</strong> (bonds/stock).</li>
+<li>Four business forms, in their basic versions, differ on liability and tax: sole proprietorship &amp; general partnership = <strong>unlimited</strong> liability, pass-through tax; regular (C) corporation = <strong>limited</strong> liability, <strong>double taxation</strong>, indefinite life; <strong>LLC</strong> = hybrid (limited liability + pass-through). Ownership flow: stockholders vote → Board of Directors → appoints CEO/CFO.</li>
+<li>Three business activities: <strong>operating</strong> (day-to-day), <strong>investing</strong> (long-term assets), <strong>financing</strong> (bonds/stock). The <strong>statement of cash flows</strong> reports the cash of each one separately.</li>
 </ul>
 <h3>Key Formulas &amp; Rules</h3>
 <ul>
@@ -228,7 +349,7 @@
 <h3>Common Mistakes</h3>
 <ul>
 <li>Analyzing from the wrong perspective — always analyze <strong>from the company's viewpoint</strong>, not the owner's (the company receives cash and issues stock).</li>
-<li>Confusing cash collection with revenue (the professor's #1 stressed point): collecting on a receivable is <strong>NOT</strong> new revenue — revenue was recorded when the service was performed. Cash ≠ Revenue.</li>
+<li>Confusing cash collection with revenue, the most important point of the chapter: collecting on a receivable is <strong>NOT</strong> new revenue — revenue was recorded when the service was performed. Cash ≠ Revenue.</li>
 <li>Treating <strong>dividends as an expense</strong> — they are a distribution to owners, appear on the Statement of R/E, and never on the Income Statement.</li>
 <li>Forgetting the equation must always balance — if A = L + SE doesn't hold, a side was missed.</li>
 <li>Mixing up "for a period" vs. "as of a date" — only the Balance Sheet is "as of."</li>
@@ -256,17 +377,17 @@
 <li>☐ You should be able to apply Ending R/E = Beginning R/E + Net Income − Dividends, including across multiple years.</li>
 <li>☐ You should be able to distinguish "for a period" (IS, R/E, SCF) vs. "as of a date" (Balance Sheet).</li>
 <li>☐ You should be able to compute and interpret ROA = Net Income ÷ Average Total Assets (using the average).</li>
-</ul><p class="backtop"><a href="#top">↑ back to top</a></p></section><section class="review-chapter review-body"><h2 id="ch2">Chapter 2 — Recording Business Transactions</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch02.html">Study Guide — Chapter 2</a>.</p>
+</ul><p class="backtop"><a href="#top">↑ back to top</a></p></section><section class="review-chapter review-body"><h2 id="ch2">Chapter 2 — Recording Business Transactions</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch02.html">Interactive Textbook, Chapter 2</a>.</p>
 <blockquote>
 <p>Foundation chapter for the Ch 1–2 exam. If you can classify accounts and apply debit/credit rules fast, everything later gets easier.</p>
 </blockquote>
 <h3>Key Ideas</h3>
 <ul>
 <li><strong>Debit/Credit = left/right only.</strong> They are directional labels, not "good/bad" or "money in/out." Forget your bank/credit-card meaning of "credit."</li>
-<li><strong>Chart of Accounts vs. Ledger.</strong> Chart of Accounts is just a <em>list of account names</em>; the Ledger is the collection of actual <strong>T-accounts</strong> with balances.</li>
+<li><strong>Chart of Accounts vs. Ledger.</strong> Chart of Accounts is just a <em>list of account names</em>; the Ledger holds the <strong>accounts themselves</strong>, with their balances. A <strong>T-account</strong> is a simple drawing of one ledger account.</li>
 <li><strong>Normal balance</strong> = the side on which an account <em>increases</em>. Assets sit on the left of the equation → debit normal balance; Liabilities + Equity on the right → credit normal balance.</li>
 <li><strong>Double-entry.</strong> Every transaction hits at least two accounts; total debits always equal total credits.</li>
-<li><strong>Process order:</strong> analyze transaction → journalize → post → trial balance. Each transaction starts from a source document (invoice, check, bill).</li>
+<li><strong>Process order:</strong> analyze transaction → journalize → post → trial balance. Each transaction is backed by a source document (invoice, check, bill).</li>
 <li><strong>Prepaid = ASSET, Unearned Revenue = LIABILITY.</strong> Prepaid (rent/insurance) = cash paid in advance, becomes expense when used. Unearned Revenue = cash received before service, becomes revenue when service is performed.</li>
 <li><strong>Trial Balance is NOT a Balance Sheet.</strong> It is an internal check of debit = credit totals and still contains revenues, expenses, and dividends. Order: Assets → Liabilities → Equity.</li>
 <li><strong>Debt Ratio = Total Liabilities ÷ Total Assets.</strong> Higher = more assets financed by debt; not automatically bad. Never judge on one ratio.</li>
@@ -274,7 +395,7 @@
 <h3>Key Formulas &amp; Rules</h3>
 <p>Expanded accounting equation:
 Assets = Liabilities + Common Stock + Retained Earnings
-where Retained Earnings = + Revenues − Expenses − Dividends</p>
+where ending Retained Earnings = beginning Retained Earnings + Revenues − Expenses − Dividends</p>
 <ul>
 <li>Contributed Capital = Common Stock. Earned Capital = Retained Earnings.</li>
 <li>Dividends are NOT Contributed Capital — they reduce Retained Earnings (Earned Capital).</li>
@@ -305,7 +426,7 @@ Dr. Cash / Cr. Unearned Service Revenue</p>
 <h3>Common Mistakes</h3>
 <ul>
 <li>Treating "credit" like a bank/credit-card instead of just the right side.</li>
-<li>Mixing up Chart of Accounts (names only) and Ledger (T-accounts with balances).</li>
+<li>Mixing up Chart of Accounts (names only) and Ledger (the accounts with their balances).</li>
 <li>Getting Expenses/Dividends backwards — they have <strong>debit</strong> normal balances because they decrease equity.</li>
 <li>Calling Dividends "Contributed Capital" — they reduce Retained Earnings (Earned Capital).</li>
 <li>Recording cash for future service as Revenue — it's <strong>Unearned Revenue (liability)</strong> until performed.</li>
@@ -321,12 +442,12 @@ Dr. Cash / Cr. Unearned Service Revenue</p>
 <li>☐ You should be able to recite the <strong>DEALER</strong> rule instantly (Dividends, Expenses, Assets = debit; Liabilities, Equity, Revenue = credit).</li>
 <li>☐ You should be able to state the <strong>normal balance</strong> of any account on sight, fast (timed test).</li>
 <li>☐ You should be able to give <strong>increase/decrease → debit or credit</strong> for all 7 account types.</li>
-<li>☐ You should be able to write the <strong>expanded equation</strong> with RE = + Rev − Exp − Div.</li>
+<li>☐ You should be able to write the <strong>expanded equation</strong> with ending RE = beginning RE + Rev − Exp − Div.</li>
 <li>☐ You should be able to classify tricky accounts: Prepaid = asset, Unearned Revenue = liability, Supplies = asset, Dividends reduce Retained Earnings.</li>
 <li>☐ You should be able to journalize every common transaction type (cash sale, sale on account, purchase on account, payment on account, collection on account, expenses paid in cash, accrued bill, unearned revenue, dividends, borrowing, buying an asset).</li>
 <li>☐ You should be able to format any entry: date, debit on top, credit indented, debits = credits.</li>
 <li>☐ You should be able to build a <strong>compound entry</strong> and confirm it balances.</li>
-<li>☐ You should be able to <strong>post</strong> to T-accounts and compute an <strong>ending balance</strong> (net larger side − smaller; result on the normal-balance side).</li>
+<li>☐ You should be able to <strong>post</strong> to T-accounts and compute an <strong>ending balance</strong> (larger side − smaller side; the balance goes on the larger side, which is usually the normal-balance side).</li>
 <li>☐ You should be able to prepare a <strong>trial balance</strong> (Assets → Liabilities → Equity) and verify totals match.</li>
 <li>☐ You should be able to explain why a TB is <strong>not</strong> a Balance Sheet and why a balanced TB ≠ error-free.</li>
 <li>☐ You should be able to apply the <strong>three error-finding methods</strong>: missing account; ÷ 2 (debit/credit reversed); ÷ 9 (slide or transposition).</li>
@@ -335,7 +456,7 @@ Dr. Cash / Cr. Unearned Service Revenue</p>
 </ul><p class="backtop"><a href="#top">↑ back to top</a></p></section>
 
   <nav class="chapter-nav">
-    <a href="index.html">&larr; Spring 2027 Hub</a>
+    <a href="../index.html">&larr; Spring 2027 home</a>
     <a href="#top">Back to top &uarr;</a>
   </nav>
 </div>

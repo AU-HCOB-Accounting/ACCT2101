@@ -100,6 +100,128 @@
   .syl .grade-table td:last-child{text-align:right;font-weight:700;white-space:nowrap;}
   .info-line{margin:.2rem 0;}
 
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  .semnav a:focus-visible{outline:2px solid #ffd966;outline-offset:1px;}
+
+  /* hero */
+  .sp-hero{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);color:#fff;
+    border-radius:14px;padding:1.9rem 2rem 1.6rem;margin:0 0 1.4rem;box-shadow:var(--shadow-md);
+    font-family:'Helvetica Neue',Arial,sans-serif;}
+  .sp-hero-label{font-size:.74rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;opacity:.9;}
+  .sp-hero-title{font-size:2.3rem;line-height:1.15;margin:.3rem 0 .25rem;color:#fff;border:none;padding:0;}
+  .sp-hero-sub{margin:0 0 1.15rem;font-size:1rem;opacity:.95;text-align:left;}
+  .sp-actions{display:flex;flex-wrap:wrap;gap:.6rem;}
+  .sp-btn{display:inline-block;background:#fff;color:var(--primary);font-family:'Helvetica Neue',Arial,sans-serif;
+    font-weight:700;font-size:.92rem;text-decoration:none;border-radius:999px;padding:.55rem 1.15rem;
+    box-shadow:0 1px 2px rgba(0,0,0,.15);}
+  .sp-btn:hover{background:#ffe9a8;}
+  .sp-btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5);box-shadow:none;}
+  .sp-btn.ghost:hover{background:rgba(255,255,255,.24);}
+  .sp-btn.solid{background:var(--primary);color:#fff;font-size:1rem;padding:.7rem 1.4rem;}
+  .sp-btn.solid:hover{background:var(--primary-light);}
+  .sp-btn:focus-visible{outline:3px solid #ffd966;outline-offset:2px;}
+  .sp-btn.solid:focus-visible,.sp-tile:focus-visible,.sp-jump a:focus-visible,.tw a:focus-visible,
+  .sp-links a:focus-visible{outline:3px solid var(--primary);outline-offset:2px;}
+
+  /* This Week */
+  .tw{background:var(--bg-white);border:1px solid var(--border-light);border-top:5px solid var(--primary-light);
+    border-radius:12px;padding:1.2rem 1.5rem 1rem;margin:0 0 1.6rem;box-shadow:var(--shadow-md);}
+  .tw.tw-before{border-top-color:var(--accent-gold);}
+  .tw.tw-break{border-top-color:#6a4fb3;}
+  .tw.tw-final{border-top-color:var(--accent);}
+  .tw.tw-after{border-top-color:var(--text-secondary);}
+  .tw-kicker{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.72rem;font-weight:700;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--primary-light);}
+  .tw h2{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.45rem;color:var(--primary);margin:.15rem 0 .7rem;
+    border:none;padding:0;}
+  .tw-range{font-size:.95rem;font-weight:600;color:var(--text-secondary);margin-left:.35rem;white-space:nowrap;}
+  .tw-sub{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.85rem;font-weight:700;color:var(--text-secondary);
+    margin:.9rem 0 .2rem;}
+  .tw-lead,.tw-none{font-size:.95rem;margin:0 0 .6rem;text-align:left;}
+  .tw-exams{margin:.3rem 0 .4rem;padding-left:1.2rem;font-size:.92rem;}
+  .tw-foot{border-top:1px solid var(--border-light);margin-top:.7rem;padding-top:.7rem;font-size:.9rem;
+    color:var(--text-secondary);display:flex;flex-direction:column;gap:.3rem;}
+  .tw-foot a{font-weight:700;color:var(--primary-light);}
+
+  /* dated items: shared by the hub's This Week and the Study Plan */
+  .sp-items{list-style:none;margin:0;padding:0;}
+  .sp-item{display:grid;grid-template-columns:7.4rem 1fr;gap:.15rem 1rem;padding:.6rem .3rem;
+    border-bottom:1px solid var(--border-light);}
+  .sp-item:last-child{border-bottom:none;}
+  .sp-date{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--primary);font-size:.9rem;}
+  .sp-what{font-size:.95rem;}
+  .sp-meta{font-size:.83rem;color:var(--text-secondary);margin-top:.15rem;}
+  .sp-links{margin-top:.25rem;display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.85rem;}
+  .sp-links a{color:var(--primary-light);font-weight:600;}
+  .sp-item.sp-past .sp-date,.sp-item.sp-past .sp-what{color:var(--text-secondary);}
+  .sp-item.sp-today{background:#fff8e1;border-radius:8px;}
+  .sp-today-badge,.sp-now-badge{display:inline-block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.66rem;
+    font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:999px;padding:.1rem .5rem;
+    vertical-align:middle;}
+  .sp-today-badge{background:#7a5600;color:#fff;}
+  .sp-now-badge{background:var(--primary-light);color:#fff;}
+  .mode-pill.m-due{background:#fdf0c4;color:#6b4c00;}
+  .mode-pill.m-off{background:#e9e4f5;color:#4a3590;}
+  .mode-pill.m-info{background:#eceff1;color:#37474f;}
+
+  /* key dates */
+  .sp-dates{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.6rem;}
+  .sp-dates li{background:var(--bg-light);border-radius:10px;padding:.6rem .8rem;}
+  .sp-dates .l{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.68rem;font-weight:700;
+    letter-spacing:1px;text-transform:uppercase;color:var(--primary-light);margin-bottom:.15rem;}
+  .sp-dates .v{display:block;font-weight:700;font-size:.92rem;color:var(--text-primary);}
+
+  .sp-note p{text-align:left;}
+
+  /* link tiles */
+  .sp-sec-h{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--text-secondary);margin:1.8rem 0 .6rem;border:none;padding:0;}
+  .sp-sec-note{font-size:.9rem;color:var(--text-secondary);margin:-.2rem 0 .7rem;text-align:left;}
+  .sp-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:.8rem;}
+  .sp-tile{display:flex;gap:.8rem;align-items:flex-start;text-decoration:none;color:inherit;background:var(--bg-white);
+    border:1px solid var(--border-light);border-radius:12px;padding:.9rem 1rem;box-shadow:var(--shadow-sm);
+    transition:transform .12s,box-shadow .12s;}
+  .sp-tile:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);}
+  .sp-tile .ic{font-size:1.4rem;line-height:1.2;}
+  .sp-tile .t{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--primary);font-size:.98rem;}
+  .sp-tile .d{display:block;font-size:.83rem;color:var(--text-secondary);line-height:1.45;margin-top:.15rem;}
+  .sp-tile.due{border-color:#e6cf7a;background:#fffbea;}
+  .sp-tile.ext .t::after{content:" \2197";font-weight:400;}
+
+  /* Study Plan */
+  .sp-official{background:var(--bg-key);border-left:4px solid var(--accent-gold);border-radius:var(--radius);
+    padding:.9rem 1.2rem;font-size:.93rem;margin:0 0 1rem;text-align:left;}
+  .sp-rules{font-size:.9rem;color:var(--text-secondary);margin:0 0 1rem;text-align:left;}
+  .sp-jump{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 1.5rem;}
+  .sp-jump a{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.78rem;font-weight:600;text-decoration:none;
+    color:var(--primary);background:var(--bg-light);border:1px solid var(--border-section);border-radius:999px;
+    padding:.25rem .65rem;}
+  .sp-week{background:var(--bg-white);border:1px solid var(--border-light);border-radius:12px;
+    padding:.9rem 1.3rem .5rem;margin:0 0 1rem;scroll-margin-top:4rem;}
+  .sp-week h2{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.12rem;color:var(--primary);margin:0 0 .3rem;
+    border:none;padding:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem;}
+  .sp-range{font-size:.85rem;color:var(--text-secondary);font-weight:600;}
+  .sp-week.sp-break{background:#f6f4fb;}
+  .sp-week.sp-final{border-color:#f0b6b0;}
+  .sp-week.sp-now{border:2px solid var(--primary-light);box-shadow:var(--shadow-md);}
+
+  /* pointer pages */
+  .ss-pointer{background:var(--bg-white);border:1px solid var(--border-light);border-radius:12px;
+    padding:1.4rem 1.6rem;box-shadow:var(--shadow-sm);}
+  .ss-pointer p{text-align:left;}
+  .ss-lead{font-size:1.05rem;}
+  .ss-note{font-size:.85rem;color:var(--text-secondary);}
+
+  @media(max-width:600px){
+    .sp-hero{padding:1.4rem 1.2rem 1.2rem;}
+    .sp-hero-title{font-size:1.9rem;}
+    .sp-item{grid-template-columns:1fr;}
+    .tw,.sp-week,.ss-pointer{padding-left:1rem;padding-right:1rem;}
+  }
+  @media(prefers-reduced-motion:reduce){.sp-tile{transition:none;}.sp-tile:hover{transform:none;}}
+
   .review-banner{background:linear-gradient(135deg,var(--primary),var(--primary-light));
     color:#fff;border-radius:var(--radius);padding:1.5rem 1.8rem;margin-bottom:1.5rem;
     box-shadow:var(--shadow-md);font-family:'Helvetica Neue',Arial,sans-serif;}
@@ -161,7 +283,7 @@
 </style>
 </head>
 <body>
-<nav class="semnav"><span class="semnav-term">Spring 2027</span><a href="index.html" class="home">Hub</a><a href="syllabus.html" class="">Syllabus</a><a href="course-schedule.html" class="">Schedule</a><a href="instructional-method.html" class="">Instructional Method</a><span class="spacer"></span><a href="../intro.html" class="home">📖 Textbook</a></nav>
+<nav class="semnav" aria-label="Course pages"><span class="semnav-term">Spring 2027</span><a href="../index.html" class="home">Home</a><a href="https://augusta.simplesyllabus.com/en-US/doc/1baujc7mz" class="" target="_blank" rel="noopener">Syllabus &amp; Schedule<span aria-hidden="true"> ↗</span><span class="sr-only"> (Simple Syllabus, opens in a new tab)</span></a><a href="study-plan.html" class="">Study Plan</a><a href="instructional-method.html" class="">Instructional Method</a><span class="spacer"></span><a href="../intro.html" class="home">📖 Textbook</a></nav>
 <div class="chapter-container" id="top">
   <header class="chapter-header">
     <div class="chapter-label">Spring 2027 · 3rd Exam Review</div>
@@ -174,16 +296,16 @@
     <h2>Deadlines &amp; Exam</h2>
     <div class="rb-grid">
       <div class="rb-card rb-due">
-        <div class="rb-label">Assignments &amp; Quizzes Due</div>
+        <div class="rb-label">Graded Assignments Due</div>
         <div class="rb-date">Before the exam</div>
-        <ul><li>▸ Ch 5 — Graded Assignment &amp; Quiz #5 <span style="opacity:.85">(due March 21)</span></li><li>▸ Ch 6 — Graded Assignment &amp; Quiz #6 <span style="opacity:.85">(due March 28)</span></li><li>▸ Ch 7 — Graded Assignment &amp; Quiz #7 <span style="opacity:.85">(due April 4)</span></li><li>▸ Ch 8 — Graded Assignment &amp; Quiz #8 <span style="opacity:.85">(due April 11)</span></li></ul>
-        <div style="font-size:0.78rem;opacity:0.8;margin-top:0.5rem;">Quizzes &rarr; D2L &nbsp;|&nbsp; Assignments &rarr; MyAccountingLab. Late work is not accepted.</div>
+        <ul><li>▸ Ch 5 — Graded Assignment <span style="opacity:.85">(due March 21)</span></li><li>▸ Ch 6 — Graded Assignment <span style="opacity:.85">(due March 28)</span></li><li>▸ Ch 7 — Graded Assignment <span style="opacity:.85">(due April 4)</span></li><li>▸ Ch 8 — Graded Assignment <span style="opacity:.85">(due April 11)</span></li></ul>
+        <div style="font-size:0.78rem;opacity:0.8;margin-top:0.5rem;">In MyAccountingLab, by 11:59 p.m. Eastern. Late work is not accepted.</div>
       </div>
       <div class="rb-card rb-exam">
         <div class="rb-label">Exam</div>
         <div class="rb-date">Wednesday, April 14</div>
         <ul><li>3rd Exam — Chapters 5, 6, 7 &amp; 8</li></ul>
-        <div style="font-size:0.78rem;opacity:0.8;margin-top:0.5rem;">Based on Video Lectures 14–22.</div>
+        <div style="font-size:0.78rem;opacity:0.8;margin-top:0.5rem;">Online. The platform, the opening time and the time limit are announced on D2L. Based on textbook Chapters 5 to 8 and their videos.</div>
       </div>
     </div>
   </div>
@@ -193,29 +315,28 @@
   <div class="sim-box"><div class="sim-box-title">🧮 Practice Tool — Step Through It Yourself</div><p>Walk through the textbook examples interactively and watch how each transaction affects the accounting equation and the journal entries, one step at a time.</p><ul><li><a href="../Accounting-Equation-Simulator.html" target="_blank" rel="noopener">Accounting Equation Simulator</a> &mdash; use the selector at the top to choose <strong>Ch 5–8</strong>, pick an example, then click through each step.</li></ul></div>
 
   <p style="font-size:0.93rem;color:var(--text-secondary);">
-    This is a <strong>review summary built directly from the video lectures</strong> &mdash;
-    it highlights the concepts, formulas, journal entries, common mistakes, and exam checkpoints emphasized in class.
-    It is a quick-reference companion to the lectures and the full
-    <a href="../intro.html">Interactive Study Guide</a>, not a replacement for the Pearson textbook.
+    This is a <strong>review summary</strong> of the concepts, formulas, journal entries, common mistakes and exam
+    checkpoints of these chapters. It is for a last look before the exam. To learn a topic, read it and watch its video
+    in the <a href="../intro.html">Interactive Textbook</a>.
   </p>
 
   <div class="chapter-pills"><a href="#ch5">Ch 5</a><a href="#ch6">Ch 6</a><a href="#ch7">Ch 7</a><a href="#ch8">Ch 8</a></div>
 
-  <section class="review-chapter review-body"><h2 id="ch5">Chapter 5 — Merchandising Operations</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch05.html">Study Guide — Chapter 5</a>.</p>
+  <section class="review-chapter review-body"><h2 id="ch5">Chapter 5 — Merchandising Operations</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch05.html">Interactive Textbook, Chapter 5</a>.</p>
 <blockquote>
-<p>Record <strong>purchases AND sales using the GROSS method</strong> — this is what ALL assignments and exams use (per the Chapter 5 Additional Study Note). The video lectures showed <em>sales</em> under the <strong>Net</strong> method, but that is appendix-only (Appendix 5B / LO 5.8) and is <strong>NOT tested</strong>. Sales below are shown gross, with <strong>Sales Discount</strong> as a contra-revenue.</p>
+<p>Record <strong>purchases AND sales using the GROSS method</strong> — this is what ALL assignments and exams use. The textbook also shows <em>sales</em> under the <strong>Net</strong> method, for comparison only (Appendix 5B / LO 5.8); it is <strong>NOT tested</strong>. Sales below are shown gross, with <strong>Sales Discount</strong> as a contra-revenue.</p>
 </blockquote>
 <h3>Key Ideas</h3>
 <ul>
 <li><strong>Merchandiser vs. service company.</strong> A merchandiser buys finished goods and resells them at a markup (buy $35, sell $50 → $15 gross profit). It reports <strong>Merchandise Inventory</strong>, a permanent asset account a service company doesn't have.</li>
-<li><strong>Every sale = TWO entries:</strong> (1) revenue at the <strong>selling price</strong>, (2) <strong>COGS</strong> at the <strong>cost</strong> (Cr. Merchandise Inventory). The single most-repeated point — never forget the COGS entry.</li>
+<li><strong>Every sale = TWO entries</strong> (perpetual system): (1) revenue at the <strong>selling price</strong>, (2) <strong>COGS</strong> at the <strong>cost</strong> (Cr. Merchandise Inventory). The single most-repeated point — never forget the COGS entry.</li>
 <li><strong>Inventory acts like a prepaid expense:</strong> paid up front, held as an asset, expensed as <strong>COGS</strong> only when sold.</li>
 <li><strong>Perpetual system only</strong> (continuous running record; COGS at every sale). A physical count is still done to catch <strong>shrinkage</strong> (count &lt; books). Periodic is appendix/not tested.</li>
 <li><strong>Credit terms (e.g., 2/10, n/30):</strong> 2% off if paid within 10 days, else full amount due in 30. Offered by the seller to speed up collection.</li>
 <li><strong>FOB terms</strong> decide who owns goods in transit on 12/31 and who pays freight. <strong>Shipping Point</strong> → buyer owns in transit, buyer pays = <strong>Freight-in</strong>. <strong>Destination</strong> → seller owns in transit, seller pays = <strong>Freight-out</strong>.</li>
 <li><strong>Freight-in is capitalized into inventory</strong> (expensed later via COGS). <strong>Freight-out is an operating Delivery Expense</strong> for the seller.</li>
-<li><strong>Return vs. allowance:</strong> a return brings goods back (inventory + COGS effect); an <strong>allowance</strong> is a price cut with no goods returned (revenue side only). Sales R&amp;A also involve a <strong>year-end estimate</strong>, then later the <strong>actual</strong> entries — actuals have <strong>no income-statement effect</strong> (already estimated).</li>
-<li><strong>Multi-step income statement:</strong> Net Sales − COGS = <strong>Gross Profit</strong> − Operating Expenses = <strong>Operating Income</strong> ± Other = Pre-tax − Tax = Net Income.</li>
+<li><strong>Return vs. allowance:</strong> a return brings goods back (inventory + COGS effect); an <strong>allowance</strong> is a price cut with no goods returned (revenue side only). Sales R&amp;A also involve an <strong>estimate</strong>, updated at year-end, then later the <strong>actual</strong> entries. Actual returns that were already estimated have <strong>no income-statement effect</strong>; only returns <strong>above the estimate</strong> reduce revenue and COGS in the new period.</li>
+<li><strong>Multi-step income statement</strong>, step by step: Net Sales − COGS = <strong>Gross Profit</strong>. Gross Profit − Operating Expenses = <strong>Operating Income</strong>. Operating Income ± Other Income and Expenses = Income Before Tax. Income Before Tax − Income Tax = <strong>Net Income</strong>.</li>
 </ul>
 <h3>Key Formulas &amp; Rules</h3>
 <ul>
@@ -226,7 +347,7 @@
 <li>Gross Profit = Net Sales − COGS</li>
 <li>Gross Profit % = Gross Profit ÷ Net Sales</li>
 <li>Discount is computed on the AP balance AFTER returns, never the original invoice</li>
-<li>Freight is never discountable; revenue uses the selling price, COGS uses the cost (always two different numbers)</li>
+<li>Freight is never discountable; revenue uses the selling price, COGS uses the cost (two separate amounts)</li>
 </ul>
 <h3>Must-Know Journal Entries</h3>
 <p><em>(Perpetual; purchases and sales both GROSS method.)</em></p>
@@ -239,12 +360,12 @@
 <h3>Common Mistakes</h3>
 <ul>
 <li><strong>Forgetting the second (COGS) entry on a sale</strong> — every sale is two entries.</li>
-<li><strong>Mixing up sales price vs. cost</strong> — revenue at selling price, COGS at original cost; never the same number.</li>
+<li><strong>Mixing up sales price vs. cost</strong> — revenue at selling price, COGS at original cost.</li>
 <li><strong>Applying the discount to the wrong base</strong> — compute it on the AP balance <em>after</em> any return.</li>
 <li><strong>Discounting freight</strong> — freight is never eligible for the purchase discount.</li>
 <li><strong>Confusing Freight-in with Freight-out</strong> — Freight-in → inventory asset (buyer, FOB Shipping Point); Freight-out → Delivery Expense (seller, FOB Destination).</li>
 <li><strong>Wrong owner of goods in transit on 12/31</strong> — Shipping Point = buyer's books; Destination = seller's books.</li>
-<li><strong>Recording revenue/COGS again on an actual return</strong> — double-counts; actuals only clear Refund Liability and Estimated Returns Inventory.</li>
+<li><strong>Reducing revenue/COGS again on an actual return that was already estimated</strong> — double-counts; such returns only clear Refund Liability and Estimated Returns Inventory.</li>
 <li><strong>Adding a cost-side entry to an allowance</strong> — no goods back → revenue/refund side only.</li>
 <li><strong>Crediting a purchase discount to income</strong> — it's credited to Merchandise Inventory (reduces cost), not revenue.</li>
 <li><strong>Treating "Purchases" as an inventory account</strong> — under perpetual, debit Merchandise Inventory directly.</li>
@@ -259,13 +380,13 @@
 <li>☐ You should be able to compute a purchase discount on the <strong>post-return</strong> AP balance and exclude freight.</li>
 <li>☐ You should be able to classify freight: Freight-in → Merchandise Inventory; Freight-out → Delivery Expense.</li>
 <li>☐ You should be able to determine ownership of goods in transit by FOB term (Shipping Point = buyer; Destination = seller).</li>
-<li>☐ You should be able to handle Sales Returns &amp; Allowances: the year-end <strong>estimate</strong> (Refund Liability / Estimated Returns Inventory) and the <strong>actual</strong> entries, knowing actuals have no I/S effect.</li>
+<li>☐ You should be able to handle Sales Returns &amp; Allowances: the year-end <strong>estimate</strong> (Refund Liability / Estimated Returns Inventory) and the <strong>actual</strong> entries, knowing that returns already estimated have no I/S effect and returns above the estimate do.</li>
 <li>☐ You should be able to distinguish a return (goods back → inventory + COGS) from an allowance (no goods → revenue side only).</li>
 <li>☐ You should be able to record <strong>inventory shrinkage</strong>: Dr. COGS / Cr. Merchandise Inventory.</li>
 <li>☐ You should be able to build a <strong>multi-step income statement</strong> and apply <strong>Beg. Inv + Net Purchases + Freight-in = COGS + End. Inv</strong>.</li>
 <li>☐ You should be able to compute <strong>Gross Profit % = Gross Profit ÷ Net Sales</strong>.</li>
 <li>☐ You should be able to use the <strong>Perpetual</strong> system throughout (periodic is appendix/not tested).</li>
-</ul><p class="backtop"><a href="#top">↑ back to top</a></p></section><section class="review-chapter review-body"><h2 id="ch6">Chapter 6 — Merchandise Inventory</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch06.html">Study Guide — Chapter 6</a>.</p>
+</ul><p class="backtop"><a href="#top">↑ back to top</a></p></section><section class="review-chapter review-body"><h2 id="ch6">Chapter 6 — Merchandise Inventory</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch06.html">Interactive Textbook, Chapter 6</a>.</p>
 <blockquote>
 <p>Scope: Periodic system (LO 6.7 appendix) is NOT tested — know the concept only.</p>
 </blockquote>
@@ -277,22 +398,22 @@
 <li><strong>FIFO</strong> — oldest costs → COGS; newest costs stay in Ending Inventory.</li>
 <li><strong>LIFO</strong> — newest costs → COGS; oldest costs stay in Ending Inventory.</li>
 <li><strong>Weighted-Average</strong> — blend all costs into one average unit cost. Perpetual version = "<strong>moving</strong> average": recompute after every <em>purchase</em> only, never after a sale.</li>
-<li><strong>Rising-cost effects:</strong> FIFO gives <strong>highest</strong> profit &amp; ending inventory; LIFO gives <strong>lowest</strong> (and lowest tax). Avg is in the middle. (If costs fall, the pattern flips.)</li>
-<li><strong>LCM / LCNRV</strong> — report inventory at the lower of cost vs. net realizable value (market, for LIFO/retail); <strong>write down only, never write up</strong> (conservatism).</li>
-<li><strong>Inventory errors self-correct.</strong> Period 1 ending inventory = Period 2 beginning inventory, so an error reverses next period; total over two years is correct, but each year is individually misstated.</li>
-<li><strong>Four inventory principles:</strong> Consistency (same method each period), Disclosure (state method in notes), Materiality (don't track trivial items as inventory), Conservatism (basis for LCM/LCNRV).</li>
+<li><strong>Rising-cost effects</strong> (no beginning inventory, all purchases made at rising costs before the sales): FIFO gives <strong>highest</strong> profit &amp; ending inventory; LIFO gives <strong>lowest</strong> (and lowest tax). Avg is in the middle. If costs fall instead, the pattern flips. With older inventory layers or other timing, compute it; the order can differ.</li>
+<li><strong>LCNRV / LCM</strong> — report inventory at the lower of cost and net realizable value (market, for LIFO/retail). <strong>Write down when it falls below cost; never write up above cost</strong> (conservatism).</li>
+<li><strong>Inventory errors self-correct after two periods, if the next ending inventory is correct and there is no other error.</strong> Period 1 ending inventory = Period 2 beginning inventory, so an error reverses next period; total income over the two years is correct (ignoring income taxes), but each year is individually misstated.</li>
+<li><strong>Four inventory principles:</strong> Consistency (same method each period), Disclosure (state method in notes), Materiality (a simpler treatment is fine for items too small to matter), Conservatism (its traditional form: when two estimates are equally reasonable, use the less optimistic one; basis for LCNRV/LCM).</li>
 </ul>
 <h3>Key Formulas &amp; Rules</h3>
 <ul>
-<li>Goods Available for Sale = Beginning Inventory + Net Purchases</li>
+<li>Goods Available for Sale = Beginning Inventory + Net Purchases + Freight-in (when freight-in is given separately)</li>
 <li>COGS = Goods Available − Ending Inventory</li>
 <li>Ending Inventory = Goods Available − COGS (use to verify any method)</li>
 <li>Average Unit Cost = Total Cost of Goods Available ÷ Total Units Available</li>
 <li>Inventory Turnover = COGS ÷ Average Inventory, where Average Inventory = (Beginning + Ending) ÷ 2. Higher = sells faster.</li>
 <li>Days' Sales in Inventory = 365 ÷ Inventory Turnover. Lower = sells faster.</li>
-<li>LCM/LCNRV: FIFO/weighted-avg use lower of cost and NRV (selling price − costs to complete &amp; sell); LIFO/retail use traditional LCM. Write down only if NRV (market, for LIFO/retail) &lt; cost.</li>
+<li>LCNRV/LCM: FIFO/weighted-avg use lower of cost and NRV (estimated selling price − estimated costs to complete &amp; sell); LIFO/retail use traditional LCM. Write down only if NRV (market, for LIFO/retail) &lt; cost.</li>
 </ul>
-<p>Rising-cost effects:</p>
+<p>Rising-cost effects (same conditions as above; the tax row assumes a profit, one tax rate, and taxable income equal to income before tax):</p>
 <table>
 <thead>
 <tr>
@@ -335,14 +456,14 @@
 <li>Dr. Cost of Goods Sold / Cr. Merchandise Inventory (cost — chosen method sets this amount)</li>
 </ul>
 <p>The format is identical under FIFO, LIFO, and Weighted-Avg; only the COGS/Inventory dollar amount changes.</p>
-<p><strong>LCM / LCNRV write-down:</strong> Dr. Cost of Goods Sold / Cr. Merchandise Inventory. Recognize the decline as expense immediately, even with no sale. If net realizable value (market, for LIFO/retail) rises above cost → no entry.</p>
+<p><strong>LCNRV / LCM write-down:</strong> Dr. Cost of Goods Sold / Cr. Merchandise Inventory. Recognize the decline as expense immediately, even with no sale. If net realizable value (market, for LIFO/retail) is above cost → no entry.</p>
 <h3>Common Mistakes</h3>
 <ul>
 <li><strong>Confusing physical flow with cost flow.</strong> LIFO doesn't mean you ship the newest goods; it's a cost assumption only.</li>
 <li><strong>Calling Specific Identification a cost flow assumption.</strong> It isn't — actual costs are known.</li>
 <li><strong>Recording only one entry on a sale.</strong> A sale needs TWO: the revenue entry AND the COGS/inventory entry.</li>
-<li><strong>Mixing up which method gives highest profit.</strong> When costs rise: FIFO = highest profit + highest ending inventory; LIFO = lowest of both. (Costs falling flips it.)</li>
-<li><strong>Writing inventory UP under LCM</strong> — only write <em>down</em>, never up (would anticipate a gain).</li>
+<li><strong>Mixing up which method gives highest profit.</strong> When costs rise as in the table above: FIFO = highest profit + highest ending inventory; LIFO = lowest of both. (Costs falling flips it.)</li>
+<li><strong>Writing inventory UP above cost</strong> — that would anticipate a gain.</li>
 <li><strong>Forgetting moving-average recalculates only after a PURCHASE, not after a sale.</strong></li>
 <li><strong>Forgetting the Period-1-ending = Period-2-beginning link</strong> when analyzing inventory errors.</li>
 <li><strong>Using the wrong "average" in turnover</strong> — it's (Beg + End) ÷ 2, not just ending inventory.</li>
@@ -354,15 +475,15 @@
 <li>☐ You should be able to compute COGS and Ending Inventory under <strong>FIFO, LIFO, and Weighted-Average</strong> (perpetual), including the moving-average schedule.</li>
 <li>☐ You should be able to recompute moving average <strong>after each purchase only</strong>.</li>
 <li>☐ You should be able to verify results with <strong>Goods Available = COGS + Ending Inventory</strong>.</li>
-<li>☐ You should be able to state the rising-cost effects table from memory (FIFO highest profit/EI; LIFO lowest; tax opposite).</li>
+<li>☐ You should be able to state the rising-cost effects table from memory (under the conditions above: FIFO highest profit, ending inventory and income tax; LIFO lowest of all three).</li>
 <li>☐ You should be able to explain <em>why</em> FIFO/LIFO produce their results (cheap old costs vs. expensive new costs).</li>
-<li>☐ You should be able to apply <strong>LCM/LCNRV</strong>: pick lower of cost vs. net realizable value (market, for LIFO/retail); write-down JE = Dr. COGS / Cr. Merchandise Inventory; no write-ups.</li>
-<li>☐ You should be able to trace an <strong>inventory error</strong> through COGS → Gross Profit → Net Income for both periods, and know it self-corrects after two years.</li>
+<li>☐ You should be able to apply <strong>LCM/LCNRV</strong>: pick lower of cost vs. net realizable value (market, for LIFO/retail); write-down JE = Dr. COGS / Cr. Merchandise Inventory; nothing is written up above cost.</li>
+<li>☐ You should be able to trace an <strong>inventory error</strong> through COGS → Gross Profit → Net Income for both periods, and know it self-corrects after two periods when the next ending inventory is correct.</li>
 <li>☐ You should be able to compute <strong>Inventory Turnover</strong> and <strong>Days' Sales in Inventory</strong> and interpret high vs. low.</li>
 <li>☐ You should be able to name the four principles (Consistency, Disclosure, Materiality, Conservatism).</li>
 <li>☐ You should know the perpetual vs. periodic <em>concept</em> (periodic appendix NOT tested).</li>
-</ul><p class="backtop"><a href="#top">↑ back to top</a></p></section><section class="review-chapter review-body"><h2 id="ch7">Chapter 7 — Internal Control and Cash</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch07.html">Study Guide — Chapter 7</a>.</p>
-<p><em>Exam-prep summary. The professor is </em><em>selective</em><em>: he skipped petty cash and credit card sales (L.O. 4 &amp; 5) and will NOT test or assign homework on them. The lecture's focus is </em><em>L.O. 6: Bank Reconciliation</em><em> — study that hard.</em></p>
+</ul><p class="backtop"><a href="#top">↑ back to top</a></p></section><section class="review-chapter review-body"><h2 id="ch7">Chapter 7 — Internal Control and Cash</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch07.html">Interactive Textbook, Chapter 7</a>.</p>
+<p><em>Exam-prep summary. Petty cash and credit card sales (L.O. 4 &amp; 5) are left out of this course: no homework and no exam questions on them. The focus is </em><em>L.O. 6: Bank Reconciliation</em><em> — study that hard.</em></p>
 <h3>Key Ideas</h3>
 <ul>
 <li><strong>Internal control (4-part purpose):</strong> a plan and measures to (1) safeguard assets, (2) encourage compliance with company policies, (3) promote operational efficiency, and (4) ensure accurate, reliable accounting records. Know all four.</li>
@@ -442,15 +563,15 @@
 <li>☐ You should be able to handle an NSF check: Dr. Accounts Receivable / Cr. Cash.</li>
 <li>☐ You should be able to confirm the adjusted Cash balance equals the adjusted bank balance.</li>
 <li>☐ <em>(Skipped — not tested: petty cash, credit card sales journalizing.)</em></li>
-</ul><p class="backtop"><a href="#top">↑ back to top</a></p></section><section class="review-chapter review-body"><h2 id="ch8">Chapter 8 — Receivables</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch08.html">Study Guide — Chapter 8</a>.</p>
+</ul><p class="backtop"><a href="#top">↑ back to top</a></p></section><section class="review-chapter review-body"><h2 id="ch8">Chapter 8 — Receivables</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch08.html">Interactive Textbook, Chapter 8</a>.</p>
 <blockquote>
-<p>Scope note: detailed Notes Receivable exact-day interest computations are largely skipped. Required takeaway only: a note bears interest, and interest accrues over time.</p>
+<p>Scope note: detailed Notes Receivable exact-day interest computations are largely skipped. Required takeaway only: a note usually bears interest, and that interest accrues over time.</p>
 </blockquote>
 <h3>Key Ideas</h3>
 <ul>
-<li><strong>A/R vs N/R:</strong> A/R ("trade receivables") are due in 30–60 days, no formal document, usually no interest. N/R ("promissory notes") are longer-term, evidenced by a legally binding written document, and bear interest. Only the note bears interest and has a formal document.</li>
+<li><strong>A/R vs N/R:</strong> A/R ("trade receivables") are due in 30–60 days, no formal promissory note, typically no interest. N/R ("promissory notes") are usually longer-term, are supported by a legally binding written promise to pay, and often bear interest.</li>
 <li><strong>Why estimate uncollectibles?</strong> Selling to many customers means some won't pay. Reporting full A/R overstates assets — US GAAP (<strong>ASC 326</strong>) requires the amount expected to be collected. Estimating losses keeps A/R realistic.</li>
-<li><strong>Allowance Method (GAAP) vs Direct Write-off:</strong> Direct write-off records the loss only when an account is deemed uncollectible — landing the expense in a later period than the sale, which <strong>violates the matching principle</strong>. The Allowance Method records estimated Credit Loss Expense via an end-of-period <strong>adjusting entry</strong>, matching it to the same period's sales.</li>
+<li><strong>Allowance Method (GAAP) vs Direct Write-off:</strong> Direct write-off records the loss only when an account is deemed uncollectible — often in a later period than the sale, which <strong>violates the matching principle</strong>. It is acceptable only when the difference from the allowance method is immaterial. The Allowance Method records estimated Credit Loss Expense via an end-of-period <strong>adjusting entry</strong>, matching it to the same period's sales.</li>
 <li><strong>Allowance for Credit Losses (= Doubtful Accounts)</strong> is a <strong>contra-asset with a normal CREDIT balance</strong>. It's used because at estimate time you know the aggregate dollars likely uncollectible but not <em>which</em> specific customer will default.</li>
 <li><strong>NRV = A/R − Allowance</strong> — the cash you realistically expect to collect.</li>
 <li><strong>Three estimation methods:</strong> Percent-of-sales is an <strong>income-statement</strong> approach — it records Credit Loss Expense <strong>directly</strong> and ignores the existing allowance balance (a preliminary estimate: at the reporting date the allowance is still adjusted to expected credit losses). Percent-of-receivables and aging are <strong>balance-sheet</strong> approaches — they compute a <strong>target</strong> allowance balance, then <strong>plug</strong> the expense to reach it.</li>
@@ -494,10 +615,10 @@
 <ul>
 <li>Percent-of-sales: Credit Loss Expense = Net Credit Sales × % (record directly, ignore existing allowance).</li>
 <li>Receivables/Aging: Target Allowance = Ending A/R × % (aging: sum each bucket × its own %, higher % for older). Credit Loss Expense = plug needed to move the unadjusted allowance to the target.</li>
-<li>Unadjusted balance = beginning balance − write-offs (can be credit OR debit). From a debit unadjusted, the plug = target + debit amount (you climb from negative up to the positive target).</li>
+<li>Unadjusted balance = beginning balance − write-offs + recoveries (can be credit OR debit). From a credit balance, the plug = target − unadjusted; if the balance is already above the target, the entry is reversed (Dr. Allowance / Cr. Credit Loss Expense). From a debit balance, the plug = target + debit amount.</li>
 <li>NRV = A/R − Allowance.</li>
 <li>Interest = Principal × Rate × Time; Maturity Value = Principal + Interest.</li>
-<li>Acid-Test = (Cash + S-T Investments + Net Receivables) ÷ Current Liabilities (1.0+ safe).</li>
+<li>Acid-Test = (Cash + S-T Investments + Net Receivables) ÷ Current Liabilities. 1.00 means $1.00 of quick assets for every $1.00 of current liabilities; whether that is enough depends on the company and its industry.</li>
 <li>A/R Turnover = Net Credit Sales ÷ Average Net A/R; Days' Sales in Receivables = 365 ÷ Turnover (shorter = better).</li>
 </ul>
 <h3>Must-Know Journal Entries</h3>
@@ -515,7 +636,7 @@
 <li><strong>Ignoring the unadjusted allowance balance</strong> in the plug methods, or <strong>using it</strong> in percent-of-sales (where it must be ignored).</li>
 <li><strong>Mishandling a DEBIT unadjusted balance</strong> — from a $65 debit to a $215 credit target the expense is <strong>$280</strong>, not $150; you must cover the negative AND reach the target.</li>
 <li><strong>Using total sales instead of NET CREDIT SALES</strong> in percent-of-sales and A/R turnover.</li>
-<li><strong>Confusing A/R and N/R</strong> — only the note bears interest and has a formal document.</li>
+<li><strong>Confusing A/R and N/R</strong> — the note is a formal written promise and often bears interest; an account receivable typically does not.</li>
 <li><strong>Forgetting the customer name</strong> on credit-sale and write-off entries.</li>
 <li><strong>Skipping the two-step recovery</strong> — reinstate first, then collect; don't jump straight to Dr. Cash.</li>
 </ul>
@@ -538,7 +659,7 @@
 </ul><p class="backtop"><a href="#top">↑ back to top</a></p></section>
 
   <nav class="chapter-nav">
-    <a href="index.html">&larr; Spring 2027 Hub</a>
+    <a href="../index.html">&larr; Spring 2027 home</a>
     <a href="#top">Back to top &uarr;</a>
   </nav>
 </div>

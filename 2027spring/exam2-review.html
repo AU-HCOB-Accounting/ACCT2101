@@ -100,6 +100,128 @@
   .syl .grade-table td:last-child{text-align:right;font-weight:700;white-space:nowrap;}
   .info-line{margin:.2rem 0;}
 
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  .semnav a:focus-visible{outline:2px solid #ffd966;outline-offset:1px;}
+
+  /* hero */
+  .sp-hero{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);color:#fff;
+    border-radius:14px;padding:1.9rem 2rem 1.6rem;margin:0 0 1.4rem;box-shadow:var(--shadow-md);
+    font-family:'Helvetica Neue',Arial,sans-serif;}
+  .sp-hero-label{font-size:.74rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;opacity:.9;}
+  .sp-hero-title{font-size:2.3rem;line-height:1.15;margin:.3rem 0 .25rem;color:#fff;border:none;padding:0;}
+  .sp-hero-sub{margin:0 0 1.15rem;font-size:1rem;opacity:.95;text-align:left;}
+  .sp-actions{display:flex;flex-wrap:wrap;gap:.6rem;}
+  .sp-btn{display:inline-block;background:#fff;color:var(--primary);font-family:'Helvetica Neue',Arial,sans-serif;
+    font-weight:700;font-size:.92rem;text-decoration:none;border-radius:999px;padding:.55rem 1.15rem;
+    box-shadow:0 1px 2px rgba(0,0,0,.15);}
+  .sp-btn:hover{background:#ffe9a8;}
+  .sp-btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5);box-shadow:none;}
+  .sp-btn.ghost:hover{background:rgba(255,255,255,.24);}
+  .sp-btn.solid{background:var(--primary);color:#fff;font-size:1rem;padding:.7rem 1.4rem;}
+  .sp-btn.solid:hover{background:var(--primary-light);}
+  .sp-btn:focus-visible{outline:3px solid #ffd966;outline-offset:2px;}
+  .sp-btn.solid:focus-visible,.sp-tile:focus-visible,.sp-jump a:focus-visible,.tw a:focus-visible,
+  .sp-links a:focus-visible{outline:3px solid var(--primary);outline-offset:2px;}
+
+  /* This Week */
+  .tw{background:var(--bg-white);border:1px solid var(--border-light);border-top:5px solid var(--primary-light);
+    border-radius:12px;padding:1.2rem 1.5rem 1rem;margin:0 0 1.6rem;box-shadow:var(--shadow-md);}
+  .tw.tw-before{border-top-color:var(--accent-gold);}
+  .tw.tw-break{border-top-color:#6a4fb3;}
+  .tw.tw-final{border-top-color:var(--accent);}
+  .tw.tw-after{border-top-color:var(--text-secondary);}
+  .tw-kicker{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.72rem;font-weight:700;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--primary-light);}
+  .tw h2{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.45rem;color:var(--primary);margin:.15rem 0 .7rem;
+    border:none;padding:0;}
+  .tw-range{font-size:.95rem;font-weight:600;color:var(--text-secondary);margin-left:.35rem;white-space:nowrap;}
+  .tw-sub{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.85rem;font-weight:700;color:var(--text-secondary);
+    margin:.9rem 0 .2rem;}
+  .tw-lead,.tw-none{font-size:.95rem;margin:0 0 .6rem;text-align:left;}
+  .tw-exams{margin:.3rem 0 .4rem;padding-left:1.2rem;font-size:.92rem;}
+  .tw-foot{border-top:1px solid var(--border-light);margin-top:.7rem;padding-top:.7rem;font-size:.9rem;
+    color:var(--text-secondary);display:flex;flex-direction:column;gap:.3rem;}
+  .tw-foot a{font-weight:700;color:var(--primary-light);}
+
+  /* dated items: shared by the hub's This Week and the Study Plan */
+  .sp-items{list-style:none;margin:0;padding:0;}
+  .sp-item{display:grid;grid-template-columns:7.4rem 1fr;gap:.15rem 1rem;padding:.6rem .3rem;
+    border-bottom:1px solid var(--border-light);}
+  .sp-item:last-child{border-bottom:none;}
+  .sp-date{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--primary);font-size:.9rem;}
+  .sp-what{font-size:.95rem;}
+  .sp-meta{font-size:.83rem;color:var(--text-secondary);margin-top:.15rem;}
+  .sp-links{margin-top:.25rem;display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.85rem;}
+  .sp-links a{color:var(--primary-light);font-weight:600;}
+  .sp-item.sp-past .sp-date,.sp-item.sp-past .sp-what{color:var(--text-secondary);}
+  .sp-item.sp-today{background:#fff8e1;border-radius:8px;}
+  .sp-today-badge,.sp-now-badge{display:inline-block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.66rem;
+    font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:999px;padding:.1rem .5rem;
+    vertical-align:middle;}
+  .sp-today-badge{background:#7a5600;color:#fff;}
+  .sp-now-badge{background:var(--primary-light);color:#fff;}
+  .mode-pill.m-due{background:#fdf0c4;color:#6b4c00;}
+  .mode-pill.m-off{background:#e9e4f5;color:#4a3590;}
+  .mode-pill.m-info{background:#eceff1;color:#37474f;}
+
+  /* key dates */
+  .sp-dates{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.6rem;}
+  .sp-dates li{background:var(--bg-light);border-radius:10px;padding:.6rem .8rem;}
+  .sp-dates .l{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.68rem;font-weight:700;
+    letter-spacing:1px;text-transform:uppercase;color:var(--primary-light);margin-bottom:.15rem;}
+  .sp-dates .v{display:block;font-weight:700;font-size:.92rem;color:var(--text-primary);}
+
+  .sp-note p{text-align:left;}
+
+  /* link tiles */
+  .sp-sec-h{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--text-secondary);margin:1.8rem 0 .6rem;border:none;padding:0;}
+  .sp-sec-note{font-size:.9rem;color:var(--text-secondary);margin:-.2rem 0 .7rem;text-align:left;}
+  .sp-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:.8rem;}
+  .sp-tile{display:flex;gap:.8rem;align-items:flex-start;text-decoration:none;color:inherit;background:var(--bg-white);
+    border:1px solid var(--border-light);border-radius:12px;padding:.9rem 1rem;box-shadow:var(--shadow-sm);
+    transition:transform .12s,box-shadow .12s;}
+  .sp-tile:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);}
+  .sp-tile .ic{font-size:1.4rem;line-height:1.2;}
+  .sp-tile .t{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--primary);font-size:.98rem;}
+  .sp-tile .d{display:block;font-size:.83rem;color:var(--text-secondary);line-height:1.45;margin-top:.15rem;}
+  .sp-tile.due{border-color:#e6cf7a;background:#fffbea;}
+  .sp-tile.ext .t::after{content:" \2197";font-weight:400;}
+
+  /* Study Plan */
+  .sp-official{background:var(--bg-key);border-left:4px solid var(--accent-gold);border-radius:var(--radius);
+    padding:.9rem 1.2rem;font-size:.93rem;margin:0 0 1rem;text-align:left;}
+  .sp-rules{font-size:.9rem;color:var(--text-secondary);margin:0 0 1rem;text-align:left;}
+  .sp-jump{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 1.5rem;}
+  .sp-jump a{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.78rem;font-weight:600;text-decoration:none;
+    color:var(--primary);background:var(--bg-light);border:1px solid var(--border-section);border-radius:999px;
+    padding:.25rem .65rem;}
+  .sp-week{background:var(--bg-white);border:1px solid var(--border-light);border-radius:12px;
+    padding:.9rem 1.3rem .5rem;margin:0 0 1rem;scroll-margin-top:4rem;}
+  .sp-week h2{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.12rem;color:var(--primary);margin:0 0 .3rem;
+    border:none;padding:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem;}
+  .sp-range{font-size:.85rem;color:var(--text-secondary);font-weight:600;}
+  .sp-week.sp-break{background:#f6f4fb;}
+  .sp-week.sp-final{border-color:#f0b6b0;}
+  .sp-week.sp-now{border:2px solid var(--primary-light);box-shadow:var(--shadow-md);}
+
+  /* pointer pages */
+  .ss-pointer{background:var(--bg-white);border:1px solid var(--border-light);border-radius:12px;
+    padding:1.4rem 1.6rem;box-shadow:var(--shadow-sm);}
+  .ss-pointer p{text-align:left;}
+  .ss-lead{font-size:1.05rem;}
+  .ss-note{font-size:.85rem;color:var(--text-secondary);}
+
+  @media(max-width:600px){
+    .sp-hero{padding:1.4rem 1.2rem 1.2rem;}
+    .sp-hero-title{font-size:1.9rem;}
+    .sp-item{grid-template-columns:1fr;}
+    .tw,.sp-week,.ss-pointer{padding-left:1rem;padding-right:1rem;}
+  }
+  @media(prefers-reduced-motion:reduce){.sp-tile{transition:none;}.sp-tile:hover{transform:none;}}
+
   .review-banner{background:linear-gradient(135deg,var(--primary),var(--primary-light));
     color:#fff;border-radius:var(--radius);padding:1.5rem 1.8rem;margin-bottom:1.5rem;
     box-shadow:var(--shadow-md);font-family:'Helvetica Neue',Arial,sans-serif;}
@@ -161,7 +283,7 @@
 </style>
 </head>
 <body>
-<nav class="semnav"><span class="semnav-term">Spring 2027</span><a href="index.html" class="home">Hub</a><a href="syllabus.html" class="">Syllabus</a><a href="course-schedule.html" class="">Schedule</a><a href="instructional-method.html" class="">Instructional Method</a><span class="spacer"></span><a href="../intro.html" class="home">📖 Textbook</a></nav>
+<nav class="semnav" aria-label="Course pages"><span class="semnav-term">Spring 2027</span><a href="../index.html" class="home">Home</a><a href="https://augusta.simplesyllabus.com/en-US/doc/1baujc7mz" class="" target="_blank" rel="noopener">Syllabus &amp; Schedule<span aria-hidden="true"> ↗</span><span class="sr-only"> (Simple Syllabus, opens in a new tab)</span></a><a href="study-plan.html" class="">Study Plan</a><a href="instructional-method.html" class="">Instructional Method</a><span class="spacer"></span><a href="../intro.html" class="home">📖 Textbook</a></nav>
 <div class="chapter-container" id="top">
   <header class="chapter-header">
     <div class="chapter-label">Spring 2027 · 2nd Exam Review</div>
@@ -174,16 +296,16 @@
     <h2>Deadlines &amp; Exam</h2>
     <div class="rb-grid">
       <div class="rb-card rb-due">
-        <div class="rb-label">Assignments &amp; Quizzes Due</div>
+        <div class="rb-label">Graded Assignments Due</div>
         <div class="rb-date">Before the exam</div>
-        <ul><li>▸ Ch 3 — Graded Assignment &amp; Quiz #3 <span style="opacity:.85">(due February 28)</span></li><li>▸ Ch 4 — Graded Assignment &amp; Quiz #4 <span style="opacity:.85">(due March 7)</span></li></ul>
-        <div style="font-size:0.78rem;opacity:0.8;margin-top:0.5rem;">Quizzes &rarr; D2L &nbsp;|&nbsp; Assignments &rarr; MyAccountingLab. Late work is not accepted.</div>
+        <ul><li>▸ Ch 3 — Graded Assignment <span style="opacity:.85">(due February 28)</span></li><li>▸ Ch 4 — Graded Assignment <span style="opacity:.85">(due March 7)</span></li></ul>
+        <div style="font-size:0.78rem;opacity:0.8;margin-top:0.5rem;">In MyAccountingLab, by 11:59 p.m. Eastern. Late work is not accepted.</div>
       </div>
       <div class="rb-card rb-exam">
         <div class="rb-label">Exam</div>
         <div class="rb-date">Wednesday, March 10</div>
         <ul><li>2nd Exam — Chapters 3 &amp; 4</li></ul>
-        <div style="font-size:0.78rem;opacity:0.8;margin-top:0.5rem;">Based on Video Lectures 9–13.</div>
+        <div style="font-size:0.78rem;opacity:0.8;margin-top:0.5rem;">Online. The platform, the opening time and the time limit are announced on D2L. Based on textbook Chapters 3 and 4 and their videos.</div>
       </div>
     </div>
   </div>
@@ -193,28 +315,27 @@
   <div class="sim-box"><div class="sim-box-title">🧮 Practice Tool — Step Through It Yourself</div><p>Walk through the textbook examples interactively and watch how each transaction affects the accounting equation and the journal entries, one step at a time.</p><ul><li><a href="../Accounting-Equation-Simulator.html" target="_blank" rel="noopener">Accounting Equation Simulator</a> &mdash; use the selector at the top to choose <strong>Ch 3–4</strong>, pick an example, then click through each step.</li><li><a href="../Accounting-Cycle-Simulator-Ch1-4.html" target="_blank" rel="noopener">Accounting Cycle Simulator (Ch 1–4)</a> &mdash; follow one company through a full accounting cycle, including adjusting and closing entries (toggle Service / Merchandiser).</li></ul></div>
 
   <p style="font-size:0.93rem;color:var(--text-secondary);">
-    This is a <strong>review summary built directly from the video lectures</strong> &mdash;
-    it highlights the concepts, formulas, journal entries, common mistakes, and exam checkpoints emphasized in class.
-    It is a quick-reference companion to the lectures and the full
-    <a href="../intro.html">Interactive Study Guide</a>, not a replacement for the Pearson textbook.
+    This is a <strong>review summary</strong> of the concepts, formulas, journal entries, common mistakes and exam
+    checkpoints of these chapters. It is for a last look before the exam. To learn a topic, read it and watch its video
+    in the <a href="../intro.html">Interactive Textbook</a>.
   </p>
 
   <div class="chapter-pills"><a href="#ch3">Ch 3</a><a href="#ch4">Ch 4</a></div>
 
-  <section class="review-chapter review-body"><h2 id="ch3">Chapter 3 — The Adjusting Process</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch03.html">Study Guide — Chapter 3</a>.</p>
+  <section class="review-chapter review-body"><h2 id="ch3">Chapter 3 — The Adjusting Process</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch03.html">Interactive Textbook, Chapter 3</a>.</p>
 <blockquote>
 <p>The alternative treatment of deferrals (Appendix 3A) is recognized but not heavily tested.</p>
 </blockquote>
 <h3>Key Ideas</h3>
 <ul>
 <li>Adjusting entries fall between the <strong>unadjusted</strong> and <strong>adjusted trial balance</strong> at period-end, right before the financial statements.</li>
-<li><strong>Accrual basis</strong> (GAAP) recognizes revenue when <strong>performance obligations are satisfied</strong> and expenses when <strong>incurred</strong> — cash timing does not drive recognition. Cash basis is only for small private firms.</li>
+<li><strong>Accrual basis</strong> (GAAP) recognizes revenue when <strong>performance obligations are satisfied</strong> and expenses when <strong>incurred</strong> — cash timing does not drive recognition. Some small private companies may use the cash basis, but it does not conform to GAAP.</li>
 <li>The <strong>time period concept</strong> is why adjustments exist: over an infinite horizon cash and accrual totals match; periodic reporting forces end-of-period updates for events with no daily transaction (insurance expiring, revenue earned over time).</li>
-<li><strong>Cash-timing hook: Deferrals = cash FIRST, recognize later; Accruals = recognize FIRST, cash later.</strong> Four types: deferred revenue, deferred expense, accrued revenue, accrued expense.</li>
-<li>The professor's core rule: every adjusting entry is recorded at period-end, hits <strong>exactly one income-statement account and exactly one balance-sheet account</strong>, and <strong>NEVER involves Cash</strong>.</li>
+<li><strong>Cash-timing hook: Deferrals = usually cash FIRST, recognize later; Accruals = recognize FIRST, cash later.</strong> (A deferral begins with an asset or a liability. An asset such as equipment may also be bought on account or with a note.) Four types: deferred revenue, deferred expense, accrued revenue, accrued expense.</li>
+<li>The core rule for the adjusting entries of this chapter: each one is recorded at period-end, hits <strong>exactly one income-statement account and exactly one balance-sheet account</strong>, and <strong>NEVER involves Cash</strong>.</li>
 <li><strong>Revenue Recognition (ASC 606):</strong> 5 steps — identify contract, identify performance obligations, set transaction price, allocate price, recognize as each obligation is satisfied.</li>
 <li><strong>Matching principle:</strong> match expenses to the <em>period</em> they helped earn revenue — about timing, not equal dollar amounts.</li>
-<li><strong>Depreciation:</strong> cost is allocated to expense over time via Depreciation Expense, credited to the <strong>contra-asset</strong> Accumulated Depreciation; the asset cost itself is never reduced.</li>
+<li><strong>Depreciation:</strong> cost is allocated to expense over time via Depreciation Expense, credited to the <strong>contra-asset</strong> Accumulated Depreciation; depreciation never reduces the asset's cost itself.</li>
 </ul>
 <h3>Key Formulas &amp; Rules</h3>
 <ul>
@@ -230,8 +351,8 @@
 <li><strong>Deferred revenue:</strong> <code>Dr. Unearned Revenue / Cr. Revenue</code></li>
 <li><strong>Deferred (prepaid) expense:</strong> <code>Dr. Expense / Cr. Prepaid Asset</code> (supplies: <code>Dr. Supplies Expense / Cr. Supplies</code>)</li>
 <li><strong>Depreciation:</strong> <code>Dr. Depreciation Expense / Cr. Accumulated Depreciation</code></li>
-<li><strong>Accrued revenue:</strong> <code>Dr. Accounts Receivable / Cr. Revenue</code></li>
-<li><strong>Accrued expense:</strong> <code>Dr. Expense / Cr. Payable</code> (e.g., <code>Dr. Interest Expense / Cr. Interest Payable</code>)</li>
+<li><strong>Accrued revenue</strong> (earned, not yet recorded): <code>Dr. Accounts Receivable / Cr. Revenue</code></li>
+<li><strong>Accrued expense</strong> (incurred, not yet recorded): <code>Dr. Expense / Cr. Payable</code> (e.g., <code>Dr. Interest Expense / Cr. Interest Payable</code>)</li>
 </ul>
 <h3>Common Mistakes</h3>
 <ul>
@@ -242,7 +363,7 @@
 <li>Confusing <strong>Depreciation Base</strong> (Cost − Salvage) with <strong>Book Value</strong> (Cost − Accumulated Depreciation).</li>
 <li>Treating the <strong>initial cash transaction</strong> as the adjustment — the adjustment happens only at period-end.</li>
 <li>Misclassifying accounts — <strong>Unearned Revenue is a liability</strong>; <strong>Accumulated Depreciation is a contra-asset</strong> with a credit balance.</li>
-<li>Mixing up <strong>deferral vs. accrual direction</strong> — check whether cash came first (deferral) or recognition first (accrual).</li>
+<li>Mixing up <strong>deferral vs. accrual direction</strong> — check whether an asset or a liability was recorded first, usually with cash (deferral), or recognition comes first (accrual).</li>
 <li>Wrong <strong>omission impact</strong> — omitting a deferred expense overstates assets, understates expenses, and overstates net income/equity.</li>
 </ul>
 <h3>Exam Checklist</h3>
@@ -255,7 +376,7 @@
 <li>☐ You should be able to distinguish supplies (credit the asset directly) from depreciation (credit Accumulated Depreciation) and compute Book Value.</li>
 <li>☐ You should be able to prepare/interpret an adjusted trial balance and trace an account from unadjusted → adjustment → adjusted, confirming debits = credits.</li>
 <li>☐ You should be able to analyze the impact of recording vs. omitting an adjusting entry on assets, liabilities, equity, revenues/expenses, and net income.</li>
-</ul><p class="backtop"><a href="#top">↑ back to top</a></p></section><section class="review-chapter review-body"><h2 id="ch4">Chapter 4 — Completing the Accounting Cycle</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch04.html">Study Guide — Chapter 4</a>.</p>
+</ul><p class="backtop"><a href="#top">↑ back to top</a></p></section><section class="review-chapter review-body"><h2 id="ch4">Chapter 4 — Completing the Accounting Cycle</h2><p class="tb-link">📖 For worked examples and full detail, see the <a href="../ch04.html">Interactive Textbook, Chapter 4</a>.</p>
 <blockquote>
 <p>Reversing entries (appendix) WILL NOT be tested — skip them.</p>
 </blockquote>
@@ -267,7 +388,7 @@
 <li><strong>Retained Earnings is permanent</strong> — closing <em>updates</em> it (adds net income, subtracts dividends) but never resets it to zero. The adjusted trial balance shows <em>beginning</em> R/E; only after closing does it show <em>ending</em> R/E.</li>
 <li>The <strong>post-closing trial balance</strong> is the final step of the cycle: prepared after closing, it contains <strong>only permanent accounts</strong> (no revenues, expenses, dividends, or Income Summary).</li>
 <li><strong>Classified balance sheet</strong>: assets listed by liquidity, liabilities by maturity. Current vs. long-term split applies to assets and liabilities but <strong>not</strong> to equity.</li>
-<li><strong>Current</strong> = realized/settled within 12 months OR the operating cycle, whichever is longer. PP&amp;E must be long-lived, tangible, and used in operations (intent governs — speculative land is a long-term investment, not PP&amp;E).</li>
+<li><strong>Current</strong> = realized/settled within 12 months OR the operating cycle, whichever is longer. PP&amp;E must be long-lived, tangible, and used in operations (intent governs — land bought to hold for several years and sell when prices rise is a long-term investment, not PP&amp;E).</li>
 <li><strong>Financial-statement order</strong> (interrelated): Adjusted Trial Balance → Income Statement → Statement of Retained Earnings → Balance Sheet. Preparing statements is NOT the last step — you still close and run the post-closing trial balance.</li>
 </ul>
 <h3>Key Formulas &amp; Rules</h3>
@@ -297,11 +418,11 @@
 <li>Closing permanent accounts — only Rev, Exp, Dividends, and Income Summary are closed; never assets, liabilities, Common Stock, or R/E.</li>
 <li>Treating Retained Earnings as temporary / resetting it to zero — it's permanent; closing only updates it.</li>
 <li>Copying adjusted-T/B Retained Earnings straight onto the balance sheet — that's the <em>beginning</em> balance; prepare the Statement of R/E first to get the <em>ending</em> balance.</li>
-<li>Expecting the worksheet's Income Statement columns to balance — the debit/credit gap <em>is</em> net income; don't "fix" it.</li>
+<li>Treating the gap between the worksheet's Income Statement columns as an error — the gap <em>is</em> net income (credits larger) or net loss (debits larger). Enter it as the <strong>balancing amount</strong> in the Income Statement columns and again in the Balance Sheet columns.</li>
 <li>Putting temporary accounts on the post-closing trial balance — permanent accounts only.</li>
 <li>Mixing up close directions — Revenue (credit normal) is debited; Expenses &amp; Dividends (debit normal) are credited.</li>
 <li>Using "whichever is shorter" — current classification uses 12 months OR operating cycle, whichever is <strong>longer</strong>.</li>
-<li>Misclassifying speculative land as PP&amp;E — if not used in operations, it's a long-term investment (intent governs).</li>
+<li>Misclassifying land held for a later sale as PP&amp;E — if it is not used in operations, it's a long-term investment (intent governs).</li>
 <li>Averaging current-ratio inputs — both are point-in-time figures (averaging belongs to ROA).</li>
 <li>Reading a current ratio &lt; 1.0 as automatic bankruptcy — it's a liquidity flag, not a death sentence.</li>
 <li>Studying reversing entries — explicitly not tested.</li>
@@ -318,12 +439,12 @@
 <li>☐ You should be able to apply the "12 months OR operating cycle, whichever is longer" rule.</li>
 <li>☐ You should be able to distinguish PP&amp;E from a long-term investment by intent / use in operations.</li>
 <li>☐ You should be able to compute and interpret the Current Ratio (CA ÷ CL; &gt; 1.0 preferred; no average).</li>
-<li>☐ You should be able to recall the worksheet quirk: I/S columns don't balance; the gap = Net Income.</li>
+<li>☐ You should be able to complete a worksheet: find net income (or net loss) as the gap between the I/S columns and enter it as the balancing amount in both pairs of columns.</li>
 <li>☐ You should be able to order the full accounting cycle from beginning balances to post-closing trial balance.</li>
 </ul><p class="backtop"><a href="#top">↑ back to top</a></p></section>
 
   <nav class="chapter-nav">
-    <a href="index.html">&larr; Spring 2027 Hub</a>
+    <a href="../index.html">&larr; Spring 2027 home</a>
     <a href="#top">Back to top &uarr;</a>
   </nav>
 </div>

@@ -99,10 +99,132 @@
   .syl ul{padding-left:1.3rem;margin:.5rem 0 1rem;}
   .syl .grade-table td:last-child{text-align:right;font-weight:700;white-space:nowrap;}
   .info-line{margin:.2rem 0;}
+
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  .semnav a:focus-visible{outline:2px solid #ffd966;outline-offset:1px;}
+
+  /* hero */
+  .sp-hero{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);color:#fff;
+    border-radius:14px;padding:1.9rem 2rem 1.6rem;margin:0 0 1.4rem;box-shadow:var(--shadow-md);
+    font-family:'Helvetica Neue',Arial,sans-serif;}
+  .sp-hero-label{font-size:.74rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;opacity:.9;}
+  .sp-hero-title{font-size:2.3rem;line-height:1.15;margin:.3rem 0 .25rem;color:#fff;border:none;padding:0;}
+  .sp-hero-sub{margin:0 0 1.15rem;font-size:1rem;opacity:.95;text-align:left;}
+  .sp-actions{display:flex;flex-wrap:wrap;gap:.6rem;}
+  .sp-btn{display:inline-block;background:#fff;color:var(--primary);font-family:'Helvetica Neue',Arial,sans-serif;
+    font-weight:700;font-size:.92rem;text-decoration:none;border-radius:999px;padding:.55rem 1.15rem;
+    box-shadow:0 1px 2px rgba(0,0,0,.15);}
+  .sp-btn:hover{background:#ffe9a8;}
+  .sp-btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5);box-shadow:none;}
+  .sp-btn.ghost:hover{background:rgba(255,255,255,.24);}
+  .sp-btn.solid{background:var(--primary);color:#fff;font-size:1rem;padding:.7rem 1.4rem;}
+  .sp-btn.solid:hover{background:var(--primary-light);}
+  .sp-btn:focus-visible{outline:3px solid #ffd966;outline-offset:2px;}
+  .sp-btn.solid:focus-visible,.sp-tile:focus-visible,.sp-jump a:focus-visible,.tw a:focus-visible,
+  .sp-links a:focus-visible{outline:3px solid var(--primary);outline-offset:2px;}
+
+  /* This Week */
+  .tw{background:var(--bg-white);border:1px solid var(--border-light);border-top:5px solid var(--primary-light);
+    border-radius:12px;padding:1.2rem 1.5rem 1rem;margin:0 0 1.6rem;box-shadow:var(--shadow-md);}
+  .tw.tw-before{border-top-color:var(--accent-gold);}
+  .tw.tw-break{border-top-color:#6a4fb3;}
+  .tw.tw-final{border-top-color:var(--accent);}
+  .tw.tw-after{border-top-color:var(--text-secondary);}
+  .tw-kicker{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.72rem;font-weight:700;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--primary-light);}
+  .tw h2{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.45rem;color:var(--primary);margin:.15rem 0 .7rem;
+    border:none;padding:0;}
+  .tw-range{font-size:.95rem;font-weight:600;color:var(--text-secondary);margin-left:.35rem;white-space:nowrap;}
+  .tw-sub{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.85rem;font-weight:700;color:var(--text-secondary);
+    margin:.9rem 0 .2rem;}
+  .tw-lead,.tw-none{font-size:.95rem;margin:0 0 .6rem;text-align:left;}
+  .tw-exams{margin:.3rem 0 .4rem;padding-left:1.2rem;font-size:.92rem;}
+  .tw-foot{border-top:1px solid var(--border-light);margin-top:.7rem;padding-top:.7rem;font-size:.9rem;
+    color:var(--text-secondary);display:flex;flex-direction:column;gap:.3rem;}
+  .tw-foot a{font-weight:700;color:var(--primary-light);}
+
+  /* dated items: shared by the hub's This Week and the Study Plan */
+  .sp-items{list-style:none;margin:0;padding:0;}
+  .sp-item{display:grid;grid-template-columns:7.4rem 1fr;gap:.15rem 1rem;padding:.6rem .3rem;
+    border-bottom:1px solid var(--border-light);}
+  .sp-item:last-child{border-bottom:none;}
+  .sp-date{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--primary);font-size:.9rem;}
+  .sp-what{font-size:.95rem;}
+  .sp-meta{font-size:.83rem;color:var(--text-secondary);margin-top:.15rem;}
+  .sp-links{margin-top:.25rem;display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.85rem;}
+  .sp-links a{color:var(--primary-light);font-weight:600;}
+  .sp-item.sp-past .sp-date,.sp-item.sp-past .sp-what{color:var(--text-secondary);}
+  .sp-item.sp-today{background:#fff8e1;border-radius:8px;}
+  .sp-today-badge,.sp-now-badge{display:inline-block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.66rem;
+    font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:999px;padding:.1rem .5rem;
+    vertical-align:middle;}
+  .sp-today-badge{background:#7a5600;color:#fff;}
+  .sp-now-badge{background:var(--primary-light);color:#fff;}
+  .mode-pill.m-due{background:#fdf0c4;color:#6b4c00;}
+  .mode-pill.m-off{background:#e9e4f5;color:#4a3590;}
+  .mode-pill.m-info{background:#eceff1;color:#37474f;}
+
+  /* key dates */
+  .sp-dates{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.6rem;}
+  .sp-dates li{background:var(--bg-light);border-radius:10px;padding:.6rem .8rem;}
+  .sp-dates .l{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.68rem;font-weight:700;
+    letter-spacing:1px;text-transform:uppercase;color:var(--primary-light);margin-bottom:.15rem;}
+  .sp-dates .v{display:block;font-weight:700;font-size:.92rem;color:var(--text-primary);}
+
+  .sp-note p{text-align:left;}
+
+  /* link tiles */
+  .sp-sec-h{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--text-secondary);margin:1.8rem 0 .6rem;border:none;padding:0;}
+  .sp-sec-note{font-size:.9rem;color:var(--text-secondary);margin:-.2rem 0 .7rem;text-align:left;}
+  .sp-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:.8rem;}
+  .sp-tile{display:flex;gap:.8rem;align-items:flex-start;text-decoration:none;color:inherit;background:var(--bg-white);
+    border:1px solid var(--border-light);border-radius:12px;padding:.9rem 1rem;box-shadow:var(--shadow-sm);
+    transition:transform .12s,box-shadow .12s;}
+  .sp-tile:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);}
+  .sp-tile .ic{font-size:1.4rem;line-height:1.2;}
+  .sp-tile .t{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--primary);font-size:.98rem;}
+  .sp-tile .d{display:block;font-size:.83rem;color:var(--text-secondary);line-height:1.45;margin-top:.15rem;}
+  .sp-tile.due{border-color:#e6cf7a;background:#fffbea;}
+  .sp-tile.ext .t::after{content:" \2197";font-weight:400;}
+
+  /* Study Plan */
+  .sp-official{background:var(--bg-key);border-left:4px solid var(--accent-gold);border-radius:var(--radius);
+    padding:.9rem 1.2rem;font-size:.93rem;margin:0 0 1rem;text-align:left;}
+  .sp-rules{font-size:.9rem;color:var(--text-secondary);margin:0 0 1rem;text-align:left;}
+  .sp-jump{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 1.5rem;}
+  .sp-jump a{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.78rem;font-weight:600;text-decoration:none;
+    color:var(--primary);background:var(--bg-light);border:1px solid var(--border-section);border-radius:999px;
+    padding:.25rem .65rem;}
+  .sp-week{background:var(--bg-white);border:1px solid var(--border-light);border-radius:12px;
+    padding:.9rem 1.3rem .5rem;margin:0 0 1rem;scroll-margin-top:4rem;}
+  .sp-week h2{font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.12rem;color:var(--primary);margin:0 0 .3rem;
+    border:none;padding:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem;}
+  .sp-range{font-size:.85rem;color:var(--text-secondary);font-weight:600;}
+  .sp-week.sp-break{background:#f6f4fb;}
+  .sp-week.sp-final{border-color:#f0b6b0;}
+  .sp-week.sp-now{border:2px solid var(--primary-light);box-shadow:var(--shadow-md);}
+
+  /* pointer pages */
+  .ss-pointer{background:var(--bg-white);border:1px solid var(--border-light);border-radius:12px;
+    padding:1.4rem 1.6rem;box-shadow:var(--shadow-sm);}
+  .ss-pointer p{text-align:left;}
+  .ss-lead{font-size:1.05rem;}
+  .ss-note{font-size:.85rem;color:var(--text-secondary);}
+
+  @media(max-width:600px){
+    .sp-hero{padding:1.4rem 1.2rem 1.2rem;}
+    .sp-hero-title{font-size:1.9rem;}
+    .sp-item{grid-template-columns:1fr;}
+    .tw,.sp-week,.ss-pointer{padding-left:1rem;padding-right:1rem;}
+  }
+  @media(prefers-reduced-motion:reduce){.sp-tile{transition:none;}.sp-tile:hover{transform:none;}}
 </style>
 </head>
 <body>
-<nav class="semnav"><span class="semnav-term">Spring 2027</span><a href="index.html" class="home">Hub</a><a href="syllabus.html" class="">Syllabus</a><a href="course-schedule.html" class="">Schedule</a><a href="instructional-method.html" class="active" style="color:#fff;font-weight:700;">Instructional Method</a><span class="spacer"></span><a href="../intro.html" class="home">📖 Textbook</a></nav>
+<nav class="semnav" aria-label="Course pages"><span class="semnav-term">Spring 2027</span><a href="../index.html" class="home">Home</a><a href="https://augusta.simplesyllabus.com/en-US/doc/1baujc7mz" class="" target="_blank" rel="noopener">Syllabus &amp; Schedule<span aria-hidden="true"> ↗</span><span class="sr-only"> (Simple Syllabus, opens in a new tab)</span></a><a href="study-plan.html" class="">Study Plan</a><a href="instructional-method.html" class="active" style="color:#fff;font-weight:700;" aria-current="page">Instructional Method</a><span class="spacer"></span><a href="../intro.html" class="home">📖 Textbook</a></nav>
 <div class="chapter-container" id="top">
   <header class="chapter-header">
     <div class="chapter-label">Instructional Method</div>
@@ -115,54 +237,44 @@
     <p class="info-line"><strong>ACCT2101CO1: Principles of Accounting I</strong> · Spring 2027</p>
 
     <h2>Course Modality — Asynchronous Online</h2>
-    <p>This section is delivered <strong>asynchronously online</strong>. All instructional content — the
-    video lectures, lecture PPTs, MyAccountingLab assignments, and D2L quizzes — is completed online at your
-    own pace by the posted deadlines. There is <strong>no regular weekly class meeting</strong>.</p>
-    <p>The course has five scheduled meetings
-    (Wednesday (scheduled meeting dates only), 4:00 – 5:15 p.m., Summerville Campus, room to be announced):</p>
-    <ul><li>Wednesday, January 13, 2027 — First day of class — orientation <strong>(in person)</strong></li><li>Wednesday, February 10, 2027 — 1st Exam — Ch 1 &amp; 2 <strong>(in person)</strong></li><li>Wednesday, March 10, 2027 — 2nd Exam — Chapters 3 &amp; 4 <strong>(in person, or online if announced on D2L)</strong></li><li>Wednesday, April 14, 2027 — 3rd Exam — Chapters 5, 6, 7 &amp; 8 <strong>(in person, or online if announced on D2L)</strong></li><li>Monday, May 3, 2027 — Comprehensive Final Exam — Ch. 1–9, 11, 12 &amp; 13 <strong>(time to be announced; in person, or online if announced on D2L)</strong></li></ul>
-    <p><strong>The first meeting (January 13) and the 1st Exam (February 10) are held in person on campus.</strong> The 2nd Exam, 3rd Exam and Comprehensive Final Exam are scheduled in person on the dates and times listed, but <strong>may be given online instead</strong>; if an exam moves online, this will be announced on D2L ahead of time. Keep all five dates and times free now — the Course Schedule has the full session-by-session plan. If you cannot attend an exam, review the make-up policy under "Exams"
+    <p>This section is <strong>fully online</strong>. The Interactive Textbook with its lecture videos, the lecture
+    notes and the MyAccountingLab assignments are completed at your own pace by the posted deadlines. There is
+    <strong>no class meeting</strong>, and <strong>all exams are online</strong>.</p>
+    <p><strong>The first week.</strong> There is no in-person meeting. Unless you hear otherwise, the information about the course is sent to your AU email in the first week.</p>
+    <p>The exam dates are:</p>
+    <ul><li>Wednesday, February 10, 2027 — 1st Exam — Ch 1 &amp; 2</li><li>Wednesday, March 10, 2027 — 2nd Exam — Chapters 3 &amp; 4</li><li>Wednesday, April 14, 2027 — 3rd Exam — Chapters 5, 6, 7 &amp; 8</li><li>Monday, May 3, 2027 — Comprehensive Final Exam — the whole course</li></ul>
+    <p>Keep these dates free now. If you cannot take an exam on its date, review the make-up policy under "Exams"
     <em>before</em> the exam — not after.</p>
 
+    <h2>The Interactive Textbook and its videos</h2>
+    <p><strong>How to study:</strong> work from the <a href="../intro.html">Interactive Textbook</a>. It covers the whole
+    course in 12 chapters, and the lecture videos play inside it. Read a section, press <strong>Watch this topic</strong>
+    beside its heading to see it explained on the same page, then answer the Quick Check. Every chapter begins with
+    the list of its videos, so you can also watch them in order. All exams and assignments are based on the topics covered
+    there.</p>
+    <p>The textbook runs from Chapter 1 to 12 without a gap. The MyAccountingLab assignments and the official schedule use
+    the numbers of Horngren, the publisher's textbook: Horngren Chapters 11, 12 and 13 are our Chapters 10, 11 and 12.</p>
+
     <h2>D2L (https://lms.augusta.edu/)</h2>
-    <p>You will access D2L to download Lecture PPTs and watch the video lectures, found under the
-    "Online Lectures with Lecture PPT" tab. Each chapter is a submodule containing the Lecture Video and the
-    corresponding PPT slides. The video lectures were recorded using a previous edition of the textbook, but the
-    posted lecture PPT slides reflect the current edition. All quizzes, exams, and assignments are based on topics
-    covered in the <strong>Lecture Videos</strong>.</p>
-    <p><strong>How to study:</strong> work from the
-    <a href="../intro.html">Interactive Online Study Guide</a>, which is written from these same
-    lectures and covers the whole course. Each heading in it links straight into the lecture video at
-    that topic, so you can read a chapter and then watch exactly the parts you need. Watching every
-    lecture in full is still the most thorough approach and is recommended if you have the time; if
-    you do not, read the study guide chapter first and use it to find the topics you could not follow
-    on your own.</p>
-    <p>(Optional) Lectures from the previous in-person class are also uploaded
-    (D2L &rarr; Content &rarr; Table of Contents &rarr; (Optional) Lectures From the Previous In-Person Class).
-    Each begins by summarizing the important topics in the chapter and then shows how to solve some exercise problems.</p>
-    <p>Quizzes are administered online via D2L, each with a strict 10-minute time limit (see the
-    <a href="course-schedule.html">Course Schedule</a> for quiz due dates). Each chapter quiz consists of
-    5 multiple-choice questions worth 2 points each (10 points per quiz). Twelve chapters are
-    covered, for a maximum of 120 possible quiz points; however, your two lowest quiz scores are dropped,
-    making the quiz total counted toward your final grade <strong>100 points</strong>.</p>
+    <p>D2L holds the official syllabus and course schedule (the <strong>Syllabus</strong> tab), the lecture notes of each
+    chapter to download, the folders for your Ch 1-2 codes, and the link to MyAccountingLab.</p>
 
     <h2>MyAccountingLab</h2>
     <p><strong>MyAccountingLab course ID and enrollment link — to be announced.</strong> The course ID and the enrollment instructions for this section will be posted on D2L before the first day of class.</p>
     <p><strong>Graded Assignments:</strong> Complete each chapter's assignment in MyAccountingLab
     (Assignment &rarr; Do Homework). Graded assignments consist of "Quick Check," "Short Exercises," and
     "Exercises" problems from the end of each chapter. You have unlimited attempts on each problem.
-    <strong>No late submissions are accepted</strong> — for any assignment or quiz. Anything submitted after 11:59 PM on its due date receives a <strong>zero</strong>; there is no partial credit for late work.</p>
-    <p><strong>Exams:</strong> Exams are taken on the dates listed in this section and in the Course Schedule — the 1st Exam <strong>in person, in the assigned classroom</strong>; later exams in person unless D2L announces that the exam is given online. If you miss a test or the final exam,
+    <strong>No late submissions are accepted</strong> — for any assignment. Anything submitted after 11:59 PM on its due date receives a <strong>zero</strong>; there is no partial credit for late work. The only exceptions are the excused absences in the make-up policy, under Exams below.</p>
+    <p><strong>Exams:</strong> Exams are taken <strong>online</strong> on the dates listed in this section and in the course schedule on Simple Syllabus. If you miss an exam,
     you receive a zero for that exam (except for documented emergencies: serious illness, family medical emergency,
-    or a university-sponsored activity). Documentation must be provided before the test or as soon as possible;
-    non-emergency excused cases must be communicated ahead of time. Job-related activities, travel plans, lack of a
-    vehicle or child care, and non-university activities are not acceptable excuses. A make-up test taken after the
+    or a university-sponsored activity). Documentation must be provided before the exam or as soon as possible;
+    non-emergency excused cases must be communicated ahead of time. Job-related activities, travel plans, lack of child care, and non-university activities are not acceptable excuses. A make-up exam taken after the
     scheduled time will be more difficult and will not be curved, to be fair to students who took it on time.</p>
     <ul>
       <li><strong>Ch 1-2 Practice and Ch 1-2 Test.</strong> Both tools are linked from the course website; instructions are also provided by email.
       There are <strong>two separate graded deliverables</strong>, 100 points each:<ul><li><strong>Ch 1-2 Practice</strong> — 180 questions. Graded on <strong>completion, not on correctness</strong>: you must answer every question <strong>once without a timer and once with a timer</strong> (180 × 2 = 360). Your score is the share you complete, so finishing everything earns the full 100 points. A question only counts when you choose an answer — letting the timer expire does not count.</li><li><strong>Ch 1-2 Test</strong> — 84 questions, <strong>one timed attempt per module</strong>, graded on <strong>correctness</strong>. Every test question also appears in the Practice tool, so practise there first.</li></ul>Each tool produces a code at the end. Submit each code in its own D2L folder under <strong>Assessments → Assignments</strong> — <strong>&ldquo;Ch 1-2 Practice — Completion Code (100 points)&rdquo;</strong> and <strong>&ldquo;Ch 1-2 Test — Result Code (100 points)&rdquo;</strong> — by <strong>Tuesday, February 9, 2027 (11:59 PM)</strong>, the night before the 1st Exam. <strong>One submission each, and no late submissions are accepted.</strong> The folders stay open until the end of the term so you can review your own work, but anything submitted after the deadline will not be graded.</li>
-      <li><strong>Exam format — to be announced.</strong> The exam platform (MyAccountingLab or an instructor-built exam), the number of questions and the time limit are announced on D2L before each exam. Every exam is taken <strong>on a computer</strong>. The 1st Exam is taken <strong>in person, in the assigned classroom</strong>; the 2nd Exam, 3rd Exam and Comprehensive Final Exam are taken in person unless D2L announces that the exam will be given online. The Comprehensive Final Exam covers Ch. 1–9, 11, 12 &amp; 13 — the entire course, not only the material since the 3rd Exam.</li>
-      <li>All exams (including quizzes) are timed. Bring your laptop (fully charged) and your student ID to each in-person exam, and arrive on time — the time limit runs during the scheduled exam period. If you experience technical
+      <li><strong>All exams are given online.</strong> The exam platform (MyAccountingLab or an instructor-built exam), the time at which the exam opens, the number of questions and the time limit are announced on D2L before each exam. The Comprehensive Final Exam covers the entire course, Chapters 1–12 of our Interactive Textbook (Horngren Ch. 1–9, 11, 12 &amp; 13), not only the material since the 3rd Exam.</li>
+      <li>All exams are timed. Take the exam on a computer with a reliable internet connection, and start early enough to use the whole time limit. If you experience technical
       difficulties, notify the instructor immediately.</li>
     </ul>
     <p><strong>Other study materials on MyAccountingLab</strong> (sample quizzes/tests, the Study Plan, Dynamic
@@ -172,17 +284,15 @@
     <h2>Communication Rule</h2>
     <p>The instructor communicates via email and D2L discussion boards. Email first; if you post on the discussion
     boards, also notify the instructor by email. You are encouraged to post questions so other students can see the
-    responses. <strong>Before asking any question by email, students must first have watched either (1) the chapter
-    video lectures or (2) the optional in-person recordings.</strong> The instructor can verify viewing activity
-    through the system's access records and will respond to students who have reviewed the relevant lecture content.
-    Confirmed viewers who still have questions may request a 1-on-1 MS Teams meeting.</p>
+    responses. <strong>Before asking a question by email, please first read the section of
+    the Interactive Textbook and watch its video.</strong> If you still have a question, email it, or ask for a 1-on-1
+    MS Teams meeting.</p>
 
-    <p style="margin-top:2rem;font-size:.86rem;color:var(--text-light);">See also the
-    <a href="syllabus.html">Syllabus</a> and <a href="course-schedule.html">Course Schedule</a> for Spring 2027.</p>
+    <p style="margin-top:2rem;font-size:.86rem;color:var(--text-secondary);">The official <a href="https://augusta.simplesyllabus.com/en-US/doc/1baujc7mz" target="_blank" rel="noopener">syllabus and course schedule</a> for Spring 2027 are on Simple Syllabus. Open the <strong>Syllabus</strong> tab at the top of the D2L course page — it opens the official syllabus and course schedule on Simple Syllabus. The <a href="study-plan.html">Study Plan</a> lays the schedule out week by week, with links into the textbook.</p>
   </div>
 
   <nav class="chapter-nav">
-    <a href="index.html">&larr; Spring 2027 Hub</a>
+    <a href="../index.html">&larr; Spring 2027 home</a>
     <a href="#top">Back to top &uarr;</a>
   </nav>
 </div>
