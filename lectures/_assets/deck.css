@@ -662,3 +662,23 @@ table td.nw,table th.nw{white-space:nowrap}
 .tscroll{overflow-x:auto; max-width:100%}
 .tscroll > table{margin-bottom:6px}
 .tscroll:focus-visible{outline:3px solid var(--navy-3); outline-offset:2px}
+/* deck-videos:begin -- the link to a slide's textbook video (deck_videos.js) */
+#nav a.vid{
+  font-size:14px; line-height:1.2; color:#FFFFFF; background:var(--navy-3); border:1px solid var(--sky);
+  border-radius:5px; padding:4px 10px; text-decoration:none; white-space:nowrap;
+}
+#nav a.vid[hidden]{display:none}
+#nav a.vid:hover{text-decoration:underline}
+#nav a.vid:focus-visible{outline:3px solid var(--green); outline-offset:1px}
+.slide > .vid-doc{display:none}
+body.doc .slide > .vid-doc{display:block; margin:14px 0 0; padding-top:10px; border-top:1px solid var(--line); font-size:16px}
+@media print{ body.doc .slide > .vid-doc{display:none} }
+/* a touch screen has no mouse that brings the bar up: it always shows, above the slide (deck.js) or above the document */
+@media screen and (hover:none){
+  #nav{opacity:1}
+  #nav .hint,#nav:hover .hint,#nav:focus-within .hint,body.doc #nav .cnt{display:none}
+  body.doc #stage,body.ov #stage{padding-top:58px}
+  body.doc .slide{scroll-margin-top:52px}
+}
+@media screen and (max-width:760px){ #nav{left:8px; justify-content:center; flex-wrap:wrap} }
+/* deck-videos:end */

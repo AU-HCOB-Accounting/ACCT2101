@@ -172,10 +172,12 @@
   /* ---------- scaling and autofit ---------- */
   function fit() {
     if (ov || doc) return;
-    var s = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+    var W = document.documentElement.clientWidth, H = document.documentElement.clientHeight;   // (innerWidth counts the slide itself on a phone)
+    var bar = window.matchMedia('(hover: none)').matches ? nav.offsetTop + nav.offsetHeight + 6 : 0;                // touch screen: the bar always shows
+    var s = Math.min(W / 1280, (H - bar) / 720);
     stage.style.transform = 'scale(' + s + ')';
-    stage.style.left = ((window.innerWidth - 1280 * s) / 2) + 'px';
-    stage.style.top = ((window.innerHeight - 720 * s) / 2) + 'px';
+    stage.style.left = ((W - 1280 * s) / 2) + 'px';
+    stage.style.top = (bar + (H - bar - 720 * s) / 2) + 'px';
     api.scale = s;
   }
   /* shrink a slide's content if it overflows the canvas (a safety net, not a licence: render_check flags < 0.88) */
@@ -200,13 +202,14 @@
       else d = s.cur + '/' + s.max;
     }
     dots.textContent = d;
-    prevB.disabled = (i === 0 && s.cur === 0);
-    nextB.disabled = (i === N - 1 && s.cur >= s.max);
+    prevB.disabled = !doc && i === 0 && s.cur === 0;
+    nextB.disabled = !doc && i === N - 1 && s.cur >= s.max;
   }
 
   function show(n, atEnd, noFocus, force) {
     var was = started ? i : -1;
     i = Math.max(0, Math.min(N - 1, n));
+    if (doc && was !== i) saved = 0;
     slides.forEach(function (s, k) {
       s.classList.toggle('on', k === i);
       if (doc || ov || k === i) s.removeAttribute('hidden'); else s.setAttribute('hidden', '');
@@ -227,17 +230,27 @@
     }
     started = true;
     if (!noFocus && !doc) cur.focus({ preventScroll: true });
-    if (doc) cur.scrollIntoView({ block: 'start' });
+    if (doc) { cur.scrollIntoView({ block: 'start' }); place(); }
+  }
+
+  /* Document view: after a scroll by hand, the current slide is the one across the middle of the screen. */
+  var docTop = null;                                   // where show() or setDoc() left the current slide
+  function place() { docTop = slides[i].getBoundingClientRect().top; }
+  function followScroll() {
+    if (!doc || docTop === null || Math.abs(slides[i].getBoundingClientRect().top - docTop) < 4) return;
+    var mid = document.documentElement.clientHeight / 2, n = 0;
+    slides.forEach(function (s, k) { if (s.getBoundingClientRect().top <= mid) n = k; });
+    if (n !== i) { i = n; saved = 0; }
   }
 
   function next() {
-    if (doc) { show(i + 1); return; }
+    if (doc) { followScroll(); show(i + 1); return; }
     var s = steps(slides[i]);
     if (s.cur < s.max) { apply(slides[i], s.cur + 1); label(); }
     else if (i < N - 1) show(i + 1);
   }
   function prev() {
-    if (doc) { show(i - 1); return; }
+    if (doc) { followScroll(); show(i - 1); return; }
     var s = steps(slides[i]);
     if (s.cur > 0) { apply(slides[i], s.cur - 1); label(); }
     else if (i > 0) show(i - 1, true);
@@ -285,6 +298,7 @@
 
   function setDoc(on) {
     if (ov && on) overview(false);
+    if (!on) followScroll();
     doc = on;
     body.classList.toggle('doc', on);
     docB.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -296,6 +310,7 @@
       emit('vita:leave', { slide: slides[i], index: i });
       label();
       slides[i].scrollIntoView({ block: 'start' });
+      place();
     } else { var k = saved; allBuilt(false); fit(); show(i, false, true, true); apply(slides[i], k); label(); }
     try { localStorage.setItem('vita-view', on ? 'doc' : 'slide'); } catch (e) { /* storage may be unavailable */ }
   }
@@ -437,7 +452,7 @@
   try { pref = localStorage.getItem('vita-view'); } catch (e) { pref = null; }
   var h0 = parseInt((location.hash || '').slice(1), 10);
   i = h0 > 0 ? Math.min(h0 - 1, N - 1) : 0;
-  if (window.innerWidth < 760 || pref === 'doc') { show(i, false, true); setDoc(true); }
+  if (document.documentElement.clientWidth < 760 || pref === 'doc') { show(i, false, true); setDoc(true); }
   else { fit(); show(i, false, true); }
 
   /* the cover's network needs three.js (local copy, ~600 KB): load it only in a deck that has a cover */
