@@ -1295,18 +1295,19 @@
           <caption>Two kinds of receivables from customers</caption>
           <thead><tr><th scope="col">Feature</th><th scope="col">Accounts receivable</th><th scope="col">Notes receivable</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Evidence</th><td>The customer's account</td><td>A formal written document: a promissory note</td></tr>
-            <tr><th scope="row">Interest</th><td>Typically none; early-payment discounts instead</td><td>Often bears interest</td></tr>
+            <tr><th scope="row">Evidence</th><td>The customer's account, usually supported by an invoice</td><td>A formal written document: a promissory note</td></tr>
+            <tr><th scope="row">Interest</th><td>Typically none. Early-payment discounts may be offered.</td><td>Often bears interest</td></tr>
             <tr><th scope="row">Term</th><td>Generally 30–60 days</td><td>Usually longer</td></tr>
           </tbody>
         </table>
         <dl class="kv">
-          <dt>Principal</dt><dd>The amount the note promises to repay</dd>
+          <dt>Maker</dt><dd>The party who promises to pay</dd>
+          <dt>Payee</dt><dd>The party named in the note to receive payment</dd>
+          <dt>Principal</dt><dd>The amount owed before interest is added</dd>
           <dt>Maturity date</dt><dd>The due date of the note</dd>
           <dt>Maturity value</dt><dd>The total amount due at the maturity date: principal plus interest</dd>
-          <dt>Maker</dt><dd>The party who promises to pay</dd>
         </dl>
-        <p class="note">For an interest-bearing note, the holder recognizes <b>interest revenue</b> as it accrues over time.</p>
+        <p class="note">For an interest-bearing note, the holder recognizes <b>interest revenue</b> as it is earned, even before the interest is received in cash.</p>
       </div>
       <figure class="illus sm">
         <img src="images/ch08/fig-8-3-signing-a-note.webp" alt="A customer signs a one-page document at a desk while the business owner waits across the desk.">
@@ -1319,7 +1320,7 @@
   <section class="slide" data-video="V08-C4">
     <p class="kicker">Part 4 · Notes receivable</p>
     <h2>Two scenarios for a note receivable</h2>
-    <p class="sub">Company A sells to Company B. The note replaces an overdue account, or it comes straight from the sale</p>
+    <p class="sub">Company A sells a product to Company B. The note replaces an overdue account, or it comes straight from the sale</p>
     <div class="cols">
       <div>
         <h3>Scenario 1: A/R converted to N/R</h3>
@@ -1333,6 +1334,7 @@
             <tr class="ex"><td></td><td>Accepted promissory note from Company B for overdue account.</td><td></td><td></td></tr>
           </tbody>
         </table>
+        <p class="note">The sale was recorded when it was made, so the conversion creates no new revenue.</p>
       </div>
       <div>
         <h3>Scenario 2: N/R received directly from a sale</h3>
@@ -1340,21 +1342,21 @@
           <caption>Company A's entries: sale, interest, maturity</caption>
           <thead><tr><th scope="col">When</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
           <tbody>
-            <tr><td>Sale</td><td>Notes Receivable—Company B</td><td class="n">XXX</td><td class="n"></td></tr>
-            <tr><td></td><td class="ind">Sales Revenue</td><td class="n"></td><td class="n">XXX</td></tr>
+            <tr><td>Sale</td><td>Notes Receivable—Company B</td><td class="n">Principal</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Sales Revenue</td><td class="n"></td><td class="n">Principal</td></tr>
             <tr class="gap"><td colspan="4"></td></tr>
-            <tr><td>Accrual</td><td>Interest Receivable</td><td class="n">XXX</td><td class="n"></td></tr>
-            <tr><td></td><td class="ind">Interest Revenue</td><td class="n"></td><td class="n">XXX</td></tr>
+            <tr><td>Accrual</td><td>Interest Receivable</td><td class="n">Interest</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Interest Revenue</td><td class="n"></td><td class="n">Interest</td></tr>
             <tr class="gap"><td colspan="4"></td></tr>
-            <tr><td>Maturity</td><td>Cash</td><td class="n">XXX</td><td class="n"></td></tr>
-            <tr><td></td><td class="ind">Notes Receivable</td><td class="n"></td><td class="n">XXX</td></tr>
-            <tr><td></td><td class="ind">Interest Receivable</td><td class="n"></td><td class="n">XXX</td></tr>
+            <tr><td>Maturity</td><td>Cash</td><td class="n">Principal + interest</td><td class="n"></td></tr>
+            <tr><td></td><td class="ind">Notes Receivable</td><td class="n"></td><td class="n">Principal</td></tr>
+            <tr><td></td><td class="ind">Interest Receivable</td><td class="n"></td><td class="n">Total interest</td></tr>
           </tbody>
         </table>
-        <p class="note">At maturity the company collects the maturity value: principal plus interest.</p>
+        <p class="note">In this example, the company records all interest earned through maturity before recording the collection. If the maker pays in full, the company collects the principal plus interest.</p>
       </div>
     </div>
-    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Section 2 — Converting Accounts Receivable to Notes Receivable</div>
+    <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Section 2 — Two Ways a Company Receives a Note</div>
   </section>
 
   <!-- 45: facts slide for Grace's note (used on slides 46-48) -->
@@ -1373,7 +1375,7 @@
     </table>
     <div class="cols">
       <div class="box key"><span class="lbl">Ending 1 — honored</span>Hal pays the full amount on May 1, 2027 (slide 47).</div>
-      <div class="box warn"><span class="lbl">Ending 2 — dishonored</span>A different ending for the same note: Hal does not pay on May 1, 2027 (slide 48).</div>
+      <div class="box warn"><span class="lbl">Ending 2 — dishonored</span>A different ending for the same note: Hal pays nothing on May 1, 2027 (slide 48).</div>
     </div>
   </section>
 
@@ -1384,10 +1386,10 @@
     <p class="sub">Grace's note (facts on slide 45): $6,000, 6-month, 8%, from Nov 1, 2026 to May 1, 2027</p>
     <div class="cols w46">
       <div>
-        <div class="formula sm">Interest = Principal × Rate × Time</div>
-        <p>The rate on a note is a <b>yearly</b> rate, so time is the fraction of a year: months ÷ 12.</p>
+        <div class="formula sm">Simple interest = Principal × Annual rate × Time in years</div>
+        <p>For this note, time in years equals the number of months divided by 12.</p>
         <div class="box term"><span class="lbl">Term</span><b>Maturity value</b>: the total amount due at a note's maturity date, principal plus interest.</div>
-        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Section 8 — Notes Receivable — Brief Overview</div>
+        <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Section 8 — Notes Receivable</div>
       </div>
       <div>
         <table class="sm compact">
@@ -1396,13 +1398,13 @@
           <tbody>
             <tr class="frag" data-step="1"><td>Interest for the full 6 months</td><td>$6,000 × 8% × <span class="frac"><span>6</span><span class="sr-only"> divided by </span><span>12</span></span></td><td class="n">$240</td></tr>
             <tr class="frag" data-step="2"><td>Maturity value, May 1, 2027</td><td>$6,000 + $240</td><td class="n">$6,240</td></tr>
-            <tr class="frag" data-step="3"><td>Earned in 2026: Nov 1–Dec 31, 2 months</td><td>$6,000 × 8% × <span class="frac"><span>2</span><span class="sr-only"> divided by </span><span>12</span></span></td><td class="n">$80</td></tr>
-            <tr class="frag" data-step="4"><td>Earned in 2027: Jan 1–May 1, 4 months</td><td>$6,000 × 8% × <span class="frac"><span>4</span><span class="sr-only"> divided by </span><span>12</span></span></td><td class="n">$160</td></tr>
+            <tr class="frag" data-step="3"><td>Earned in 2026: November–December, 2 months</td><td>$6,000 × 8% × <span class="frac"><span>2</span><span class="sr-only"> divided by </span><span>12</span></span></td><td class="n">$80</td></tr>
+            <tr class="frag" data-step="4"><td>Earned in 2027: January–April, 4 months</td><td>$6,000 × 8% × <span class="frac"><span>4</span><span class="sr-only"> divided by </span><span>12</span></span></td><td class="n">$160</td></tr>
           </tbody>
         </table>
       </div>
     </div>
-    <p class="result frag" data-step="5">$80 + $160 = $240. The note is held across Dec 31, 2026, so each year reports the interest it earned: an adjusting entry records the first $80.</p>
+    <p class="result frag" data-step="5">$80 + $160 = $240. Grace reports $80 of interest revenue in 2026 and $160 in 2027. The December 31 adjusting entry records the first $80.</p>
   </section>
 
   <!-- 46: build - each entry fills in; Interest Receivable fills up and empties -->
@@ -1446,7 +1448,7 @@
             </div>
           </div>
         </div>
-        <p class="note">On May 1, the last four months of interest are recorded first, so the collection clears Interest Receivable in full. Recording that $160 inside the collection entry, as a credit to Interest Revenue, gives the same totals.</p>
+        <p class="note">On May 1, the last four months of interest are recorded first, so the collection clears Interest Receivable in full. Grace could also record the May 1 interest and collection in one entry: debit Cash $6,240, credit Notes Receivable $6,000, credit Interest Receivable $80, and credit Interest Revenue $160. Both approaches produce the same ending balances and interest revenue.</p>
       </div>
     </div>
     <p class="result frag" data-step="5">Interest Revenue: $80 in 2026 and $160 in 2027. Hal pays the $6,240 maturity value, and Notes Receivable and Interest Receivable are back to zero.</p>
@@ -1456,11 +1458,11 @@
   <section class="slide" data-video="V08-C4">
     <p class="kicker">Part 4 · Honored and dishonored notes</p>
     <h2>If the maker does not pay — a dishonored note</h2>
-    <p class="sub">Ending 2 from slide 45: the same note, but Hal's Hardware does not pay on May 1, 2027. The interest for January–April is still recorded first</p>
+    <p class="sub">Ending 2 from slide 45: the same note, but Hal's Hardware pays nothing on May 1, 2027. The interest for January–April is still recorded first</p>
     <div class="cols">
       <div>
-        <p>A note is <b>honored</b> when the maker pays the maturity value at the maturity date, and <b>dishonored</b> when the maker does not pay.</p>
-        <p>The note has expired, but Hal still owes the principal and the interest. Grace moves the whole maturity value back into Accounts Receivable and keeps trying to collect.</p>
+        <p>A note is <b>honored</b> when the maker pays the full maturity value on time, and <b>dishonored</b> when the maker fails to pay the full maturity value when it is due.</p>
+        <p>Hal has not paid, but still owes the principal and interest. Grace expects to collect the full amount, so it transfers the $6,240 maturity value to Accounts Receivable and continues to seek payment.</p>
         <table class="je compact">
           <caption>Dishonored note, May 1, 2027</caption>
           <thead><tr><th scope="col">Date</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
@@ -1473,7 +1475,7 @@
       </div>
       <div>
         <table class="sm">
-          <caption>Honored or dishonored: the May 1 collection entry</caption>
+          <caption>Honored or dishonored: the May 1 entry after recording interest</caption>
           <thead><tr><th scope="col">Side</th><th scope="col" class="n">Amount</th><th scope="col">Honored</th><th scope="col">Dishonored</th></tr></thead>
           <tbody>
             <tr><td><span class="dc dr">Dr</span></td><td class="n">6,240</td><td>Cash</td><td>Accounts Receivable—Hal's Hardware</td></tr>
@@ -1481,7 +1483,7 @@
             <tr><td><span class="dc cr">Cr</span></td><td class="n">240</td><td>Interest Receivable</td><td>Interest Receivable</td></tr>
           </tbody>
         </table>
-        <div class="box key"><span class="lbl">Key point</span>Only the debit changes. If Hal never pays, the $6,240 account is later handled like any other uncollectible account.</div>
+        <div class="box key"><span class="lbl">Key point</span>Only the debit in the maturity entry changes. Grace reassesses expected credit losses. If the account is later deemed uncollectible, Grace writes it off against the allowance.</div>
       </div>
     </div>
   </section>
@@ -1652,7 +1654,7 @@
       <li>Under the <b>allowance method</b>, a company recognizes expected credit losses when it records receivables and updates the estimate at each reporting date. When an adjusting entry increases the allowance, debit Credit Loss Expense and credit Allowance for Credit Losses (a contra-asset). <b>NRV</b> = Accounts Receivable − Allowance.</li>
       <li>Under the allowance method, a <b>write-off</b> (debit Allowance, credit A/R) changes neither NRV nor net income; the two <b>recovery</b> entries reverse the write-off, then record the cash, and neither changes net income.</li>
       <li><b>Percent-of-sales</b> estimates expense from net credit sales. <b>Percent-of-receivables</b> and <b>aging</b> determine the target allowance balance; compare it with the unadjusted balance to find the required adjustment. Draw the T-account.</li>
-      <li><b>Notes</b>: interest = principal × rate × time; accrue it at year-end; collect the maturity value. <b>Ratios</b>: acid-test, A/R turnover, days' sales in receivables.</li>
+      <li><b>Notes receivable</b>: simple interest = principal × annual rate × time in years, recorded as it is earned. At maturity, record the collection or account for the unpaid amount. <b>Ratios</b>: acid-test, A/R turnover, days' sales in receivables.</li>
     </ol>
     <div class="box ref"><span class="lbl">In the textbook</span>Chapter 8 · Chapter Summary and Key Terms</div>
   </section>
