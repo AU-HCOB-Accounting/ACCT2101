@@ -65,7 +65,9 @@ window.ACCT2101_VIDEOS = {
   "V03-C3": {
     "page": "ch03",
     "title": "Depreciation as an adjusting entry",
-    "jumps": {}
+    "jumps": {
+      "contra": "Accumulated Depreciation, a contra-asset account"
+    }
   },
   "V03-C4": {
     "page": "ch03",
