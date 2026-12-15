@@ -203,21 +203,21 @@ Create a professional educational infographic for a university accounting textbo
 
 **Card 1 — Acid-Test (Quick) Ratio:**
 - Icon: A shield or gauge icon
-- Formula: (Cash + Short-Term Investments + Net Current Receivables) ÷ Current Liabilities
-- Benchmark: "≥ 1.00 is generally safe"
+- Formula: (Cash and Cash Equivalents + Liquid Short-Term Investments + Net Current Receivables) ÷ Current Liabilities
+- At 1.00: "quick assets = current liabilities"
 - Brief note: "More stringent than current ratio — excludes inventory & prepaids"
 
 **Card 2 — A/R Turnover Ratio:**
 - Icon: A circular arrow/refresh icon
 - Formula: Net Credit Sales ÷ Average Net A/R
-- Interpretation: "Higher = faster collections"
+- Interpretation: "Higher suggests faster collection"
 - Brief note: "Measures how many times A/R is collected per year"
 
 **Card 3 — Days' Sales in Receivables:**
 - Icon: A calendar icon
 - Formula: 365 ÷ A/R Turnover
-- Interpretation: "Lower = better"
-- Brief note: "Average days to collect; also called collection period"
+- Interpretation: "Shorter brings cash in sooner"
+- Brief note: "Estimated average days to collect; also called collection period"
 
 Card 2 and Card 3 should be connected by a small arrow showing the relationship: A/R Turnover feeds into Days' Sales calculation. Card 1 (Acid-Test) stands alone — no arrow connecting it to Card 2.
 
