@@ -285,7 +285,19 @@ window.ACCT2101_VIDEOS = {
   },
   "V08-P1": {
     "page": "ch08",
-    "title": "Worked example: a year of credit losses under the allowance method; receivable ratios",
+    "title": "Worked examples: receivables and write-offs (Practice 1–8)",
+    "url": null,
+    "jumps": {}
+  },
+  "V08-P2": {
+    "page": "ch08",
+    "title": "Worked examples: estimating credit losses (Practice 9–12), and two years of an allowance",
+    "url": null,
+    "jumps": {}
+  },
+  "V08-P3": {
+    "page": "ch08",
+    "title": "Worked examples: notes, receivable ratios, and review (Practice 13–16)",
     "url": null,
     "jumps": {}
   },
