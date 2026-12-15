@@ -399,19 +399,25 @@ window.ACCT2101_VIDEOS = {
   },
   "V12-C1": {
     "page": "ch12",
-    "title": "Corporations and the basics of stockholders' equity",
+    "title": "Corporations and the basics of stockholders' equity (Practice 1–4)",
     "url": null,
     "jumps": {}
   },
   "V12-C2": {
     "page": "ch12",
-    "title": "Issuing stock: par, premium, no-par, stated value, noncash, preferred",
+    "title": "Issuing stock: par, premium, no-par, stated value, noncash, preferred (Practice 5–8)",
     "url": null,
     "jumps": {}
   },
   "V12-C3": {
     "page": "ch12",
-    "title": "Cash dividends, earnings per share, reporting stockholders' equity",
+    "title": "Treasury stock and cash dividends (Practice 9–13)",
+    "url": null,
+    "jumps": {}
+  },
+  "V12-C4": {
+    "page": "ch12",
+    "title": "Earnings per share and the stockholders' equity section (Practice 14–16)",
     "url": null,
     "jumps": {}
   }

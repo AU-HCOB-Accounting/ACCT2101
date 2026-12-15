@@ -35,11 +35,11 @@ Create a clean, professional educational infographic for a university accounting
 Seven spokes radiate outward to rounded-rectangle cards:
 
 1. **Separate Legal Entity** — icon: building with shield
-2. **Unlimited Owners** — icon: group of people
-3. **Limited Liability** — icon: shield with checkmark
-4. **No Mutual Agency** — icon: handshake with X
+2. **One or More Stockholders** — icon: group of people; "Ownership can be shared by many stockholders."
+3. **Limited Liability** — icon: shield with checkmark; "Stockholders generally have limited liability for corporate debts."
+4. **No Mutual Agency** — icon: handshake with X; "Stock ownership alone gives no authority to sign contracts for the corporation."
 5. **Indefinite Life** — icon: infinity symbol
-6. **Double Taxation** — icon: two dollar signs
+6. **Double Taxation** — icon: two dollar signs; "A C corporation's earnings distributed as dividends may be taxed twice."
 7. **Capital Accumulation** — icon: stack of coins
 
 Each card has a one-line description below the title. Cards 1-5 use blue (#1a3a5c) headers (advantages). Card 6 uses red (#c0392b) header (disadvantage). Card 7 uses blue.
@@ -52,31 +52,11 @@ Style: White background, clean sans-serif font, subtle shadows. Navy blue primar
 **Used in:** Section 3 — Summary of Stock Issuance Methods (Figure 12-3)
 **Purpose:** Side-by-side comparison of how different types of stock issuance are recorded
 
-**Prompt:**
-Create a clean, professional educational comparison chart for a university accounting textbook showing how different types of stock issuance are recorded. Use a 2×2 grid layout with four rounded-rectangle panels:
-
-**Panel 1 — "At Par Value":**
-- Entry: Dr. Cash (par × shares) / Cr. Common Stock (par × shares)
-- Note: "Entire amount → Common Stock"
-- Color: Blue border (#1a3a5c)
-
-**Panel 2 — "At a Premium":**
-- Entry: Dr. Cash (market × shares) / Cr. Common Stock (par × shares) / Cr. APIC (excess × shares)
-- Note: "Common Stock ALWAYS at par; excess → APIC"
-- Color: Blue border, with a gold highlight (#d4a84b) on the APIC line
-- Star icon: "Golden Rule!"
-
-**Panel 3 — "No-Par Stock":**
-- Entry: Dr. Cash (total) / Cr. Common Stock (total)
-- Note: "No par → No APIC; entire amount → Common Stock"
-- Color: Green border (#4caf50)
-
-**Panel 4 — "Preferred Stock":**
-- Entry: Dr. Cash / Cr. Preferred Stock (par × shares) / Cr. APIC-Preferred (excess × shares)
-- Note: "Same pattern as common; stated dividend rate (e.g., 6%) × par = annual dividend"
-- Color: Purple/dark border (#6a1b9a)
-
-Style: White background, clean sans-serif font, monospace font for journal entries. Navy blue (#1a3a5c) title. 900px wide, ~550px tall.
+**Drawn by code, not by an image tool:** `video/acct2101/textbook_v2/ch12fig/draw_charts.py` (account names and amounts must be exact). It computes the amounts from the chapter's facts, checks them against the page, and shows:
+- Common Stock at Par Value: Dr Cash / Cr Common Stock, both par × shares; "Credit the entire amount received to Common Stock."
+- Common Stock at a Premium: Dr Cash (issue price × shares) / Cr Common Stock (par × shares) / Cr APIC—Common (premium × shares), the last line on gold; "For par value stock, credit Common Stock at par and credit the premium to APIC."
+- No-Par Stock Without a Stated Value: Dr Cash / Cr Common Stock, both the entire amount; "Credit the entire amount received to Common Stock."
+- Preferred Stock at a Premium: Dr Cash / Cr Preferred Stock (par × shares) / Cr APIC—Preferred (premium × shares); "Annual dividend preference per share = 8% × $25 par = $2"
 
 ---
 
@@ -84,63 +64,24 @@ Style: White background, clean sans-serif font, monospace font for journal entri
 **Used in:** Section 4 — The Dividend Process (Figure 12-4)
 **Purpose:** Timeline showing the three dividend dates with their journal entries and effects
 
-**Prompt:**
-Create a clean, professional educational timeline diagram for a university accounting textbook showing the three key dates in the dividend process. Show a horizontal timeline with three key dates connected by a line:
-
-**Date 1 — "Declaration Date (May 1)":**
-- Box below timeline
-- Journal entry: Dr. Cash Dividends $1,135 / Cr. Dividends Payable $1,135
-- Effect icons: Equity ↓, Liabilities ↑, Assets unchanged
-- Color: Blue (#1a3a5c)
-
-**Date 2 — "Date of Record (May 15)":**
-- Box below timeline
-- Large text: "NO JOURNAL ENTRY"
-- Subtitle: "Cutoff date — determines who receives dividend"
-- Color: Gray (#78909c) with dashed border
-- A red "NO ENTRY" icon or symbol
-
-**Date 3 — "Payment Date (May 30)":**
-- Box below timeline
-- Journal entry: Dr. Dividends Payable $1,135 / Cr. Cash $1,135
-- Effect icons: Assets ↓, Liabilities ↓, Equity unchanged
-- Color: Green (#2e7d32)
-
-At the bottom, a summary bar: "Net Effect: Assets (Cash) ↓ and Stockholders' Equity (R/E) ↓ by $1,135"
-
-Style: White background, clean sans-serif font, timeline with colored dots at each date. 900px wide, ~500px tall.
+**Drawn by code, not by an image tool:** `video/acct2101/textbook_v2/ch12fig/draw_charts.py` (account names and amounts must be exact). It computes the amounts from the chapter's facts, checks them against the page, and shows:
+- Title: "Quillstone's Common Dividend Only: $1,340"
+- Declaration Date (May 1): Dr Cash Dividends $1,340 / Cr Dividends Payable—Common $1,340; assets no change, liabilities increase, equity decrease
+- Date of Record (May 15): "No journal entry"; "Identifies the stockholders entitled to the dividend"
+- Payment Date (May 30): Dr Dividends Payable—Common $1,340 / Cr Cash $1,340; assets decrease, liabilities decrease, equity no change
+- A band: "Net effect of the common dividend — Cash and Retained Earnings each decrease by $1,340."
 
 ---
 
 ## 5. fig12-5.png (eps-calculation)
 **Used in:** Section 5 — EPS Calculation (Figure 12-5)
-**Purpose:** Step-by-step visual showing EPS formula with the Kohl's example
+**Purpose:** Step-by-step visual showing EPS formula with the Tolliver's example
 
-**Prompt:**
-Create a clean, professional educational diagram for a university accounting textbook showing how to calculate Earnings Per Share (EPS) step by step. Layout in three visual steps:
-
-**Step 1 — "The Formula":**
-- Large centered formula: EPS = (Net Income − Preferred Dividends) / Average Common Shares Outstanding
-- Below formula, annotation arrows explaining each component:
-  - "Earnings available to common stockholders" pointing to numerator
-  - "Average shares during the period (not ending)" pointing to denominator
-- Color: Navy blue box (#1a3a5c)
-
-**Step 2 — "Calculate Average Shares":**
-- Show: (Beginning 201M + Ending 186M) / 2 = 193.5M shares
-- Visual: two circles merging into one
-- Color: Blue (#2b579a)
-
-**Step 3 — "Compute EPS":**
-- Show: ($673M − $0) / 193.5M = $3.48 per share
-- Large result highlighted in a gold box (#d4a84b): "$3.48"
-- Label: "Kohl's earned $3.48 for every share of common stock"
-
-At bottom, a small "Interpretation Tips" section with three bullet icons:
-- "Compare to prior years (trend)"
-- "Compare to industry median"
-- "Consider stock price (P/E ratio)"
-
-Style: White background, clean sans-serif font, monospace for numbers. Navy blue (#1a3a5c) primary. 900px wide, ~550px tall.
+**Drawn by code, not by an image tool:** `video/acct2101/textbook_v2/ch12fig/draw_charts.py` (account names and amounts must be exact). It computes the amounts from the chapter's facts, checks them against the page, and shows:
+- Step 1, the formula: Basic EPS = (Net Income − Preferred Dividends for the period) ÷ Weighted-average common shares outstanding, with "Earnings available to common stockholders" pointing to the numerator and "Each share is weighted by the portion of the year it was outstanding" to the denominator
+- Step 2, "Simplified Average for This Example": (198M + 182M) ÷ 2 = 190M shares
+- Step 3: ($722M − $0) ÷ 190M = $3.80 per share; "Tolliver's estimated EPS for fiscal 2026 is $3.80 per common share."
+- Interpretation tips: compare EPS with prior years and ask why it changed; compare EPS growth with industry peers; consider the stock price (the P/E ratio, in later courses)
 
 ---
+

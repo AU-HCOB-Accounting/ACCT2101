@@ -31,7 +31,7 @@ Create a clean, professional educational infographic for a university accounting
 - Color: Gold/amber (#d4a84b) header
 - Bullet points:
   - "Secured by real property"
-  - "Often repaid in fixed monthly installments"
+  - "Often fixed monthly installments"
   - "Often 15–30 years"
   - "The lender may foreclose if the borrower defaults"
 
