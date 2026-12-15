@@ -211,7 +211,7 @@ Create a professional educational infographic for a university accounting textbo
 - Icon: A circular arrow/refresh icon
 - Formula: Net Credit Sales ÷ Average Net A/R
 - Interpretation: "Higher suggests faster collection"
-- Brief note: "Measures how many times A/R is collected per year"
+- Brief note: "Estimates how many times a year the company collects its average net A/R"
 
 **Card 3 — Days' Sales in Receivables:**
 - Icon: A calendar icon
