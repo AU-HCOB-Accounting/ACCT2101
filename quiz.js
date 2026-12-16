@@ -1,8 +1,8 @@
 /* ACCT 2101 textbook: Quick Check boxes.
 
-   They work like the practice questions in the lecture notes (lectures/_assets/deck.js, .qbox): the reader works
-   the question alone, may start a work-time countdown, and opens the answer at any moment. The countdown never
-   opens the answer by itself.
+   The reader clicks a choice and sees right below it whether it is right and why (the reason comes from the answer
+   box), may try the other choices too, and opens the full answer at any moment. "Reset" clears the box. Nothing is graded,
+   counted or stored. A work-time countdown can be started; it never opens the answer by itself.
 
    Markup, one box per concept check (the page holds the question, the choices and the answer; nothing else):
      <div class="callout quick-check" id="qc-02-01" data-min="1">
@@ -20,14 +20,16 @@
        </div>
      </div>
 
-   This script adds the "Show answer" button and, when data-min is set, the "Work time m:ss" button, then hides the
-   answer. Without JavaScript the answer stays visible and there are no buttons; in print the answer is always shown
-   (shared.css). A box whose markup is incomplete keeps its answer visible and reports the problem in the console.
+   This script turns each choice into a button with room below it for right or wrong and why, adds the "Show answer"
+   button, the "Work time m:ss" button when data-min is set, and "Reset" (shown once there is something to clear), then
+   hides the answer. While the answer is open the choices cannot be clicked. Without JavaScript the answer stays visible and
+   there are no buttons; in print the answer is always shown (shared.css). A box whose markup is incomplete keeps its answer visible and reports the problem in the console.
 
    Screen readers: each button's name is its visible text followed by the box's number, hidden from sight
    ("Show answer (Quick Check 3)"), so a list of buttons tells the boxes apart and the name still starts with what
    is on screen. A hidden role="status" line says "Time is up for Quick Check 3" when a countdown ends, and is
-   emptied when a countdown starts or is reset.
+   emptied when a countdown starts or is reset. The line below each choice is a role="status" of its own, a choice that
+   was tried says so in its name ("... (Quick Check 3), not correct"), and the list of choices is named by the question.
 
    A mouse click takes the focus off the button (as in the lecture notes, deck.js), so a Space pressed afterwards
    scrolls the page instead of resetting the timer or closing the answer. A key press keeps the focus.
@@ -69,7 +71,23 @@
     if (!list) return 'no ul.choices';
     if (!sol) return 'no .sol answer box';
     if (list.querySelectorAll('li.correct').length !== 1) return 'needs exactly one li.correct';
+    for (var i = 0; i < list.children.length; i++) {
+      if (!reason(q, list.children[i])) return 'no reason for choice ' + letter(list.children[i]);
+    }
     return '';
+  }
+
+  function letter(li) {                                   // "B." of a choice, or of a line in the answer box
+    var b = li.querySelector('b');
+    return b ? b.textContent.trim().slice(0, 2) : '';
+  }
+
+  // Why a choice is right (the answer's first paragraph) or wrong (its line in ul.why).
+  function reason(q, li) {
+    if (li.classList.contains('correct')) return q.querySelector('.sol > p');
+    var why = q.querySelectorAll('.sol ul.why > li');
+    for (var i = 0; i < why.length; i++) if (letter(why[i]) === letter(li)) return why[i];
+    return null;
   }
 
   function setAnswer(q, on) {
@@ -77,6 +95,43 @@
     var b = q.querySelector('.qc-controls .solbtn');
     b.setAttribute('aria-expanded', on ? 'true' : 'false');
     say(b, on ? 'Hide answer' : 'Show answer');
+    var c = q.querySelectorAll('.qc-choice');
+    for (var i = 0; i < c.length; i++) c[i].disabled = on;
+    offerReset(q);
+  }
+
+  // Reset is there only when a choice was tried or the answer is open.
+  function offerReset(q) {
+    q.querySelector('.qc-reset').hidden = !(q.classList.contains('revealed') || q.querySelector('.choices .hit, .choices .miss'));
+  }
+
+  function choose(q, li) {
+    var right = li.classList.contains('correct'), fb = li.querySelector('.qc-feedback');
+    if (li.classList.contains('hit') || li.classList.contains('miss')) return;        // tried before: it says so already
+    li.classList.add(right ? 'hit' : 'miss');
+    li.querySelector('.qc-choice').appendChild(hidden(right ? ', correct' : ', not correct', 'qc-tried'));
+    var p = document.createElement('p'), head = document.createElement('strong'), from = reason(q, li);
+    head.className = 'qc-verdict';
+    head.textContent = right ? 'Correct! ' : 'Not correct. ';
+    p.appendChild(head);
+    var skip = from.querySelector('b');                   // "B. Unearned Revenue.": the choice right above says it
+    for (var i = 0; i < from.childNodes.length; i++) {
+      if (from.childNodes[i] !== skip) p.appendChild(from.childNodes[i].cloneNode(true));
+    }
+    fb.appendChild(p);
+    offerReset(q);
+    if (fb.scrollIntoView) fb.scrollIntoView({block: 'nearest'});      // a choice tapped at the bottom edge of a phone
+  }
+
+  function clear(q) {
+    var tried = q.querySelectorAll('.qc-tried');
+    for (var i = 0; i < tried.length; i++) tried[i].parentNode.removeChild(tried[i]);
+    var lis = q.querySelectorAll('ul.choices > li');
+    for (i = 0; i < lis.length; i++) {
+      lis[i].classList.remove('hit', 'miss');
+      lis[i].querySelector('.qc-feedback').textContent = '';
+    }
+    setAnswer(q, false);
   }
 
   function setup(q, n) {
@@ -88,7 +143,34 @@
     var sol = q.querySelector('.sol');
     if (!sol.id) sol.id = (q.id || 'quick-check-' + (n + 1)) + '-answer';
 
-    var name = boxName(q, n);
+    var name = boxName(q, n), stopTimer = function () {};
+    var lis = q.querySelectorAll('ul.choices > li'), ask = q.querySelector('.qc-q');
+    if (ask) {
+      if (!ask.id) ask.id = (q.id || 'quick-check-' + (n + 1)) + '-question';
+      q.querySelector('ul.choices').setAttribute('aria-labelledby', ask.id);
+    }
+    Array.prototype.forEach.call(lis, function (li) {     // each choice becomes a button, its words unchanged
+      var c = document.createElement('button');
+      c.type = 'button';
+      c.className = 'qc-choice';
+      while (li.firstChild) c.appendChild(li.firstChild);
+      c.appendChild(hidden(' (' + name + ')'));
+      li.appendChild(c);
+      var fb = document.createElement('div');
+      fb.className = 'qc-feedback';
+      fb.setAttribute('role', 'status');
+      li.appendChild(fb);
+      c.addEventListener('click', function (e) {
+        choose(q, li);
+        if (li.classList.contains('correct')) stopTimer();
+        if (e.detail) c.blur();                           // mouse click: a later Space scrolls the page
+      });
+    });
+    var hint = document.createElement('span');
+    hint.className = 'qc-hint';
+    hint.textContent = 'Not graded \u00b7 click a choice';
+    q.querySelector('.callout-label').appendChild(hint);
+
     var bar = document.createElement('div');
     bar.className = 'qc-controls';
     var b = makeButton('solbtn', 'Show answer', name);
@@ -106,13 +188,17 @@
       t.title = 'Start or reset a ' + fmt(secs) + ' countdown';
       var status = hidden('', 'qc-status');
       status.setAttribute('role', 'status');
-      t.addEventListener('click', function (e) {
+      stopTimer = function () {
+        clearInterval(h); h = null;
         status.textContent = '';
+        say(t, 'Work time ' + fmt(secs));
+        t.classList.remove('run', 'done');
+      };
+      t.addEventListener('click', function (e) {
         if (h) {                                          // running: a second click resets it
-          clearInterval(h); h = null;
-          say(t, 'Work time ' + fmt(secs));
-          t.classList.remove('run', 'done');
+          stopTimer();
         } else {
+          status.textContent = '';
           left = secs;
           t.classList.add('run'); t.classList.remove('done');
           say(t, fmt(left));
@@ -132,6 +218,15 @@
       bar.appendChild(t);
       bar.appendChild(status);
     }
+
+    var r = makeButton('qc-reset', 'Reset', name);
+    r.hidden = true;
+    r.addEventListener('click', function (e) {
+      clear(q);
+      stopTimer();
+      if (!e.detail) lis[0].querySelector('.qc-choice').focus();    // Reset is gone now: the keyboard goes on from the choices
+    });
+    bar.appendChild(r);
 
     sol.parentNode.insertBefore(bar, sol);
     q.classList.add('qc-ready');                          // shared.css hides the answer only from here on
