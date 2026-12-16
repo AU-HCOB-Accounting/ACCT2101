@@ -107,7 +107,12 @@
 
   function choose(q, li) {
     var right = li.classList.contains('correct'), fb = li.querySelector('.qc-feedback');
-    if (li.classList.contains('hit') || li.classList.contains('miss')) return;        // tried before: it says so already
+    if (!li.classList.contains('hit') && !li.classList.contains('miss')) tell(q, li, right, fb);      // once; after that it stays
+    if (fb.scrollIntoView) fb.scrollIntoView({block: 'nearest'});      // a choice tapped at the bottom edge of a phone
+  }
+
+  // Mark the choice and write below it whether it is right and why.
+  function tell(q, li, right, fb) {
     li.classList.add(right ? 'hit' : 'miss');
     li.querySelector('.qc-choice').appendChild(hidden(right ? ', correct' : ', not correct', 'qc-tried'));
     var p = document.createElement('p'), head = document.createElement('strong'), from = reason(q, li);
@@ -120,7 +125,6 @@
     }
     fb.appendChild(p);
     offerReset(q);
-    if (fb.scrollIntoView) fb.scrollIntoView({block: 'nearest'});      // a choice tapped at the bottom edge of a phone
   }
 
   function clear(q) {

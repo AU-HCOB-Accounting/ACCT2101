@@ -322,8 +322,8 @@ p {
 @media print {
   .quick-check .qc-controls, .quick-check .qc-feedback, .quick-check .qc-hint { display: none !important; }
   .quick-check .sol { display: block !important; }
-  .quick-check ul.choices li.hit, .quick-check ul.choices li.miss { background: none; border-color: var(--border-light); }
-  .quick-check li.hit .qc-choice::after, .quick-check li.miss .qc-choice::after { content: none !important; }
+  .quick-check ul.choices li.hit, .quick-check ul.choices li.miss { background: var(--bg-white); border-color: var(--border-light); }
+  .quick-check:not(.revealed) li.hit .qc-choice::after, .quick-check li.miss .qc-choice::after { content: none !important; }
   .quick-check ul.choices li.correct { border-color: #4caf50; font-weight: 700; }
 }
 
@@ -507,6 +507,9 @@ tbody tr:hover { background: #e8eef4; }
   top: 0; left: 0;
   width: 270px;
   height: 100vh;
+  height: 100dvh; /* a phone's browser bar covers the end of 100vh, where the home link is */
+  display: flex;
+  flex-direction: column;
   background: #1a2332;
   color: #c8d6e5;
   overflow-y: auto;
@@ -542,9 +545,33 @@ tbody tr:hover { background: #e8eef4; }
 #sidebar-close:hover { color: #fff; }
 
 #sidebar-chapters {
+  flex: 1 0 auto;
   list-style: none;
   padding: 0.5rem 0;
   margin: 0;
+}
+
+#sidebar-home {
+  position: sticky;
+  bottom: 0;
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.75rem 1rem;
+  background: #121a26;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  color: #e0e8f0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+#sidebar-home:hover { background: #22304a; color: #fff; }
+#sidebar-home:focus-visible { outline: 2px solid #4a9eff; outline-offset: -3px; }
+#sidebar-home svg {
+  width: 17px; height: 17px;
+  fill: none; stroke: currentColor; stroke-width: 2;
+  stroke-linecap: round; stroke-linejoin: round;
 }
 
 .sidebar-chapter { border-bottom: 1px solid rgba(255,255,255,0.04); }
@@ -644,9 +671,13 @@ body.has-sidebar .chapter-container {
 @media (max-width: 1099px) {
   #sidebar {
     transform: translateX(-100%);
+    visibility: hidden;          /* shut: its links are not reached with Tab */
+    transition: transform 0.3s ease, visibility 0s 0.3s;
   }
   #sidebar.open {
     transform: translateX(0);
+    visibility: visible;
+    transition: transform 0.3s ease;
   }
   #sidebar-close { display: block; }
   #sidebar-toggle { display: flex; }

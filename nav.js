@@ -33,7 +33,11 @@
       '<span class="sidebar-book-title">ACCT 2101</span>' +
       '<button id="sidebar-close" aria-label="Close navigation">&times;</button>' +
       '</div>' +
-      '<ul id="sidebar-chapters"></ul>';
+      '<ul id="sidebar-chapters"></ul>' +
+      // The course home page: always in sight at the bottom left, however long the list above it is.
+      '<a id="sidebar-home" href="index.html">' +
+      '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg>' +
+      'ACCT 2101 Home</a>';
 
     var ul = sidebar.querySelector('#sidebar-chapters');
 
@@ -70,7 +74,7 @@
               e.preventDefault();
               h2.scrollIntoView({ behavior: 'smooth', block: 'start' });
               history.replaceState(null, '', '#' + h2.id);
-              if (window.innerWidth < 1100) sidebar.classList.remove('open');
+              if (window.innerWidth < 1100) setOpen(false);
             });
             subLi.appendChild(subA);
             subUl.appendChild(subLi);
@@ -105,22 +109,31 @@
 
     var toggle = document.createElement('button');
     toggle.id = 'sidebar-toggle';
-    toggle.setAttribute('aria-label', 'Open navigation');
+    toggle.setAttribute('aria-label', 'Navigation');
+    toggle.setAttribute('aria-controls', 'sidebar');
     toggle.innerHTML = '<span></span><span></span><span></span>';
     document.body.appendChild(toggle);
 
+    // On a narrow screen the menu is shut until its button is pressed (shared.css: shut, its links are out of the Tab order).
+    function setOpen(on) {
+      sidebar.classList.toggle('open', on);
+      toggle.setAttribute('aria-expanded', on ? 'true' : 'false');
+    }
+    setOpen(false);
+
     toggle.addEventListener('click', function () {
-      sidebar.classList.toggle('open');
+      setOpen(!sidebar.classList.contains('open'));
     });
 
     sidebar.querySelector('#sidebar-close').addEventListener('click', function () {
-      sidebar.classList.remove('open');
+      setOpen(false);
+      toggle.focus();
     });
 
     document.addEventListener('click', function (e) {
       if (window.innerWidth < 1100 && sidebar.classList.contains('open') &&
-          !sidebar.contains(e.target) && e.target !== toggle) {
-        sidebar.classList.remove('open');
+          !sidebar.contains(e.target) && !toggle.contains(e.target)) { // a tap can land on one of its three lines
+        setOpen(false);
       }
     });
 

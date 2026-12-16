@@ -94,6 +94,8 @@ main{flex:1;min-height:0;display:flex;flex-direction:column}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tool[aria-pressed="true"]{color:#111}}
 .tool .ico{font-size:1rem;line-height:1}
 .zoom-tools{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;gap:6px;z-index:5;transition:right .28s cubic-bezier(.2,.8,.2,1)}
+.course-home{position:absolute;left:12px;bottom:12px;z-index:5;text-decoration:none}
+.course-home svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .zoom-tools button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.15rem;font-weight:700;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .zoom-tools button.fit{font-size:.7rem;letter-spacing:.3px}
 #map-view.panel-open .zoom-tools{right:calc(min(390px,44vw) + 12px)}
@@ -207,7 +209,7 @@ main{flex:1;min-height:0;display:flex;flex-direction:column}
 .p-tour button:disabled{opacity:.45;cursor:default}
 
 /* legend */
-#legend{position:absolute;left:12px;bottom:12px;z-index:6;width:300px;max-height:min(70%,560px);background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+#legend{position:absolute;left:12px;bottom:62px;z-index:6;width:300px;max-height:min(70%,560px);background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);display:flex;flex-direction:column}
 #legend[hidden]{display:none}
 .lg-head{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 4px}
 .lg-head h2{font-size:.8rem;text-transform:uppercase;letter-spacing:1px;margin:0;color:var(--ink-2)}
@@ -265,7 +267,7 @@ li.lg-off .lg-go{color:var(--ink-3);text-decoration:line-through}
   .p-grab{display:block;width:44px;height:5px;border-radius:3px;background:var(--line);margin:8px auto 0;flex:none}
   .p-scroll{padding:8px 16px 24px}
   #map-view.panel-open .zoom-tools{right:12px;opacity:0;pointer-events:none}
-  #legend{left:8px;right:8px;width:auto;bottom:8px;max-height:60%}
+  #legend{left:8px;right:8px;width:auto;bottom:62px;max-height:60%}
   .lv-cols{grid-template-columns:1fr}
 }
 @media (max-width:900px){
@@ -292,7 +294,7 @@ li.lg-off .lg-go{color:var(--ink-3);text-decoration:line-through}
 <body>
 <a class="skip" id="skip-list" href="#list-view">Skip to the list view (text version of the map)</a>
 <header class="topbar">
-  <a class="home" href="index.html">&larr; Textbook home</a>
+  <a class="home" href="intro.html">&larr; Textbook</a>
   <h1><span class="h1-course">ACCT 2101 </span>Concept Map<span class="sub">How the ideas connect</span></h1>
   <div class="search" role="search">
     <label for="q" class="sr-only">Search concepts</label>
@@ -328,6 +330,7 @@ li.lg-off .lg-go{color:var(--ink-3);text-decoration:line-through}
       <button type="button" id="z-out" aria-label="Zoom out">&minus;</button>
       <button type="button" id="z-fit" class="fit" aria-label="Fit the whole map">FIT</button>
     </div>
+    <a class="tool course-home" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg>ACCT 2101 Home</a>
     <div id="legend" hidden>
       <div class="lg-head"><h2 id="lg-h">Chapters</h2><div><button type="button" id="lg-all">Show all</button><button type="button" id="lg-close" aria-label="Close chapter list">&times;</button></div></div>
       <div class="lg-key" aria-label="Arrow colors"><span><i></i> builds on</span><span><i class="down"></i> leads to</span></div>
@@ -2370,7 +2373,7 @@ li.lg-off .lg-go{color:var(--ink-3);text-decoration:line-through}
 <p class="lv-rel"><strong>Builds on:</strong> <a href="#concept-c12_preferred">Issuing Preferred Stock</a> <span class="lv-ch">(Ch 12)</span>, <a href="#concept-c12_dividends">Cash Dividends</a> <span class="lv-ch">(Ch 12)</span>, <a href="#concept-c4_classified_bs">Classified Balance Sheet</a> <span class="lv-ch">(Ch 4)</span></p>
 </article>
 </section>
-    <p class="lv-foot">141 concepts &middot; 256 connections. <a href="index.html">Back to the textbook home</a>.</p>
+    <p class="lv-foot">141 concepts &middot; 256 connections. <a href="intro.html">Back to the textbook</a> &middot; <a href="index.html">ACCT 2101 Home</a></p>
   </section>
 </main>
 
