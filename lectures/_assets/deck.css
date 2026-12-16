@@ -663,18 +663,27 @@ table td.nw,table th.nw{white-space:nowrap}
 .tscroll > table{margin-bottom:6px}
 .tscroll:focus-visible{outline:3px solid var(--navy-3); outline-offset:2px}
 /* deck-videos:begin -- the link to a slide's textbook video (deck_videos.js) */
+/* in the band at the bottom of the slide, always on the screen (the professor, 2026-12-16: nobody found it in the bar that
+   shows only while the mouse moves); in that bar only on a touch screen, below */
+#foot a.vid{   /* --s is the scale of the slide (deck.js): the letters stay 14px on the screen down to a scale of .58 */
+  font-size:clamp(14px, calc(14px / var(--s, 1)), 24px); font-weight:600; line-height:1.25; color:var(--navy-d); background:#FFFFFF;
+  border-radius:5px; padding:4px .85em; text-decoration:none; white-space:nowrap;
+}
 #nav a.vid{
-  font-size:14px; line-height:1.2; color:#FFFFFF; background:var(--navy-3); border:1px solid var(--sky);
+  display:none; font-size:14px; line-height:1.2; color:#FFFFFF; background:var(--navy-3); border:1px solid var(--sky);
   border-radius:5px; padding:4px 10px; text-decoration:none; white-space:nowrap;
 }
-#nav a.vid[hidden]{display:none}
-#nav a.vid:hover{text-decoration:underline}
-#nav a.vid:focus-visible{outline:3px solid var(--green); outline-offset:1px}
+#foot a.vid[hidden],body.doc #foot a.vid{display:none}
+#foot a.vid:hover,#nav a.vid:hover{text-decoration:underline}
+#foot a.vid:focus-visible,#nav a.vid:focus-visible{outline:3px solid var(--green); outline-offset:1px}
+#foot a.vid:focus-visible{outline-offset:-2px}   /* the slide ends 1px under the largest button */
 .slide > .vid-doc{display:none}
 body.doc .slide > .vid-doc{display:block; margin:14px 0 0; padding-top:10px; border-top:1px solid var(--line); font-size:16px}
 @media print{ body.doc .slide > .vid-doc{display:none} }
 /* a touch screen has no mouse that brings the bar up: it always shows, above the slide (deck.js) or above the document */
 @media screen and (hover:none){
+  #foot a.vid{display:none}
+  #nav a.vid:not([hidden]){display:block}
   #nav{opacity:1}
   #nav .hint,#nav:hover .hint,#nav:focus-within .hint,body.doc #nav .cnt{display:none}
   body.doc #stage,body.ov #stage{padding-top:58px}

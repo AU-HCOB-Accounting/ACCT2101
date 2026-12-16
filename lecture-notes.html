@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture Notes - ACCT 2101 Principles of Accounting I</title>
+  <meta name="description" content="The lecture notes of ACCT 2101 at Augusta University: the slides of all 12 chapters, with links to the videos.">
+  <style>
+  :root{--ink:#10233b;--navy:#1a3a5c;--blue:#2b579a;--gold:#d9ac4c;--gold-ink:#7a5600;--paper:#f5f7fa;
+    --text:#22303f;--soft:#526272;--line:#d7dee7;
+    --ui:system-ui,-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;--book:Georgia,"Times New Roman",serif;}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{font:400 1rem/1.55 var(--ui);color:var(--text);background:var(--paper);}
+  ul,ol{list-style:none;}
+  img{display:block;max-width:100%;height:auto;}
+  a{color:var(--blue);}
+  a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px;}
+  .hero a:focus-visible,footer a:focus-visible{outline-color:var(--gold);}
+  .in{max-width:1200px;margin:0 auto;padding:0 32px;}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:.6rem 1rem;}
+  .keep{white-space:nowrap;}
+  .go{display:inline-block;margin-left:.45em;font-weight:400;transition:transform .15s;}
+  a:hover .go{transform:translateX(3px);}
+  h2{font:700 1.75rem/1.2 var(--book);color:var(--navy);text-wrap:balance;}
+  p{text-wrap:pretty;}
+  .small{font-size:.875rem;color:var(--soft);}
+
+  /* the T-account: the course on the bar, where to go on the left, this week on the right */
+  .hero{color:#fff;background:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 34px),var(--ink);}
+  .hero .in{padding-top:26px;padding-bottom:34px;}
+  .school{background:#fff;}
+  .school .in{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:14px;padding-bottom:14px;}
+  .school img{width:282px;}
+  .school span{font:700 1.05rem/1 var(--ui);color:var(--navy);white-space:nowrap;}
+  .title{display:flex;justify-content:space-between;align-items:baseline;gap:.2rem 2rem;flex-wrap:wrap;
+    margin-top:4px;padding-bottom:16px;border-bottom:4px solid var(--gold);}
+  .title h1{font:700 clamp(2.1rem,4.7vw,3.7rem)/1.05 var(--book);letter-spacing:-.01em;text-wrap:balance;}
+  .title p{font:400 clamp(1.5rem,2.9vw,2.3rem)/1.1 var(--book);color:var(--gold);white-space:nowrap;}
+  .t{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+  .left{border-right:4px solid var(--gold);padding:10px 36px 6px 0;display:flex;flex-direction:column;}
+  .right{padding:22px 0 6px 36px;min-width:0;}
+  .entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;}
+  .entries a{display:block;height:100%;padding:19px 0 18px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.17);}
+  .entries b{display:block;font:700 1.22rem/1.3 var(--ui);}
+  .entries a>span{font-size:.95rem;color:#c3d0df;}
+  .entries a:hover b{color:var(--gold);}
+  .entries li:last-child:nth-child(odd){grid-column:1/-1;}   /* alone on the last row: it takes the whole row */
+  .who{margin-top:auto;padding-top:16px;font-size:.875rem;color:#c3d0df;}
+
+  .tw-kicker{font-size:.9rem;font-weight:600;color:var(--gold);}
+  .tw h2{color:#fff;font-size:1.55rem;margin:2px 0 8px;}
+  .tw-range{font:400 1rem var(--ui);color:#c3d0df;white-space:nowrap;margin-left:.3rem;}
+  .tw-sub{font-size:.9rem;font-weight:600;color:#c3d0df;margin-top:14px;}
+  .tw-lead,.tw-none{color:#dfe7f0;margin:0 0 6px;}
+  .tw a{color:#fff;text-decoration-color:var(--gold);text-underline-offset:3px;}
+  .tw a:hover{color:var(--gold);}
+  .tw-exams li{padding:5px 0;}
+  .sp-item{display:grid;grid-template-columns:6.4rem minmax(0,1fr);gap:0 14px;padding:11px 0;
+    border-bottom:1px solid rgba(255,255,255,.17);}
+  .sp-date{font-weight:600;color:var(--gold);font-variant-numeric:tabular-nums;}
+  .sp-what{font-weight:600;}
+  .sp-meta{font-size:.875rem;color:#c3d0df;margin-top:2px;}
+  .sp-links{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.925rem;margin-top:4px;}
+  .sp-item.sp-past{opacity:.62;}
+  .sp-item.sp-today{background:rgba(217,172,76,.13);box-shadow:-12px 0 0 rgba(217,172,76,.13),12px 0 0 rgba(217,172,76,.13);}
+  .sp-today-badge{display:inline-block;font-size:.75rem;font-weight:700;color:var(--ink);background:var(--gold);
+    border-radius:4px;padding:0 6px;}
+  .mode-pill{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.02em;border-radius:4px;padding:1px 7px;
+    margin-right:4px;background:rgba(255,255,255,.16);color:#fff;white-space:nowrap;}
+  .mode-pill.m-due{background:var(--gold);color:var(--ink);}
+  .mode-pill.m-inperson,.mode-pill.m-exam{background:#fff;color:var(--ink);}
+  .tw-foot{display:grid;gap:4px;margin-top:12px;font-size:.925rem;color:#dfe7f0;}
+
+  /* the term on one line */
+  .term{background:#fff;border-bottom:1px solid var(--line);}
+  .term .in{padding-top:26px;padding-bottom:22px;}
+  .term h2{font-size:1.25rem;}
+  .line{position:relative;height:196px;margin:8px 8px 0;}
+  .line.deep{height:234px;}
+  .band{position:absolute;left:0;right:0;top:82px;height:30px;background:#e6ecf4;border-radius:4px;}
+  .band i{position:absolute;top:0;bottom:0;font:600 .82rem/30px var(--ui);color:var(--navy);padding-left:9px;}
+  .band i+i{border-left:2px solid #fff;}
+  .band u{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(135deg,#b9c6d6 0 3px,transparent 3px 7px);}
+  .band s{display:none;position:absolute;top:-9px;bottom:-9px;width:3px;margin-left:-1px;background:#c0392b;border-radius:2px;}
+  .line li{position:absolute;left:var(--x);width:132px;margin-left:-66px;text-align:center;font-size:.85rem;line-height:1.3;color:var(--soft);}
+  .line li time{display:block;font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums;}
+  .line li b{display:block;font-weight:600;color:var(--text);}
+  .line li::after{content:"";position:absolute;left:50%;width:13px;height:13px;margin-left:-6.5px;border-radius:50%;
+    background:#fff;border:3px solid var(--blue);}
+  .line .up{bottom:calc(100% - 70px);}
+  .line .up::after{bottom:-20px;background:var(--gold);border-color:var(--navy);}
+  .line .down{top:126px;}
+  .line .down::after{top:-20px;}
+  .line .brk::after{display:none;}
+  .line .down.far{top:174px;}
+  .line .down.far::after{top:-68px;}
+  .line .l{margin-left:-7px;text-align:left;} .line .l::after{left:6.5px;}
+  .line .r{margin-left:-125px;text-align:right;} .line .r::after{left:auto;right:0;}
+  .line .past time,.line .past b{color:var(--soft);font-weight:400;}
+  .line .past::after{opacity:.45;}
+  .line .next time{color:var(--ink);background:#fbe7bd;border-radius:4px;display:inline-block;padding:0 7px;}
+
+  /* study */
+  main>section{padding-top:52px !important;padding-bottom:8px;}
+  .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:22px;}
+  .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+  .tile{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;
+    color:var(--text);text-decoration:none;transition:box-shadow .16s,border-color .16s;}
+  .tile:hover{border-color:var(--blue);box-shadow:0 8px 22px rgba(16,35,59,.13);}
+  .pic{display:block;background:#e6ecf4;border-bottom:1px solid var(--line);aspect-ratio:8/5;overflow:hidden;}
+  .pic img{width:100%;height:100%;object-fit:cover;object-position:top;}
+  .txt{display:block;padding:15px 18px 17px;}
+  .txt .t{display:block;font:700 1.05rem/1.3 var(--ui);color:var(--navy);}
+  .big .txt{padding:18px 22px 21px;}
+  .big .txt .t{font-size:1.4rem;}
+  .txt .d{display:block;font-size:.925rem;color:var(--soft);margin-top:4px;}
+  .big .d{font-size:1rem;}
+  .due .tile{border-top:4px solid var(--gold);}
+  .group{font:700 1.2rem/1.3 var(--book);color:var(--navy);margin-top:10px;}
+  .note{color:var(--soft);margin:3px 0 14px;min-height:3.1em;}
+
+  /* syllabus */
+  .syl{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px;padding-bottom:50px !important;}
+  .head{display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap;}
+  .btn{display:inline-block;background:var(--navy);color:#fff;font-weight:600;text-decoration:none;border-radius:7px;padding:11px 18px;}
+  .btn:hover{background:var(--blue);}
+  .grade{margin-top:24px;}
+  .grade .big{font:700 1.35rem var(--book);color:var(--navy);}
+  .bar{display:flex;gap:3px;height:44px;margin-top:8px;}
+  .bar span:first-child{border-radius:6px 0 0 6px;} .bar span:last-child{border-radius:0 6px 6px 0;}
+  .g1{background:#1a3a5c;}.g2{background:#2b579a;}.g3{background:#d9ac4c;}.g4{background:#ecd29a;}.g5{background:#5f8f86;}.g6{background:#a7c6c0;}
+  .key{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:11px;font-size:.95rem;}
+  .key i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:8px;vertical-align:-1px;}
+  .scale{display:flex;flex-wrap:wrap;gap:8px 30px;margin:16px 0 4px;font-size:1.05rem;font-variant-numeric:tabular-nums;}
+  .scale b{font:700 1.35rem var(--book);color:var(--navy);margin-right:5px;}
+  .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 34px;margin-top:32px;}
+  .facts li{border-top:3px solid var(--line);padding-top:12px;}
+  .facts .must{border-top-color:#c0392b;}
+  .facts li:last-child:nth-child(3n+1){grid-column:1/-1;}   /* alone on the last row: it takes the whole row */
+  .facts h3{font:700 1.1rem/1.3 var(--book);color:var(--navy);margin-bottom:4px;}
+
+  .reviews{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:20px;}
+  .reviews a{display:block;height:100%;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;text-decoration:none;color:var(--text);}
+  .reviews a:hover{border-color:var(--blue);}
+  .reviews b{display:block;font:700 1.05rem/1.3 var(--ui);color:var(--navy);}
+  .reviews a>span{display:block;font-size:.925rem;color:var(--soft);margin-top:3px;}
+  .reviews time{display:block;margin-top:10px;font-weight:600;font-size:.925rem;}
+
+  footer{background:var(--ink);color:#c3d0df;margin-top:60px;font-size:.925rem;}
+  footer .in{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:20px 30px;padding-top:30px;padding-bottom:34px;}
+  footer b{color:#fff;font-size:1rem;}
+  footer a{color:#fff;text-underline-offset:3px;}
+
+  @media (max-width:960px){
+    .t{grid-template-columns:1fr;}
+    .right{padding:18px 0 0;border-top:4px solid var(--gold);}
+    .left{border-right:0;padding:4px 0 18px;}
+    .facts{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .facts li:last-child:nth-child(3n+1){grid-column:auto;}
+    .facts li:last-child:nth-child(odd){grid-column:1/-1;}
+    .reviews{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .two{grid-template-columns:1fr;}
+    .note{min-height:0;}
+    footer .in{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .line,.line.deep{height:auto;margin:14px 0 8px;border-left:4px solid #e6ecf4;padding-left:22px;}
+    .band{display:none;}
+    .line li.up,.line li.down,.line li.down.far{position:relative;left:auto;top:auto;bottom:auto;width:auto;margin:0;text-align:left;
+      padding:6px 0;display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline;font-size:.95rem;}
+    .line li time{flex:0 0 4.6rem;}
+    .line .next time{flex:0 0 auto;}
+    .line li.up::after,.line li.down::after,.line li.down.far::after{left:-30.5px;right:auto;top:11px;bottom:auto;margin:0;}
+    .line li.brk::after{display:block;border-color:#b9c6d6;}
+  }
+  @media (max-width:560px){
+    .in{padding:0 18px;}
+    .school .in{padding-top:11px;padding-bottom:11px;}
+    .school img{width:212px;}
+    .entries{column-gap:18px;}
+    .entries a{padding:14px 0;}
+    .entries b{font-size:1.08rem;}
+    .entries a>span{font-size:.875rem;}
+    .facts,.reviews,footer .in{grid-template-columns:1fr;}
+    .pair{gap:12px;}
+    .txt{padding:12px 12px 14px;}
+    .head .btn{width:100%;text-align:center;}
+    .sp-item{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.go,.tile{transition:none;}}
+  @media print{.hero,footer{background:#fff;color:#000;}}
+
+  .hero .in{padding-top:18px;padding-bottom:30px;}
+  .back{margin-bottom:10px;}
+  .back a{color:#fff;font-weight:600;text-decoration:none;}
+  .back a:hover{color:var(--gold);}
+  .hero .title{border-bottom:0;padding-bottom:0;}
+  .notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;margin-top:20px;}
+  .notes a{display:grid;grid-template-columns:6.6rem minmax(0,1fr) auto;gap:2px 14px;align-items:baseline;height:100%;background:#fff;
+    border:1px solid var(--line);border-radius:10px;padding:15px 18px;text-decoration:none;color:var(--text);}
+  .notes a:hover{border-color:var(--blue);box-shadow:0 8px 22px rgba(16,35,59,.13);}
+  .notes b{font-weight:600;color:var(--soft);}
+  .notes a>span{font:700 1.08rem/1.35 var(--ui);color:var(--navy);}
+  .notes i{font-style:normal;font-size:.875rem;color:var(--soft);white-space:nowrap;}
+  .how{display:grid;gap:10px;margin-top:16px;max-width:52rem;}
+  @media (max-width:960px){.notes{grid-template-columns:1fr;}}
+  @media (max-width:560px){.notes a{grid-template-columns:minmax(0,1fr) auto;}.notes a>span{grid-column:1/-1;grid-row:2;}}
+</style>
+</head>
+<body>
+<a class="skip" href="#chapters">Skip to the chapters</a>
+<div class="school"><div class="in"><img src="images/front/hull-logo.png" alt="Augusta University, James M. Hull College of Business" width="923" height="170"><span>ACCT 2101</span></div></div>
+<header class="hero"><div class="in">
+  <p class="back"><a href="index.html"><span aria-hidden="true">&larr; </span>ACCT 2101 Home</a></p>
+  <div class="title"><h1>Lecture Notes</h1><p>12 chapters</p></div>
+</div></header>
+<main>
+  <section class="in" id="chapters" aria-labelledby="chapters-h">
+    <h2 id="chapters-h">Choose a chapter</h2>
+    <ol class="notes"><li><a href="lectures/ch01-accounting-and-the-business-environment.html"><b>Chapter 1</b><span>Accounting &amp; the Business <span class="keep">Environment<span class="go" aria-hidden="true">&rarr;</span></span></span><i>56 slides</i></a></li><li><a href="lectures/ch02-recording-business-transactions.html"><b>Chapter 2</b><span>Recording Business <span class="keep">Transactions<span class="go" aria-hidden="true">&rarr;</span></span></span><i>55 slides</i></a></li><li><a href="lectures/ch03-the-adjusting-process.html"><b>Chapter 3</b><span>The Adjusting <span class="keep">Process<span class="go" aria-hidden="true">&rarr;</span></span></span><i>57 slides</i></a></li><li><a href="lectures/ch04-completing-the-accounting-cycle.html"><b>Chapter 4</b><span>Completing the Accounting <span class="keep">Cycle<span class="go" aria-hidden="true">&rarr;</span></span></span><i>57 slides</i></a></li><li><a href="lectures/ch05-merchandising-operations.html"><b>Chapter 5</b><span>Merchandising <span class="keep">Operations<span class="go" aria-hidden="true">&rarr;</span></span></span><i>65 slides</i></a></li><li><a href="lectures/ch06-merchandise-inventory.html"><b>Chapter 6</b><span>Merchandise <span class="keep">Inventory<span class="go" aria-hidden="true">&rarr;</span></span></span><i>57 slides</i></a></li><li><a href="lectures/ch07-internal-control-and-cash.html"><b>Chapter 7</b><span>Internal Control and <span class="keep">Cash<span class="go" aria-hidden="true">&rarr;</span></span></span><i>49 slides</i></a></li><li><a href="lectures/ch08-receivables.html"><b>Chapter 8</b><span><span class="keep">Receivables<span class="go" aria-hidden="true">&rarr;</span></span></span><i>56 slides</i></a></li><li><a href="lectures/ch09-plant-assets.html"><b>Chapter 9</b><span>Plant <span class="keep">Assets<span class="go" aria-hidden="true">&rarr;</span></span></span><i>58 slides</i></a></li><li><a href="lectures/ch10-current-liabilities.html"><b>Chapter 10</b><span>Current <span class="keep">Liabilities<span class="go" aria-hidden="true">&rarr;</span></span></span><i>54 slides</i></a></li><li><a href="lectures/ch11-long-term-liabilities.html"><b>Chapter 11</b><span>Long-Term <span class="keep">Liabilities<span class="go" aria-hidden="true">&rarr;</span></span></span><i>51 slides</i></a></li><li><a href="lectures/ch12-stockholders-equity.html"><b>Chapter 12</b><span>Stockholders' <span class="keep">Equity<span class="go" aria-hidden="true">&rarr;</span></span></span><i>55 slides</i></a></li></ol>
+  </section>
+  <section class="in" aria-labelledby="how-h">
+    <h2 id="how-h">How to use the notes</h2>
+    <ul class="how">
+      <li><b>Go on:</b> click the slide or press the right arrow key. A phone held upright opens the notes in Document view: one long page to scroll.</li>
+      <li><b>Watch the video:</b> most slides have a link to the video that explains them. It opens the textbook in a new tab, with that video on the page.</li>
+      <li><b>Practice:</b> try each practice problem first, then press <b>Show answer</b>. Document view shows the answers from the start.</li>
+      <li><b>Keep a copy:</b> on <a href="https://lms.augusta.edu/" target="_blank" rel="noopener">D2L<span class="go" aria-hidden="true">&#8599;</span><span class="sr"> (opens in a new tab)</span></a>, open this course, then Content, then Lecture Notes. All chapters are there in one ZIP file.</li>
+    </ul>
+  </section>
+</main>
+<footer><div class="in"><p><a href="index.html">ACCT 2101 Home</a></p><p><a href="intro.html">Interactive Textbook</a></p></div></footer>
+</body>
+</html>

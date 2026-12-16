@@ -176,6 +176,7 @@
     var bar = window.matchMedia('(hover: none)').matches ? nav.offsetTop + nav.offsetHeight + 6 : 0;                // touch screen: the bar always shows
     var s = Math.min(W / 1280, (H - bar) / 720);
     stage.style.transform = 'scale(' + s + ')';
+    stage.style.setProperty('--s', s);                // for what must stay readable in a small window (the video button)
     stage.style.left = ((W - 1280 * s) / 2) + 'px';
     stage.style.top = (bar + (H - bar - 720 * s) / 2) + 'px';
     api.scale = s;
