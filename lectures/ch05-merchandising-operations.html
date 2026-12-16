@@ -13,7 +13,7 @@
      examples are separate examples, kept with the page's dates: June/July yearless; returns Dec 31, 2027 ->
      Jan 20 and Jan 28, 2028; shrinkage "Dec. 31" yearless.
        Jun 3   4,650 on account, 1/20 n/30; A Jun 15 discount 46.50, cash 4,603.50; B Jun 24 cash 4,650
-       Jun 10  12 tablets x 420 = 5,040; Jun 15 return 840; Jun 20 A/P 4,200, discount 42, cash 4,158 (Inventory 4,158 Dr)
+       Jun 10  12 tablets x 420 = 5,040; Jun 15 return 840; Jun 20 A/P 4,200, discount 42, cash 4,158 (Inventory 4,200 + 4,158 = 8,358 Dr)
        Freight 6,000 + 480 = 6,480; 1/10 n/30 discount on goods only 60; cash 6,420 (entries added: Inv 6,480 / AP 6,480;
                AP 6,480 / Cash 6,420, Inv 60)
        Net purchases 264,500 - 48,300 - 3,240 = 212,960; + freight-in 12,600 = 225,560
@@ -57,7 +57,7 @@
         <li>Use the <b>gross profit percentage</b> to evaluate business performance.</li>
       </ol>
       <div>
-        <div class="box key"><span class="lbl">From earlier chapters</span>The examples so far were <b>service companies</b>: Service Revenue − Operating Expenses = Net Income. A <b>merchandiser</b> earns revenue by buying goods and reselling them, so it needs new accounts.</div>
+        <div class="box key"><span class="lbl">From earlier chapters</span>The examples so far were <b>service companies</b>: Service Revenue − Expenses = Net Income. A <b>merchandiser</b> earns revenue by buying goods and reselling them, so it needs new accounts.</div>
         <h3>New accounts in this chapter</h3>
         <div class="chips"><span class="chip on">Merchandise Inventory</span><span class="chip on">Cost of Goods Sold</span><span class="chip">Sales Revenue</span><span class="chip">Sales Discounts</span><span class="chip">Delivery Expense</span><span class="chip">Refund Liability</span><span class="chip">Estimated Returns Inventory</span></div>
       </div>
@@ -91,7 +91,7 @@
           <tbody>
             <tr><th scope="row">Revenue source</th><td>Fees earned from performing services</td><td>Sales of merchandise inventory</td></tr>
             <tr><th scope="row">Inventory</th><td>None on the balance sheet</td><td>Merchandise Inventory, a current asset</td></tr>
-            <tr><th scope="row">Income statement</th><td>Service Revenue − Operating Expenses = Net Income</td><td>Sales Revenue − COGS = Gross Profit − Operating Expenses = Net Income</td></tr>
+            <tr><th scope="row">Income statement</th><td>Service Revenue − Expenses = Net Income</td><td>Sales Revenue − COGS = Gross Profit;<br>Gross Profit − Operating Expenses = Operating Income</td></tr>
           </tbody>
         </table>
         <ul class="tight">
@@ -155,7 +155,7 @@
         </tbody>
       </table>
       <div>
-        <div class="box term"><span class="lbl">Key terms</span><b>Cost of Goods Sold (COGS)</b>: the cost of merchandise inventory that has been sold to customers; an expense on the income statement.<br><b>Gross Profit</b>: Sales Revenue − COGS; also called <em>gross margin</em>.<br><b>Operating Income</b>: Gross Profit − Operating Expenses; income from core business operations.</div>
+        <div class="box term"><span class="lbl">Key terms</span><b>Cost of Goods Sold (COGS)</b>: the cost of merchandise inventory that has been sold to customers; an expense on the income statement.<br><b>Gross Profit</b>: Sales Revenue (net of returns and discounts, Part 4) − COGS; also called <em>gross margin</em>.<br><b>Operating Income</b>: Gross Profit − Operating Expenses; income from core business operations.</div>
         <p class="note">COGS sits right below Sales Revenue. Subtracting it gives gross profit, the profit before any operating expenses.</p>
       </div>
     </div>
@@ -431,7 +431,7 @@
           <li><b>Purchase return</b>: the buyer sends the goods back to the seller.</li>
           <li><b>Purchase allowance</b>: the buyer keeps the goods but receives a price reduction from the seller.</li>
         </ul>
-        <p>Either way, the buyer's obligation to the seller decreases (Accounts Payable decreases), and the recorded value of inventory decreases.</p>
+        <p>Either way, the recorded value of inventory decreases. If the bill is not paid yet, the buyer owes less (debit Accounts Payable). If it is already paid and the buyer gets a cash refund, debit Cash.</p>
       </div>
       <table class="je compact">
         <caption>Purchase return or allowance</caption>
@@ -473,13 +473,14 @@
             <p class="tt">Merchandise Inventory</p>
             <div class="tb">
               <div class="ts"><span class="tsl">Debit</span>
+                <div class="te"><span class="tl">Beg.</span><span>4,200</span></div>
                 <div class="te frag" data-step="1"><span class="tl">Jun 10</span><span>5,040</span></div>
               </div>
               <div class="ts"><span class="tsl">Credit</span>
                 <div class="te frag" data-step="2"><span class="tl">Jun 15</span><span>840</span></div>
                 <div class="te frag" data-step="4"><span class="tl">Jun 20</span><span>42</span></div>
               </div>
-              <div class="tbal dr frag" data-step="5"><span class="tl">Bal.</span><span>4,158<span class="sr-only"> debit balance</span></span></div>
+              <div class="tbal dr frag" data-step="5"><span class="tl">Bal.</span><span>8,358<span class="sr-only"> debit balance</span></span></div>
             </div>
           </div>
           <div class="tacct">
@@ -508,7 +509,7 @@
         </table>
       </div>
     </div>
-    <p class="result frag" data-step="5">Inventory: 5,040 − 840 − 42 = $4,158 for 10 tablets, exactly the cash paid. Accounts Payable: debits 5,040 = credits 5,040, nothing owed.</p>
+    <p class="result frag" data-step="5">The 10 tablets kept cost 5,040 − 840 − 42 = $4,158, exactly the cash paid. With the 4,200 from before, Inventory is $8,358. Accounts Payable: debits 5,040 = credits 5,040, nothing owed.</p>
   </section>
 
   <!-- 19 -->
@@ -670,7 +671,7 @@
   <section class="slide" data-video="V05-C2">
     <p class="kicker">Part 2 · The inventory account</p>
     <h2>The Merchandise Inventory T-account</h2>
-    <p class="sub">A permanent account (an asset) that carries its balance from one period to the next; every purchase-side entry touches it</p>
+    <p class="sub">A permanent account (an asset) that carries its balance from one period to the next; purchases, freight-in, discounts and returns all go through it</p>
     <div class="cols w46">
       <div>
         <div class="taccts">
@@ -1698,7 +1699,7 @@
             </div>
           </div>
         </div>
-        <p class="note">Every unit bought was sold, so inventory ends at 12,450 − 12,450 = 0. Cash: 1,760 + 17,640 − 240 = 19,160.</p>
+        <p class="note">Every unit not returned was sold, so inventory ends at 12,450 − 12,450 = 0. Cash: 1,760 + 17,640 − 240 = 19,160.</p>
       </div>
     </div>
   </section>
@@ -1770,7 +1771,7 @@
             <tr class="strong"><td>Total liabilities and stockholders' equity</td><td class="n sum dbl">$19,160</td></tr>
           </tbody>
         </table>
-        <p class="note frag" data-step="4">Merchandise Inventory and Accounts Payable are both zero: every unit was sold and the vendor was paid.</p>
+        <p class="note frag" data-step="4">Merchandise Inventory and Accounts Payable are both zero: every unit not returned was sold and the vendor was paid.</p>
       </div>
     </div>
     <p class="result frag" data-step="4">Retained Earnings 0 + net income 6,660 = 6,660. Cash 12,500 − 450 − 10,290 + 17,640 − 240 = 19,160 = 12,500 + 6,660.</p>
