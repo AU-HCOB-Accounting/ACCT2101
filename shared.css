@@ -828,8 +828,14 @@ body.has-sidebar .chapter-container {
 /* in a row of cards: a line of its own below the cards that stand side by side */
 .ratio-cards { grid-auto-flow: row dense; }
 .ratio-cards > .vplayer { grid-column: 1 / -1; margin: 0; }
+/* the cards of the introduction page that name the videos of two chapters: below its card, as wide as the text */
+.video-structure > .vplayer { flex: 0 0 100%; margin: 0; }
+.video-block li a { color: var(--primary-light); text-decoration: underline; text-underline-offset: .15em; }
+.video-block li a:hover { color: var(--primary); }
 .vplayer:focus { outline: none; }
 .vplayer:focus-visible { outline: 3px solid var(--primary-light); outline-offset: 3px; }
+/* where the menu button stands on the page (a phone, a tablet), the player stops below it */
+@media (max-width: 1099px) { .vplayer { scroll-margin-top: 3.2rem; } }
 .vplayer-head {
   display: flex;
   align-items: center;

@@ -2,18 +2,19 @@
 
    Every video link (the tags next to the headings and the list at the top of a chapter) is an ordinary link to the
    video at the second where its topic begins, with the video's title in data-video-title. A click opens that video in
-   a player right below the heading, or below the line of the list. One player is open at a time. A heading in a row of
-   cards (chapter 8, the three ratios) opens it after its card; player.css gives it the whole width below the row there,
-   because one card is too narrow for a player.
+   a player right below the heading, or below the line of the list. One player is open at a time. A link in a card
+   (the three ratios of chapter 8, the lists of videos on the introduction page) opens it after its card; player.css
+   gives it the whole width there, because one card is too narrow for a player.
 
    The link itself stays an ordinary link: without JavaScript, or with Ctrl-click, it opens the video in a new tab. The
    player carries the same link, because a browser that blocks third-party cookies (a private window in Chrome, for
    example) shows an empty player (measured 2026-12-15).
 
    ?video=V02-C1 in the page address opens that video from its beginning, and ?video=V04-P4&scene=mixed from a named
-   point in it, both in the list at the top; the lecture notes use these addresses. ?video=V04-C1&at=206 opens the tag
-   that starts at that second, under its heading; the concept map uses these. The address follows the open video, so that
-   a reload or a copied address shows the same one. */
+   point in it, both in the list at the top; the lecture notes use these addresses. (On the introduction page a video of
+   chapter 1 or 2 opens below its card.) ?video=V04-C1&at=206 opens the tag that starts at that second, under its heading;
+   the concept map uses these. The address follows the open video, so that a reload or a copied address shows the same
+   one. */
 (function () {
   'use strict';
 
@@ -86,7 +87,7 @@
     box.appendChild(frame);
     box.appendChild(foot);
 
-    var above = link.closest('.ratio-card') || link.closest('h1, h2, h3, h4');
+    var above = link.closest('.ratio-card, .video-block') || link.closest('h1, h2, h3, h4');
     if (above) above.insertAdjacentElement('afterend', box);
     else link.closest('li').appendChild(box);
     link.setAttribute('aria-expanded', 'true');
@@ -115,7 +116,8 @@
     });
     var want = links.filter(function (a) { return at && a.closest('.vlinks') && a.getAttribute('data-start') === at; })[0] ||
       links.filter(function (a) { return scene && a.getAttribute('data-scene') === scene; })[0] ||
-      links.filter(function (a) { return a.closest('.vmap'); })[0];
+      links.filter(function (a) { return a.closest('.vmap'); })[0] ||
+      links.filter(function (a) { return a.closest('.video-block'); })[0];
     if (want) {
       if (want.closest('details')) want.closest('details').open = true;
       open(want);
